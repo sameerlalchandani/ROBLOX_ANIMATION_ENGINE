@@ -7,7 +7,7 @@ ok    shot 3 [7.573-8.765] medium on MOM read 0.63  (1s)
 ok    shot 4 [8.765-9.957] close on KABIR read 0.65  (1s)
 ok    shot 5 [9.957-11.861] medium on KABIR read 0.82  (2s)
 WIDER shot 6 [11.861-14.275] two->ots on MOM read 0.75  (2s)
-{"scene":"STORY_T1_S1","auto":7,"problems":1,"out":"C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\S1.json"}
+{"scene":"STORY_T1_S1","auto":7,"problems":1,"out":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\S1.json"}
 THREE.Texture: Unable to serialize Texture.
 THREE.Texture: Unable to serialize Texture.
 THREE.Texture: Unable to serialize Texture.
@@ -30,7 +30,7 @@ ok    shot 6 [11.861-14.275] MOM
   look shot 4: open luma 88.4 sat 142.3 warm 41.1 clipped 0 crushed 0.021 luma 87.1 faces {"KABIR":138.5}
   look shot 5: open luma 70.1 sat 146.8 warm 22.1 clipped 0 crushed 0.01 luma 69 faces {"KABIR":151.2}
   look shot 6: open luma 50.3 sat 193.2 warm -20.1 clipped 0.004 crushed 0.028 luma 46.5 faces {"MOM":153.7} BLOCK too dark for "cozy": luma 46.5 (band 60-100); oversaturated for "cozy": 193.2 (band 100-160); wrong temperature for "cozy": warmth -20.1 (band 0-45)
-{"scene":"STORY_T1_S1","shots":7,"blocking":3,"report":"C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\qa\\S1_shots.md"}
+{"scene":"STORY_T1_S1","shots":7,"blocking":3,"report":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\qa\\S1_shots.md"}
 THREE.Texture: Unable to serialize Texture.
 THREE.Texture: Unable to serialize Texture.
 THREE.Texture: Unable to serialize Texture.
@@ -50,7 +50,7 @@ ok    shot 3 [7.567-10.167] full on MOM read 1 (reveal (subject turns))  (2s)
 WIDER shot 4 [10.167-11.317] two->medium on MOM read 0.73  (2s)
 ok    shot 5 [11.317-12.596] medium on KABIR read 0.85  (2s)
 WIDER shot 6 [12.596-14.79] full->wide on KABIR read 0.48  (3s)
-{"scene":"STORY_T1_S2","auto":7,"problems":2,"out":"C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\S2.json"}
+{"scene":"STORY_T1_S2","auto":7,"problems":2,"out":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\S2.json"}
 THREE.Texture: Unable to serialize Texture.
 THREE.Texture: Unable to serialize Texture.
 THREE.Texture: Unable to serialize Texture.
@@ -80,7 +80,7 @@ ok    shot 6 [12.596-14.79] KABIR
   look shot 4: open luma 157.2 sat 98.8 warm 10.7 clipped 0.005 crushed 0 luma 155.2 faces {"MOM":161.2}
   look shot 5: open luma 148 sat 127.5 warm 39.5 clipped 0 crushed 0 luma 147.5 faces {"KABIR":192.2}
   look shot 6: open luma 173.1 sat 87.1 warm 48.3 clipped 0 crushed 0 luma 173.5 faces {"KABIR":179.1}
-{"scene":"STORY_T1_S2","shots":7,"blocking":1,"report":"C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\qa\\S2_shots.md"}
+{"scene":"STORY_T1_S2","shots":7,"blocking":1,"report":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\qa\\S2_shots.md"}
 THREE.Texture: Unable to serialize Texture.
 THREE.Texture: Unable to serialize Texture.
 THREE.Texture: Unable to serialize Texture.
@@ -104,9 +104,9 @@ render S1 (14.275s)
    {'frames': 428, 'seconds': 66.3, 'perFrame': 0.155, 'mode': 'raster', 'W': 540, 'H': 960, 'wall_s': 109.3}
 render S2 (15.19s)
    {'frames': 456, 'seconds': 62, 'perFrame': 0.136, 'mode': 'raster', 'W': 540, 'H': 960, 'wall_s': 114.9}
-assembled C:\Users\Sameer\Desktop\ROBLOX_ANIMATION_ENGINE\09_RENDERING\intermediate_renders\STORY_T1\preview.mp4 {'integrated_lufs': -14.3, 'true_peak_dbfs': -1.4, 'lra': 4.5}
+assembled C:\Users\Sameer\Downloads\ROBLOX_ANIMATION_ENGINE\09_RENDERING\intermediate_renders\STORY_T1\preview.mp4 {'integrated_lufs': -14.3, 'true_peak_dbfs': -1.4, 'lra': 4.5}
 {
- "final": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\09_RENDERING\\intermediate_renders\\STORY_T1\\preview.mp4",
+ "final": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\09_RENDERING\\intermediate_renders\\STORY_T1\\preview.mp4",
  "qc": {
   "blocking": 0,
   "issues": 0,

@@ -7,7 +7,7 @@ This engine turns code into original, blocky-style animated story shorts in 9:16
 2. **Spec.** Turn the script into `production.json`. The schema is `03_SKILLS/_shared/PRODUCTION_SPEC.md`, and `VIDEO_001` is a worked example.
 3. **Preview** (half resolution, about 0.16 s per frame):
    ```powershell
-   cd C:\Users\Sameer\Desktop\ROBLOX_ANIMATION_ENGINE\12_AUTOMATION\python
+   cd C:\Users\Sameer\Downloads\ROBLOX_ANIMATION_ENGINE\12_AUTOMATION\python
    $env:PYTHONPATH='.'; python -P -m rae.produce VIDEO_001 --preview
    ```
    This writes `09_RENDERING/intermediate_renders/VIDEO_001/preview.mp4` along with `quality_report_preview.md`, `qc_preview.json` and a contact sheet.

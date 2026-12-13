@@ -5,14 +5,14 @@
  "scenes": [
   {
    "scene": "S1",
-   "file": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\S1.json",
+   "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\S1.json",
    "start": 0.0,
    "end": 14.275,
    "duration": 14.275
   },
   {
    "scene": "S2",
-   "file": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\S2.json",
+   "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\S2.json",
    "start": 14.275,
    "end": 29.465,
    "duration": 15.19
@@ -25,7 +25,7 @@
    "start": 0.1,
    "speaker": "NARRATOR",
    "text": "Kabir finished his homework at midnight.",
-   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_01_NARRATOR.wav",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_01_NARRATOR.wav",
    "audio_dur": 2.539,
    "words": [
     {
@@ -168,7 +168,7 @@
    "start": 2.909,
    "speaker": "NARRATOR",
    "text": "Then he couldn't find it.",
-   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_02_NARRATOR.wav",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_02_NARRATOR.wav",
    "audio_dur": 1.794,
    "words": [
     {
@@ -278,7 +278,7 @@
    "start": 7.573,
    "speaker": "MOM",
    "text": "Why are you still awake?",
-   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_04_MOM.wav",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_04_MOM.wav",
    "audio_dur": 2.114,
    "words": [
     {
@@ -396,7 +396,7 @@
    "start": 9.957,
    "speaker": "KABIR",
    "text": "My homework is gone.",
-   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_05_KABIR.wav",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_05_KABIR.wav",
    "audio_dur": 1.634,
    "words": [
     {
@@ -483,7 +483,7 @@
    "start": 11.861,
    "speaker": "MOM",
    "text": "We'll find it in the morning.",
-   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_06_MOM.wav",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_06_MOM.wav",
    "audio_dur": 2.144,
    "words": [
     {
@@ -606,7 +606,7 @@
    "start": 14.275,
    "speaker": "NARRATOR",
    "text": "Next day, at school.",
-   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_01_NARRATOR.wav",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_01_NARRATOR.wav",
    "audio_dur": 2.189,
    "words": [
     {
@@ -701,7 +701,7 @@
    "start": 16.734,
    "speaker": "MRS_ROY",
    "text": "Where is your homework, Kabir?",
-   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_02_MRS_ROY.wav",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_02_MRS_ROY.wav",
    "audio_dur": 2.824,
    "words": [
     {
@@ -826,7 +826,7 @@
    "start": 19.828,
    "speaker": "NARRATOR",
    "text": "His bag was empty.",
-   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_03_NARRATOR.wav",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_03_NARRATOR.wav",
    "audio_dur": 1.744,
    "words": [
     {
@@ -930,7 +930,7 @@
    "start": 24.442,
    "speaker": "MOM",
    "text": "You left this on the table!",
-   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_05_MOM.wav",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_05_MOM.wav",
    "audio_dur": 2.159,
    "words": [
     {
@@ -1058,7 +1058,7 @@
    "start": 26.871,
    "speaker": "NARRATOR",
    "text": "Saved, again.",
-   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_06_NARRATOR.wav",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_06_NARRATOR.wav",
    "audio_dur": 1.924,
    "words": [
     {

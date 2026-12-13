@@ -5,7 +5,7 @@
  "scenes": [
   {
    "scene": "S1",
-   "file": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_PIPE\\scenes\\S1.json",
+   "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_PIPE\\scenes\\S1.json",
    "start": 0.0,
    "end": 12.841,
    "duration": 12.841
@@ -18,7 +18,7 @@
    "start": 0.15,
    "speaker": "NARRATOR",
    "text": "In this town, grandmas sell lemonade for one dollar.",
-   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_PIPE\\audio\\B01_NARRATOR.wav",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_PIPE\\audio\\B01_NARRATOR.wav",
    "audio_dur": 3.594,
    "words": [
     {
@@ -200,7 +200,7 @@
    "start": 3.924,
    "speaker": "CHAR_002",
    "text": "Theo! Want a cup, sweetheart?",
-   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_PIPE\\audio\\B02_CHAR_002.wav",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_PIPE\\audio\\B02_CHAR_002.wav",
    "audio_dur": 3.894,
    "words": [
     {
@@ -329,7 +329,7 @@
    "start": 7.998,
    "speaker": "CHAR_001",
    "text": "Grandma, it's ten dollars now.",
-   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_PIPE\\audio\\B03_CHAR_001.wav",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_PIPE\\audio\\B03_CHAR_001.wav",
    "audio_dur": 2.239,
    "words": [
     {
@@ -446,7 +446,7 @@
    "start": 10.417,
    "speaker": "NARRATOR",
    "text": "She was not happy.",
-   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_PIPE\\audio\\B04_NARRATOR.wav",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_PIPE\\audio\\B04_NARRATOR.wav",
    "audio_dur": 1.644,
    "words": [
     {

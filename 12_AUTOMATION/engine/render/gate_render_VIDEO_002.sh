@@ -1,6 +1,6 @@
 #!/bin/bash
 # gates (physics QA + shot/look) on every scene, then the full render only if all pass
-cd /c/Users/Sameer/Desktop/ROBLOX_ANIMATION_ENGINE/12_AUTOMATION/engine
+cd /c/Users/Sameer/Downloads/ROBLOX_ANIMATION_ENGINE/12_AUTOMATION/engine
 V=../../08_PRODUCTION/production_jobs/VIDEO_002; OUT=$1; ok=1
 for s in S1 S2 S2i S3 S4 S5; do
   q=$(timeout 900 nice node render/qa.mjs --scene $V/scenes/$s.json 2>&1 | grep -o '"blocking":[0-9]*'); echo "== $s qa $q"; [ "$q" = '"blocking":0' ] || ok=0
