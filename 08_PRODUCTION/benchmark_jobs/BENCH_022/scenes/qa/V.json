@@ -1,0 +1,59 @@
+{
+ "scene": "BENCH_022_V",
+ "frames": 123,
+ "every": 4,
+ "tol": 0.03,
+ "feetTol": 0.03,
+ "holdTol": 0.05,
+ "worldMeshes": 70,
+ "ground": 1,
+ "blocking": 0,
+ "groups": [
+  {
+   "kind": "prop",
+   "a": "slab",
+   "part": "RoundedBox",
+   "b": "slab",
+   "severity": "error",
+   "allowed": "the island's worktop and panels are butt-jointed slabs",
+   "static": true,
+   "t0": 0,
+   "t1": 0,
+   "frames": [
+    0
+   ],
+   "maxDepth": 0.08,
+   "minDepth": 0.08,
+   "at": [
+    -0.44,
+    0.41,
+    0.45
+   ],
+   "inView": true,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "KIDDAY",
+   "part": "wristR",
+   "b": "slab",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 0.333,
+   "t1": 0.333,
+   "frames": [
+    20
+   ],
+   "maxDepth": 0.034,
+   "minDepth": 0.034,
+   "at": [
+    -0.46,
+    0.6,
+    0.25
+   ],
+   "inView": false,
+   "blocking": false
+  }
+ ]
+}

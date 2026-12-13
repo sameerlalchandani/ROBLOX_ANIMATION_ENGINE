@@ -1,0 +1,31 @@
+# secrets
+.secrets.env
+*.env
+# other people's reels and the private benchmark footage: never published
+01_REFERENCE_LIBRARY/
+# renders, outputs and heavy media (rebuildable from the code)
+09_RENDERING/
+11_FINAL_OUTPUT/
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+08_PRODUCTION/**/frames/
+08_PRODUCTION/**/stills/
+08_PRODUCTION/**/*.png
+08_PRODUCTION/**/*.jpg
+02_RESEARCH/**/*.png
+02_RESEARCH/**/*.jpg
+# tooling
+node_modules/
+__pycache__/
+*.pyc
+.cache/
+*.log
+# rendered test frames (rebuildable)
+frame_*.png

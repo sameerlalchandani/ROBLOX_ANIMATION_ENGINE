@@ -1,0 +1,170 @@
+[
+ {
+  "shot": 0,
+  "t": [
+   0,
+   2.7
+  ],
+  "intent": "",
+  "subjects": [
+   "ARJUN"
+  ],
+  "block": false,
+  "clutter": 0.28,
+  "notes": [],
+  "samples": [
+   {
+    "t": 0.41,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.04,
+      "ang": 17,
+      "hidden": 0,
+      "nx": 0.003,
+      "ny": 0.178
+     }
+    ]
+   },
+   {
+    "t": 1.35,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.06,
+      "ang": 20,
+      "hidden": 0,
+      "nx": -0.008,
+      "ny": 0.266
+     }
+    ]
+   },
+   {
+    "t": 2.29,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.087,
+      "ang": 7,
+      "hidden": 0,
+      "nx": 0.11,
+      "ny": 0.396
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 1,
+  "t": [
+   2.7,
+   3.3
+  ],
+  "intent": "action",
+  "subjects": [
+   "ARJUN"
+  ],
+  "block": false,
+  "clutter": 0.2,
+  "notes": [],
+  "samples": [
+   {
+    "t": 2.79,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.078,
+      "ang": 73,
+      "hidden": 0,
+      "nx": -0.259,
+      "ny": 0.132
+     }
+    ]
+   },
+   {
+    "t": 3,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.091,
+      "ang": 68,
+      "hidden": 0,
+      "nx": -0.341,
+      "ny": 0.143
+     }
+    ]
+   },
+   {
+    "t": 3.21,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.118,
+      "ang": 33,
+      "hidden": 0,
+      "nx": -0.18,
+      "ny": 0.576
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 2,
+  "t": [
+   3.3,
+   8
+  ],
+  "intent": "",
+  "subjects": [
+   "ARJUN"
+  ],
+  "block": false,
+  "clutter": 0.03,
+  "notes": [],
+  "samples": [
+   {
+    "t": 4,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.123,
+      "ang": 5,
+      "hidden": 0,
+      "nx": 0.004,
+      "ny": 0.11
+     }
+    ]
+   },
+   {
+    "t": 5.65,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.141,
+      "ang": 13,
+      "hidden": 0,
+      "nx": -0.001,
+      "ny": 0.124
+     }
+    ]
+   },
+   {
+    "t": 7.29,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.163,
+      "ang": 2,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.148
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ }
+]

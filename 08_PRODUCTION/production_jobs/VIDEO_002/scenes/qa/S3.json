@@ -1,0 +1,548 @@
+{
+ "scene": "VIDEO_002_S3",
+ "frames": 240,
+ "every": 4,
+ "tol": 0.03,
+ "feetTol": 0.03,
+ "holdTol": 0.05,
+ "worldMeshes": 853,
+ "ground": 3,
+ "blocking": 0,
+ "groups": [
+  {
+   "kind": "penetration",
+   "a": "ARJUN",
+   "part": "head",
+   "b": "earthBank",
+   "severity": "error",
+   "allowed": "his body slides on the mud of the bank as he tumbles",
+   "static": false,
+   "t0": 2.667,
+   "t1": 2.667,
+   "frames": [
+    80
+   ],
+   "maxDepth": 0.124,
+   "minDepth": 0.124,
+   "at": [
+    59.78,
+    0.6,
+    7.65
+   ],
+   "inView": true,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "ARJUN",
+   "part": "kneeL",
+   "b": "earthBank",
+   "severity": "error",
+   "allowed": "his body slides on the mud of the bank as he tumbles",
+   "static": false,
+   "t0": 1.733,
+   "t1": 2.667,
+   "frames": [
+    52,
+    64,
+    68,
+    72,
+    76,
+    76,
+    80,
+    80
+   ],
+   "maxDepth": 0.1,
+   "minDepth": 0.034,
+   "at": [
+    59.91,
+    0.69,
+    7.23
+   ],
+   "inView": true,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "ARJUN",
+   "part": "shoulderL",
+   "b": "earthBank",
+   "severity": "error",
+   "allowed": "his body slides on the mud of the bank as he tumbles",
+   "static": false,
+   "t0": 2.667,
+   "t1": 2.667,
+   "frames": [
+    80,
+    80,
+    80,
+    80
+   ],
+   "maxDepth": 0.082,
+   "minDepth": 0.031,
+   "at": [
+    60.27,
+    0.42,
+    7.62
+   ],
+   "inView": true,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "ARJUN",
+   "part": "hipL",
+   "b": "earthBank",
+   "severity": "error",
+   "allowed": "his body slides on the mud of the bank as he tumbles",
+   "static": false,
+   "t0": 2.533,
+   "t1": 2.667,
+   "frames": [
+    76,
+    80,
+    80
+   ],
+   "maxDepth": 0.077,
+   "minDepth": 0.031,
+   "at": [
+    60.46,
+    0.15,
+    8.05
+   ],
+   "inView": true,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "ARJUN",
+   "part": "kneeL",
+   "b": "sandal",
+   "severity": "error",
+   "allowed": "his foot leaves the sandal behind as he slips",
+   "static": false,
+   "t0": 2.133,
+   "t1": 2.133,
+   "frames": [
+    64
+   ],
+   "maxDepth": 0.073,
+   "minDepth": 0.073,
+   "at": [
+    59.3,
+    1.17,
+    6.42
+   ],
+   "inView": true,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "ARJUN",
+   "part": "elbowL",
+   "b": "earthBank",
+   "severity": "error",
+   "allowed": "his body slides on the mud of the bank as he tumbles",
+   "static": false,
+   "t0": 2.533,
+   "t1": 2.8,
+   "frames": [
+    76,
+    80,
+    80,
+    84
+   ],
+   "maxDepth": 0.069,
+   "minDepth": 0.047,
+   "at": [
+    60.42,
+    0.39,
+    7.49
+   ],
+   "inView": true,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "ARJUN",
+   "part": "wristL",
+   "b": "earthBank",
+   "severity": "error",
+   "allowed": "his body slides on the mud of the bank as he tumbles",
+   "static": false,
+   "t0": 2.4,
+   "t1": 2.8,
+   "frames": [
+    72,
+    76,
+    76,
+    84,
+    84
+   ],
+   "maxDepth": 0.066,
+   "minDepth": 0.052,
+   "at": [
+    60.05,
+    1.01,
+    6.73
+   ],
+   "inView": true,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "ARJUN",
+   "part": "wristL",
+   "b": "banyanTree",
+   "severity": "error",
+   "allowed": "he scrambles back against the roots",
+   "static": false,
+   "t0": 2.933,
+   "t1": 3.067,
+   "frames": [
+    88,
+    88,
+    92,
+    92,
+    92
+   ],
+   "maxDepth": 0.066,
+   "minDepth": 0.052,
+   "at": [
+    60.98,
+    0.29,
+    8.02
+   ],
+   "inView": true,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "ARJUN",
+   "part": "wristR",
+   "b": "banyanTree",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 3.867,
+   "t1": 7.733,
+   "frames": [
+    116,
+    116,
+    116,
+    120,
+    124,
+    128,
+    132,
+    136,
+    140,
+    144,
+    148,
+    152,
+    156,
+    160,
+    164,
+    168,
+    172,
+    176,
+    180,
+    184,
+    188,
+    192,
+    196,
+    200,
+    204,
+    208,
+    212,
+    216,
+    220,
+    224,
+    228,
+    232
+   ],
+   "maxDepth": 0.066,
+   "minDepth": 0.042,
+   "at": [
+    61.26,
+    0.43,
+    8.57
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "prop",
+   "a": "bholu",
+   "part": "RoundedBox",
+   "b": "earthBank",
+   "severity": "error",
+   "allowed": "the dog scrambles down the slope; its level body dips into the incline",
+   "static": false,
+   "t0": 2.533,
+   "t1": 3.2,
+   "frames": [
+    76,
+    76,
+    76,
+    80,
+    80,
+    84,
+    84,
+    88,
+    88,
+    88,
+    92,
+    92,
+    96
+   ],
+   "maxDepth": 0.051,
+   "minDepth": 0.031,
+   "at": [
+    58.83,
+    1.25,
+    6.21
+   ],
+   "inView": true,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "ARJUN",
+   "part": "ankleL",
+   "b": "earthBank",
+   "severity": "error",
+   "allowed": "his body slides on the mud of the bank as he tumbles",
+   "static": false,
+   "t0": 1.733,
+   "t1": 2.533,
+   "frames": [
+    52,
+    56,
+    56,
+    60,
+    60,
+    64,
+    64,
+    68,
+    68,
+    72,
+    72,
+    76,
+    76
+   ],
+   "maxDepth": 0.048,
+   "minDepth": 0.031,
+   "at": [
+    59.18,
+    1.31,
+    6.23
+   ],
+   "inView": true,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "ARJUN",
+   "part": "ankleR",
+   "b": "earthBank",
+   "severity": "error",
+   "allowed": "his body slides on the mud of the bank as he tumbles",
+   "static": false,
+   "t0": 1.733,
+   "t1": 2.533,
+   "frames": [
+    52,
+    52,
+    68,
+    72,
+    72,
+    76
+   ],
+   "maxDepth": 0.048,
+   "minDepth": 0.031,
+   "at": [
+    58.86,
+    1.35,
+    6.15
+   ],
+   "inView": true,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "ARJUN",
+   "part": "elbowL",
+   "b": "banyanTree",
+   "severity": "error",
+   "allowed": "he scrambles back against the roots",
+   "static": false,
+   "t0": 3.067,
+   "t1": 3.067,
+   "frames": [
+    92
+   ],
+   "maxDepth": 0.047,
+   "minDepth": 0.047,
+   "at": [
+    60.99,
+    0.51,
+    8.41
+   ],
+   "inView": true,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "ARJUN",
+   "part": "chest",
+   "b": "earthBank",
+   "severity": "error",
+   "allowed": "his body slides on the mud of the bank as he tumbles",
+   "static": false,
+   "t0": 2.667,
+   "t1": 2.667,
+   "frames": [
+    80,
+    80
+   ],
+   "maxDepth": 0.044,
+   "minDepth": 0.031,
+   "at": [
+    60.17,
+    0.35,
+    7.91
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "ARJUN",
+   "part": "ankleL",
+   "b": "sandal",
+   "severity": "error",
+   "allowed": "his foot leaves the sandal behind as he slips",
+   "static": false,
+   "t0": 2,
+   "t1": 2.133,
+   "frames": [
+    60,
+    60,
+    64
+   ],
+   "maxDepth": 0.041,
+   "minDepth": 0.035,
+   "at": [
+    59.3,
+    1.13,
+    6.42
+   ],
+   "inView": true,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "ARJUN",
+   "part": "wristL",
+   "b": "banyanTree",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 2.667,
+   "t1": 2.667,
+   "frames": [
+    80
+   ],
+   "maxDepth": 0.039,
+   "minDepth": 0.039,
+   "at": [
+    60.63,
+    0.39,
+    7.35
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "ARJUN",
+   "part": "hips",
+   "b": "earthBank",
+   "severity": "error",
+   "allowed": "his body slides on the mud of the bank as he tumbles",
+   "static": false,
+   "t0": 2.667,
+   "t1": 2.667,
+   "frames": [
+    80
+   ],
+   "maxDepth": 0.036,
+   "minDepth": 0.036,
+   "at": [
+    60.32,
+    0.19,
+    8.03
+   ],
+   "inView": true,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "ARJUN",
+   "part": "elbowR",
+   "b": "banyanTree",
+   "severity": "error",
+   "allowed": "one-frame 3 cm elbow brush on the trunk as he scrambles round to face the bank",
+   "static": false,
+   "t0": 3.733,
+   "t1": 3.733,
+   "frames": [
+    112
+   ],
+   "maxDepth": 0.032,
+   "minDepth": 0.032,
+   "at": [
+    61.08,
+    0.37,
+    8.57
+   ],
+   "inView": true,
+   "blocking": false
+  },
+  {
+   "kind": "prop",
+   "a": "earthBank",
+   "part": "Extrude",
+   "b": "banyanTree",
+   "severity": "error",
+   "allowed": "the tree grows out of the foot of the bank",
+   "static": true,
+   "t0": 0,
+   "t1": 0,
+   "frames": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "maxDepth": 0.031,
+   "minDepth": 0.031,
+   "at": [
+    61.65,
+    0.7,
+    8.07
+   ],
+   "inView": true,
+   "blocking": false
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "_doc": "Mood presets (13 Dec). A scene sets \"mood\": name. Targets are measured on the REF_022 frames (mean luma, mean HSV saturation, warmth = mean R - mean B, on 90x160 thumbnails); the look gate in shotcheck.mjs blocks a shot outside the band widened by 15%. looks = calibrated looks (looks.json) that fit the mood; grade = layered over the look's grade; face = default face key / rim for auto shots.",
+ "day": {
+  "desc": "bright, cheerful daytime: playground, school, street, garden",
+  "targets": {"luma": [100, 165], "sat": [60, 150], "warmth": [-30, 60]},
+  "looks": ["sunny_garden", "sunny_street_yard", "sunny_closeup", "day_kitchen"],
+  "grade": {"saturation": 0.05, "contrast": 0.06},
+  "face": {"key": 2.5, "keyColor": "#fff1e0", "rim": 0}
+ },
+ "golden": {
+  "desc": "warm late afternoon, nostalgia, reunions, endings",
+  "targets": {"luma": [85, 120], "sat": [100, 155], "warmth": [15, 60]},
+  "looks": ["autumn_street", "sunny_garden"],
+  "grade": {"saturation": 0.08, "contrast": 0.08, "tint": [1.04, 1.0, 0.94]},
+  "face": {"key": 3, "keyColor": "#ffd9b0", "rim": 6, "rimColor": "#ffd0a0"}
+ },
+ "night": {
+  "desc": "calm moonlit night outside: lanes, yards, porches",
+  "targets": {"luma": [52, 82], "sat": [100, 165], "warmth": [-60, 10]},
+  "looks": ["night_lane", "night_backyard", "night_porch", "night_house_front", "night_playground", "night_street_push"],
+  "grade": {},
+  "face": {"key": 6, "keyColor": "#c8d4ff", "rim": 10, "rimColor": "#9fb8ff"}
+ },
+ "storm": {
+  "desc": "rain, wind, lightning, danger outside",
+  "targets": {"luma": [50, 80], "sat": [100, 165], "warmth": [-50, 10]},
+  "looks": ["storm_lane", "storm_flood_low"],
+  "grade": {"saturation": -0.12, "exposure": 2.0, "contrast": 0.16, "vignette": 0.38, "tint": [0.96, 0.98, 1.05]},
+  "face": {"key": 6, "keyColor": "#c8d4ff", "rim": 12, "rimColor": "#9fb8ff"}
+ },
+ "cozy": {
+  "desc": "warm lamp-lit interior at night: family, comfort, secrets",
+  "targets": {"luma": [60, 100], "sat": [100, 160], "warmth": [0, 45]},
+  "looks": ["night_kitchen", "night_den_tv", "night_window_house"],
+  "grade": {"tint": [1.03, 1.0, 0.96]},
+  "face": {"key": 4, "keyColor": "#ffd9b0", "rim": 6, "rimColor": "#9fb8ff"}
+ },
+ "tense": {
+  "desc": "suspense, fear, a chase, something is wrong",
+  "targets": {"luma": [45, 70], "sat": [100, 165], "warmth": [-60, 0]},
+  "looks": ["night_lane", "night_street_push", "storm_lane"],
+  "grade": {"contrast": 0.2, "vignette": 0.45, "saturation": -0.05, "tint": [0.95, 0.98, 1.06]},
+  "face": {"key": 5, "keyColor": "#c8d4ff", "rim": 12, "rimColor": "#9fb8ff"}
+ },
+ "sad": {
+  "desc": "loss, loneliness, rain on the window",
+  "targets": {"luma": [55, 85], "sat": [80, 120], "warmth": [-40, 5]},
+  "looks": ["night_window_house", "storm_lane", "night_backyard"],
+  "grade": {"saturation": -0.2, "contrast": 0.05, "tint": [0.96, 0.98, 1.04]},
+  "face": {"key": 4, "keyColor": "#dfe6ff", "rim": 6, "rimColor": "#9fb8ff"}
+ },
+ "party": {
+  "desc": "celebration, music, colour",
+  "targets": {"luma": [60, 110], "sat": [120, 175], "warmth": [-40, 40]},
+  "looks": ["night_party_window", "night_den_tv"],
+  "grade": {"saturation": 0.1},
+  "face": {"key": 4, "keyColor": "#ffe0f0", "rim": 10, "rimColor": "#c890ff"}
+ }
+}

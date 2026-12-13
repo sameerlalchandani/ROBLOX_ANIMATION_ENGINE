@@ -1,0 +1,48 @@
+{
+ "id": "BOY",
+ "name": "boy, ~10",
+ "skin": "#c08654",
+ "body": {
+  "build": "classic_child",
+  "head": "block",
+  "neck": false
+ },
+ "face": {
+  "style": "classic",
+  "browColor": "#3b2a1f"
+ },
+ "hair": {
+  "style": "messy",
+  "color": "#3b2a1f",
+  "sweep": 0.45,
+  "fringeLen": 0.55,
+  "fringeN": 6,
+  "fringeW": 0.6
+ },
+ "outfit": {
+  "top": {
+   "color": "#e8b030",
+   "sleeves": "short"
+  },
+  "bottom": {
+   "color": "#3a5a8a",
+   "style": "shorts"
+  },
+  "shoes": {
+   "color": "#d8403a"
+  }
+ },
+ "facialHair": null,
+ "accessories": null,
+ "motion": {
+  "energy": 1.15,
+  "posture": 0.0
+ },
+ "stage": {
+  "scale": 0.92
+ },
+ "tags": [
+  "kid",
+  "hero"
+ ]
+}

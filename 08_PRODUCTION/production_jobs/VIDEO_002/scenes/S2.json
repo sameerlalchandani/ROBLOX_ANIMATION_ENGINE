@@ -1,0 +1,1068 @@
+{
+ "id": "VIDEO_002_S2",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 5.5,
+ "world": {
+  "template": "village",
+  "lighting": "night",
+  "seed": 11,
+  "sunDir": [
+   0.1,
+   0.8,
+   -0.5
+  ],
+  "sunIntensity": 0.8,
+  "sunShadow": false,
+  "fills": [
+   {
+    "color": "#b8b8c4",
+    "intensity": 1.1,
+    "dir": [
+     0.2,
+     0.6,
+     1.0
+    ]
+   }
+  ],
+  "sky": [
+   "#0b1124",
+   "#18223e",
+   "#334064"
+  ],
+  "stars": false,
+  "moon": false,
+  "fog": [
+   "#26304c",
+   40,
+   170
+  ],
+  "hemi": [
+   "#8a8e9c",
+   "#4a4640",
+   0.9
+  ],
+  "rain": {
+   "count": 1800,
+   "area": [
+    26,
+    18,
+    25
+   ],
+   "speed": 14,
+   "length": 0.6,
+   "wind": 0.35,
+   "color": "#a8badf",
+   "opacity": 0.07
+  },
+  "flashes": [
+   {
+    "t": 2.35,
+    "dur": 0.32,
+    "rise": 0.2,
+    "gain": 2.4
+   },
+   {
+    "t": 4.6,
+    "dur": 0.25,
+    "gain": 1.6
+   }
+  ],
+  "cottages": [
+   {
+    "x": -26
+   },
+   {
+    "x": -19.5
+   },
+   {
+    "x": 4.5,
+    "wall": "#e2b27a"
+   },
+   {
+    "x": 12.0,
+    "hero": true,
+    "wall": "#d9a06a",
+    "shutter": "#2f7f8a",
+    "width": 4.4
+   },
+   {
+    "x": 19.5,
+    "wall": "#cfa070",
+    "roof": "#a84a2a"
+   },
+   {
+    "x": 26.5,
+    "wall": "#e6c08a"
+   }
+  ],
+  "glow": true,
+  "chickens": 0,
+  "river": {
+   "muddy": true,
+   "flow": 1.2
+  },
+  "hillColors": [
+   "#4a6a3a",
+   "#55764a",
+   "#405e34",
+   "#5a7a48"
+  ],
+  "farColor": "#4a5a52",
+  "laundry": {
+   "wind": [
+    [
+     0,
+     0.45
+    ],
+    [
+     1.2,
+     1.0
+    ],
+    [
+     5.5,
+     1.0
+    ]
+   ],
+   "cloths": [
+    "#d8402a",
+    "#f4e4c4",
+    "#2a6ab0",
+    "#e8b82a",
+    "#3a9a5a"
+   ]
+  },
+  "grass": {
+   "wind": [
+    [
+     0,
+     0.5
+    ],
+    [
+     1,
+     1.0
+    ]
+   ],
+   "color": "#5a7a3a"
+  },
+  "stallCover": 3.4,
+  "extras": [
+   {
+    "prop": "cloudDeck",
+    "name": "deck",
+    "args": [
+     {
+      "w": 220,
+      "h": 90,
+      "seed": 7,
+      "dark": "#141824",
+      "mid": "#262a3c",
+      "light": "#4a4a66",
+      "topShade": 0.5
+     }
+    ],
+    "at": [
+     0,
+     32,
+     -95
+    ]
+   },
+   {
+    "prop": "lightningBolt",
+    "args": [
+     3,
+     60,
+     0.5
+    ],
+    "at": [
+     -30,
+     70,
+     -120
+    ],
+    "when": [
+     2.3,
+     2.6
+    ]
+   },
+   {
+    "prop": "clayPot",
+    "name": "pot2",
+    "hold": {
+     "char": "V2",
+     "bone": "handR",
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "prop": "clayPot",
+    "name": "pot4",
+    "hold": {
+     "char": "V4",
+     "bone": "handL"
+    }
+   }
+  ],
+  "anim": [
+   {
+    "name": "deck",
+    "keys": [
+     {
+      "t": 0,
+      "x": -4,
+      "y": 2,
+      "ease": "linear"
+     },
+     {
+      "t": 5.5,
+      "x": 9,
+      "y": -4,
+      "ease": "linear"
+     }
+    ]
+   }
+  ]
+ },
+ "grade": {
+  "env": 1.4,
+  "vignette": 0.38,
+  "exposure": 2.0,
+  "saturation": -0.12,
+  "curves": {
+   "r": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.1014
+    ],
+    [
+     0.2,
+     0.2116
+    ],
+    [
+     0.3,
+     0.3037
+    ],
+    [
+     0.4,
+     0.3798
+    ],
+    [
+     0.5,
+     0.4553
+    ],
+    [
+     0.6,
+     0.5396
+    ],
+    [
+     0.7,
+     0.6279
+    ],
+    [
+     0.8,
+     0.7191
+    ],
+    [
+     0.9,
+     0.8128
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "g": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.0973
+    ],
+    [
+     0.2,
+     0.2017
+    ],
+    [
+     0.3,
+     0.3031
+    ],
+    [
+     0.4,
+     0.3697
+    ],
+    [
+     0.5,
+     0.4361
+    ],
+    [
+     0.6,
+     0.5046
+    ],
+    [
+     0.7,
+     0.5815
+    ],
+    [
+     0.8,
+     0.6645
+    ],
+    [
+     0.9,
+     0.8128
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "b": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.1043
+    ],
+    [
+     0.2,
+     0.198
+    ],
+    [
+     0.3,
+     0.287
+    ],
+    [
+     0.4,
+     0.3699
+    ],
+    [
+     0.5,
+     0.4529
+    ],
+    [
+     0.6,
+     0.5227
+    ],
+    [
+     0.7,
+     0.5939
+    ],
+    [
+     0.8,
+     0.6794
+    ],
+    [
+     0.9,
+     0.8177
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ]
+  },
+  "contrast": 0.16,
+  "tint": [
+   0.96,
+   0.98,
+   1.05
+  ]
+ },
+ "characters": [
+  {
+   "id": "V1",
+   "name": "villager 1",
+   "skin": "#a8703f",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.55,
+     "torsoD": 0.299,
+     "armW": 0.196,
+     "legW": 0.26,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#2a1c14"
+   },
+   "hair": {
+    "style": "crop",
+    "color": "#30221a",
+    "volume": 0.8,
+    "fringeLen": 0.35,
+    "sweep": 0.25,
+    "seed": 1
+   },
+   "facialHair": {
+    "style": "mustache",
+    "color": "#1a120c"
+   },
+   "outfit": {
+    "top": {
+     "color": "#c84a2a",
+     "sleeves": "long",
+     "pattern": null
+    },
+    "bottom": {
+     "color": "#6a5a4a",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#5a3a24"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 1.0,
+    "posture": 0
+   }
+  },
+  {
+   "id": "V2",
+   "name": "villager 2",
+   "skin": "#8d5a3b",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.44,
+     "torsoD": 0.26,
+     "armW": 0.17,
+     "legW": 0.2,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#6b3d22"
+   },
+   "hair": {
+    "style": "bun",
+    "color": "#2e2019",
+    "part": "center",
+    "low": true
+   },
+   "outfit": {
+    "top": {
+     "color": "#e8902a",
+     "style": "sari",
+     "accent": "#e8c040",
+     "inner": "#f2d070"
+    },
+    "bottom": {
+     "color": "#e8902a",
+     "style": "sari",
+     "border": "#e8c040"
+    },
+    "shoes": {
+     "color": "#5a3a24"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "V3",
+   "name": "villager 3",
+   "skin": "#b9805a",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.55,
+     "torsoD": 0.299,
+     "armW": 0.196,
+     "legW": 0.26,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#2a1c14"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#30221a",
+    "volume": 0.8,
+    "fringeLen": 0.35,
+    "sweep": 0.25,
+    "seed": 3
+   },
+   "facialHair": {
+    "style": "mustache",
+    "color": "#1a120c"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e8c070",
+     "sleeves": "long",
+     "pattern": null
+    },
+    "bottom": {
+     "color": "#f2ead8",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#5a3a24"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 1.0,
+    "posture": 0
+   }
+  },
+  {
+   "id": "V4",
+   "name": "villager 4",
+   "skin": "#9a6a44",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.44,
+     "torsoD": 0.26,
+     "armW": 0.17,
+     "legW": 0.2,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#6b3d22"
+   },
+   "hair": {
+    "style": "bun",
+    "color": "#2e2019",
+    "part": "center",
+    "low": true
+   },
+   "outfit": {
+    "top": {
+     "color": "#c8283a",
+     "style": "sari",
+     "accent": "#e8c040",
+     "inner": "#f2d070"
+    },
+    "bottom": {
+     "color": "#c8283a",
+     "style": "sari",
+     "border": "#e8c040"
+    },
+    "shoes": {
+     "color": "#5a3a24"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "V7",
+   "name": "villager 7",
+   "skin": "#a8703f",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.55,
+     "torsoD": 0.299,
+     "armW": 0.196,
+     "legW": 0.26,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#2a1c14"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#30221a",
+    "volume": 0.8,
+    "fringeLen": 0.35,
+    "sweep": 0.25,
+    "seed": 7
+   },
+   "facialHair": {
+    "style": "mustache",
+    "color": "#1a120c"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e8c070",
+     "sleeves": "long",
+     "pattern": null
+    },
+    "bottom": {
+     "color": "#6a5a4a",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#5a3a24"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 1.0,
+    "posture": 0
+   }
+  }
+ ],
+ "performance": {
+  "V3": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -11.2,
+      0,
+      -3.6
+     ],
+     "facing": 0
+    },
+    {
+     "t": 3.2,
+     "at": [
+      -11.2,
+      0,
+      -3.6
+     ],
+     "facing": 0
+    },
+    {
+     "t": 3.6,
+     "at": [
+      -11.2,
+      0,
+      -3.55
+     ],
+     "facing": 0
+    }
+   ],
+   "actions": [
+    {
+     "clip": "reach_up",
+     "start": 3.1,
+     "end": 4.2,
+     "in": 0.2,
+     "params": {
+      "flex": 140,
+      "bend": 30,
+      "look": -20
+     }
+    },
+    {
+     "clip": "push_out",
+     "start": 4.2,
+     "end": 5.5,
+     "in": 0.2
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "scared"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "target": [
+      -11.2,
+      2.2,
+      -2.4
+     ]
+    }
+   ],
+   "scale": 1.2
+  },
+  "V2": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -7.4,
+      0,
+      -1.2
+     ],
+     "facing": 0
+    },
+    {
+     "t": 3.3,
+     "at": [
+      -7.4,
+      0,
+      -1.2
+     ],
+     "facing": 0
+    },
+    {
+     "t": 3.8,
+     "at": [
+      -6.8,
+      0,
+      -0.6
+     ],
+     "facing": 60,
+     "gait": "run"
+    },
+    {
+     "t": 5.5,
+     "at": [
+      -3.9,
+      0,
+      -0.5
+     ],
+     "facing": 90,
+     "gait": "run"
+    }
+   ],
+   "actions": [
+    {
+     "clip": "hold_object",
+     "start": -1,
+     "end": 99,
+     "params": {
+      "side": "R",
+      "flex": 35,
+      "bend": 60
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "scared"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "target": [
+      -7,
+      8,
+      -40
+     ]
+    },
+    {
+     "t": 3.4,
+     "target": [
+      -2,
+      1.2,
+      1
+     ]
+    }
+   ],
+   "scale": 1.2
+  },
+  "V4": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -5.6,
+      0,
+      1.3
+     ],
+     "facing": 160
+    },
+    {
+     "t": 3.25,
+     "at": [
+      -5.6,
+      0,
+      1.3
+     ],
+     "facing": 160
+    },
+    {
+     "t": 5.5,
+     "at": [
+      -12.5,
+      0,
+      1.3
+     ],
+     "facing": -90,
+     "gait": "run",
+     "ease": "linear"
+    }
+   ],
+   "actions": [
+    {
+     "clip": "hold_object",
+     "start": -1,
+     "end": 99,
+     "params": {
+      "side": "L",
+      "flex": 35,
+      "bend": 60
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "shocked"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "target": [
+      -6,
+      9,
+      -40
+     ]
+    }
+   ],
+   "scale": 1.2
+  },
+  "V1": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -5.6,
+      0,
+      -2.2
+     ],
+     "facing": 90
+    },
+    {
+     "t": 3.3,
+     "at": [
+      -5.6,
+      0,
+      -2.2
+     ],
+     "facing": 90
+    },
+    {
+     "t": 3.6,
+     "at": [
+      -5.6,
+      0,
+      -1.2
+     ],
+     "facing": 20,
+     "gait": "slide"
+    },
+    {
+     "t": 5.5,
+     "at": [
+      -2.7,
+      0,
+      -0.5
+     ],
+     "facing": 80,
+     "gait": "run"
+    }
+   ],
+   "actions": [
+    {
+     "clip": "sit_down",
+     "start": -1,
+     "end": 3.35,
+     "out": 0.25,
+     "params": {
+      "flex": 120,
+      "knee": 120,
+      "drop": 0.42
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "scared"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "target": [
+      -6,
+      9,
+      -40
+     ]
+    }
+   ],
+   "scale": 1.2
+  },
+  "V7": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -2.4,
+      0,
+      -3.5
+     ],
+     "facing": 0
+    },
+    {
+     "t": 3.6,
+     "at": [
+      -2.4,
+      0,
+      -3.5
+     ],
+     "facing": 0
+    },
+    {
+     "t": 5.5,
+     "at": [
+      3.0,
+      0,
+      -1.2
+     ],
+     "facing": 90,
+     "gait": "run"
+    }
+   ],
+   "actions": [
+    {
+     "clip": "point_up",
+     "start": 0.4,
+     "end": 3.0,
+     "in": 0.2,
+     "out": 0.2
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "shocked"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "target": [
+      -4,
+      10,
+      -40
+     ]
+    }
+   ],
+   "scale": 1.2
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0,
+    "end": 3.0,
+    "kind": "dolly",
+    "from": [
+     17.4,
+     0.4,
+     1.4
+    ],
+    "lookAt": [
+     15.4,
+     3.6,
+     -12
+    ],
+    "fov": 58,
+    "ease": "inOutSine",
+    "handheld": 0.25,
+    "dodge": false,
+    "dof": {
+     "enabled": false
+    },
+    "to": [
+     17.2,
+     0.42,
+     1.1
+    ],
+    "lookAtTo": [
+     15.2,
+     4.8,
+     -12
+    ]
+   },
+   {
+    "start": 3.0,
+    "end": 5.5,
+    "kind": "dolly",
+    "from": [
+     0.3,
+     1.35,
+     -1.7
+    ],
+    "lookAt": [
+     -4.4,
+     1.15,
+     -1.0
+    ],
+    "fov": 50,
+    "ease": "inOutSine",
+    "handheld": 0.3,
+    "dodge": false,
+    "dof": {
+     "enabled": false
+    },
+    "to": [
+     0.6,
+     1.3,
+     -1.75
+    ],
+    "faceKey": {
+     "intensity": 5,
+     "color": "#c8d4ff"
+    },
+    "grade": {
+     "exposure": 2.0,
+     "saturation": -0.2,
+     "tint": [
+      0.94,
+      0.97,
+      1.06
+     ]
+    },
+    "rim": 10
+   }
+  ]
+ }
+}

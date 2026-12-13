@@ -1,0 +1,1169 @@
+{
+ "id": "VIDEO_001_S1",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 18.881,
+ "world": {
+  "template": "suburb_street",
+  "seed": 7,
+  "lighting": "day",
+  "extras": [
+   {
+    "prop": "crate",
+    "anchor": "hero_yard",
+    "offset": [
+     0.6,
+     0,
+     0.6
+    ],
+    "name": "box",
+    "args": [
+     0.7,
+     0.45,
+     0.55,
+     true,
+     "8 YRS"
+    ]
+   }
+  ]
+ },
+ "grade": {},
+ "characters": [
+  {
+   "id": "CHAR_007",
+   "name": "Jax",
+   "role": "the neighbourhood show-off",
+   "skin": "#e6b07c",
+   "body": {
+    "build": "slim",
+    "head": "block"
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#d9a441"
+   },
+   "hair": {
+    "style": "spiky",
+    "color": "#e8b84a"
+   },
+   "outfit": {
+    "top": {
+     "color": "#6a4bc4",
+     "style": "zip",
+     "sleeves": "long",
+     "accent": "#1f1f2b"
+    },
+    "bottom": {
+     "color": "#1f1f2b",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#33d17a"
+    }
+   },
+   "accessories": [
+    {
+     "type": "cap",
+     "color": "#1f1f2b"
+    }
+   ],
+   "motion": {
+    "energy": 1.1,
+    "posture": -0.4
+   },
+   "voice": "VOICE_JAX"
+  },
+  {
+   "id": "CHAR_005",
+   "name": "Mayor Bramble",
+   "role": "the town mayor who makes the strange rules",
+   "skin": "#f0be7a",
+   "body": {
+    "build": "round",
+    "head": "tall"
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#8a8580"
+   },
+   "hair": {
+    "style": "receding",
+    "color": "#9a948d"
+   },
+   "facialHair": {
+    "style": "mustache",
+    "color": "#9a948d"
+   },
+   "outfit": {
+    "top": {
+     "color": "#2d3550",
+     "style": "collar",
+     "sleeves": "long",
+     "inner": "#f3f0e8"
+    },
+    "bottom": {
+     "color": "#2d3550",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#1c1c1c"
+    }
+   },
+   "motion": {
+    "energy": 0.9,
+    "posture": -0.3
+   },
+   "voice": "VOICE_MAYOR"
+  },
+  {
+   "id": "CHAR_003",
+   "name": "Dev",
+   "role": "Theo's dad, gentle giant, terrible jokes",
+   "skin": "#b8794f",
+   "body": {
+    "build": "broad",
+    "head": "wide"
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#1e1510"
+   },
+   "hair": {
+    "style": "side_part",
+    "color": "#1e1510"
+   },
+   "facialHair": {
+    "style": "beard",
+    "color": "#1e1510"
+   },
+   "outfit": {
+    "top": {
+     "color": "#3e7d6e",
+     "pattern": "plaid",
+     "patternColor": "#1d4a42",
+     "style": "tee",
+     "sleeves": "short"
+    },
+    "bottom": {
+     "color": "#c9b48f",
+     "style": "shorts"
+    },
+    "socks": "#f2f2f2",
+    "shoes": {
+     "color": "#8c8c8c"
+    }
+   },
+   "accessories": [
+    {
+     "type": "glasses",
+     "color": "#1b1b1b"
+    },
+    {
+     "type": "watch"
+    }
+   ],
+   "motion": {
+    "energy": 0.95,
+    "posture": 0.0
+   },
+   "voice": "VOICE_DEV"
+  },
+  {
+   "id": "CHAR_001",
+   "name": "Theo",
+   "role": "curious 10-year-old protagonist; narrates his own stories",
+   "skin": "#e8b27a",
+   "body": {
+    "build": "child",
+    "head": "block"
+   },
+   "face": {
+    "style": "classic",
+    "freckles": true,
+    "browColor": "#2a1b12"
+   },
+   "hair": {
+    "style": "curly",
+    "color": "#2f1d13"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e6a531",
+     "style": "hoodie",
+     "sleeves": "long",
+     "accent": "#fff4d6"
+    },
+    "bottom": {
+     "color": "#2c3e66",
+     "style": "shorts"
+    },
+    "socks": "#ffffff",
+    "shoes": {
+     "color": "#d8403a"
+    }
+   },
+   "motion": {
+    "energy": 1.15,
+    "posture": -0.1
+   },
+   "voice": "VOICE_THEO"
+  }
+ ],
+ "performance": {
+  "CHAR_007": {
+   "path": [
+    {
+     "t": 0.1,
+     "anchor": "sidewalk_n",
+     "offset": [
+      3.2,
+      0,
+      0.2
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 0.1,
+     "expr": "smug",
+     "intensity": 1.0,
+     "dur": 0.22
+    },
+    {
+     "t": 2.94,
+     "expr": "shocked",
+     "intensity": 1.0,
+     "dur": 0.22
+    }
+   ],
+   "actions": [
+    {
+     "start": 0.3,
+     "end": 2.7,
+     "clip": "gesture_talk",
+     "params": {
+      "big": true
+     },
+     "anticipate": false,
+     "weight": 1.0
+    }
+   ],
+   "gaze": [],
+   "sit": [],
+   "baseExpression": "neutral",
+   "scale": [
+    {
+     "t": 2.94,
+     "s": 0.93,
+     "dur": 0.22
+    }
+   ]
+  },
+  "CHAR_005": {
+   "path": [
+    {
+     "t": 0.1,
+     "anchor": "sidewalk_n",
+     "offset": [
+      -2.5,
+      0,
+      0.3
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 7.623,
+     "expr": "joy",
+     "intensity": 1.0,
+     "dur": 0.22
+    },
+    {
+     "t": 9.747,
+     "expr": "smug",
+     "intensity": 1.0,
+     "dur": 0.22
+    },
+    {
+     "t": 11.567,
+     "expr": "shocked",
+     "intensity": 1.0,
+     "dur": 0.22
+    }
+   ],
+   "actions": [
+    {
+     "start": 7.773,
+     "end": 9.073,
+     "clip": "wave",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    },
+    {
+     "start": 9.847,
+     "end": 11.647,
+     "clip": "hands_on_hips",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    }
+   ],
+   "gaze": [
+    {
+     "t": 7.623,
+     "target": "camera",
+     "dur": 0.35
+    }
+   ],
+   "sit": [],
+   "baseExpression": "happy",
+   "scale": [
+    {
+     "t": 0.1,
+     "s": 0.42,
+     "dur": 0
+    },
+    {
+     "t": 11.567,
+     "s": 0.38,
+     "dur": 0.22
+    }
+   ]
+  },
+  "CHAR_003": {
+   "path": [
+    {
+     "t": 0.1,
+     "anchor": "box_top",
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 13.526,
+     "expr": "determined",
+     "intensity": 1.0,
+     "dur": 0.22
+    }
+   ],
+   "actions": [
+    {
+     "start": 13.726,
+     "end": 15.726,
+     "clip": "cross_arms",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    },
+    {
+     "start": 17.21,
+     "end": 18.11,
+     "clip": "nod",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    }
+   ],
+   "gaze": [
+    {
+     "t": 16.31,
+     "target": "CHAR_001.head",
+     "dur": 0.35
+    }
+   ],
+   "sit": [],
+   "baseExpression": "neutral"
+  },
+  "CHAR_001": {
+   "path": [
+    {
+     "t": 0.1,
+     "anchor": "hero_yard",
+     "offset": [
+      -0.5,
+      0,
+      1.2
+     ],
+     "faceTarget": "CHAR_003"
+    }
+   ],
+   "face": [
+    {
+     "t": 16.31,
+     "expr": "excited",
+     "intensity": 1.0,
+     "dur": 0.22
+    }
+   ],
+   "actions": [],
+   "gaze": [
+    {
+     "t": 16.31,
+     "target": "CHAR_003.head",
+     "dur": 0.35
+    }
+   ],
+   "sit": [],
+   "baseExpression": "neutral"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "CHAR_005",
+   "addressee": null,
+   "start": 9.747,
+   "end": 12.926,
+   "text": "I have never told a lie in my life!",
+   "words": [
+    {
+     "w": "I",
+     "s": 9.747,
+     "e": 10.007,
+     "stress": false
+    },
+    {
+     "w": "have",
+     "s": 10.007,
+     "e": 10.187,
+     "stress": false
+    },
+    {
+     "w": "never",
+     "s": 10.187,
+     "e": 10.507,
+     "stress": false
+    },
+    {
+     "w": "told",
+     "s": 10.507,
+     "e": 10.847,
+     "stress": false
+    },
+    {
+     "w": "a",
+     "s": 10.847,
+     "e": 11.027,
+     "stress": false
+    },
+    {
+     "w": "lie",
+     "s": 11.027,
+     "e": 11.227,
+     "stress": false
+    },
+    {
+     "w": "in",
+     "s": 11.227,
+     "e": 11.387,
+     "stress": false
+    },
+    {
+     "w": "my",
+     "s": 11.387,
+     "e": 11.567,
+     "stress": false
+    },
+    {
+     "w": "life!",
+     "s": 11.567,
+     "e": 11.947,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 9.747,
+     "v": "I"
+    },
+    {
+     "t": 10.007,
+     "v": "A"
+    },
+    {
+     "t": 10.067,
+     "v": "F"
+    },
+    {
+     "t": 10.127,
+     "v": "E"
+    },
+    {
+     "t": 10.187,
+     "v": "L"
+    },
+    {
+     "t": 10.251,
+     "v": "E"
+    },
+    {
+     "t": 10.315,
+     "v": "F"
+    },
+    {
+     "t": 10.379,
+     "v": "E"
+    },
+    {
+     "t": 10.443,
+     "v": "O"
+    },
+    {
+     "t": 10.507,
+     "v": "L"
+    },
+    {
+     "t": 10.62,
+     "v": "O"
+    },
+    {
+     "t": 10.734,
+     "v": "L"
+    },
+    {
+     "t": 10.847,
+     "v": "A"
+    },
+    {
+     "t": 11.027,
+     "v": "L"
+    },
+    {
+     "t": 11.094,
+     "v": "I"
+    },
+    {
+     "t": 11.16,
+     "v": "E"
+    },
+    {
+     "t": 11.227,
+     "v": "I"
+    },
+    {
+     "t": 11.307,
+     "v": "L"
+    },
+    {
+     "t": 11.387,
+     "v": "M"
+    },
+    {
+     "t": 11.477,
+     "v": "I"
+    },
+    {
+     "t": 11.567,
+     "v": "L"
+    },
+    {
+     "t": 11.662,
+     "v": "I"
+    },
+    {
+     "t": 11.757,
+     "v": "F"
+    },
+    {
+     "t": 11.852,
+     "v": "E"
+    },
+    {
+     "t": 11.967,
+     "v": "rest"
+    }
+   ],
+   "gesture_intensity": 0.8,
+   "no_hands": false
+  }
+ ],
+ "camera": {
+  "shots": [
+   {
+    "kind": "dolly",
+    "from": {
+     "anchor": "street_center",
+     "offset": [
+      -30,
+      5.0,
+      0
+     ]
+    },
+    "to": {
+     "anchor": "street_center",
+     "offset": [
+      -24,
+      5.0,
+      0
+     ]
+    },
+    "lookAt": {
+     "anchor": "street_center",
+     "offset": [
+      10,
+      1.0,
+      0
+     ]
+    },
+    "fov": 46,
+    "dof": {
+     "enabled": false
+    },
+    "handheld": 0.15,
+    "start": 0.1,
+    "end": 2.2
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_007.chest",
+     "offset": [
+      0.1289,
+      0.1701,
+      1.3402
+     ],
+     "unit": "body"
+    },
+    "to": {
+     "rel": "CHAR_007.chest",
+     "offset": [
+      0.1031,
+      0.1546,
+      1.2062
+     ],
+     "unit": "body"
+    },
+    "lookAt": {
+     "rel": "CHAR_007.chest",
+     "offset": [
+      0.0,
+      0.1546,
+      0.0
+     ],
+     "unit": "body"
+    },
+    "fov": 32,
+    "dof": {
+     "fstop": 2.8
+    },
+    "start": 2.2,
+    "end": 4.704,
+    "lockFrame": true,
+    "bumps": [
+     2.99
+    ]
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "between": [
+      "CROWD_11_0.chest",
+      "CROWD_11_2.chest",
+      "CROWD_11_4.chest"
+     ],
+     "offset": [
+      0,
+      0.4,
+      5.0
+     ]
+    },
+    "to": {
+     "between": [
+      "CROWD_11_0.chest",
+      "CROWD_11_2.chest",
+      "CROWD_11_4.chest"
+     ],
+     "offset": [
+      0,
+      0.36000000000000004,
+      4.5
+     ]
+    },
+    "lookAt": {
+     "between": [
+      "CROWD_11_0.chest",
+      "CROWD_11_2.chest",
+      "CROWD_11_4.chest"
+     ],
+     "offset": [
+      0,
+      0.1,
+      0
+     ]
+    },
+    "fov": 38,
+    "dof": {
+     "fstop": 5.6
+    },
+    "fit": [
+     "CROWD_11_0",
+     "CROWD_11_2",
+     "CROWD_11_4"
+    ],
+    "start": 4.704,
+    "end": 7.623
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_005.head",
+     "offset": [
+      0.1031,
+      0.5412,
+      1.0309
+     ],
+     "unit": "body",
+     "abs": true
+    },
+    "to": {
+     "rel": "CHAR_005.head",
+     "offset": [
+      0.0773,
+      0.4871,
+      0.9278
+     ],
+     "unit": "body",
+     "abs": true
+    },
+    "lookAt": {
+     "rel": "CHAR_005.chest",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "unit": "body",
+     "abs": true
+    },
+    "fov": 40,
+    "dof": {
+     "fstop": 4
+    },
+    "start": 7.623,
+    "end": 9.747
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_005.hips",
+     "offset": [
+      0.1546,
+      -0.2835,
+      1.2371
+     ],
+     "unit": "body"
+    },
+    "to": {
+     "rel": "CHAR_005.hips",
+     "offset": [
+      0.1289,
+      -0.2835,
+      1.1134
+     ],
+     "unit": "body"
+    },
+    "lookAt": {
+     "rel": "CHAR_005.head",
+     "offset": [
+      0.0,
+      0.0515,
+      0.0
+     ],
+     "unit": "body"
+    },
+    "fov": 34,
+    "dof": {
+     "fstop": 3.5
+    },
+    "start": 9.747,
+    "end": 13.526,
+    "lockFrame": true,
+    "bumps": [
+     11.617
+    ]
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_003.hips",
+     "offset": [
+      0.1546,
+      -0.2835,
+      1.134
+     ],
+     "unit": "body"
+    },
+    "to": {
+     "rel": "CHAR_003.hips",
+     "offset": [
+      0.1289,
+      -0.2835,
+      1.0206
+     ],
+     "unit": "body"
+    },
+    "lookAt": {
+     "rel": "CHAR_003.head",
+     "offset": [
+      0.0,
+      0.0515,
+      0.0
+     ],
+     "unit": "body"
+    },
+    "fov": 34,
+    "dof": {
+     "fstop": 3.5
+    },
+    "start": 13.526,
+    "end": 16.31
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_001.head",
+     "offset": [
+      0.35,
+      0.05,
+      6.0
+     ],
+     "unit": "head"
+    },
+    "to": {
+     "rel": "CHAR_001.head",
+     "offset": [
+      0.245,
+      0.05,
+      5.28
+     ],
+     "unit": "head"
+    },
+    "lookAt": {
+     "rel": "CHAR_001.head",
+     "offset": [
+      0,
+      -0.12,
+      0
+     ],
+     "unit": "head"
+    },
+    "fov": 30,
+    "dof": {
+     "fstop": 2.0
+    },
+    "start": 16.31,
+    "end": 17.17
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_003.chest",
+     "offset": [
+      0.1289,
+      0.1701,
+      1.3402
+     ],
+     "unit": "body"
+    },
+    "to": {
+     "rel": "CHAR_003.chest",
+     "offset": [
+      0.1031,
+      0.1546,
+      1.2062
+     ],
+     "unit": "body"
+    },
+    "lookAt": {
+     "rel": "CHAR_003.chest",
+     "offset": [
+      0.0,
+      0.1546,
+      0.0
+     ],
+     "unit": "body"
+    },
+    "fov": 32,
+    "dof": {
+     "fstop": 2.8
+    },
+    "start": 17.17,
+    "end": 18.881
+   }
+  ]
+ },
+ "captions": [
+  {
+   "start": 0.1,
+   "end": 1.19,
+   "text": "In this town",
+   "highlight": [
+    "town"
+   ],
+   "style": "story_pop",
+   "times": [
+    0.1,
+    0.3,
+    0.46
+   ]
+  },
+  {
+   "start": 1.19,
+   "end": 1.87,
+   "text": "every time you",
+   "highlight": [
+    "every"
+   ],
+   "style": "story_pop",
+   "times": [
+    1.22,
+    1.46,
+    1.72
+   ]
+  },
+  {
+   "start": 1.87,
+   "end": 2.79,
+   "text": "tell a lie",
+   "highlight": [
+    "tell"
+   ],
+   "style": "story_pop",
+   "times": [
+    1.9,
+    2.08,
+    2.24
+   ]
+  },
+  {
+   "start": 2.79,
+   "end": 3.39,
+   "text": "you shrink one",
+   "highlight": [
+    "shrink"
+   ],
+   "style": "story_pop",
+   "times": [
+    2.82,
+    2.94,
+    3.18
+   ]
+  },
+  {
+   "start": 3.39,
+   "end": 3.88,
+   "text": "inch",
+   "highlight": [],
+   "style": "story_pop",
+   "times": [
+    3.42
+   ]
+  },
+  {
+   "start": 4.704,
+   "end": 5.854,
+   "text": "Most grown-ups are",
+   "highlight": [
+    "grownups"
+   ],
+   "style": "story_pop",
+   "times": [
+    4.704,
+    5.024,
+    5.584
+   ]
+  },
+  {
+   "start": 5.854,
+   "end": 6.804,
+   "text": "about this tall",
+   "highlight": [
+    "tall"
+   ],
+   "style": "story_pop",
+   "times": [
+    5.884,
+    6.084,
+    6.304
+   ]
+  },
+  {
+   "start": 7.623,
+   "end": 8.213,
+   "text": "Our mayor is",
+   "highlight": [
+    "mayor"
+   ],
+   "style": "story_pop",
+   "times": [
+    7.623,
+    7.823,
+    8.043
+   ]
+  },
+  {
+   "start": 8.213,
+   "end": 8.903,
+   "text": "this tall",
+   "highlight": [
+    "tall"
+   ],
+   "style": "story_pop",
+   "times": [
+    8.243,
+    8.403
+   ]
+  },
+  {
+   "start": 9.747,
+   "end": 10.477,
+   "text": "I have never",
+   "highlight": [
+    "never"
+   ],
+   "style": "dialogue",
+   "times": [
+    9.747,
+    10.007,
+    10.187
+   ]
+  },
+  {
+   "start": 10.477,
+   "end": 11.197,
+   "text": "told a lie",
+   "highlight": [
+    "told"
+   ],
+   "style": "dialogue",
+   "times": [
+    10.507,
+    10.847,
+    11.027
+   ]
+  },
+  {
+   "start": 11.197,
+   "end": 12.167,
+   "text": "in my life!",
+   "highlight": [
+    "life"
+   ],
+   "style": "dialogue",
+   "times": [
+    11.227,
+    11.387,
+    11.567
+   ]
+  },
+  {
+   "start": 13.526,
+   "end": 14.096,
+   "text": "My dad is",
+   "highlight": [
+    "dad"
+   ],
+   "style": "story_pop",
+   "times": [
+    13.526,
+    13.746,
+    13.946
+   ]
+  },
+  {
+   "start": 14.096,
+   "end": 14.756,
+   "text": "the tallest man",
+   "highlight": [
+    "tallest"
+   ],
+   "style": "story_pop",
+   "times": [
+    14.126,
+    14.246,
+    14.486
+   ]
+  },
+  {
+   "start": 14.756,
+   "end": 15.446,
+   "text": "in town",
+   "highlight": [
+    "town"
+   ],
+   "style": "story_pop",
+   "times": [
+    14.786,
+    15.006
+   ]
+  },
+  {
+   "start": 16.31,
+   "end": 16.9,
+   "text": "He has never",
+   "highlight": [
+    "never"
+   ],
+   "style": "story_pop",
+   "times": [
+    16.31,
+    16.51,
+    16.67
+   ]
+  },
+  {
+   "start": 16.9,
+   "end": 17.54,
+   "text": "told a single",
+   "highlight": [
+    "single"
+   ],
+   "style": "story_pop",
+   "times": [
+    16.93,
+    17.21,
+    17.39
+   ]
+  },
+  {
+   "start": 17.54,
+   "end": 18.13,
+   "text": "lie",
+   "highlight": [],
+   "style": "story_pop",
+   "times": [
+    17.57
+   ]
+  }
+ ],
+ "overlays": [],
+ "crowds": [
+  {
+   "count": 7,
+   "seed": 11,
+   "layout": "cluster",
+   "anchor": "sidewalk_n",
+   "offset": [
+    9,
+    0,
+    0.2
+   ],
+   "facing": 0,
+   "spacing": 1.0,
+   "kidRatio": 0.3,
+   "adultHeight": [
+    0.74,
+    0.82
+   ],
+   "expr": "neutral"
+  }
+ ]
+}

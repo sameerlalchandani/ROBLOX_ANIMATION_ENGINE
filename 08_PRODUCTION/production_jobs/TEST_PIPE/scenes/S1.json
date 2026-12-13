@@ -1,0 +1,732 @@
+{
+ "id": "TEST_PIPE_S1",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 12.841,
+ "world": {
+  "template": "suburb_street",
+  "seed": 7,
+  "lighting": "day"
+ },
+ "grade": {},
+ "characters": [
+  {
+   "id": "CHAR_001",
+   "name": "Theo",
+   "role": "curious 10-year-old protagonist; narrates his own stories",
+   "skin": "#e8b27a",
+   "body": {
+    "build": "child",
+    "head": "block"
+   },
+   "face": {
+    "style": "classic",
+    "freckles": true,
+    "browColor": "#2a1b12"
+   },
+   "hair": {
+    "style": "curly",
+    "color": "#2f1d13"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e6a531",
+     "style": "hoodie",
+     "sleeves": "long",
+     "accent": "#fff4d6"
+    },
+    "bottom": {
+     "color": "#2c3e66",
+     "style": "shorts"
+    },
+    "socks": "#ffffff",
+    "shoes": {
+     "color": "#d8403a"
+    }
+   },
+   "motion": {
+    "energy": 1.15,
+    "posture": -0.1
+   },
+   "voice": "VOICE_THEO"
+  },
+  {
+   "id": "CHAR_002",
+   "name": "Ruth",
+   "role": "retired neighbour, sharp-eyed, secretly kind",
+   "skin": "#eebb86",
+   "body": {
+    "build": "average",
+    "head": "round"
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#6d6a68",
+    "lashes": true
+   },
+   "hair": {
+    "style": "bob",
+    "color": "#c9c4bd"
+   },
+   "outfit": {
+    "top": {
+     "color": "#2f8f8a",
+     "style": "cardigan",
+     "sleeves": "long",
+     "inner": "#f6f1e7"
+    },
+    "bottom": {
+     "color": "#7a4b8c",
+     "style": "skirt"
+    },
+    "shoes": {
+     "color": "#6b4a32"
+    }
+   },
+   "accessories": [
+    {
+     "type": "glasses",
+     "color": "#7a2f2f"
+    },
+    {
+     "type": "necklace"
+    }
+   ],
+   "motion": {
+    "energy": 0.8,
+    "posture": 0.3
+   },
+   "voice": "VOICE_RUTH"
+  }
+ ],
+ "performance": {
+  "CHAR_001": {
+   "path": [
+    {
+     "t": 0.15,
+     "anchor": "hero_yard",
+     "offset": [
+      -1.2,
+      0,
+      0
+     ],
+     "facing": 0
+    },
+    {
+     "t": 7.998,
+     "anchor": "hero_yard",
+     "offset": [
+      -1.2,
+      0,
+      0
+     ],
+     "faceTarget": "CHAR_002"
+    }
+   ],
+   "face": [
+    {
+     "t": 7.998,
+     "expr": "smug",
+     "intensity": 1.0,
+     "dur": 0.22
+    }
+   ],
+   "actions": [
+    {
+     "start": 8.198,
+     "end": 9.198,
+     "clip": "point",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    }
+   ],
+   "gaze": [],
+   "sit": [],
+   "baseExpression": "neutral"
+  },
+  "CHAR_002": {
+   "path": [
+    {
+     "t": 0.15,
+     "anchor": "hero_yard",
+     "offset": [
+      1.0,
+      0,
+      0
+     ],
+     "facing": 0
+    },
+    {
+     "t": 3.924,
+     "anchor": "hero_yard",
+     "offset": [
+      1.0,
+      0,
+      0
+     ],
+     "faceTarget": "CHAR_001"
+    }
+   ],
+   "face": [
+    {
+     "t": 3.924,
+     "expr": "joy",
+     "intensity": 1.0,
+     "dur": 0.22
+    },
+    {
+     "t": 10.417,
+     "expr": "shocked",
+     "intensity": 1.0,
+     "dur": 0.22
+    }
+   ],
+   "actions": [
+    {
+     "start": 4.024,
+     "end": 5.224,
+     "clip": "wave",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    },
+    {
+     "start": 10.417,
+     "end": 11.417,
+     "clip": "shocked",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    }
+   ],
+   "gaze": [],
+   "sit": [],
+   "baseExpression": "happy"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "CHAR_002",
+   "addressee": "CHAR_001",
+   "start": 3.924,
+   "end": 7.818,
+   "text": "Theo! Want a cup, sweetheart?",
+   "words": [
+    {
+     "w": "Theo!",
+     "s": 3.924,
+     "e": 4.404,
+     "stress": false
+    },
+    {
+     "w": "Want",
+     "s": 5.244,
+     "e": 5.504,
+     "stress": false
+    },
+    {
+     "w": "a",
+     "s": 5.504,
+     "e": 5.664,
+     "stress": false
+    },
+    {
+     "w": "cup,",
+     "s": 5.664,
+     "e": 5.924,
+     "stress": false
+    },
+    {
+     "w": "sweetheart?",
+     "s": 6.484,
+     "e": 6.964,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 3.924,
+     "v": "L"
+    },
+    {
+     "t": 4.084,
+     "v": "E"
+    },
+    {
+     "t": 4.244,
+     "v": "O"
+    },
+    {
+     "t": 4.424,
+     "v": "rest"
+    },
+    {
+     "t": 5.244,
+     "v": "U"
+    },
+    {
+     "t": 5.331,
+     "v": "A"
+    },
+    {
+     "t": 5.417,
+     "v": "L"
+    },
+    {
+     "t": 5.504,
+     "v": "A"
+    },
+    {
+     "t": 5.664,
+     "v": "S"
+    },
+    {
+     "t": 5.751,
+     "v": "U"
+    },
+    {
+     "t": 5.837,
+     "v": "M"
+    },
+    {
+     "t": 5.944,
+     "v": "rest"
+    },
+    {
+     "t": 6.484,
+     "v": "S"
+    },
+    {
+     "t": 6.553,
+     "v": "U"
+    },
+    {
+     "t": 6.621,
+     "v": "I"
+    },
+    {
+     "t": 6.69,
+     "v": "L"
+    },
+    {
+     "t": 6.758,
+     "v": "I"
+    },
+    {
+     "t": 6.827,
+     "v": "O"
+    },
+    {
+     "t": 6.895,
+     "v": "L"
+    },
+    {
+     "t": 6.984,
+     "v": "rest"
+    }
+   ],
+   "gesture_intensity": 0.8,
+   "no_hands": false
+  },
+  {
+   "speaker": "CHAR_001",
+   "addressee": "CHAR_002",
+   "start": 7.998,
+   "end": 10.237,
+   "text": "Grandma, it's ten dollars now.",
+   "words": [
+    {
+     "w": "Grandma,",
+     "s": 7.998,
+     "e": 8.438,
+     "stress": true
+    },
+    {
+     "w": "it's",
+     "s": 8.698,
+     "e": 8.958,
+     "stress": false
+    },
+    {
+     "w": "ten",
+     "s": 8.958,
+     "e": 9.088,
+     "stress": false
+    },
+    {
+     "w": "dollars",
+     "s": 9.088,
+     "e": 9.218,
+     "stress": true
+    },
+    {
+     "w": "now.",
+     "s": 9.218,
+     "e": 9.578,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 7.998,
+     "v": "E"
+    },
+    {
+     "t": 8.071,
+     "v": "O"
+    },
+    {
+     "t": 8.145,
+     "v": "A"
+    },
+    {
+     "t": 8.218,
+     "v": "L"
+    },
+    {
+     "t": 8.291,
+     "v": "M"
+    },
+    {
+     "t": 8.365,
+     "v": "A"
+    },
+    {
+     "t": 8.458,
+     "v": "rest"
+    },
+    {
+     "t": 8.698,
+     "v": "I"
+    },
+    {
+     "t": 8.785,
+     "v": "L"
+    },
+    {
+     "t": 8.871,
+     "v": "S"
+    },
+    {
+     "t": 8.958,
+     "v": "E"
+    },
+    {
+     "t": 9.068,
+     "v": "L"
+    },
+    {
+     "t": 9.143,
+     "v": "O"
+    },
+    {
+     "t": 9.253,
+     "v": "A"
+    },
+    {
+     "t": 9.308,
+     "v": "A"
+    },
+    {
+     "t": 9.458,
+     "v": "U"
+    },
+    {
+     "t": 9.598,
+     "v": "rest"
+    }
+   ],
+   "gesture_intensity": 0.8,
+   "no_hands": false
+  }
+ ],
+ "camera": {
+  "shots": [
+   {
+    "kind": "dolly",
+    "from": {
+     "anchor": "street_center",
+     "offset": [
+      -30,
+      5.0,
+      0
+     ]
+    },
+    "to": {
+     "anchor": "street_center",
+     "offset": [
+      -24,
+      5.0,
+      0
+     ]
+    },
+    "lookAt": {
+     "anchor": "street_center",
+     "offset": [
+      10,
+      1.0,
+      0
+     ]
+    },
+    "fov": 46,
+    "dof": {
+     "enabled": false
+    },
+    "handheld": 0.15,
+    "start": 0.15,
+    "end": 1.35
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "between": [
+      "CHAR_001.chest",
+      "CHAR_002.chest"
+     ],
+     "offset": [
+      0.0,
+      0.25,
+      4.0
+     ]
+    },
+    "to": {
+     "between": [
+      "CHAR_001.chest",
+      "CHAR_002.chest"
+     ],
+     "offset": [
+      0.0,
+      0.25,
+      3.6
+     ]
+    },
+    "lookAt": {
+     "between": [
+      "CHAR_001.chest",
+      "CHAR_002.chest"
+     ],
+     "offset": [
+      0,
+      0.15,
+      0
+     ]
+    },
+    "fov": 34,
+    "dof": {
+     "fstop": 5
+    },
+    "fit": [
+     "CHAR_001",
+     "CHAR_002"
+    ],
+    "start": 1.35,
+    "end": 3.924
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_002.chest",
+     "offset": [
+      0.1289,
+      0.1031,
+      1.1856
+     ],
+     "unit": "body"
+    },
+    "to": {
+     "rel": "CHAR_002.chest",
+     "offset": [
+      0.1031,
+      0.0876,
+      1.0433
+     ],
+     "unit": "body"
+    },
+    "lookAt": {
+     "rel": "CHAR_002.chest",
+     "offset": [
+      0.0,
+      0.0928,
+      0.0
+     ],
+     "unit": "body"
+    },
+    "fov": 32,
+    "dof": {
+     "fstop": 2.8
+    },
+    "start": 3.924,
+    "end": 7.998
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_001.head",
+     "offset": [
+      0.35,
+      0.05,
+      6.0
+     ],
+     "unit": "head"
+    },
+    "to": {
+     "rel": "CHAR_001.head",
+     "offset": [
+      0.245,
+      0.05,
+      5.28
+     ],
+     "unit": "head"
+    },
+    "lookAt": {
+     "rel": "CHAR_001.head",
+     "offset": [
+      0,
+      -0.12,
+      0
+     ],
+     "unit": "head"
+    },
+    "fov": 30,
+    "dof": {
+     "fstop": 2.0
+    },
+    "start": 7.998,
+    "end": 10.417
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_002.head",
+     "offset": [
+      0.15,
+      0,
+      6.0
+     ],
+     "unit": "head"
+    },
+    "to": {
+     "rel": "CHAR_002.head",
+     "offset": [
+      0.15,
+      0,
+      5.52
+     ],
+     "unit": "head"
+    },
+    "lookAt": {
+     "rel": "CHAR_002.head",
+     "offset": [
+      0,
+      -0.05,
+      0
+     ],
+     "unit": "head"
+    },
+    "fov": 34,
+    "fovTo": 22,
+    "ease": "outQuint",
+    "dof": {
+     "fstop": 2.0
+    },
+    "shake": 0.4,
+    "start": 10.417,
+    "end": 12.241
+   }
+  ]
+ },
+ "captions": [
+  {
+   "start": 0.12,
+   "end": 1.36,
+   "text": "In this town",
+   "highlight": [
+    "town"
+   ],
+   "style": "story_pop"
+  },
+  {
+   "start": 1.36,
+   "end": 2.28,
+   "text": "grandmas sell lemonade",
+   "highlight": [
+    "grandmas"
+   ],
+   "style": "story_pop"
+  },
+  {
+   "start": 2.28,
+   "end": 3.09,
+   "text": "for one dollar",
+   "highlight": [
+    "dollar"
+   ],
+   "style": "story_pop"
+  },
+  {
+   "start": 3.894,
+   "end": 5.214,
+   "text": "Theo!",
+   "highlight": [],
+   "style": "dialogue"
+  },
+  {
+   "start": 5.214,
+   "end": 6.454,
+   "text": "Want a cup",
+   "highlight": [
+    "cup"
+   ],
+   "style": "dialogue"
+  },
+  {
+   "start": 6.454,
+   "end": 7.184,
+   "text": "sweetheart?",
+   "highlight": [],
+   "style": "dialogue"
+  },
+  {
+   "start": 7.968,
+   "end": 8.668,
+   "text": "Grandma",
+   "highlight": [],
+   "style": "dialogue"
+  },
+  {
+   "start": 8.668,
+   "end": 9.188,
+   "text": "it's ten dollars",
+   "highlight": [
+    "ten"
+   ],
+   "style": "dialogue"
+  },
+  {
+   "start": 9.188,
+   "end": 9.798,
+   "text": "now",
+   "highlight": [],
+   "style": "dialogue"
+  },
+  {
+   "start": 10.387,
+   "end": 10.967,
+   "text": "She was not",
+   "highlight": [
+    "not"
+   ],
+   "style": "story_pop"
+  },
+  {
+   "start": 10.967,
+   "end": 11.497,
+   "text": "happy",
+   "highlight": [],
+   "style": "story_pop"
+  }
+ ],
+ "overlays": []
+}

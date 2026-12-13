@@ -1,0 +1,59 @@
+{
+ "id": "SHOPKEEPER",
+ "name": "shopkeeper, 50s",
+ "skin": "#d09a68",
+ "body": {
+  "build": "classic_adult",
+  "head": "block",
+  "neck": false,
+  "dims": {
+   "torsoW": 0.7,
+   "torsoD": 0.42,
+   "armW": 0.22,
+   "legW": 0.3,
+   "legUp": 0.26,
+   "legLo": 0.24,
+   "armUp": 0.3,
+   "armLo": 0.26
+  }
+ },
+ "face": {
+  "style": "classic",
+  "browColor": "#2a1c14"
+ },
+ "hair": {
+  "style": "crop",
+  "color": "#2a1c14"
+ },
+ "facialHair": {
+  "style": "mustache",
+  "color": "#1a120c"
+ },
+ "outfit": {
+  "top": {
+   "color": "#c84a2a",
+   "pattern": "stripes",
+   "patternColor": "#f2ead8",
+   "sleeves": "short"
+  },
+  "bottom": {
+   "color": "#5a4a3a",
+   "style": "pants"
+  },
+  "shoes": {
+   "color": "#3a2a20"
+  }
+ },
+ "accessories": null,
+ "motion": {
+  "energy": 1.0,
+  "posture": 0.0
+ },
+ "stage": {
+  "scale": 1.2
+ },
+ "tags": [
+  "adult",
+  "town"
+ ]
+}

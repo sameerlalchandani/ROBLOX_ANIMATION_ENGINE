@@ -1,0 +1,53 @@
+{
+ "id": "BULLY",
+ "name": "bully / rival, ~15",
+ "skin": "#e0aa7a",
+ "body": {
+  "build": "classic_child",
+  "head": "block",
+  "neck": false,
+  "dims": {
+   "legUp": 0.36,
+   "legLo": 0.33,
+   "torsoH": 0.66,
+   "bigHead": 0.86,
+   "torsoW": 0.64,
+   "armW": 0.29
+  }
+ },
+ "face": {
+  "style": "classic",
+  "browColor": "#141010"
+ },
+ "hair": {
+  "style": "crop",
+  "color": "#141010"
+ },
+ "outfit": {
+  "top": {
+   "color": "#2a2a2e",
+   "style": "hoodie",
+   "sleeves": "long"
+  },
+  "bottom": {
+   "color": "#4a4e5a",
+   "style": "pants"
+  },
+  "shoes": {
+   "color": "#c82a2a"
+  }
+ },
+ "facialHair": null,
+ "accessories": null,
+ "motion": {
+  "energy": 1.0,
+  "posture": 0.0
+ },
+ "stage": {
+  "scale": 1.02
+ },
+ "tags": [
+  "teen",
+  "villain"
+ ]
+}

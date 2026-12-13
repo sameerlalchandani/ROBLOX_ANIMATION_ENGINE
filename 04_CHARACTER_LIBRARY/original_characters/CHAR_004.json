@@ -1,0 +1,46 @@
+{
+  "id": "CHAR_004",
+  "name": "Maya",
+  "role": "Theo's best friend, fearless planner",
+  "skin": "#8d5a3b",
+  "body": {
+    "build": "child",
+    "head": "round"
+  },
+  "face": {
+    "style": "classic",
+    "browColor": "#1a110c",
+    "lashes": true
+  },
+  "hair": {
+    "style": "afro",
+    "color": "#1a110c"
+  },
+  "outfit": {
+    "top": {
+      "color": "#f4f1ea",
+      "pattern": "stripes",
+      "patternColor": "#e0533d",
+      "style": "tee",
+      "sleeves": "short"
+    },
+    "bottom": {
+      "color": "#3b6fb6",
+      "style": "pants"
+    },
+    "shoes": {
+      "color": "#f5f5f5"
+    }
+  },
+  "accessories": [
+    {
+      "type": "headband",
+      "color": "#f2c230"
+    }
+  ],
+  "motion": {
+    "energy": 1.2,
+    "posture": -0.2
+  },
+  "voice": "VOICE_MAYA"
+}

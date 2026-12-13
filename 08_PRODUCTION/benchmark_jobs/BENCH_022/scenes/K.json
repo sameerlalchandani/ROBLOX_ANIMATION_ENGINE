@@ -1,0 +1,749 @@
+{
+ "id": "BENCH_022_K",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "duration": 2.0,
+ "t0": 33.217,
+ "world": {
+  "template": "lane",
+  "lighting": "night",
+  "seed": 22,
+  "length": 160,
+  "roadWidth": 5.2,
+  "sidewalk": 1.5,
+  "yard": 4.5,
+  "firstHouse": 1.0,
+  "lampInset": 0.3,
+  "lampFirst": 2.9000000000000057,
+  "lampSpacing": 35.0,
+  "lampsOn": -1,
+  "houseGap": 8.0,
+  "houseFacing": "street",
+  "houseTurn": 6,
+  "house": {
+   "pitch": 0.8,
+   "floorHeight": 2.9,
+   "widthRange": [
+    5.0,
+    5.6
+   ],
+   "depth": 6.0,
+   "doorOpen": 0.85,
+   "barge": false,
+   "curtains": true,
+   "walls": [
+    "#ecdcbc",
+    "#e6b0a0",
+    "#ead29c",
+    "#f0e4cc",
+    "#c8d0dc"
+   ],
+   "roofs": [
+    "#2c3550",
+    "#363a4c"
+   ]
+  },
+  "endHouse": {
+   "centerWidth": 3.0,
+   "scale": 1.1
+  },
+  "lampYaw": {},
+  "lampStagger": -18.0,
+  "lampLight": 9.0,
+  "lampReach": 16,
+  "doorToRoad": 0.22,
+  "sunDir": [
+   0.1,
+   0.8,
+   -0.5
+  ],
+  "sunIntensity": 0.8,
+  "sunShadow": false,
+  "shadowCenter": [
+   0.0,
+   0.0,
+   120.9
+  ],
+  "fills": [
+   {
+    "color": "#b8b8c4",
+    "intensity": 0.55,
+    "dir": [
+     -0.5,
+     0.6,
+     0.6
+    ]
+   }
+  ],
+  "roadColor": "#8a8ca0",
+  "sky": [
+   "#262c3a",
+   "#384256",
+   "#6d7488"
+  ],
+  "stars": false,
+  "moon": false,
+  "fog": [
+   "#626a7e",
+   12,
+   95
+  ],
+  "roadRoughness": 0.1,
+  "hemi": [
+   "#8a8e9c",
+   "#4a4640",
+   0.9
+  ],
+  "fenceColor": "#b9b6b4",
+  "walkColor": "#6c6674",
+  "grassColor": "#3e5230",
+  "rain": {
+   "count": 2500,
+   "area": [
+    26,
+    18,
+    25
+   ],
+   "speed": 16,
+   "length": 0.7,
+   "wind": 0.18,
+   "color": "#b8c2d8",
+   "opacity": 0.1
+  },
+  "flashes": [],
+  "extras": [
+   {
+    "prop": "puddle",
+    "args": [
+     70,
+     0.7
+    ],
+    "at": [
+     -1.61,
+     0.0,
+     49.85
+    ]
+   },
+   {
+    "prop": "puddle",
+    "args": [
+     71,
+     0.6
+    ],
+    "at": [
+     1.61,
+     0.0,
+     41.53
+    ]
+   },
+   {
+    "prop": "puddle",
+    "args": [
+     72,
+     0.7
+    ],
+    "at": [
+     1.6,
+     0.0,
+     51.74
+    ]
+   },
+   {
+    "prop": "puddle",
+    "args": [
+     73,
+     0.7
+    ],
+    "at": [
+     -1.71,
+     0.0,
+     36.85
+    ]
+   },
+   {
+    "prop": "puddle",
+    "args": [
+     74,
+     0.6
+    ],
+    "at": [
+     -1.63,
+     0.0,
+     23.02
+    ]
+   },
+   {
+    "prop": "puddle",
+    "args": [
+     75,
+     0.6
+    ],
+    "at": [
+     2.28,
+     0.19,
+     25.79
+    ]
+   },
+   {
+    "prop": "puddle",
+    "args": [
+     76,
+     0.4
+    ],
+    "at": [
+     -3.06,
+     0.19,
+     47.27
+    ]
+   },
+   {
+    "prop": "puddle",
+    "args": [
+     77,
+     0.4
+    ],
+    "at": [
+     3.36,
+     0.19,
+     43.95
+    ]
+   },
+   {
+    "prop": "cloudDeck",
+    "args": [
+     {
+      "w": 64,
+      "h": 34,
+      "seed": 20,
+      "dark": "#323a4e",
+      "mid": "#4a566e",
+      "light": "#7c8aa2",
+      "topShade": 0.1
+     }
+    ],
+    "at": [
+     -2.0,
+     22.5,
+     -47.7
+    ]
+   },
+   {
+    "prop": "glowDecal",
+    "args": [
+     5.0,
+     60,
+     "#7a7e9c",
+     0.5,
+     false
+    ],
+    "at": [
+     0.3,
+     0,
+     22.3
+    ]
+   },
+   {
+    "prop": "voxelTree",
+    "args": [
+     201,
+     0.95,
+     "#5c6a2e"
+    ],
+    "at": [
+     -6.5,
+     0,
+     32.3
+    ],
+    "rz": -12
+   },
+   {
+    "prop": "glowDecal",
+    "args": [
+     5.0,
+     18,
+     "#8a90ac",
+     0.55,
+     false
+    ],
+    "at": [
+     0.6,
+     0,
+     31.86
+    ]
+   },
+   {
+    "prop": "pillow",
+    "name": "carryPillow",
+    "hold": {
+     "char": "KEVIN",
+     "bone": "handR",
+     "offset": [
+      0.308,
+      -0.031,
+      -0.013
+     ],
+     "rot": [
+      8.3,
+      -177.8,
+      -177.2
+     ],
+     "twoHanded": true
+    }
+   }
+  ],
+  "anim": [],
+  "spots": []
+ },
+ "grade": {
+  "env": 1.4,
+  "vignette": 0.4,
+  "exposure": 1.5,
+  "saturation": -0.14
+ },
+ "characters": [
+  {
+   "id": "KID",
+   "name": "Narrator kid",
+   "skin": "#e8b080",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3a2416"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#553626",
+    "sweep": 0.35,
+    "fringeLen": 0.5,
+    "fringeN": 5,
+    "fringeW": 0.6
+   },
+   "outfit": {
+    "top": {
+     "color": "#142a80",
+     "pattern": "stars",
+     "patternColor": "#f4f1ff",
+     "density": 5,
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#142a80",
+     "pattern": "stars",
+     "patternColor": "#f4f1ff",
+     "density": 5,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#a7abb4"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "KEVIN",
+   "name": "Kevin",
+   "skin": "#e9b98f",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false,
+    "bigHead": 0.95
+   },
+   "face": {
+    "style": "dynamic",
+    "browColor": "#3a2214",
+    "eyeColor": "#1a1210",
+    "freckles": true,
+    "eyeSpacing": 0.24,
+    "eyeSize": 0.135,
+    "eyeY": 0.5,
+    "mouthY": 0.72,
+    "mouthWidth": 0.18,
+    "eyeAspect": 0.85,
+    "eyeOutline": "rgba(120,70,50,0.5)",
+    "nose": "none"
+   },
+   "hair": {
+    "style": "bowl",
+    "color": "#e4702a",
+    "fringeLen": 0.36,
+    "clumps": 5,
+    "ribs": 9,
+    "ribDepth": 0.2
+   },
+   "outfit": {
+    "top": {
+     "color": "#f2ece6",
+     "pattern": "stripes",
+     "patternColor": "#c8343a",
+     "density": 8,
+     "sleeves": "long",
+     "buttons": 5
+    },
+    "bottom": {
+     "color": "#f2ece6",
+     "pattern": "stripes",
+     "patternColor": "#c8343a",
+     "density": 8,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#a9c8ee",
+     "sole": "#a9c8ee"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.7,
+    "posture": 0
+   }
+  }
+ ],
+ "performance": {
+  "KID": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -2.642,
+      0.18,
+      37.631
+     ],
+     "facing": 5
+    }
+   ],
+   "actions": [
+    {
+     "clip": "hug_post",
+     "start": -1,
+     "end": 3,
+     "params": {
+      "side": "R",
+      "flexNear": 70,
+      "abNear": 25,
+      "flexFar": 40,
+      "abFar": -58,
+      "bendFar": 70,
+      "lean": 12
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "frown",
+     "params": {
+      "lidUpper": 0.9
+     }
+    },
+    {
+     "t": 0.283,
+     "expr": "frown",
+     "dur": 0.12
+    },
+    {
+     "t": 0.983,
+     "expr": "frown",
+     "params": {
+      "gazeX": 0.6,
+      "gazeY": 0.4
+     },
+     "dur": 0.15
+    }
+   ],
+   "scale": 1.04,
+   "still": true
+  },
+  "KEVIN": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -4.237,
+      1.66,
+      36.912
+     ],
+     "facing": 5
+    },
+    {
+     "t": 0.583,
+     "at": [
+      -3.341,
+      1.71,
+      36.837
+     ],
+     "facing": 5,
+     "gait": "slide"
+    },
+    {
+     "t": 1.183,
+     "at": [
+      -2.361,
+      1.56,
+      36.554
+     ],
+     "facing": -40,
+     "gait": "slide"
+    },
+    {
+     "t": 2.0,
+     "at": [
+      -1.091,
+      1.71,
+      36.146
+     ],
+     "facing": -80,
+     "gait": "slide"
+    }
+   ],
+   "scale": 1.2,
+   "actions": [
+    {
+     "clip": "carry_front",
+     "start": -1,
+     "end": 9,
+     "params": {
+      "abduct": -10,
+      "flex": 30
+     }
+    },
+    {
+     "clip": "fly_roll",
+     "start": -1,
+     "end": 9,
+     "params": {
+      "roll": -90,
+      "lift": 0.0
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "asleep"
+    }
+   ]
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0.0,
+    "end": 2.0,
+    "ref_shot": 22,
+    "kind": "static",
+    "from": [
+     -2.3,
+     1.51,
+     40.864
+    ],
+    "lookAt": [
+     -3.9591,
+     3.1809,
+     10.9151
+    ],
+    "fov": 46.39,
+    "handheld": 0,
+    "dodge": false,
+    "dof": {
+     "enabled": true,
+     "focus": [
+      -2.642,
+      1.51,
+      37.631
+     ],
+     "fstop": 2.8,
+     "bokeh": 2.5
+    },
+    "curves": {
+     "r": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0039
+      ],
+      [
+       0.0119,
+       0.0431
+      ],
+      [
+       0.0512,
+       0.1686
+      ],
+      [
+       0.1964,
+       0.2549
+      ],
+      [
+       0.2592,
+       0.3216
+      ],
+      [
+       0.3181,
+       0.3804
+      ],
+      [
+       0.4045,
+       0.4314
+      ],
+      [
+       0.5183,
+       0.5098
+      ],
+      [
+       0.942,
+       0.9373
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "g": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0354,
+       0.0353
+      ],
+      [
+       0.0708,
+       0.1686
+      ],
+      [
+       0.2121,
+       0.2667
+      ],
+      [
+       0.2828,
+       0.3255
+      ],
+      [
+       0.3495,
+       0.3804
+      ],
+      [
+       0.4241,
+       0.4392
+      ],
+      [
+       0.4987,
+       0.4784
+      ],
+      [
+       0.8439,
+       0.7451
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "b": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0275,
+       0.0314
+      ],
+      [
+       0.1295,
+       0.102
+      ],
+      [
+       0.2198,
+       0.2039
+      ],
+      [
+       0.314,
+       0.3137
+      ],
+      [
+       0.3886,
+       0.3922
+      ],
+      [
+       0.4436,
+       0.4588
+      ],
+      [
+       0.5104,
+       0.5137
+      ],
+      [
+       0.585,
+       0.5765
+      ],
+      [
+       0.8126,
+       0.6627
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "captions": [
+  {
+   "start": 0.3,
+   "end": 0.616,
+   "text": "flew",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.616,
+   "end": 0.866,
+   "text": "past",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.866,
+   "end": 1.066,
+   "text": "my",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.066,
+   "end": 1.666,
+   "text": "window",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.666,
+   "end": 1.816,
+   "text": "still",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.816,
+   "end": 2.0,
+   "text": "holding",
+   "style": "single_pop"
+  }
+ ],
+ "overlays": []
+}

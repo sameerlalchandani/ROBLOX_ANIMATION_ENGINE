@@ -1,0 +1,850 @@
+{
+ "id": "BENCH_022_C",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "duration": 2.667,
+ "t0": 10.1,
+ "world": {
+  "template": "lane",
+  "lighting": "night",
+  "seed": 22,
+  "length": 160,
+  "roadWidth": 3.8,
+  "sidewalk": 1.5,
+  "yard": 1.8,
+  "firstHouse": 1.0,
+  "lampInset": 0.95,
+  "lampFirst": 2.9000000000000057,
+  "lampSpacing": 35.0,
+  "lampsOn": -1,
+  "houseGap": 8.0,
+  "houseFacing": "street",
+  "houseTurn": 6,
+  "house": {
+   "pitch": 0.8,
+   "floorHeight": 2.9,
+   "widthRange": [
+    5.0,
+    5.6
+   ],
+   "depth": 6.0,
+   "doorOpen": 0.85,
+   "barge": false,
+   "curtains": true
+  },
+  "endHouse": {
+   "centerWidth": 3.0,
+   "scale": 1.1
+  },
+  "lampYaw": {},
+  "lampStagger": -18.0,
+  "lampLight": 9.0,
+  "lampReach": 16,
+  "doorToRoad": 0.22,
+  "sunDir": [
+   0.05,
+   0.67,
+   -0.74
+  ],
+  "sunIntensity": 0.5,
+  "sunShadow": true,
+  "shadowCenter": [
+   0.0,
+   0.0,
+   120.9
+  ],
+  "fills": [
+   {
+    "color": "#ffcf9a",
+    "intensity": 0.9,
+    "dir": [
+     0.15,
+     0.45,
+     1.0
+    ]
+   }
+  ],
+  "roadColor": "#80808e",
+  "sky": [
+   "#1e2a48",
+   "#1c2440",
+   "#2e3a5c"
+  ]
+ },
+ "grade": {
+  "env": 1.2,
+  "vignette": 0.5
+ },
+ "characters": [
+  {
+   "id": "KID",
+   "name": "Narrator kid",
+   "skin": "#e8b080",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3a2416"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#553626",
+    "sweep": 0.35,
+    "fringeLen": 0.5,
+    "fringeN": 5,
+    "fringeW": 0.6
+   },
+   "outfit": {
+    "top": {
+     "color": "#142a80",
+     "pattern": "stars",
+     "patternColor": "#f4f1ff",
+     "density": 5,
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#142a80",
+     "pattern": "stars",
+     "patternColor": "#f4f1ff",
+     "density": 5,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#a7abb4"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "X1",
+   "name": "pyjama extra",
+   "skin": "#7a4a2e",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3a2416"
+   },
+   "hair": {
+    "style": "side_part",
+    "color": "#2a1a10"
+   },
+   "outfit": {
+    "top": {
+     "color": "#1f8c8c",
+     "patternColor": "#ffffff",
+     "density": 5,
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#1f8c8c",
+     "patternColor": "#ffffff",
+     "density": 5,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#a7abb4"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "X2",
+   "name": "pyjama extra",
+   "skin": "#f1c49a",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3a2416"
+   },
+   "hair": {
+    "style": "crop",
+    "color": "#c8902a"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e07a2a",
+     "patternColor": "#ffffff",
+     "density": 5,
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#e07a2a",
+     "patternColor": "#ffffff",
+     "density": 5,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#a7abb4"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "X3",
+   "name": "pyjama extra",
+   "skin": "#d9a072",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3a2416"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#3a2418"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e8c53a",
+     "pattern": "stars",
+     "patternColor": "#ffffff",
+     "density": 5,
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#e8c53a",
+     "pattern": "stars",
+     "patternColor": "#ffffff",
+     "density": 5,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#a7abb4"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "X4",
+   "name": "pyjama extra",
+   "skin": "#f3c592",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3a2416"
+   },
+   "hair": {
+    "style": "ponytail",
+    "color": "#5a3220"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e48ab0",
+     "patternColor": "#ffffff",
+     "density": 5,
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#e48ab0",
+     "patternColor": "#ffffff",
+     "density": 5,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#a7abb4"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "X5",
+   "name": "pyjama extra",
+   "skin": "#5a3a26",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3a2416"
+   },
+   "hair": {
+    "style": "crop",
+    "color": "#1a1210"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e6e4dc",
+     "patternColor": "#9aa3b0",
+     "density": 5,
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#e6e4dc",
+     "patternColor": "#9aa3b0",
+     "density": 5,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#a7abb4"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "X6",
+   "name": "pyjama extra",
+   "skin": "#f1c49a",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3a2416"
+   },
+   "hair": {
+    "style": "bob",
+    "color": "#8a5a30"
+   },
+   "outfit": {
+    "top": {
+     "color": "#6aaee0",
+     "pattern": "stars",
+     "patternColor": "#ffffff",
+     "density": 5,
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#6aaee0",
+     "pattern": "stars",
+     "patternColor": "#ffffff",
+     "density": 5,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#a7abb4"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "X7",
+   "name": "pyjama extra",
+   "skin": "#e8b080",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3a2416"
+   },
+   "hair": {
+    "style": "spiky",
+    "color": "#2a1a10"
+   },
+   "outfit": {
+    "top": {
+     "color": "#c04a4a",
+     "patternColor": "#ffffff",
+     "density": 5,
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#c04a4a",
+     "patternColor": "#ffffff",
+     "density": 5,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#a7abb4"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  }
+ ],
+ "performance": {
+  "KID": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      0.0,
+      0,
+      126.9
+     ],
+     "facing": 0
+    }
+   ],
+   "actions": [
+    {
+     "clip": "hands_clasped",
+     "start": -1,
+     "end": 4
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "target": "camera",
+     "dur": 0.01
+    }
+   ],
+   "baseExpression": "smile",
+   "scale": 0.79
+  },
+  "X1": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -2.2,
+      0.18,
+      123.10000000000001
+     ],
+     "facing": 35
+    }
+   ],
+   "actions": [
+    {
+     "clip": "cross_arms",
+     "start": -1,
+     "end": 4
+    }
+   ],
+   "baseExpression": "neutral",
+   "scale": 0.92
+  },
+  "X2": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      2.3,
+      0.18,
+      123.10000000000001
+     ],
+     "facing": -40
+    }
+   ],
+   "actions": [
+    {
+     "clip": "cross_arms",
+     "start": -1,
+     "end": 4
+    }
+   ],
+   "baseExpression": "neutral",
+   "scale": 0.92
+  },
+  "X3": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -2.7,
+      0.18,
+      105.4
+     ],
+     "facing": 40
+    }
+   ],
+   "actions": [
+    {
+     "clip": "cross_arms",
+     "start": -1,
+     "end": 4
+    }
+   ],
+   "baseExpression": "neutral",
+   "scale": 0.92
+  },
+  "X4": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -3.0,
+      0.18,
+      83.9
+     ],
+     "facing": 50
+    }
+   ],
+   "actions": [
+    {
+     "clip": "cross_arms",
+     "start": -1,
+     "end": 4
+    }
+   ],
+   "baseExpression": "neutral",
+   "scale": 0.92
+  },
+  "X5": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.0,
+      0.18,
+      105.4
+     ],
+     "facing": -40
+    }
+   ],
+   "actions": [
+    {
+     "clip": "cross_arms",
+     "start": -1,
+     "end": 4
+    }
+   ],
+   "baseExpression": "neutral",
+   "scale": 0.92
+  },
+  "X6": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.35,
+      0.18,
+      70.9
+     ],
+     "facing": -50
+    }
+   ],
+   "actions": [
+    {
+     "clip": "cross_arms",
+     "start": -1,
+     "end": 4
+    }
+   ],
+   "baseExpression": "neutral",
+   "scale": 0.92
+  },
+  "X7": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -3.3,
+      0.18,
+      56.900000000000006
+     ],
+     "facing": 50
+    }
+   ],
+   "actions": [
+    {
+     "clip": "cross_arms",
+     "start": -1,
+     "end": 4
+    }
+   ],
+   "baseExpression": "neutral",
+   "scale": 0.92
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0.0,
+    "end": 2.667,
+    "ref_shot": 10,
+    "kind": "dolly",
+    "from": [
+     0.0,
+     0.8,
+     130.61
+    ],
+    "to": [
+     0.0,
+     2.5,
+     134.53
+    ],
+    "lookAt": [
+     -0.2222,
+     0.8031,
+     106.901
+    ],
+    "lookAtTo": [
+     0.0,
+     0.6156340000000002,
+     106.9
+    ],
+    "ease": "inOutSine",
+    "fov": 42.777,
+    "handheld": 0,
+    "moon": {
+     "dir": [
+      0.0595,
+      0.1823,
+      -0.9814
+     ],
+     "size": 1.95,
+     "glow": 1.6
+    },
+    "dof": {
+     "enabled": false
+    },
+    "curves": {
+     "r": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0353
+      ],
+      [
+       0.0511,
+       0.0706
+      ],
+      [
+       0.0747,
+       0.0902
+      ],
+      [
+       0.1023,
+       0.1176
+      ],
+      [
+       0.1455,
+       0.1608
+      ],
+      [
+       0.1848,
+       0.2196
+      ],
+      [
+       0.2751,
+       0.3255
+      ],
+      [
+       0.5929,
+       0.4902
+      ],
+      [
+       1.0008,
+       0.9137
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "g": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0314
+      ],
+      [
+       0.0864,
+       0.0902
+      ],
+      [
+       0.1178,
+       0.1176
+      ],
+      [
+       0.1415,
+       0.149
+      ],
+      [
+       0.1651,
+       0.1843
+      ],
+      [
+       0.1887,
+       0.2353
+      ],
+      [
+       0.2477,
+       0.298
+      ],
+      [
+       0.4556,
+       0.4118
+      ],
+      [
+       0.9028,
+       0.8157
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "b": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0118,
+       0.0588
+      ],
+      [
+       0.1844,
+       0.1608
+      ],
+      [
+       0.2355,
+       0.2118
+      ],
+      [
+       0.267,
+       0.2549
+      ],
+      [
+       0.2984,
+       0.2824
+      ],
+      [
+       0.3299,
+       0.3255
+      ],
+      [
+       0.3692,
+       0.3882
+      ],
+      [
+       0.4242,
+       0.4784
+      ],
+      [
+       0.8675,
+       0.7529
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "captions": [
+  {
+   "start": 0.1,
+   "end": 0.45,
+   "text": "every",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.45,
+   "end": 0.583,
+   "text": "kid",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.583,
+   "end": 0.733,
+   "text": "in",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.733,
+   "end": 1.05,
+   "text": "town",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.05,
+   "end": 1.25,
+   "text": "ends",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.25,
+   "end": 1.383,
+   "text": "up",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.383,
+   "end": 1.533,
+   "text": "on",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.533,
+   "end": 1.7,
+   "text": "the",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.7,
+   "end": 1.967,
+   "text": "street",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.967,
+   "end": 2.117,
+   "text": "in",
+   "style": "single_pop"
+  },
+  {
+   "start": 2.117,
+   "end": 2.667,
+   "text": "pajamas",
+   "style": "single_pop"
+  }
+ ],
+ "overlays": []
+}

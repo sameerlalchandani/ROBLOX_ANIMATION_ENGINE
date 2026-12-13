@@ -1,0 +1,528 @@
+{
+ "id": "BENCH_022_M",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "duration": 1.45,
+ "t0": 36.333,
+ "world": {
+  "template": "backyard",
+  "lighting": "night",
+  "seed": 24,
+  "stars": false,
+  "moon": false,
+  "sky": [
+   "#262c3a",
+   "#384256",
+   "#6d7488"
+  ],
+  "lawn": "#4a5a48",
+  "houseAt": [
+   0,
+   0,
+   -40
+  ],
+  "doghouse": false,
+  "fences": [],
+  "bushes": [],
+  "stones": 0,
+  "hemi": [
+   "#d8c8b8",
+   "#6a5a50",
+   0.8
+  ],
+  "fills": [
+   {
+    "color": "#ffdcb4",
+    "intensity": 1.0,
+    "dir": [
+     -0.3,
+     0.4,
+     1.0
+    ]
+   }
+  ],
+  "sunIntensity": 0.2,
+  "sunShadow": false,
+  "rain": {
+   "count": 1500,
+   "area": [
+    26,
+    18,
+    25
+   ],
+   "speed": 16,
+   "length": 0.7,
+   "wind": 0.18,
+   "color": "#b8c2d8",
+   "opacity": 0.06
+  },
+  "spots": [
+   {
+    "from": [
+     0.6,
+     2.3,
+     2.6
+    ],
+    "to": [
+     0.05,
+     1.55,
+     -0.55
+    ],
+    "intensity": 1.1,
+    "angle": 0.22,
+    "penumbra": 1.0,
+    "color": "#ffe2c0"
+   }
+  ],
+  "extras": [
+   {
+    "prop": "bigWindow",
+    "args": [
+     {
+      "wall": "#e2cdb6",
+      "frameColor": "#d0c2c0",
+      "curtain": "#e6a2a6",
+      "glow": "#f8d8a0",
+      "glowI": 1.15,
+      "belt": {
+       "y": -1.22,
+       "h": 0.07,
+       "color": "#cdb9b0"
+      },
+      "ceil": 0.5
+     }
+    ],
+    "at": [
+     0,
+     1.755,
+     0
+    ]
+   }
+  ],
+  "pointLights": [
+   {
+    "at": [
+     0.0,
+     2.2,
+     -1.2
+    ],
+    "color": "#ffd8a0",
+    "intensity": 3.0,
+    "distance": 4
+   }
+  ]
+ },
+ "grade": {
+  "exposure": 1.0,
+  "saturation": -0.02,
+  "vignette": 0.35
+ },
+ "characters": [
+  {
+   "id": "DAD",
+   "name": "Dad",
+   "skin": "#d6a176",
+   "body": {
+    "build": "broad",
+    "head": "block",
+    "neck": true,
+    "dims": {
+     "torsoW": 1.15,
+     "armW": 0.36,
+     "torsoD": 0.42,
+     "torsoH": 0.9
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#2a1c14"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#2a1c14"
+   },
+   "facialHair": {
+    "style": "beard",
+    "color": "#2a1c14"
+   },
+   "outfit": {
+    "top": {
+     "color": "#3a4a3e",
+     "pattern": "plaid",
+     "patternColor": "#161e1a",
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#3a4256",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#2a2a2a"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 1.0,
+    "posture": 0
+   }
+  }
+ ],
+ "performance": {
+  "DAD": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      0.05,
+      -1.4,
+      -1.9
+     ],
+     "facing": 0
+    },
+    {
+     "t": 0.217,
+     "at": [
+      0.05,
+      -1.4,
+      -1.9
+     ],
+     "facing": 0
+    },
+    {
+     "t": 0.287,
+     "at": [
+      0.05,
+      0.15,
+      -1.9
+     ],
+     "facing": 0,
+     "gait": "slide",
+     "ease": "outBack"
+    },
+    {
+     "t": 1.267,
+     "at": [
+      0.05,
+      0.15,
+      -1.9
+     ],
+     "facing": 0
+    },
+    {
+     "t": 1.367,
+     "at": [
+      0.05,
+      -1.4,
+      -1.9
+     ],
+     "facing": 0,
+     "gait": "slide"
+    }
+   ],
+   "holds": [
+    {
+     "prop": "partyHat",
+     "joint": "head",
+     "start": -1,
+     "end": 9,
+     "at": [
+      0.0,
+      0.55,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      -6
+     ],
+     "opts": {
+      "height": 0.8,
+      "radius": 0.22
+     }
+    },
+    {
+     "prop": "partyHorn",
+     "joint": "head",
+     "start": 0.527,
+     "end": 0.637,
+     "at": [
+      0.0,
+      0.1,
+      0.2
+     ],
+     "rot": [
+      12,
+      0,
+      0
+     ],
+     "opts": {
+      "length": 0.3,
+      "radius": 0.07
+     }
+    },
+    {
+     "prop": "partyHorn",
+     "joint": "head",
+     "start": 0.637,
+     "end": 1.067,
+     "at": [
+      0.0,
+      0.1,
+      0.2
+     ],
+     "rot": [
+      15,
+      4,
+      0
+     ],
+     "opts": {
+      "length": 3.3,
+      "radius": 0.1
+     }
+    }
+   ],
+   "actions": [
+    {
+     "clip": "wave",
+     "start": 0.917,
+     "end": 1.287,
+     "params": {
+      "side": "R"
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "joy"
+    },
+    {
+     "t": 0.517,
+     "expr": "neutral",
+     "params": {
+      "lidUpper": 1,
+      "round": 0.8,
+      "open": 0.3
+     },
+     "dur": 0.06
+    },
+    {
+     "t": 0.917,
+     "expr": "joy",
+     "dur": 0.08
+    }
+   ],
+   "scale": 0.75,
+   "still": true
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0.0,
+    "end": 1.45,
+    "ref_shot": 24,
+    "kind": "static",
+    "from": [
+     0.0,
+     1.6,
+     3.72
+    ],
+    "lookAt": [
+     0.0,
+     1.6,
+     0.0
+    ],
+    "fov": 40,
+    "handheld": 0,
+    "dodge": false,
+    "dof": {
+     "enabled": false
+    },
+    "curves": {
+     "r": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.3059,
+       0.1608
+      ],
+      [
+       0.604,
+       0.5804
+      ],
+      [
+       0.6433,
+       0.6078
+      ],
+      [
+       0.6591,
+       0.6235
+      ],
+      [
+       0.6671,
+       0.651
+      ],
+      [
+       0.6789,
+       0.6863
+      ],
+      [
+       0.6908,
+       0.7216
+      ],
+      [
+       0.8321,
+       0.7843
+      ],
+      [
+       1.0008,
+       0.9961
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "g": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.2039,
+       0.1098
+      ],
+      [
+       0.4393,
+       0.4353
+      ],
+      [
+       0.51,
+       0.4667
+      ],
+      [
+       0.5297,
+       0.4941
+      ],
+      [
+       0.5416,
+       0.5098
+      ],
+      [
+       0.5495,
+       0.5294
+      ],
+      [
+       0.5575,
+       0.549
+      ],
+      [
+       0.7223,
+       0.5765
+      ],
+      [
+       0.9733,
+       0.8902
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "b": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.1765,
+       0.0902
+      ],
+      [
+       0.3726,
+       0.3412
+      ],
+      [
+       0.412,
+       0.4118
+      ],
+      [
+       0.4238,
+       0.4471
+      ],
+      [
+       0.4357,
+       0.4667
+      ],
+      [
+       0.4476,
+       0.4824
+      ],
+      [
+       0.4986,
+       0.498
+      ],
+      [
+       0.6242,
+       0.5216
+      ],
+      [
+       0.9224,
+       0.7059
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "captions": [
+  {
+   "start": 0.2,
+   "end": 0.817,
+   "text": "birthday",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.817,
+   "end": 1.0,
+   "text": "on",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.0,
+   "end": 1.45,
+   "text": "valentine's",
+   "style": "single_pop"
+  }
+ ],
+ "overlays": [],
+ "qa": {
+  "allow": [
+   {
+    "kind": "prop",
+    "a": "partyHat",
+    "b": "DAD.head",
+    "why": "the open party-hat cone sits down over the head top and hair"
+   },
+   {
+    "kind": "prop",
+    "a": "partyHorn",
+    "b": "DAD.head",
+    "why": "the horn's mouthpiece is in his mouth"
+   },
+   {
+    "kind": "feet",
+    "a": "DAD",
+    "why": "Dad pops up from below the sill on a slide path; his feet are never visible behind the wall"
+   }
+  ]
+ }
+}

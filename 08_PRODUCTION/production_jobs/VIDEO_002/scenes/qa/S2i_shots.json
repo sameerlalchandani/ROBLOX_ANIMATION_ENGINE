@@ -1,0 +1,114 @@
+[
+ {
+  "shot": 0,
+  "t": [
+   0,
+   2.5
+  ],
+  "intent": "",
+  "subjects": [
+   "MEERA"
+  ],
+  "block": false,
+  "clutter": 0.12,
+  "notes": [],
+  "samples": [
+   {
+    "t": 0.38,
+    "vis": [
+     {
+      "id": "MEERA",
+      "frac": 0.246,
+      "ang": 41,
+      "hidden": 0,
+      "nx": -0.185,
+      "ny": 0.625
+     }
+    ]
+   },
+   {
+    "t": 1.25,
+    "vis": [
+     {
+      "id": "MEERA",
+      "frac": 0.249,
+      "ang": 21,
+      "hidden": 0,
+      "nx": -0.146,
+      "ny": 0.689
+     }
+    ]
+   },
+   {
+    "t": 2.13,
+    "vis": [
+     {
+      "id": "MEERA",
+      "frac": 0.204,
+      "ang": 8,
+      "hidden": 0,
+      "nx": -0.373,
+      "ny": 0.668
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 1,
+  "t": [
+   2.5,
+   5
+  ],
+  "intent": "",
+  "subjects": [
+   "MEERA"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 2.88,
+    "vis": [
+     {
+      "id": "MEERA",
+      "frac": 0.36,
+      "ang": 7,
+      "hidden": 0,
+      "nx": 0,
+      "ny": -0.387
+     }
+    ]
+   },
+   {
+    "t": 3.75,
+    "vis": [
+     {
+      "id": "MEERA",
+      "frac": 0.38,
+      "ang": 8,
+      "hidden": 0,
+      "nx": 0,
+      "ny": -0.409
+     }
+    ]
+   },
+   {
+    "t": 4.63,
+    "vis": [
+     {
+      "id": "MEERA",
+      "frac": 0.401,
+      "ang": 9,
+      "hidden": 0,
+      "nx": 0,
+      "ny": -0.431
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ }
+]

@@ -1,0 +1,879 @@
+{
+ "id": "STORY_T1",
+ "title": "The Lost Homework",
+ "slug": "lost-homework",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "cast": [
+  "KABIR",
+  "MOM",
+  "MRS_ROY"
+ ],
+ "voices": {
+  "KABIR": "VOICE_THEO",
+  "MOM": "VOICE_RUTH",
+  "MRS_ROY": "VOICE_RUTH",
+  "NARRATOR": "VOICE_NARRATOR_THEO"
+ },
+ "scenes": {
+  "S1": {
+   "world": {
+    "template": "den",
+    "lighting": "night",
+    "backZ": -1.5,
+    "width": 5.2,
+    "depth": 7.0,
+    "height": 2.7,
+    "wall": "#4a5a86",
+    "floor": "#6a4a34",
+    "ceiling": "#343e5e",
+    "hemi": [
+     "#8a96c8",
+     "#2a2430",
+     1.4
+    ],
+    "sunIntensity": 0.0,
+    "sunShadow": false,
+    "lamp": {
+     "at": [
+      -0.45,
+      0.85,
+      -1.0
+     ],
+     "color": "#ffb878",
+     "intensity": 5.0,
+     "distance": 4.5
+    },
+    "fills": [
+     {
+      "color": "#b8c8ff",
+      "intensity": 1.6,
+      "dir": [
+       0.1,
+       0.4,
+       1.0
+      ]
+     }
+    ],
+    "extras": [
+     {
+      "prop": "bed",
+      "args": [
+       {
+        "duvet": "#3a5aa8"
+       }
+      ],
+      "at": [
+       -1.35,
+       0,
+       -0.45
+      ]
+     },
+     {
+      "prop": "nightstand",
+      "args": [
+       {
+        "on": true
+       }
+      ],
+      "at": [
+       -0.45,
+       0,
+       -1.25
+      ]
+     },
+     {
+      "prop": "wallWindow",
+      "args": [
+       {
+        "w": 1.2,
+        "h": 1.1,
+        "night": true,
+        "curtain": "#c8a040"
+       }
+      ],
+      "at": [
+       0.4,
+       1.65,
+       -1.46
+      ]
+     },
+     {
+      "prop": "studyDesk",
+      "args": [
+       {
+        "seed": 3
+       }
+      ],
+      "at": [
+       0.45,
+       0,
+       -1.18
+      ]
+     },
+     {
+      "prop": "wardrobe",
+      "args": [
+       {}
+      ],
+      "at": [
+       1.85,
+       0,
+       -1.2
+      ]
+     },
+     {
+      "prop": "poster",
+      "args": [
+       {
+        "seed": 2
+       }
+      ],
+      "at": [
+       -1.35,
+       1.65,
+       -1.48
+      ]
+     },
+     {
+      "prop": "rugRect",
+      "args": [
+       {
+        "w": 2.2,
+        "d": 1.5,
+        "color": "#c86a3a",
+        "inner": "#e8a860"
+       }
+      ],
+      "at": [
+       0.1,
+       0,
+       0.7
+      ]
+     }
+    ]
+   },
+   "grade": {
+    "tint": [
+     1.0,
+     0.99,
+     1.03
+    ],
+    "exposure": 1.15,
+    "saturation": -0.15,
+    "vignette": 0.35
+   },
+   "mood": "cozy"
+  },
+  "S2": {
+   "world": {
+    "template": "den",
+    "lighting": "day",
+    "backZ": -3.0,
+    "width": 8.0,
+    "depth": 10.0,
+    "height": 3.0,
+    "wall": "#f0dca8",
+    "floor": "#b88a5a",
+    "ceiling": "#f6f4ee",
+    "hemi": [
+     "#fff6ea",
+     "#d8c098",
+     1.4
+    ],
+    "sunIntensity": 0.0,
+    "sunShadow": false,
+    "fills": [
+     {
+      "color": "#fff0dc",
+      "intensity": 1.4,
+      "dir": [
+       0.1,
+       0.5,
+       1.0
+      ]
+     },
+     {
+      "color": "#e0ecff",
+      "intensity": 0.7,
+      "dir": [
+       0.9,
+       0.5,
+       0.2
+      ]
+     }
+    ],
+    "extras": [
+     {
+      "prop": "chalkboard",
+      "args": [
+       {
+        "w": 3.4
+       }
+      ],
+      "at": [
+       0,
+       1.55,
+       -2.96
+      ]
+     },
+     {
+      "prop": "wallClock",
+      "args": [
+       {}
+      ],
+      "at": [
+       2.6,
+       2.45,
+       -2.96
+      ]
+     },
+     {
+      "prop": "teacherDesk",
+      "args": [
+       {}
+      ],
+      "at": [
+       -2.2,
+       0,
+       -1.6
+      ],
+      "ry": 15
+     },
+     {
+      "prop": "cubbyShelf",
+      "args": [
+       {
+        "nx": 4,
+        "ny": 2
+       }
+      ],
+      "at": [
+       2.7,
+       0,
+       -2.75
+      ]
+     },
+     {
+      "prop": "wallWindow",
+      "args": [
+       {
+        "w": 1.6,
+        "h": 1.3
+       }
+      ],
+      "at": [
+       -3.96,
+       1.7,
+       0.0
+      ],
+      "ry": 90
+     },
+     {
+      "prop": "wallWindow",
+      "args": [
+       {
+        "w": 1.6,
+        "h": 1.3
+       }
+      ],
+      "at": [
+       -3.96,
+       1.7,
+       2.6
+      ],
+      "ry": 90
+     },
+     {
+      "prop": "poster",
+      "args": [
+       {
+        "seed": 4,
+        "w": 0.7,
+        "h": 0.9
+       }
+      ],
+      "at": [
+       3.96,
+       1.6,
+       -0.5
+      ],
+      "ry": -90
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "book": "#d84a3a"
+       }
+      ],
+      "at": [
+       -1.3,
+       0,
+       0.2
+      ]
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "chairColor": "#3a9a5a",
+        "frame": "#3a9a5a"
+       }
+      ],
+      "at": [
+       0.0,
+       0,
+       0.2
+      ]
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "book": "#e8c040"
+       }
+      ],
+      "at": [
+       1.3,
+       0,
+       0.2
+      ]
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "chairColor": "#e8803a",
+        "frame": "#e8803a"
+       }
+      ],
+      "at": [
+       -1.3,
+       0,
+       1.7
+      ]
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "book": "#3a78c8"
+       }
+      ],
+      "at": [
+       0.0,
+       0,
+       1.7
+      ]
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "chairColor": "#3a9a5a",
+        "frame": "#3a9a5a"
+       }
+      ],
+      "at": [
+       1.3,
+       0,
+       1.7
+      ]
+     }
+    ]
+   },
+   "grade": {
+    "saturation": 0.05,
+    "contrast": 0.06,
+    "exposure": 1.05,
+    "vignette": 0.25,
+    "tint": [
+     1.03,
+     1.0,
+     0.96
+    ]
+   },
+   "mood": "day"
+  }
+ },
+ "beats": [
+  {
+   "id": "S1_01",
+   "scene": "S1",
+   "performance": {
+    "KABIR": {
+     "at": [
+      -0.75,
+      0.02,
+      1
+     ],
+     "facing": 0,
+     "scale": 0.92
+    },
+    "MOM": {
+     "at": [
+      0,
+      0,
+      -40
+     ],
+     "facing": -45.0,
+     "scale": 1.2
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "wide"
+     }
+    }
+   ],
+   "narration": "Kabir finished his homework at midnight.",
+   "min_dur": 2.2
+  },
+  {
+   "id": "S1_02",
+   "scene": "S1",
+   "performance": {
+    "KABIR": {
+     "actions": [
+      {
+       "clip": "thinking",
+       "at": 0.2
+      }
+     ],
+     "expr": "thinking",
+     "facing": 0
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "medium",
+      "move": "push"
+     }
+    }
+   ],
+   "narration": "Then he couldn't find it.",
+   "min_dur": 1.6
+  },
+  {
+   "id": "S1_03",
+   "scene": "S1",
+   "performance": {
+    "MOM": {
+     "expr": "happy",
+     "appear": true,
+     "at": [
+      0.75,
+      0.02,
+      1
+     ],
+     "actions": [
+      {
+       "clip": "wave",
+       "at": 0.3,
+       "dur": 1.2
+      }
+     ],
+     "facing": -45.0
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "MOM",
+      "size": "full",
+      "judge": "end"
+     }
+    }
+   ],
+   "dur": 2.6
+  },
+  {
+   "id": "S1_04",
+   "scene": "S1",
+   "performance": {
+    "MOM": {
+     "gaze": "KABIR",
+     "actions": [
+      {
+       "clip": "hands_on_hips",
+       "at": 0.1,
+       "dur": 1.2
+      },
+      {
+       "clip": "point",
+       "at": 1.3
+      }
+     ],
+     "expr": "angry",
+     "facing": -45.0
+    },
+    "KABIR": {
+     "gaze": "MOM",
+     "expr": "sad",
+     "actions": [
+      {
+       "clip": "sad_slump",
+       "at": 0.4,
+       "weight": 0.45
+      }
+     ],
+     "facing": 45.0
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "MOM",
+      "size": "medium",
+      "angle": "low",
+      "move": "push"
+     }
+    },
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "close"
+     }
+    }
+   ],
+   "line": {
+    "speaker": "MOM",
+    "text": "Why are you still awake?"
+   },
+   "min_dur": 1.6,
+   "addressee": "KABIR"
+  },
+  {
+   "id": "S1_05",
+   "scene": "S1",
+   "performance": {
+    "KABIR": {
+     "actions": [
+      {
+       "clip": "sad_slump",
+       "at": 0.2,
+       "weight": 0.5
+      }
+     ],
+     "expr": "sad",
+     "facing": 45.0
+    },
+    "MOM": {
+     "facing": -45.0
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "medium",
+      "move": "push"
+     }
+    }
+   ],
+   "line": {
+    "speaker": "KABIR",
+    "text": "My homework is gone."
+   },
+   "min_dur": 1.6,
+   "addressee": "MOM"
+  },
+  {
+   "id": "S1_06",
+   "scene": "S1",
+   "performance": {
+    "MOM": {
+     "gaze": "KABIR",
+     "actions": [
+      {
+       "clip": "pat_head",
+       "at": 0.3
+      }
+     ],
+     "expr": "smile",
+     "facing": -45.0
+    },
+    "KABIR": {
+     "gaze": "MOM",
+     "expr_keys": [
+      {
+       "expr": "sad",
+       "at": 0
+      },
+      {
+       "expr": "smile",
+       "at": 1.2
+      }
+     ],
+     "facing": 45.0
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "MOM",
+      "size": "two",
+      "with": "KABIR"
+     }
+    }
+   ],
+   "line": {
+    "speaker": "MOM",
+    "text": "We'll find it in the morning."
+   },
+   "min_dur": 1.6,
+   "addressee": "KABIR"
+  },
+  {
+   "id": "S2_01",
+   "scene": "S2",
+   "performance": {
+    "KABIR": {
+     "at": [
+      1,
+      0,
+      -1
+     ],
+     "facing": -50.0,
+     "scale": 0.92
+    },
+    "MOM": {
+     "at": [
+      0,
+      0,
+      -40
+     ],
+     "facing": -34.1,
+     "scale": 1.2
+    },
+    "MRS_ROY": {
+     "at": [
+      -0.25,
+      0,
+      -2.25
+     ],
+     "facing": 22.5,
+     "scale": 1.2
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "wide"
+     }
+    }
+   ],
+   "narration": "Next day, at school.",
+   "min_dur": 2.2
+  },
+  {
+   "id": "S2_02",
+   "scene": "S2",
+   "performance": {
+    "MRS_ROY": {
+     "gaze": "KABIR",
+     "actions": [
+      {
+       "clip": "open_palms",
+       "at": 0.2
+      }
+     ],
+     "expr": "confused",
+     "facing": 22.5
+    },
+    "KABIR": {
+     "gaze": "MRS_ROY",
+     "expr": "thinking",
+     "facing": -50.0
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "MRS_ROY",
+      "size": "close",
+      "move": "push"
+     }
+    }
+   ],
+   "line": {
+    "speaker": "MRS_ROY",
+    "text": "Where is your homework, Kabir?"
+   },
+   "min_dur": 1.6,
+   "addressee": "KABIR"
+  },
+  {
+   "id": "S2_03",
+   "scene": "S2",
+   "performance": {
+    "KABIR": {
+     "actions": [
+      {
+       "clip": "hands_up",
+       "at": 0.15
+      }
+     ],
+     "expr": "scared",
+     "facing": -15.0
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "medium",
+      "angle": "high",
+      "move": "pull"
+     }
+    }
+   ],
+   "narration": "His bag was empty.",
+   "min_dur": 1.6
+  },
+  {
+   "id": "S2_04",
+   "scene": "S2",
+   "performance": {
+    "MOM": {
+     "expr": "happy",
+     "appear": true,
+     "at": [
+      3.5,
+      0,
+      -2
+     ],
+     "walk_to": {
+      "at": [
+       2.25,
+       0,
+       1
+      ],
+      "dur": 1.56,
+      "gait": "walk",
+      "facing": -50.0
+     }
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "MOM",
+      "size": "full",
+      "judge": "end"
+     }
+    }
+   ],
+   "dur": 2.6
+  },
+  {
+   "id": "S2_05",
+   "scene": "S2",
+   "performance": {
+    "MOM": {
+     "gaze": "KABIR",
+     "actions": [
+      {
+       "clip": "give",
+       "at": 0.2
+      }
+     ],
+     "expr": "smile",
+     "items": [
+      {
+       "prop": "notebook",
+       "bone": "handR",
+       "from": 0,
+       "to": 1.1
+      }
+     ],
+     "facing": -50.0
+    },
+    "KABIR": {
+     "gaze": "MOM",
+     "expr_keys": [
+      {
+       "expr": "surprised",
+       "at": 0.3
+      },
+      {
+       "expr": "joy",
+       "at": 1.0
+      }
+     ],
+     "items": [
+      {
+       "prop": "notebook",
+       "bone": "handL",
+       "from": 1.1
+      }
+     ],
+     "facing": 16.0
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "MOM",
+      "size": "two",
+      "with": "KABIR"
+     }
+    },
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "medium"
+     },
+     "at": 1.15
+    }
+   ],
+   "line": {
+    "speaker": "MOM",
+    "text": "You left this on the table!"
+   },
+   "min_dur": 1.6,
+   "addressee": "KABIR"
+  },
+  {
+   "id": "S2_06",
+   "scene": "S2",
+   "performance": {
+    "KABIR": {
+     "actions": [
+      {
+       "clip": "celebrate",
+       "at": 0.15
+      }
+     ],
+     "expr": "excited",
+     "facing": -15.0
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "full",
+      "angle": "low"
+     }
+    }
+   ],
+   "narration": "Saved, again.",
+   "min_dur": 2.0
+  }
+ ],
+ "lead_in": 0.1,
+ "tail": 0.4,
+ "sound": {},
+ "metadata": {
+  "description": "The Lost Homework"
+ },
+ "story_file": "..\\..\\08_PRODUCTION\\stories\\lost_homework.story.json"
+}

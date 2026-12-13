@@ -1,0 +1,645 @@
+{
+ "id": "VIDEO_002_S2i",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 5.0,
+ "world": {
+  "template": "village",
+  "lighting": "night",
+  "seed": 11,
+  "sunDir": [
+   0.1,
+   0.8,
+   -0.5
+  ],
+  "sunIntensity": 0.35,
+  "sunShadow": false,
+  "fills": [
+   {
+    "color": "#9aa8c8",
+    "intensity": 0.35,
+    "dir": [
+     0.1,
+     0.4,
+     -1.0
+    ]
+   }
+  ],
+  "sky": [
+   "#0b1124",
+   "#18223e",
+   "#334064"
+  ],
+  "stars": false,
+  "moon": false,
+  "fog": [
+   "#26304c",
+   40,
+   170
+  ],
+  "hemi": [
+   "#4a5468",
+   "#2a2420",
+   0.7
+  ],
+  "flashes": [
+   {
+    "t": 3.4,
+    "dur": 0.3,
+    "rise": 0.2,
+    "gain": 1.8
+   }
+  ],
+  "cottages": [],
+  "glow": true,
+  "chickens": 0,
+  "river": false,
+  "hillColors": [
+   "#4a6a3a",
+   "#55764a",
+   "#405e34",
+   "#5a7a48"
+  ],
+  "farColor": "#4a5a52",
+  "laundry": false,
+  "square": false,
+  "trees": false,
+  "spots": [
+   {
+    "from": [
+     100.9,
+     1.9,
+     -3.4
+    ],
+    "to": [
+     100.9,
+     1.6,
+     -1.5
+    ],
+    "color": "#aab8dc",
+    "intensity": 7,
+    "angle": 0.35,
+    "penumbra": 0.9,
+    "when": [
+     2.5,
+     99
+    ]
+   },
+   {
+    "from": [
+     99.6,
+     1.0,
+     -0.6
+    ],
+    "to": [
+     100.9,
+     1.65,
+     -1.5
+    ],
+    "color": "#ffb060",
+    "intensity": 2.5,
+    "angle": 0.6,
+    "penumbra": 1.0,
+    "when": [
+     2.5,
+     99
+    ]
+   },
+   {
+    "from": [
+     100.9,
+     1.75,
+     -2.3
+    ],
+    "to": [
+     99.4,
+     0.95,
+     -0.8
+    ],
+    "color": "#8fa2d8",
+    "intensity": 5,
+    "angle": 0.5,
+    "penumbra": 1.0,
+    "when": [
+     0,
+     2.5
+    ]
+   }
+  ],
+  "extras": [
+   {
+    "prop": "cottageRoom",
+    "args": [
+     {
+      "width": 4,
+      "depth": 4,
+      "height": 2.5,
+      "winX": 0.9,
+      "winY": 1.62,
+      "winW": 0.8,
+      "winH": 0.7,
+      "bars": false
+     }
+    ],
+    "at": [
+     100.0,
+     0,
+     0.0
+    ]
+   },
+   {
+    "prop": "stool",
+    "args": [
+     {
+      "h": 0.55
+     }
+    ],
+    "at": [
+     99.25,
+     0,
+     -0.9
+    ]
+   },
+   {
+    "prop": "oilLamp",
+    "args": [
+     {
+      "litAt": 0.3,
+      "intensity": 3.5,
+      "reach": 6
+     }
+    ],
+    "at": [
+     99.25,
+     0.57,
+     -0.9
+    ],
+    "name": "lamp"
+   },
+   {
+    "prop": "rainGlass",
+    "args": [
+     {
+      "w": 0.8,
+      "h": 0.7,
+      "frame": false,
+      "seed": 3,
+      "opacity": 0.6,
+      "dropSize": 0.8
+     }
+    ],
+    "at": [
+     100.9,
+     1.62,
+     -2.36
+    ],
+    "ry": 180
+   },
+   {
+    "prop": "lightningBolt",
+    "args": [
+     5,
+     50,
+     0.4
+    ],
+    "at": [
+     104.0,
+     40,
+     -70.0
+    ],
+    "when": [
+     3.35,
+     3.6
+    ]
+   }
+  ]
+ },
+ "grade": {
+  "env": 1.4,
+  "vignette": 0.4,
+  "exposure": 1.4,
+  "saturation": -0.05,
+  "curves": {
+   "r": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.1014
+    ],
+    [
+     0.2,
+     0.2116
+    ],
+    [
+     0.3,
+     0.3037
+    ],
+    [
+     0.4,
+     0.3798
+    ],
+    [
+     0.5,
+     0.4553
+    ],
+    [
+     0.6,
+     0.5396
+    ],
+    [
+     0.7,
+     0.6279
+    ],
+    [
+     0.8,
+     0.7191
+    ],
+    [
+     0.9,
+     0.8128
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "g": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.0973
+    ],
+    [
+     0.2,
+     0.2017
+    ],
+    [
+     0.3,
+     0.3031
+    ],
+    [
+     0.4,
+     0.3697
+    ],
+    [
+     0.5,
+     0.4361
+    ],
+    [
+     0.6,
+     0.5046
+    ],
+    [
+     0.7,
+     0.5815
+    ],
+    [
+     0.8,
+     0.6645
+    ],
+    [
+     0.9,
+     0.8128
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "b": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.1043
+    ],
+    [
+     0.2,
+     0.198
+    ],
+    [
+     0.3,
+     0.287
+    ],
+    [
+     0.4,
+     0.3699
+    ],
+    [
+     0.5,
+     0.4529
+    ],
+    [
+     0.6,
+     0.5227
+    ],
+    [
+     0.7,
+     0.5939
+    ],
+    [
+     0.8,
+     0.6794
+    ],
+    [
+     0.9,
+     0.8177
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ]
+  },
+  "tint": [
+   1.02,
+   0.98,
+   1.0
+  ]
+ },
+ "characters": [
+  {
+   "id": "MEERA",
+   "name": "Meera, late 30s (indigo sari, woven border, low bun)",
+   "skin": "#b9805a",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.44,
+     "torsoD": 0.26,
+     "armW": 0.17,
+     "legW": 0.2,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#16100c"
+   },
+   "hair": {
+    "style": "bun",
+    "color": "#3a281d",
+    "part": "center",
+    "low": true,
+    "strands": true
+   },
+   "outfit": {
+    "top": {
+     "color": "#2a3a7a",
+     "style": "sari",
+     "accent": "#d8a632",
+     "inner": "#3a4a8c",
+     "pallu": "#2a3a7a",
+     "sleeves": "short"
+    },
+    "bottom": {
+     "color": "#2a3a7a",
+     "style": "sari",
+     "border": "#d8a632"
+    },
+    "shoes": {
+     "color": "#5a3a24"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  }
+ ],
+ "performance": {
+  "MEERA": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      99.8,
+      0,
+      -0.6
+     ],
+     "facing": -110
+    },
+    {
+     "t": 2.0,
+     "at": [
+      99.8,
+      0,
+      -0.6
+     ],
+     "facing": -110
+    },
+    {
+     "t": 2.6,
+     "at": [
+      100.9,
+      0,
+      -1.55
+     ],
+     "facing": 180,
+     "gait": "slide"
+    }
+   ],
+   "still": true,
+   "actions": [
+    {
+     "clip": "bend_over",
+     "start": 0,
+     "end": 1.9,
+     "out": 0.3,
+     "params": {
+      "lean": 14
+     }
+    },
+    {
+     "clip": "reach_down",
+     "start": 0,
+     "end": 1.9,
+     "out": 0.3,
+     "params": {
+      "side": "R",
+      "flex": 60,
+      "bend": 25
+     }
+    },
+    {
+     "clip": "hands_clasped",
+     "start": 2.6,
+     "end": 5.0,
+     "in": 0.3
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "nervous"
+    },
+    {
+     "t": 2.6,
+     "expr": "scared",
+     "params": {
+      "smile": -0.4
+     }
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "target": [
+      99.28,
+      0.62,
+      -0.9
+     ]
+    },
+    {
+     "t": 1.2,
+     "target": "camera"
+    },
+    {
+     "t": 2.4,
+     "target": [
+      100.9,
+      1.5,
+      -8.0
+     ]
+    },
+    {
+     "t": 3.6,
+     "target": [
+      101.6,
+      1.4,
+      -8.0
+     ]
+    },
+    {
+     "t": 4.3,
+     "target": [
+      100.3,
+      1.5,
+      -8.0
+     ]
+    }
+   ],
+   "scale": 1.2
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0,
+    "end": 2.5,
+    "kind": "dolly",
+    "from": [
+     97.9,
+     0.86,
+     -1.27
+    ],
+    "lookAt": [
+     99.39,
+     0.88,
+     -0.69
+    ],
+    "fov": 46,
+    "ease": "inOutSine",
+    "handheld": 0,
+    "dodge": false,
+    "dof": {
+     "enabled": true,
+     "focus": [
+      99.39,
+      0.88,
+      -0.69
+     ],
+     "range": 1.2,
+     "bokeh": 3
+    },
+    "to": [
+     98.0,
+     0.86,
+     -1.15
+    ],
+    "grade": {
+     "exposure": 0.85
+    },
+    "faceKey": {
+     "char": "MEERA",
+     "intensity": 3
+    }
+   },
+   {
+    "start": 2.5,
+    "end": 5.0,
+    "kind": "dolly",
+    "from": [
+     100.9,
+     1.66,
+     -3.3
+    ],
+    "lookAt": [
+     100.9,
+     1.62,
+     -1.5
+    ],
+    "fov": 30,
+    "ease": "inOutSine",
+    "handheld": 0,
+    "dodge": false,
+    "dof": {
+     "enabled": true,
+     "focus": [
+      100.9,
+      1.66,
+      -1.55
+     ],
+     "range": 0.5,
+     "bokeh": 4
+    },
+    "to": [
+     100.9,
+     1.66,
+     -3.1
+    ]
+   }
+  ]
+ },
+ "qa": {
+  "allow": [
+   {
+    "kind": "penetration",
+    "a": "MEERA",
+    "part": "fingersR",
+    "b": "stool",
+    "t": [
+     0,
+     2
+    ],
+    "why": "her hand rests on the stool as she lights the lamp"
+   },
+   {
+    "kind": "penetration",
+    "a": "MEERA",
+    "part": "wristR",
+    "b": "stool",
+    "t": [
+     0,
+     2
+    ],
+    "why": "her hand rests on the stool as she lights the lamp"
+   }
+  ]
+ }
+}

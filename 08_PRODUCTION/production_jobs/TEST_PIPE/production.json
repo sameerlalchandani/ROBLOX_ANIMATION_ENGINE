@@ -1,0 +1,184 @@
+{
+ "id": "TEST_PIPE",
+ "title": "Pipeline test",
+ "fps": 30,
+ "lead_in": 0.15,
+ "tail": 0.6,
+ "cast": [
+  "CHAR_001",
+  "CHAR_002"
+ ],
+ "voices": {
+  "NARRATOR": "VOICE_NARRATOR_THEO",
+  "CHAR_001": "VOICE_THEO",
+  "CHAR_002": "VOICE_RUTH"
+ },
+ "scenes": {
+  "S1": {
+   "world": {
+    "template": "suburb_street",
+    "seed": 7,
+    "lighting": "day"
+   },
+   "base_expression": {
+    "CHAR_001": "neutral",
+    "CHAR_002": "happy"
+   }
+  }
+ },
+ "beats": [
+  {
+   "id": "B01",
+   "scene": "S1",
+   "narration": "In this town, grandmas sell lemonade for one dollar.",
+   "highlight": [
+    "grandmas"
+   ],
+   "performance": {
+    "CHAR_001": {
+     "anchor": "hero_yard",
+     "offset": [
+      -1.2,
+      0,
+      0
+     ],
+     "facing": 0
+    },
+    "CHAR_002": {
+     "anchor": "hero_yard",
+     "offset": [
+      1.0,
+      0,
+      0
+     ],
+     "facing": 0
+    }
+   },
+   "shots": [
+    {
+     "preset": "street_axis"
+    },
+    {
+     "preset": "two_shot",
+     "a": "CHAR_001",
+     "b": "CHAR_002",
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "id": "B02",
+   "scene": "S1",
+   "line": {
+    "speaker": "CHAR_002",
+    "text": "Theo! Want a cup, sweetheart?",
+    "emotion": "happy"
+   },
+   "addressee": "CHAR_001",
+   "highlight": [
+    "cup"
+   ],
+   "shot": {
+    "preset": "medium",
+    "subject": "CHAR_002"
+   },
+   "performance": {
+    "CHAR_002": {
+     "face_target": "CHAR_001",
+     "expr": "joy",
+     "actions": [
+      {
+       "clip": "wave",
+       "at": 0.1,
+       "dur": 1.2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "B03",
+   "scene": "S1",
+   "line": {
+    "speaker": "CHAR_001",
+    "text": "Grandma, it's ten dollars now.",
+    "emotion": "smug"
+   },
+   "addressee": "CHAR_002",
+   "highlight": [
+    "ten"
+   ],
+   "shot": {
+    "preset": "close_up",
+    "subject": "CHAR_001"
+   },
+   "performance": {
+    "CHAR_001": {
+     "face_target": "CHAR_002",
+     "expr": "smug",
+     "actions": [
+      {
+       "clip": "point",
+       "at": 0.2,
+       "dur": 1.0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "B04",
+   "scene": "S1",
+   "narration": "She was not happy.",
+   "highlight": [
+    "not"
+   ],
+   "shot": {
+    "preset": "snap_zoom",
+    "subject": "CHAR_002"
+   },
+   "performance": {
+    "CHAR_002": {
+     "expr": "shocked",
+     "actions": [
+      {
+       "clip": "shocked",
+       "at": 0.0,
+       "dur": 1.0
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "sound": {
+  "music": true,
+  "music_mood": "curious",
+  "bpm": 100,
+  "sfx": [
+   {
+    "name": "whoosh",
+    "beat": "B04",
+    "t": 0.0
+   }
+  ]
+ },
+ "thumbnail": {
+  "t": 1.0,
+  "text": "TEN DOLLARS?",
+  "highlight": [
+   "TEN"
+  ]
+ },
+ "slug": "pipeline_test",
+ "metadata": {
+  "description": "Engine pipeline test.",
+  "summary": "Test of the full pipeline.",
+  "keywords": [
+   "test"
+  ],
+  "hashtags": [
+   "#test"
+  ]
+ }
+}

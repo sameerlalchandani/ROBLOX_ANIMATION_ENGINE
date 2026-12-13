@@ -1,0 +1,1362 @@
+{
+ "id": "BENCH_022_X",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "duration": 2.317,
+ "t0": 59.75,
+ "world": {
+  "template": "backyard",
+  "lighting": "day",
+  "seed": 40,
+  "sky": [
+   "#1a62d0",
+   "#3f8ee6",
+   "#7cb8ee"
+  ],
+  "lawn": "#46b03a",
+  "sunDir": [
+   -0.5,
+   0.7,
+   0.35
+  ],
+  "fills": [
+   {
+    "color": "#fff2e0",
+    "intensity": 0.6,
+    "dir": [
+     0.3,
+     0.4,
+     1.0
+    ]
+   }
+  ],
+  "doghouse": false,
+  "fences": [],
+  "bushes": [],
+  "stones": 0,
+  "houseAt": [
+   -3.7,
+   0,
+   -8.45
+  ],
+  "houseYaw": 0,
+  "houseScale": 0.7,
+  "house": {
+   "seed": 41,
+   "wall": "#ece2c6",
+   "roof": "#7a6a5e",
+   "floors": 2,
+   "width": 6,
+   "depth": 7,
+   "floorHeight": 2.6,
+   "barge": false,
+   "whiteBelt": false,
+   "chimney": false,
+   "curtains": false
+  },
+  "extras": [
+   {
+    "prop": "gableHouse",
+    "args": [
+     {
+      "seed": 42,
+      "wall": "#a8bc94",
+      "roof": "#7a6a5e",
+      "floors": 2,
+      "width": 6,
+      "depth": 7,
+      "floorHeight": 2.6,
+      "barge": false,
+      "chimney": false,
+      "curtains": false
+     }
+    ],
+    "at": [
+     3.4,
+     0,
+     -7.45
+    ],
+    "scale": 0.7
+   },
+   {
+    "prop": "voxelTree",
+    "args": [
+     21,
+     0.7,
+     "#4a8a3a"
+    ],
+    "at": [
+     -0.8,
+     0,
+     -13.0
+    ]
+   },
+   {
+    "prop": "voxelTree",
+    "args": [
+     22,
+     0.75,
+     "#4f9040"
+    ],
+    "at": [
+     0.9,
+     0,
+     -15.0
+    ]
+   },
+   {
+    "prop": "picketFence",
+    "args": [
+     10.0
+    ],
+    "at": [
+     0.0,
+     0,
+     -40.0
+    ],
+    "scale": 1.5
+   },
+   {
+    "prop": "gableHouse",
+    "args": [
+     {
+      "seed": 43,
+      "wall": "#e0c8c0",
+      "roof": "#7a6a5e",
+      "floors": 2,
+      "width": 6,
+      "depth": 7,
+      "floorHeight": 2.6,
+      "barge": false,
+      "chimney": false,
+      "curtains": false
+     }
+    ],
+    "at": [
+     -0.5,
+     0,
+     -60.0
+    ],
+    "scale": 0.8
+   },
+   {
+    "prop": "cloud",
+    "args": [
+     3,
+     2.0
+    ],
+    "at": [
+     14.0,
+     24.0,
+     -70.0
+    ]
+   },
+   {
+    "prop": "cloud",
+    "args": [
+     5,
+     1.4
+    ],
+    "at": [
+     -10.0,
+     18.0,
+     -70.0
+    ]
+   },
+   {
+    "prop": "picketFence",
+    "args": [
+     8.0,
+     {
+      "picketW": 0.155,
+      "height": 0.66,
+      "pitch": 0.21,
+      "tip": 0.55,
+      "color": "#efe4cc"
+     }
+    ],
+    "at": [
+     0.0,
+     0,
+     1.63
+    ]
+   },
+   {
+    "prop": "slab",
+    "args": [
+     12.0,
+     0.04,
+     3.0,
+     "#d6d0c8"
+    ],
+    "at": [
+     0.0,
+     0.0,
+     3.3
+    ]
+   },
+   {
+    "prop": "hoseNozzle",
+    "name": "xNozzle",
+    "args": [
+     {
+      "tilt": 70
+     }
+    ],
+    "scale": 0.87,
+    "hold": {
+     "char": "DADDAY",
+     "bone": "handR",
+     "rot": [
+      6.7,
+      80.3,
+      80.7
+     ]
+    }
+   },
+   {
+    "prop": "hose",
+    "args": [
+     {}
+    ],
+    "tether": {
+     "prop": "xNozzle",
+     "tail": [
+      [
+       -1.05,
+       0.02,
+       0.95
+      ],
+      [
+       -1.9,
+       0.02,
+       0.7
+      ],
+      [
+       -3.0,
+       0.02,
+       0.2
+      ]
+     ]
+    }
+   },
+   {
+    "prop": "waterSpray",
+    "args": [
+     {
+      "length": 0.9,
+      "spread": 0.15,
+      "n": 40,
+      "dir": [
+       -0.3,
+       -0.25,
+       1.0
+      ],
+      "opacity": 0.2,
+      "width": 0.004
+     }
+    ],
+    "hold": {
+     "prop": "xNozzle",
+     "socket": "tip"
+    },
+    "when": [
+     -1,
+     0.45
+    ]
+   },
+   {
+    "prop": "mug",
+    "args": [
+     {
+      "radius": 0.071,
+      "height": 0.133
+     }
+    ],
+    "hold": {
+     "char": "NEIGHBOR",
+     "bone": "handL",
+     "rot": [
+      -53.0,
+      -27.1,
+      -157.9
+     ]
+    }
+   }
+  ]
+ },
+ "grade": {
+  "exposure": 0.95,
+  "saturation": 0.15,
+  "contrast": 0.05,
+  "vignette": 0.1,
+  "tint": [
+   1.06,
+   1.01,
+   0.92
+  ]
+ },
+ "characters": [
+  {
+   "id": "DADDAY",
+   "name": "Dad, garden (shot 39: broader build, same plaid)",
+   "skin": "#d6a176",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.55,
+     "torsoD": 0.299,
+     "armW": 0.196,
+     "legW": 0.26,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#2a1c14"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#2a1c14"
+   },
+   "facialHair": {
+    "style": "beard",
+    "color": "#2a1c14"
+   },
+   "outfit": {
+    "top": {
+     "color": "#8a9884",
+     "pattern": "plaid",
+     "patternColor": "#46523f",
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#b4b2b2",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#6a4024"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 1.0,
+    "posture": 0
+   }
+  },
+  {
+   "id": "NEIGHBOR",
+   "name": "Neighbour (shot 40: bald, brown moustache, red polo, khakis, a white mug)",
+   "skin": "#d6a176",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.52,
+     "torsoD": 0.3,
+     "armW": 0.19,
+     "legW": 0.24,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#2a1c14"
+   },
+   "hair": {
+    "style": "bald"
+   },
+   "facialHair": {
+    "style": "handlebar",
+    "color": "#9a5a28",
+    "size": 1.1
+   },
+   "outfit": {
+    "top": {
+     "color": "#e4342c",
+     "style": "collar",
+     "sleeves": "short"
+    },
+    "bottom": {
+     "color": "#d8c49a",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#6a4428"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 1.0,
+    "posture": 0
+   }
+  },
+  {
+   "id": "KIDYARD",
+   "name": "Narrator kid, sunlit garden (shot 39: brighter teal jacket)",
+   "skin": "#e8b080",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3a2416"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#553626",
+    "sweep": 0.35,
+    "fringeLen": 0.5,
+    "fringeN": 5,
+    "fringeW": 0.6
+   },
+   "outfit": {
+    "top": {
+     "color": "#2c8a96",
+     "style": "cardigan",
+     "inner": "#f2f2ee",
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#26304c",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#2a2a30"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  }
+ ],
+ "performance": {
+  "DADDAY": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -0.717,
+      0.0,
+      0.0
+     ],
+     "facing": 25
+    },
+    {
+     "t": 1.1,
+     "at": [
+      -0.717,
+      0.0,
+      0.0
+     ],
+     "facing": 25
+    },
+    {
+     "t": 1.5,
+     "at": [
+      -0.53,
+      0.0,
+      0.0
+     ],
+     "facing": 30,
+     "gait": "slide",
+     "ease": "inOutSine"
+    }
+   ],
+   "scale": 1.15,
+   "still": true,
+   "actions": [
+    {
+     "clip": "hold_object",
+     "start": -1,
+     "end": 9,
+     "params": {
+      "side": "R",
+      "flex": 30,
+      "bend": 40,
+      "abduct": 10
+     }
+    },
+    {
+     "clip": "high_five",
+     "start": 1.1,
+     "end": 9,
+     "in": 0.05,
+     "params": {
+      "side": "L",
+      "flex": 165,
+      "abduct": 30,
+      "bend": 20,
+      "rise": 0.2
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "smile"
+    },
+    {
+     "t": 1.05,
+     "expr": "joy",
+     "dur": 0.1
+    }
+   ]
+  },
+  "NEIGHBOR": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      1.5,
+      0.0,
+      1.1
+     ],
+     "facing": -80
+    },
+    {
+     "t": 0.45,
+     "at": [
+      0.73,
+      0.0,
+      1.1
+     ],
+     "facing": -80,
+     "gait": "walk",
+     "ease": "outSine"
+    },
+    {
+     "t": 0.6,
+     "at": [
+      0.73,
+      0.0,
+      1.1
+     ],
+     "facing": -30,
+     "turn": 0.15
+    },
+    {
+     "t": 1.1,
+     "at": [
+      0.73,
+      0.0,
+      1.1
+     ],
+     "facing": -30
+    },
+    {
+     "t": 1.5,
+     "at": [
+      0.49,
+      0.0,
+      1.1
+     ],
+     "facing": -30,
+     "gait": "slide",
+     "ease": "inOutSine"
+    },
+    {
+     "t": 9,
+     "at": [
+      0.49,
+      0.0,
+      1.1
+     ],
+     "facing": -30
+    }
+   ],
+   "scale": 1.2,
+   "still": true,
+   "actions": [
+    {
+     "clip": "hold_object",
+     "start": -1,
+     "end": 9,
+     "params": {
+      "side": "L"
+     }
+    },
+    {
+     "clip": "high_five",
+     "start": 1.1,
+     "end": 9,
+     "in": 0.05,
+     "params": {
+      "side": "R",
+      "flex": 165,
+      "abduct": 30,
+      "bend": 20,
+      "rise": 0.2
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "smile"
+    },
+    {
+     "t": 1.05,
+     "expr": "joy",
+     "dur": 0.1
+    }
+   ]
+  },
+  "KIDYARD": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      0.2,
+      0.0,
+      -0.1
+     ],
+     "facing": 0
+    }
+   ],
+   "scale": 0.73,
+   "still": true,
+   "face": [
+    {
+     "t": 0,
+     "expr": "neutral",
+     "params": {
+      "smile": -0.3
+     }
+    },
+    {
+     "t": 0.55,
+     "expr": "surprised",
+     "dur": 0.12
+    },
+    {
+     "t": 1.45,
+     "expr": "grumpy",
+     "dur": 0.15
+    }
+   ]
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0.0,
+    "end": 1.1,
+    "ref_shot": 40,
+    "kind": "dolly",
+    "from": [
+     0.0,
+     1.168,
+     5.51
+    ],
+    "to": [
+     0.0,
+     1.168,
+     5.51
+    ],
+    "lookAt": [
+     -0.048,
+     1.1717,
+     0.0001
+    ],
+    "lookAtTo": [
+     0.0,
+     1.13,
+     0.0
+    ],
+    "ease": "linear",
+    "fov": 39.402,
+    "handheld": 0,
+    "dodge": false,
+    "dof": {
+     "enabled": false
+    },
+    "curves": {
+     "r": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0706
+      ],
+      [
+       0.2511,
+       0.3059
+      ],
+      [
+       0.4433,
+       0.3804
+      ],
+      [
+       0.4983,
+       0.4824
+      ],
+      [
+       0.6318,
+       0.6118
+      ],
+      [
+       0.8123,
+       0.7882
+      ],
+      [
+       0.8594,
+       0.8824
+      ],
+      [
+       0.8752,
+       0.9216
+      ],
+      [
+       0.9733,
+       0.9922
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "g": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0863
+      ],
+      [
+       0.3648,
+       0.3098
+      ],
+      [
+       0.5649,
+       0.5176
+      ],
+      [
+       0.6827,
+       0.6471
+      ],
+      [
+       0.7455,
+       0.6941
+      ],
+      [
+       0.7691,
+       0.749
+      ],
+      [
+       0.8241,
+       0.7961
+      ],
+      [
+       0.8478,
+       0.8314
+      ],
+      [
+       0.9381,
+       0.8902
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "b": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0667
+      ],
+      [
+       0.2079,
+       0.2196
+      ],
+      [
+       0.3806,
+       0.3765
+      ],
+      [
+       0.5728,
+       0.5412
+      ],
+      [
+       0.7141,
+       0.6824
+      ],
+      [
+       0.773,
+       0.749
+      ],
+      [
+       0.7849,
+       0.7843
+      ],
+      [
+       0.8791,
+       0.9804
+      ],
+      [
+       0.9067,
+       1.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   {
+    "start": 1.1,
+    "end": 1.55,
+    "ref_shot": 40,
+    "kind": "dolly",
+    "from": [
+     0.0,
+     1.168,
+     5.51
+    ],
+    "to": [
+     0.0,
+     1.0065,
+     4.427
+    ],
+    "lookAt": [
+     -0.048,
+     1.1717,
+     0.0001
+    ],
+    "lookAtTo": [
+     0.0,
+     0.96,
+     0.0
+    ],
+    "ease": "inOutSine",
+    "fov": 39.402,
+    "handheld": 0,
+    "dodge": false,
+    "dof": {
+     "enabled": false
+    },
+    "curves": {
+     "r": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0706
+      ],
+      [
+       0.2511,
+       0.3059
+      ],
+      [
+       0.4433,
+       0.3804
+      ],
+      [
+       0.4983,
+       0.4824
+      ],
+      [
+       0.6318,
+       0.6118
+      ],
+      [
+       0.8123,
+       0.7882
+      ],
+      [
+       0.8594,
+       0.8824
+      ],
+      [
+       0.8752,
+       0.9216
+      ],
+      [
+       0.9733,
+       0.9922
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "g": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0863
+      ],
+      [
+       0.3648,
+       0.3098
+      ],
+      [
+       0.5649,
+       0.5176
+      ],
+      [
+       0.6827,
+       0.6471
+      ],
+      [
+       0.7455,
+       0.6941
+      ],
+      [
+       0.7691,
+       0.749
+      ],
+      [
+       0.8241,
+       0.7961
+      ],
+      [
+       0.8478,
+       0.8314
+      ],
+      [
+       0.9381,
+       0.8902
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "b": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0667
+      ],
+      [
+       0.2079,
+       0.2196
+      ],
+      [
+       0.3806,
+       0.3765
+      ],
+      [
+       0.5728,
+       0.5412
+      ],
+      [
+       0.7141,
+       0.6824
+      ],
+      [
+       0.773,
+       0.749
+      ],
+      [
+       0.7849,
+       0.7843
+      ],
+      [
+       0.8791,
+       0.9804
+      ],
+      [
+       0.9067,
+       1.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   {
+    "start": 1.55,
+    "end": 2.317,
+    "ref_shot": 40,
+    "kind": "dolly",
+    "from": [
+     0.0,
+     0.998,
+     4.427
+    ],
+    "to": [
+     0.0,
+     0.998,
+     4.427
+    ],
+    "lookAt": [
+     -0.0386,
+     0.9935,
+     0.0
+    ],
+    "lookAtTo": [
+     0.0,
+     0.96,
+     0.0
+    ],
+    "ease": "linear",
+    "fov": 39.402,
+    "handheld": 0,
+    "dodge": false,
+    "dof": {
+     "enabled": false
+    },
+    "curves": {
+     "r": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0706
+      ],
+      [
+       0.2511,
+       0.3059
+      ],
+      [
+       0.4433,
+       0.3804
+      ],
+      [
+       0.4983,
+       0.4824
+      ],
+      [
+       0.6318,
+       0.6118
+      ],
+      [
+       0.8123,
+       0.7882
+      ],
+      [
+       0.8594,
+       0.8824
+      ],
+      [
+       0.8752,
+       0.9216
+      ],
+      [
+       0.9733,
+       0.9922
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "g": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0863
+      ],
+      [
+       0.3648,
+       0.3098
+      ],
+      [
+       0.5649,
+       0.5176
+      ],
+      [
+       0.6827,
+       0.6471
+      ],
+      [
+       0.7455,
+       0.6941
+      ],
+      [
+       0.7691,
+       0.749
+      ],
+      [
+       0.8241,
+       0.7961
+      ],
+      [
+       0.8478,
+       0.8314
+      ],
+      [
+       0.9381,
+       0.8902
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "b": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0667
+      ],
+      [
+       0.2079,
+       0.2196
+      ],
+      [
+       0.3806,
+       0.3765
+      ],
+      [
+       0.5728,
+       0.5412
+      ],
+      [
+       0.7141,
+       0.6824
+      ],
+      [
+       0.773,
+       0.749
+      ],
+      [
+       0.7849,
+       0.7843
+      ],
+      [
+       0.8791,
+       0.9804
+      ],
+      [
+       0.9067,
+       1.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "captions": [
+  {
+   "start": 0.117,
+   "end": 0.283,
+   "text": "when",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.283,
+   "end": 0.417,
+   "text": "you're",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.417,
+   "end": 0.883,
+   "text": "older",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.883,
+   "end": 1.05,
+   "text": "then",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.05,
+   "end": 1.174,
+   "text": "he",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.174,
+   "end": 1.4,
+   "text": "high",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.4,
+   "end": 1.683,
+   "text": "-fived",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.683,
+   "end": 1.833,
+   "text": "the",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.833,
+   "end": 2.283,
+   "text": "neighbor",
+   "style": "single_pop"
+  },
+  {
+   "start": 2.283,
+   "end": 2.317,
+   "text": "i",
+   "style": "single_pop"
+  }
+ ],
+ "overlays": [],
+ "glints": [
+  {
+   "t0": 1.75,
+   "t1": 2.1,
+   "x": 250,
+   "y": 290,
+   "r": 90,
+   "gain": 1.0
+  },
+  {
+   "t0": 2.085,
+   "t1": 2.337,
+   "x": 156,
+   "y": 185,
+   "r": 7,
+   "gain": 0.8
+  },
+  {
+   "t0": 2.136,
+   "t1": 2.352,
+   "x": 245,
+   "y": 125,
+   "r": 7,
+   "gain": 0.8
+  },
+  {
+   "t0": 2.039,
+   "t1": 2.27,
+   "x": 154,
+   "y": 330,
+   "r": 6,
+   "gain": 0.8
+  },
+  {
+   "t0": 1.985,
+   "t1": 2.135,
+   "x": 375,
+   "y": 87,
+   "r": 6,
+   "gain": 0.8
+  },
+  {
+   "t0": 2.168,
+   "t1": 2.335,
+   "x": 268,
+   "y": 226,
+   "r": 6,
+   "gain": 0.8
+  },
+  {
+   "t0": 2.165,
+   "t1": 2.387,
+   "x": 407,
+   "y": 109,
+   "r": 8,
+   "gain": 0.8
+  },
+  {
+   "t0": 2.189,
+   "t1": 2.435,
+   "x": 301,
+   "y": 231,
+   "r": 6,
+   "gain": 0.8
+  },
+  {
+   "t0": 2.154,
+   "t1": 2.321,
+   "x": 406,
+   "y": 218,
+   "r": 7,
+   "gain": 0.8
+  },
+  {
+   "t0": 2.085,
+   "t1": 2.353,
+   "x": 247,
+   "y": 311,
+   "r": 8,
+   "gain": 0.8
+  },
+  {
+   "t0": 2.099,
+   "t1": 2.245,
+   "x": 244,
+   "y": 64,
+   "r": 5,
+   "gain": 0.8
+  },
+  {
+   "t0": 2.087,
+   "t1": 2.252,
+   "x": 237,
+   "y": 183,
+   "r": 8,
+   "gain": 0.8
+  },
+  {
+   "t0": 2.083,
+   "t1": 2.274,
+   "x": 309,
+   "y": 292,
+   "r": 7,
+   "gain": 0.8
+  },
+  {
+   "t0": 2.182,
+   "t1": 2.439,
+   "x": 266,
+   "y": 95,
+   "r": 5,
+   "gain": 0.8
+  },
+  {
+   "t0": 2.171,
+   "t1": 2.382,
+   "x": 235,
+   "y": 288,
+   "r": 5,
+   "gain": 0.8
+  }
+ ]
+}

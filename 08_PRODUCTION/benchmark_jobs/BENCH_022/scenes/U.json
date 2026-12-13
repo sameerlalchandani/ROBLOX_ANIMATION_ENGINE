@@ -1,0 +1,457 @@
+{
+ "id": "BENCH_022_U",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "duration": 1.1,
+ "t0": 54.033,
+ "world": {
+  "template": "den",
+  "lighting": "night",
+  "seed": 37,
+  "backZ": -1.25,
+  "width": 5.0,
+  "depth": 7.0,
+  "height": 2.7,
+  "wall": "#4a3a4c",
+  "floor": "#2a2220",
+  "ceiling": "#3a2c3a",
+  "lamp": {
+   "at": [
+    1.9,
+    1.4,
+    -0.6
+   ],
+   "color": "#ffb878",
+   "intensity": 6.0,
+   "distance": 4.0
+  },
+  "hemi": [
+   "#8a7a9a",
+   "#2a2028",
+   1.6
+  ],
+  "sunIntensity": 0.0,
+  "sunShadow": false,
+  "fills": [
+   {
+    "color": "#b8c8ff",
+    "intensity": 3.2,
+    "dir": [
+     0.0,
+     0.3,
+     1.0
+    ]
+   },
+   {
+    "color": "#c89ab0",
+    "intensity": 1.2,
+    "dir": [
+     -0.6,
+     0.6,
+     -0.4
+    ]
+   }
+  ],
+  "extras": [
+   {
+    "prop": "chunkySofa",
+    "args": [
+     {
+      "w": 2.3,
+      "color": "#5c5470",
+      "backH": 0.64
+     }
+    ],
+    "at": [
+     0.0,
+     0.0,
+     -0.2
+    ]
+   },
+   {
+    "prop": "drapes",
+    "args": [
+     {
+      "w": 1.35,
+      "h": 1.6,
+      "panels": 2,
+      "color": "#4e4864"
+     }
+    ],
+    "at": [
+     0.15,
+     2.15,
+     -1.12
+    ]
+   },
+   {
+    "prop": "bookcase",
+    "args": [
+     {
+      "w": 1.0,
+      "h": 2.05,
+      "seed": 4
+     }
+    ],
+    "at": [
+     -1.13,
+     0.0,
+     -1.05
+    ]
+   },
+   {
+    "prop": "bookcase",
+    "args": [
+     {
+      "w": 1.0,
+      "h": 2.05,
+      "seed": 8
+     }
+    ],
+    "at": [
+     1.45,
+     0.0,
+     -1.05
+    ]
+   },
+   {
+    "prop": "slab",
+    "args": [
+     1.5,
+     0.45,
+     0.62,
+     "#1a1618"
+    ],
+    "at": [
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "prop": "popcornBowl",
+    "args": [
+     {
+      "radius": 0.2
+     }
+    ],
+    "at": [
+     0.0,
+     0.45,
+     1.02
+    ]
+   },
+   {
+    "prop": "gamepad",
+    "args": [
+     {
+      "size": 0.174
+     }
+    ],
+    "hold": {
+     "char": "MOM33",
+     "bone": "handR",
+     "twoHanded": true,
+     "rot": [
+      13.4,
+      -160.1,
+      -142.0
+     ]
+    }
+   },
+   {
+    "prop": "gamepad",
+    "args": [
+     {
+      "size": 0.174
+     }
+    ],
+    "hold": {
+     "char": "DAD33",
+     "bone": "handR",
+     "twoHanded": true,
+     "rot": [
+      12.8,
+      -161.1,
+      -141.5
+     ]
+    }
+   }
+  ]
+ },
+ "grade": {
+  "exposure": 1.0,
+  "saturation": 0.0,
+  "vignette": 0.4
+ },
+ "characters": [
+  {
+   "id": "MOM33",
+   "name": "Mom (classic blocks, shot 33)",
+   "skin": "#f1c48f",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.44,
+     "torsoD": 0.26,
+     "armW": 0.17,
+     "legW": 0.2,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#6b3d22"
+   },
+   "hair": {
+    "style": "long",
+    "color": "#7a4122",
+    "part": "center"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e7b9c8",
+     "pattern": "knit",
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#6a7486",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#f4f4f4"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "DAD33",
+   "name": "Dad (classic blocks, shot 33)",
+   "skin": "#d6a176",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.44,
+     "torsoD": 0.26,
+     "armW": 0.17,
+     "legW": 0.2,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#2a1c14"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#2a1c14"
+   },
+   "facialHair": {
+    "style": "beard",
+    "color": "#2a1c14"
+   },
+   "outfit": {
+    "top": {
+     "color": "#3a4a3e",
+     "pattern": "plaid",
+     "patternColor": "#161e1a",
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#a8a8ac",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#6a4024"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 1.0,
+    "posture": 0
+   }
+  }
+ ],
+ "performance": {
+  "MOM33": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -0.38,
+      0.0,
+      0.2
+     ],
+     "facing": 0
+    }
+   ],
+   "scale": 1.15,
+   "still": true,
+   "actions": [
+    {
+     "clip": "sit_down",
+     "start": -1,
+     "end": 9,
+     "params": {
+      "flex": 85,
+      "knee": 85,
+      "drop": 0.22
+     }
+    },
+    {
+     "clip": "hold_gamepad",
+     "start": -1,
+     "end": 9,
+     "params": {
+      "phase": 0.0,
+      "flex": 35,
+      "bend": 85,
+      "swing": -45
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "determined",
+     "params": {
+      "smile": -0.45
+     }
+    }
+   ]
+  },
+  "DAD33": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      0.41,
+      0.0,
+      0.2
+     ],
+     "facing": 0
+    }
+   ],
+   "scale": 1.15,
+   "still": true,
+   "actions": [
+    {
+     "clip": "sit_down",
+     "start": -1,
+     "end": 9,
+     "params": {
+      "flex": 85,
+      "knee": 85,
+      "drop": 0.22
+     }
+    },
+    {
+     "clip": "hold_gamepad",
+     "start": -1,
+     "end": 9,
+     "params": {
+      "phase": 1.7,
+      "rate": 17,
+      "flex": 35,
+      "bend": 85,
+      "swing": -45
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "angry",
+     "params": {
+      "teeth": 1.0,
+      "open": 0.18
+     }
+    }
+   ]
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0.0,
+    "end": 1.1,
+    "ref_shot": 37,
+    "kind": "static",
+    "from": [
+     0.0,
+     0.8,
+     4.1
+    ],
+    "lookAt": [
+     0.0,
+     0.8,
+     0.0
+    ],
+    "fov": 40,
+    "handheld": 0,
+    "dodge": false,
+    "dof": {
+     "enabled": false
+    }
+   }
+  ]
+ },
+ "captions": [
+  {
+   "start": 0.05,
+   "end": 0.367,
+   "text": "video",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.367,
+   "end": 0.65,
+   "text": "games",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.65,
+   "end": 0.967,
+   "text": "without",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.967,
+   "end": 1.1,
+   "text": "us",
+   "style": "single_pop"
+  }
+ ],
+ "overlays": [],
+ "qa": {
+  "allow": [
+   {
+    "kind": "penetration",
+    "a": "MOM33",
+    "b": "chunkySofa",
+    "why": "sitting: hips and lower back sink into the soft cushions"
+   },
+   {
+    "kind": "penetration",
+    "a": "DAD33",
+    "b": "chunkySofa",
+    "why": "sitting: hips and lower back sink into the soft cushions"
+   }
+  ]
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "id": "TEEN_BOY",
+ "name": "teen boy, ~15",
+ "skin": "#d09a68",
+ "body": {
+  "build": "classic_child",
+  "head": "block",
+  "neck": false,
+  "dims": {
+   "legUp": 0.36,
+   "legLo": 0.33,
+   "torsoH": 0.66,
+   "bigHead": 0.86
+  }
+ },
+ "face": {
+  "style": "classic",
+  "browColor": "#2a1c14"
+ },
+ "hair": {
+  "style": "messy",
+  "color": "#2a1c14",
+  "sweep": 0.6,
+  "fringeLen": 0.45
+ },
+ "outfit": {
+  "top": {
+   "color": "#3a6a4a",
+   "style": "hoodie",
+   "sleeves": "long"
+  },
+  "bottom": {
+   "color": "#2a2e3a",
+   "style": "pants"
+  },
+  "shoes": {
+   "color": "#f2f2f2"
+  }
+ },
+ "facialHair": null,
+ "accessories": null,
+ "motion": {
+  "energy": 1.0,
+  "posture": 0.0
+ },
+ "stage": {
+  "scale": 0.98
+ },
+ "tags": [
+  "teen"
+ ]
+}

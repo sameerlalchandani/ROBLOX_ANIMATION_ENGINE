@@ -1,0 +1,1245 @@
+{
+ "id": "VIDEO_001_S2",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 23.803,
+ "world": {
+  "template": "living_room",
+  "lighting": "interior",
+  "extras": [
+   {
+    "prop": "dish",
+    "anchor": "sofa",
+    "offset": [
+     0.2,
+     0.42,
+     1.4
+    ],
+    "name": "pudding"
+   }
+  ]
+ },
+ "grade": {},
+ "characters": [
+  {
+   "id": "CHAR_003",
+   "name": "Dev",
+   "role": "Theo's dad, gentle giant, terrible jokes",
+   "skin": "#b8794f",
+   "body": {
+    "build": "broad",
+    "head": "wide"
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#1e1510"
+   },
+   "hair": {
+    "style": "side_part",
+    "color": "#1e1510"
+   },
+   "facialHair": {
+    "style": "beard",
+    "color": "#1e1510"
+   },
+   "outfit": {
+    "top": {
+     "color": "#3e7d6e",
+     "pattern": "plaid",
+     "patternColor": "#1d4a42",
+     "style": "tee",
+     "sleeves": "short"
+    },
+    "bottom": {
+     "color": "#c9b48f",
+     "style": "shorts"
+    },
+    "socks": "#f2f2f2",
+    "shoes": {
+     "color": "#8c8c8c"
+    }
+   },
+   "accessories": [
+    {
+     "type": "glasses",
+     "color": "#1b1b1b"
+    },
+    {
+     "type": "watch"
+    }
+   ],
+   "motion": {
+    "energy": 0.95,
+    "posture": 0.0
+   },
+   "voice": "VOICE_DEV"
+  },
+  {
+   "id": "CHAR_001",
+   "name": "Theo",
+   "role": "curious 10-year-old protagonist; narrates his own stories",
+   "skin": "#e8b27a",
+   "body": {
+    "build": "child",
+    "head": "block"
+   },
+   "face": {
+    "style": "classic",
+    "freckles": true,
+    "browColor": "#2a1b12"
+   },
+   "hair": {
+    "style": "curly",
+    "color": "#2f1d13"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e6a531",
+     "style": "hoodie",
+     "sleeves": "long",
+     "accent": "#fff4d6"
+    },
+    "bottom": {
+     "color": "#2c3e66",
+     "style": "shorts"
+    },
+    "socks": "#ffffff",
+    "shoes": {
+     "color": "#d8403a"
+    }
+   },
+   "motion": {
+    "energy": 1.15,
+    "posture": -0.1
+   },
+   "voice": "VOICE_THEO"
+  },
+  {
+   "id": "CHAR_002",
+   "name": "Ruth",
+   "role": "retired neighbour, sharp-eyed, secretly kind",
+   "skin": "#eebb86",
+   "body": {
+    "build": "average",
+    "head": "round"
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#6d6a68",
+    "lashes": true
+   },
+   "hair": {
+    "style": "bob",
+    "color": "#c9c4bd"
+   },
+   "outfit": {
+    "top": {
+     "color": "#2f8f8a",
+     "style": "cardigan",
+     "sleeves": "long",
+     "inner": "#f6f1e7"
+    },
+    "bottom": {
+     "color": "#7a4b8c",
+     "style": "skirt"
+    },
+    "shoes": {
+     "color": "#6b4a32"
+    }
+   },
+   "accessories": [
+    {
+     "type": "glasses",
+     "color": "#7a2f2f"
+    },
+    {
+     "type": "necklace"
+    }
+   ],
+   "motion": {
+    "energy": 0.8,
+    "posture": 0.3
+   },
+   "voice": "VOICE_RUTH"
+  }
+ ],
+ "performance": {
+  "CHAR_003": {
+   "path": [
+    {
+     "t": 0.0,
+     "anchor": "sofa",
+     "offset": [
+      0,
+      0,
+      0.1
+     ],
+     "facing": 0
+    },
+    {
+     "t": 6.728,
+     "anchor": "sofa",
+     "offset": [
+      0,
+      0,
+      0.1
+     ],
+     "faceTarget": "CHAR_002"
+    },
+    {
+     "t": 16.775,
+     "anchor": "sofa",
+     "offset": [
+      0,
+      0,
+      0.1
+     ],
+     "faceTarget": "CHAR_001"
+    }
+   ],
+   "face": [
+    {
+     "t": 0.0,
+     "expr": "neutral",
+     "intensity": 1.0,
+     "dur": 0.22
+    },
+    {
+     "t": 16.775,
+     "expr": "happy",
+     "intensity": 1.0,
+     "dur": 0.22
+    }
+   ],
+   "actions": [
+    {
+     "start": 7.028,
+     "end": 8.228,
+     "clip": "shrug",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    },
+    {
+     "start": 16.975,
+     "end": 18.575,
+     "clip": "thumbs_up",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    }
+   ],
+   "gaze": [],
+   "sit": [
+    {
+     "start": 0.0,
+     "end": 3.919
+    },
+    {
+     "start": 3.919,
+     "end": 6.728
+    },
+    {
+     "start": 6.728,
+     "end": 9.932
+    },
+    {
+     "start": 9.932,
+     "end": 13.711
+    },
+    {
+     "start": 13.711,
+     "end": 16.775
+    },
+    {
+     "start": 16.775,
+     "end": 19.989
+    },
+    {
+     "start": 19.989,
+     "end": 23.803
+    }
+   ],
+   "baseExpression": "neutral"
+  },
+  "CHAR_001": {
+   "path": [
+    {
+     "t": 0.0,
+     "anchor": "room_center",
+     "offset": [
+      -1.3,
+      0,
+      1.3
+     ],
+     "faceTarget": "CHAR_003"
+    }
+   ],
+   "face": [
+    {
+     "t": 0.0,
+     "expr": "suspicious",
+     "intensity": 1.0,
+     "dur": 0.22
+    },
+    {
+     "t": 9.932,
+     "expr": "happy",
+     "intensity": 0.7,
+     "dur": 0.22
+    },
+    {
+     "t": 13.711,
+     "expr": "laugh",
+     "intensity": 1.0,
+     "dur": 0.22
+    },
+    {
+     "t": 19.989,
+     "expr": "excited",
+     "intensity": 1.0,
+     "dur": 0.22
+    }
+   ],
+   "actions": [
+    {
+     "start": 13.911,
+     "end": 15.911,
+     "clip": "hands_up",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    },
+    {
+     "start": 21.969,
+     "end": 22.969,
+     "clip": "celebrate",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    }
+   ],
+   "gaze": [
+    {
+     "t": 9.932,
+     "target": "CHAR_003.head",
+     "dur": 0.35
+    },
+    {
+     "t": 13.711,
+     "target": "camera",
+     "dur": 0.35
+    }
+   ],
+   "sit": [],
+   "baseExpression": "neutral"
+  },
+  "CHAR_002": {
+   "path": [
+    {
+     "t": 0.0,
+     "anchor": "room_front",
+     "offset": [
+      2.6,
+      0,
+      0.6
+     ],
+     "facing": 200
+    },
+    {
+     "t": 3.919,
+     "anchor": "room_front",
+     "offset": [
+      2.6,
+      0,
+      0.6
+     ],
+     "facing": 200
+    },
+    {
+     "t": 5.319,
+     "gait": "walk",
+     "ease": "inOutSine",
+     "anchor": "sofa",
+     "offset": [
+      1.1,
+      0,
+      1.6
+     ],
+     "faceTarget": "CHAR_003"
+    }
+   ],
+   "face": [
+    {
+     "t": 3.919,
+     "expr": "joy",
+     "intensity": 1.0,
+     "dur": 0.22
+    },
+    {
+     "t": 6.728,
+     "expr": "happy",
+     "intensity": 1.0,
+     "dur": 0.22
+    },
+    {
+     "t": 8.208,
+     "expr": "furious",
+     "intensity": 1.0,
+     "dur": 0.22
+    },
+    {
+     "t": 13.711,
+     "expr": "disgusted",
+     "intensity": 1.0,
+     "dur": 0.22
+    }
+   ],
+   "actions": [
+    {
+     "start": 5.419,
+     "end": 6.619,
+     "clip": "open_palms",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    },
+    {
+     "start": 8.208,
+     "end": 9.208,
+     "clip": "angry_fists",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    },
+    {
+     "start": 14.011,
+     "end": 16.011,
+     "clip": "head_in_hands",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    }
+   ],
+   "gaze": [],
+   "sit": [],
+   "baseExpression": "happy"
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "CHAR_003",
+   "addressee": "CHAR_001",
+   "start": 16.775,
+   "end": 19.719,
+   "text": "Best singer in town, buddy.",
+   "words": [
+    {
+     "w": "Best",
+     "s": 16.775,
+     "e": 17.095,
+     "stress": false
+    },
+    {
+     "w": "singer",
+     "s": 17.095,
+     "e": 17.435,
+     "stress": true
+    },
+    {
+     "w": "in",
+     "s": 17.435,
+     "e": 17.755,
+     "stress": false
+    },
+    {
+     "w": "town,",
+     "s": 17.755,
+     "e": 18.035,
+     "stress": false
+    },
+    {
+     "w": "buddy.",
+     "s": 18.515,
+     "e": 18.755,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 16.775,
+     "v": "M"
+    },
+    {
+     "t": 16.855,
+     "v": "E"
+    },
+    {
+     "t": 16.935,
+     "v": "S"
+    },
+    {
+     "t": 17.015,
+     "v": "L"
+    },
+    {
+     "t": 17.095,
+     "v": "S"
+    },
+    {
+     "t": 17.18,
+     "v": "I"
+    },
+    {
+     "t": 17.265,
+     "v": "E"
+    },
+    {
+     "t": 17.35,
+     "v": "O"
+    },
+    {
+     "t": 17.435,
+     "v": "I"
+    },
+    {
+     "t": 17.595,
+     "v": "L"
+    },
+    {
+     "t": 17.755,
+     "v": "L"
+    },
+    {
+     "t": 17.825,
+     "v": "A"
+    },
+    {
+     "t": 17.895,
+     "v": "U"
+    },
+    {
+     "t": 17.965,
+     "v": "L"
+    },
+    {
+     "t": 18.055,
+     "v": "rest"
+    },
+    {
+     "t": 18.515,
+     "v": "M"
+    },
+    {
+     "t": 18.575,
+     "v": "U"
+    },
+    {
+     "t": 18.635,
+     "v": "L"
+    },
+    {
+     "t": 18.695,
+     "v": "I"
+    },
+    {
+     "t": 18.775,
+     "v": "rest"
+    }
+   ],
+   "gesture_intensity": 0.8,
+   "no_hands": true
+  }
+ ],
+ "camera": {
+  "shots": [
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_003.chest",
+     "offset": [
+      0.1289,
+      0.1701,
+      1.3402
+     ],
+     "unit": "body"
+    },
+    "to": {
+     "rel": "CHAR_003.chest",
+     "offset": [
+      0.1031,
+      0.1546,
+      1.2062
+     ],
+     "unit": "body"
+    },
+    "lookAt": {
+     "rel": "CHAR_003.chest",
+     "offset": [
+      0.0,
+      0.1546,
+      0.0
+     ],
+     "unit": "body"
+    },
+    "fov": 32,
+    "dof": {
+     "fstop": 2.8
+    },
+    "start": 0.0,
+    "end": 1.84
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_001.head",
+     "offset": [
+      0.35,
+      0.05,
+      6.0
+     ],
+     "unit": "head"
+    },
+    "to": {
+     "rel": "CHAR_001.head",
+     "offset": [
+      0.245,
+      0.05,
+      5.28
+     ],
+     "unit": "head"
+    },
+    "lookAt": {
+     "rel": "CHAR_001.head",
+     "offset": [
+      0,
+      -0.12,
+      0
+     ],
+     "unit": "head"
+    },
+    "fov": 30,
+    "dof": {
+     "fstop": 2.0
+    },
+    "start": 1.84,
+    "end": 3.919
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_002.hips",
+     "offset": [
+      0.2062,
+      0.1546,
+      1.8557
+     ],
+     "unit": "body"
+    },
+    "to": {
+     "rel": "CHAR_002.hips",
+     "offset": [
+      0.1649,
+      0.1546,
+      1.6701
+     ],
+     "unit": "body"
+    },
+    "lookAt": {
+     "rel": "CHAR_002.hips",
+     "offset": [
+      0.0,
+      0.1289,
+      0.0
+     ],
+     "unit": "body"
+    },
+    "fov": 34,
+    "dof": {
+     "fstop": 4
+    },
+    "start": 3.919,
+    "end": 4.619
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "anchor": "pudding",
+     "offset": [
+      0.25,
+      0.55,
+      0.9
+     ]
+    },
+    "to": {
+     "anchor": "pudding",
+     "offset": [
+      0.25,
+      0.55,
+      0.765
+     ]
+    },
+    "lookAt": {
+     "anchor": "pudding",
+     "offset": [
+      0,
+      0.05,
+      0
+     ]
+    },
+    "fov": 30,
+    "dof": {
+     "fstop": 2.4
+    },
+    "start": 4.619,
+    "end": 6.728
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_003.chest",
+     "offset": [
+      0.1289,
+      0.1701,
+      1.3402
+     ],
+     "unit": "body"
+    },
+    "to": {
+     "rel": "CHAR_003.chest",
+     "offset": [
+      0.1031,
+      0.1546,
+      1.2062
+     ],
+     "unit": "body"
+    },
+    "lookAt": {
+     "rel": "CHAR_003.chest",
+     "offset": [
+      0.0,
+      0.1546,
+      0.0
+     ],
+     "unit": "body"
+    },
+    "fov": 32,
+    "dof": {
+     "fstop": 2.8
+    },
+    "start": 6.728,
+    "end": 8.028
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_002.head",
+     "offset": [
+      0.35,
+      0.05,
+      6.0
+     ],
+     "unit": "head"
+    },
+    "to": {
+     "rel": "CHAR_002.head",
+     "offset": [
+      0.245,
+      0.05,
+      5.28
+     ],
+     "unit": "head"
+    },
+    "lookAt": {
+     "rel": "CHAR_002.head",
+     "offset": [
+      0,
+      -0.12,
+      0
+     ],
+     "unit": "head"
+    },
+    "fov": 30,
+    "dof": {
+     "fstop": 2.0
+    },
+    "start": 8.028,
+    "end": 9.932
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_001.head",
+     "offset": [
+      0.35,
+      0.05,
+      6.0
+     ],
+     "unit": "head"
+    },
+    "to": {
+     "rel": "CHAR_001.head",
+     "offset": [
+      0.245,
+      0.05,
+      5.28
+     ],
+     "unit": "head"
+    },
+    "lookAt": {
+     "rel": "CHAR_001.head",
+     "offset": [
+      0,
+      -0.12,
+      0
+     ],
+     "unit": "head"
+    },
+    "fov": 30,
+    "dof": {
+     "fstop": 2.0
+    },
+    "start": 9.932,
+    "end": 13.711
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_001.hips",
+     "offset": [
+      0.2062,
+      0.1546,
+      1.8557
+     ],
+     "unit": "body"
+    },
+    "to": {
+     "rel": "CHAR_001.hips",
+     "offset": [
+      0.1649,
+      0.1546,
+      1.6701
+     ],
+     "unit": "body"
+    },
+    "lookAt": {
+     "rel": "CHAR_001.hips",
+     "offset": [
+      0.0,
+      0.1289,
+      0.0
+     ],
+     "unit": "body"
+    },
+    "fov": 34,
+    "dof": {
+     "fstop": 4
+    },
+    "start": 13.711,
+    "end": 15.031
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_002.chest",
+     "offset": [
+      0.1289,
+      0.1701,
+      1.3402
+     ],
+     "unit": "body"
+    },
+    "to": {
+     "rel": "CHAR_002.chest",
+     "offset": [
+      0.1031,
+      0.1546,
+      1.2062
+     ],
+     "unit": "body"
+    },
+    "lookAt": {
+     "rel": "CHAR_002.chest",
+     "offset": [
+      0.0,
+      0.1546,
+      0.0
+     ],
+     "unit": "body"
+    },
+    "fov": 32,
+    "dof": {
+     "fstop": 2.8
+    },
+    "start": 15.031,
+    "end": 16.775
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_003.chest",
+     "offset": [
+      0.1289,
+      0.1701,
+      1.3402
+     ],
+     "unit": "body"
+    },
+    "to": {
+     "rel": "CHAR_003.chest",
+     "offset": [
+      0.1031,
+      0.1546,
+      1.2062
+     ],
+     "unit": "body"
+    },
+    "lookAt": {
+     "rel": "CHAR_003.chest",
+     "offset": [
+      0.0,
+      0.1546,
+      0.0
+     ],
+     "unit": "body"
+    },
+    "fov": 32,
+    "dof": {
+     "fstop": 2.8
+    },
+    "start": 16.775,
+    "end": 19.989
+   },
+   {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_001.head",
+     "offset": [
+      0.15,
+      0,
+      6.0
+     ],
+     "unit": "head"
+    },
+    "to": {
+     "rel": "CHAR_001.head",
+     "offset": [
+      0.15,
+      0,
+      5.52
+     ],
+     "unit": "head"
+    },
+    "lookAt": {
+     "rel": "CHAR_001.head",
+     "offset": [
+      0,
+      -0.05,
+      0
+     ],
+     "unit": "head"
+    },
+    "fov": 34,
+    "fovTo": 22,
+    "ease": "outQuint",
+    "dof": {
+     "fstop": 2.0
+    },
+    "shake": 0.4,
+    "start": 19.989,
+    "end": 23.803
+   }
+  ]
+ },
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 0.61,
+   "text": "Not about the",
+   "highlight": [],
+   "style": "story_pop",
+   "times": [
+    18.881,
+    19.141,
+    19.341
+   ]
+  },
+  {
+   "start": 0.61,
+   "end": 1.85,
+   "text": "bills",
+   "highlight": [],
+   "style": "story_pop",
+   "times": [
+    19.521
+   ]
+  },
+  {
+   "start": 1.85,
+   "end": 2.37,
+   "text": "Not about the",
+   "highlight": [],
+   "style": "story_pop",
+   "times": [
+    20.761,
+    20.861,
+    21.101
+   ]
+  },
+  {
+   "start": 2.37,
+   "end": 3.08,
+   "text": "cookie jar",
+   "highlight": [
+    "cookie"
+   ],
+   "style": "story_pop",
+   "times": [
+    21.281,
+    21.501
+   ]
+  },
+  {
+   "start": 3.919,
+   "end": 4.629,
+   "text": "Not even about",
+   "highlight": [
+    "even"
+   ],
+   "style": "story_pop",
+   "times": [
+    22.8,
+    23.06,
+    23.28
+   ]
+  },
+  {
+   "start": 4.629,
+   "end": 5.839,
+   "text": "Grandma's fish pudding",
+   "highlight": [
+    "pudding"
+   ],
+   "style": "story_pop",
+   "times": [
+    23.54,
+    24.1,
+    24.26
+   ]
+  },
+  {
+   "start": 6.728,
+   "end": 7.358,
+   "text": "He told her",
+   "highlight": [
+    "told"
+   ],
+   "style": "story_pop",
+   "times": [
+    25.609,
+    25.829,
+    26.049
+   ]
+  },
+  {
+   "start": 7.358,
+   "end": 8.038,
+   "text": "it tasted like",
+   "highlight": [
+    "tasted"
+   ],
+   "style": "story_pop",
+   "times": [
+    26.269,
+    26.429,
+    26.689
+   ]
+  },
+  {
+   "start": 8.038,
+   "end": 8.868,
+   "text": "a wet sock",
+   "highlight": [
+    "sock"
+   ],
+   "style": "story_pop",
+   "times": [
+    26.949,
+    27.089,
+    27.249
+   ]
+  },
+  {
+   "start": 9.932,
+   "end": 10.562,
+   "text": "So when Dad",
+   "highlight": [
+    "when"
+   ],
+   "style": "story_pop",
+   "times": [
+    28.813,
+    29.073,
+    29.273
+   ]
+  },
+  {
+   "start": 10.562,
+   "end": 11.962,
+   "text": "says something nice",
+   "highlight": [
+    "something"
+   ],
+   "style": "story_pop",
+   "times": [
+    29.473,
+    29.753,
+    30.053
+   ]
+  },
+  {
+   "start": 11.962,
+   "end": 12.482,
+   "text": "you know it's",
+   "highlight": [
+    "know"
+   ],
+   "style": "story_pop",
+   "times": [
+    30.873,
+    30.993,
+    31.153
+   ]
+  },
+  {
+   "start": 12.482,
+   "end": 12.932,
+   "text": "true",
+   "highlight": [
+    "true"
+   ],
+   "style": "story_pop",
+   "times": [
+    31.393
+   ]
+  },
+  {
+   "start": 13.711,
+   "end": 14.641,
+   "text": "Every night",
+   "highlight": [
+    "every"
+   ],
+   "style": "story_pop",
+   "times": [
+    32.592,
+    32.912
+   ]
+  },
+  {
+   "start": 14.641,
+   "end": 15.241,
+   "text": "I sing him",
+   "highlight": [
+    "sing"
+   ],
+   "style": "story_pop",
+   "times": [
+    33.552,
+    33.732,
+    33.952
+   ]
+  },
+  {
+   "start": 15.241,
+   "end": 15.951,
+   "text": "my song",
+   "highlight": [
+    "song"
+   ],
+   "style": "story_pop",
+   "times": [
+    34.152,
+    34.292
+   ]
+  },
+  {
+   "start": 16.775,
+   "end": 17.725,
+   "text": "Best singer in",
+   "highlight": [
+    "best"
+   ],
+   "style": "dialogue",
+   "times": [
+    35.656,
+    35.976,
+    36.316
+   ]
+  },
+  {
+   "start": 17.725,
+   "end": 18.485,
+   "text": "town",
+   "highlight": [],
+   "style": "dialogue",
+   "times": [
+    36.636
+   ]
+  },
+  {
+   "start": 18.485,
+   "end": 18.975,
+   "text": "buddy",
+   "highlight": [],
+   "style": "dialogue",
+   "times": [
+    37.396
+   ]
+  },
+  {
+   "start": 19.989,
+   "end": 21.559,
+   "text": "Dad doesn't lie",
+   "highlight": [
+    "doesn't"
+   ],
+   "style": "story_pop",
+   "times": [
+    38.87,
+    39.17,
+    39.53
+   ]
+  },
+  {
+   "start": 21.559,
+   "end": 22.099,
+   "text": "So I must",
+   "highlight": [
+    "must"
+   ],
+   "style": "story_pop",
+   "times": [
+    40.47,
+    40.71,
+    40.85
+   ]
+  },
+  {
+   "start": 22.099,
+   "end": 22.889,
+   "text": "be incredible",
+   "highlight": [
+    "incredible"
+   ],
+   "style": "story_pop",
+   "times": [
+    41.01,
+    41.19
+   ]
+  }
+ ],
+ "overlays": [],
+ "crowds": []
+}

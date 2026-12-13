@@ -1,0 +1,234 @@
+[
+ {
+  "shot": 0,
+  "t": [
+   0,
+   4.5
+  ],
+  "intent": "",
+  "subjects": [
+   "ARJUN",
+   "V1",
+   "V2",
+   "V3",
+   "V4",
+   "V6",
+   "V7"
+  ],
+  "block": false,
+  "clutter": 0.1,
+  "notes": [],
+  "samples": [
+   {
+    "t": 0.67,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.033,
+      "ang": 86,
+      "hidden": 0,
+      "nx": -0.874,
+      "ny": 0.036
+     },
+     {
+      "id": "V3",
+      "frac": 0.028,
+      "ang": 58,
+      "hidden": 0,
+      "nx": -0.02,
+      "ny": 0.174
+     },
+     {
+      "id": "V6",
+      "frac": 0.048,
+      "ang": 99,
+      "hidden": 1,
+      "nx": -0.143,
+      "ny": 0.075
+     }
+    ]
+   },
+   {
+    "t": 2.25,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.035,
+      "ang": 85,
+      "hidden": 1,
+      "nx": -0.763,
+      "ny": 0.042
+     },
+     {
+      "id": "V1",
+      "frac": 0.031,
+      "ang": 110,
+      "hidden": 0.8,
+      "nx": 0.555,
+      "ny": 0.069
+     },
+     {
+      "id": "V2",
+      "frac": 0.035,
+      "ang": 77,
+      "hidden": 0,
+      "nx": 0.056,
+      "ny": 0.151
+     }
+    ]
+   },
+   {
+    "t": 3.82,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.036,
+      "ang": 87,
+      "hidden": 0,
+      "nx": -0.573,
+      "ny": 0.044
+     },
+     {
+      "id": "V1",
+      "frac": 0.035,
+      "ang": 43,
+      "hidden": 0,
+      "nx": -0.882,
+      "ny": 0.055
+     },
+     {
+      "id": "V4",
+      "frac": 0.037,
+      "ang": 78,
+      "hidden": 0.2,
+      "nx": 0.072,
+      "ny": 0.153
+     },
+     {
+      "id": "V7",
+      "frac": 0.029,
+      "ang": 17,
+      "hidden": 1,
+      "nx": 0.138,
+      "ny": 0.182
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 1,
+  "t": [
+   4.5,
+   7
+  ],
+  "intent": "",
+  "subjects": [
+   "ARJUN"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 4.88,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.113,
+      "ang": 76,
+      "hidden": 0,
+      "nx": -0.682,
+      "ny": 0.208
+     }
+    ]
+   },
+   {
+    "t": 5.75,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.115,
+      "ang": 42,
+      "hidden": 0,
+      "nx": -0.684,
+      "ny": 0.222
+     }
+    ]
+   },
+   {
+    "t": 6.63,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.114,
+      "ang": 44,
+      "hidden": 0,
+      "nx": -0.693,
+      "ny": 0.196
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 2,
+  "t": [
+   7,
+   10.5
+  ],
+  "intent": "",
+  "subjects": [
+   "MEERA"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [
+   "MEERA face hidden at 7.53s"
+  ],
+  "samples": [
+   {
+    "t": 7.53,
+    "vis": [
+     {
+      "id": "MEERA",
+      "frac": 0.077,
+      "ang": 116,
+      "hidden": 1,
+      "nx": -0.169,
+      "ny": 0.078
+     }
+    ]
+   },
+   {
+    "t": 8.75,
+    "vis": [
+     {
+      "id": "MEERA",
+      "frac": 0.08,
+      "ang": 39,
+      "hidden": 0,
+      "nx": -0.113,
+      "ny": 0.078
+     }
+    ]
+   },
+   {
+    "t": 9.97,
+    "vis": [
+     {
+      "id": "MEERA",
+      "frac": 0.083,
+      "ang": 22,
+      "hidden": 0,
+      "nx": -0.113,
+      "ny": 0.07
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ }
+]

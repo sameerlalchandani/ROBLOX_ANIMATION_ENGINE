@@ -1,0 +1,278 @@
+[
+ {
+  "shot": 0,
+  "t": [
+   0,
+   3
+  ],
+  "intent": "",
+  "subjects": [
+   "MEERA",
+   "V1",
+   "V3",
+   "V5"
+  ],
+  "block": false,
+  "clutter": 0.2,
+  "notes": [
+   "V5 face hidden at 1.5s",
+   "V5 face hidden at 2.55s"
+  ],
+  "samples": [
+   {
+    "t": 0.45,
+    "vis": [
+     {
+      "id": "MEERA",
+      "frac": 0.071,
+      "ang": 12,
+      "hidden": 0,
+      "nx": 0.001,
+      "ny": 0.305
+     },
+     {
+      "id": "V1",
+      "frac": 0.053,
+      "ang": 3,
+      "hidden": 0,
+      "nx": -0.865,
+      "ny": 0.242
+     },
+     {
+      "id": "V3",
+      "frac": 0.045,
+      "ang": 5,
+      "hidden": 0,
+      "nx": -0.489,
+      "ny": 0.211
+     },
+     {
+      "id": "V5",
+      "frac": 0.056,
+      "ang": 13,
+      "hidden": 0.8,
+      "nx": 0.218,
+      "ny": 0.25
+     }
+    ]
+   },
+   {
+    "t": 1.5,
+    "vis": [
+     {
+      "id": "MEERA",
+      "frac": 0.092,
+      "ang": 9,
+      "hidden": 0,
+      "nx": 0.223,
+      "ny": 0.411
+     },
+     {
+      "id": "V1",
+      "frac": 0.063,
+      "ang": 5,
+      "hidden": 0,
+      "nx": -0.878,
+      "ny": 0.299
+     },
+     {
+      "id": "V3",
+      "frac": 0.052,
+      "ang": 4,
+      "hidden": 0,
+      "nx": -0.436,
+      "ny": 0.254
+     },
+     {
+      "id": "V5",
+      "frac": 0.067,
+      "ang": 11,
+      "hidden": 1,
+      "nx": 0.418,
+      "ny": 0.312
+     }
+    ]
+   },
+   {
+    "t": 2.55,
+    "vis": [
+     {
+      "id": "MEERA",
+      "frac": 0.131,
+      "ang": 9,
+      "hidden": 0,
+      "nx": 0.62,
+      "ny": 0.606
+     },
+     {
+      "id": "V1",
+      "frac": 0.079,
+      "ang": 7,
+      "hidden": 0,
+      "nx": -0.909,
+      "ny": 0.392
+     },
+     {
+      "id": "V3",
+      "frac": 0.061,
+      "ang": 5,
+      "hidden": 0,
+      "nx": -0.376,
+      "ny": 0.317
+     },
+     {
+      "id": "V5",
+      "frac": 0.084,
+      "ang": 12,
+      "hidden": 1,
+      "nx": 0.711,
+      "ny": 0.402
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 1,
+  "t": [
+   3,
+   6
+  ],
+  "intent": "",
+  "subjects": [
+   "ARJUN"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 3.45,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.085,
+      "ang": 21,
+      "hidden": 0,
+      "nx": -0.01,
+      "ny": 0.084
+     }
+    ]
+   },
+   {
+    "t": 4.5,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.084,
+      "ang": 21,
+      "hidden": 0,
+      "nx": -0.004,
+      "ny": 0.094
+     }
+    ]
+   },
+   {
+    "t": 5.55,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.085,
+      "ang": 21,
+      "hidden": 0,
+      "nx": -0.005,
+      "ny": 0.096
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 2,
+  "t": [
+   6,
+   10
+  ],
+  "intent": "ots",
+  "subjects": [
+   "ARJUN",
+   "MEERA"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [
+   "ARJUN face hidden at 6.6s",
+   "MEERA face hidden at 6.6s",
+   "MEERA face hidden at 8s",
+   "MEERA face hidden at 9.4s"
+  ],
+  "samples": [
+   {
+    "t": 6.6,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.163,
+      "ang": 65,
+      "hidden": 0.6,
+      "nx": 0.128,
+      "ny": 0.224
+     },
+     {
+      "id": "MEERA",
+      "frac": 0.206,
+      "ang": 113,
+      "hidden": 0.8,
+      "nx": -0.547,
+      "ny": 0.074
+     }
+    ]
+   },
+   {
+    "t": 8,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.171,
+      "ang": 5,
+      "hidden": 0,
+      "nx": 0.041,
+      "ny": 0.237
+     },
+     {
+      "id": "MEERA",
+      "frac": 0.218,
+      "ang": 111,
+      "hidden": 0.8,
+      "nx": -0.717,
+      "ny": 0.092
+     }
+    ]
+   },
+   {
+    "t": 9.4,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.178,
+      "ang": 5,
+      "hidden": 0,
+      "nx": 0.043,
+      "ny": 0.247
+     },
+     {
+      "id": "MEERA",
+      "frac": 0.227,
+      "ang": 110,
+      "hidden": 0.8,
+      "nx": -0.751,
+      "ny": 0.096
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ }
+]

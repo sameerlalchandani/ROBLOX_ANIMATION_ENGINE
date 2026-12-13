@@ -1,0 +1,322 @@
+{
+  "id": "POC_PORCH",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration": 6,
+  "world": {
+    "template": "suburb_street",
+    "seed": 7,
+    "lighting": "day",
+    "hero": {
+      "house": {
+        "wall": "#9fd8c7",
+        "roof": "#4a4f5a"
+      },
+      "grocery": true
+    }
+  },
+  "characters": [
+    {
+      "id": "CHAR_001",
+      "name": "Theo",
+      "skin": "#e9b98f",
+      "body": {
+        "build": "child",
+        "head": "block"
+      },
+      "face": {
+        "style": "classic",
+        "freckles": true,
+        "browColor": "#2a1b12"
+      },
+      "hair": {
+        "style": "curly",
+        "color": "#2f1d13"
+      },
+      "outfit": {
+        "top": {
+          "color": "#e6a531",
+          "style": "hoodie",
+          "sleeves": "long",
+          "accent": "#fff4d6"
+        },
+        "bottom": {
+          "color": "#2c3e66",
+          "style": "shorts"
+        },
+        "socks": "#ffffff",
+        "shoes": {
+          "color": "#d8403a"
+        }
+      },
+      "motion": {
+        "energy": 1.15
+      }
+    },
+    {
+      "id": "CHAR_002",
+      "name": "Ruth",
+      "skin": "#f1c7a4",
+      "body": {
+        "build": "average",
+        "head": "round"
+      },
+      "face": {
+        "style": "classic",
+        "browColor": "#6d6a68",
+        "lashes": true
+      },
+      "hair": {
+        "style": "bob",
+        "color": "#b9b4ad"
+      },
+      "outfit": {
+        "top": {
+          "color": "#2f8f8a",
+          "style": "cardigan",
+          "sleeves": "long",
+          "inner": "#f6f1e7"
+        },
+        "bottom": {
+          "color": "#7a4b8c",
+          "style": "skirt"
+        },
+        "shoes": {
+          "color": "#6b4a32"
+        }
+      },
+      "accessories": [
+        {
+          "type": "glasses",
+          "color": "#7a2f2f"
+        },
+        {
+          "type": "necklace"
+        }
+      ],
+      "motion": {
+        "energy": 0.8,
+        "posture": 0.3
+      }
+    }
+  ],
+  "performance": {
+    "CHAR_001": {
+      "path": [
+        {
+          "t": 0,
+          "anchor": "hero_yard",
+          "offset": [
+            -0.5,
+            0,
+            -1.1
+          ],
+          "faceTarget": "CHAR_002"
+        }
+      ],
+      "face": [
+        {
+          "t": 0,
+          "expr": "excited"
+        },
+        {
+          "t": 3.2,
+          "expr": "nervous"
+        }
+      ],
+      "actions": [
+        {
+          "start": 0.4,
+          "end": 1.8,
+          "clip": "wave",
+          "params": {
+            "side": "R"
+          }
+        },
+        {
+          "start": 3.4,
+          "end": 5.6,
+          "clip": "scratch_head"
+        }
+      ]
+    },
+    "CHAR_002": {
+      "path": [
+        {
+          "t": 0,
+          "anchor": "hero_porch",
+          "offset": [
+            0.4,
+            0,
+            0.45
+          ],
+          "faceTarget": "CHAR_001"
+        }
+      ],
+      "face": [
+        {
+          "t": 0,
+          "expr": "happy"
+        },
+        {
+          "t": 3.3,
+          "expr": "suspicious",
+          "intensity": 0.7
+        }
+      ],
+      "actions": [
+        {
+          "start": 2.4,
+          "end": 5.8,
+          "clip": "hands_on_hips"
+        }
+      ]
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": "CHAR_001",
+      "addressee": "CHAR_002",
+      "start": 0.3,
+      "end": 2.2,
+      "text": "Hi Miss Ruth!"
+    },
+    {
+      "speaker": "CHAR_002",
+      "addressee": "CHAR_001",
+      "start": 2.6,
+      "end": 5.4,
+      "text": "What did you break this time?"
+    }
+  ],
+  "camera": {
+    "shots": [
+      {
+        "start": 0,
+        "end": 2.0,
+        "kind": "dolly",
+        "from": {
+          "between": [
+            "CHAR_001.chest",
+            "CHAR_002.chest"
+          ],
+          "offset": [
+            3.4,
+            0.5,
+            5.6
+          ]
+        },
+        "to": {
+          "between": [
+            "CHAR_001.chest",
+            "CHAR_002.chest"
+          ],
+          "offset": [
+            2.8,
+            0.4,
+            4.8
+          ]
+        },
+        "lookAt": {
+          "between": [
+            "CHAR_001.chest",
+            "CHAR_002.chest"
+          ],
+          "offset": [
+            0,
+            0.1,
+            0
+          ]
+        },
+        "fov": 38
+      },
+      {
+        "start": 2.0,
+        "end": 3.2,
+        "kind": "dolly",
+        "from": {
+          "rel": "CHAR_001.head",
+          "offset": [
+            -0.3,
+            0.05,
+            1.5
+          ]
+        },
+        "to": {
+          "rel": "CHAR_001.head",
+          "offset": [
+            -0.25,
+            0.03,
+            1.2
+          ]
+        },
+        "lookAt": "CHAR_001.head",
+        "fov": 30,
+        "dof": {
+          "fstop": 2
+        }
+      },
+      {
+        "start": 3.2,
+        "end": 6,
+        "kind": "dolly",
+        "from": {
+          "rel": "CHAR_002.head",
+          "offset": [
+            0.35,
+            0.02,
+            1.9
+          ]
+        },
+        "to": {
+          "rel": "CHAR_002.head",
+          "offset": [
+            0.25,
+            0.0,
+            1.45
+          ]
+        },
+        "lookAt": "CHAR_002.head",
+        "fov": 28,
+        "dof": {
+          "fstop": 2
+        }
+      }
+    ]
+  },
+  "captions": [
+    {
+      "start": 0.3,
+      "end": 1.2,
+      "text": "IN THIS TOWN",
+      "highlight": [
+        "TOWN"
+      ]
+    },
+    {
+      "start": 1.2,
+      "end": 2.4,
+      "text": "kids knock first",
+      "highlight": [
+        "knock"
+      ]
+    },
+    {
+      "start": 2.6,
+      "end": 4.0,
+      "text": "and grown ups",
+      "highlight": [
+        "grown"
+      ]
+    },
+    {
+      "start": 4.0,
+      "end": 5.6,
+      "text": "always suspect",
+      "highlight": [
+        "suspect"
+      ]
+    }
+  ]
+}

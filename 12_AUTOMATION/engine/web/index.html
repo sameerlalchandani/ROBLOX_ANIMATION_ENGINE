@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>engine</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "/engine/node_modules/three/build/three.module.js",
+    "three/webgpu": "/engine/node_modules/three/build/three.webgpu.js",
+    "three/addons/": "/engine/node_modules/three/examples/jsm/",
+    "three/examples/jsm/": "/engine/node_modules/three/examples/jsm/",
+    "postprocessing": "/engine/node_modules/postprocessing/build/index.js",
+    "n8ao": "/engine/node_modules/n8ao/dist/N8AO.js",
+    "three-mesh-bvh": "/engine/node_modules/three-mesh-bvh/src/index.js",
+    "three/tsl": "/engine/node_modules/three/build/three.tsl.js",
+    "three-mesh-bvh/webgpu": "/engine/node_modules/three-mesh-bvh/src/webgpu/index.js",
+    "three-gpu-pathtracer": "/engine/node_modules/three-gpu-pathtracer/src/index.js",
+    "three-gpu-pathtracer/webgpu": "/engine/node_modules/three-gpu-pathtracer/src/webgpu/index.js"
+  }
+}
+</script>
+</head>
+<body>
+<script type="module">
+import { Engine } from "/engine/src/engine.js";
+window.engine = new Engine();
+window.ENGINE_READY = true;
+</script>
+</body>
+</html>

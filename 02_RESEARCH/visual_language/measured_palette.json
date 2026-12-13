@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "description": "Hex colours measured from full-resolution (1080x1920) reference cut frames. Value = per-channel median of the pixel box. Values are display sRGB after the creator's grading and video compression.",
+    "frame_root": "01_REFERENCE_LIBRARY/extracted_frames/",
+    "box_format": "[x0, y0, x1, y1] in full-res pixels",
+    "hsl_format": "[hue_deg, saturation, lightness]",
+    "verification": "Every box was checked visually on a swatch sheet with the box drawn on the source frame.",
+    "date": "2026-12-07"
+  },
+  "sky": [
+    {"name": "sky_day_top", "hex": "#3f9ded", "frame": "REF_021/cuts/f00053_t001.767.jpg", "box_xyxy": [420, 0, 560, 96], "hsl": [208, 0.83, 0.59]},
+    {"name": "sky_day_horizon", "hex": "#86c7ea", "frame": "REF_021/cuts/f00053_t001.767.jpg", "box_xyxy": [440, 500, 540, 555], "hsl": [201, 0.70, 0.72]},
+    {"name": "sky_day_top_b", "hex": "#38aaf2", "frame": "REF_008/cuts/f01388_t023.133.jpg", "box_xyxy": [500, 0, 700, 96], "hsl": [203, 0.88, 0.58]},
+    {"name": "sky_day_mid_c", "hex": "#57bded", "frame": "REF_021/cuts/f01541_t051.367.jpg", "box_xyxy": [620, 200, 760, 260], "hsl": [199, 0.81, 0.64]},
+    {"name": "sunset_sky_top", "hex": "#743761", "frame": "REF_021/cuts/f03099_t103.300.jpg", "box_xyxy": [420, 0, 560, 96], "hsl": [319, 0.36, 0.34]},
+    {"name": "sunset_sky_horizon", "hex": "#e79472", "frame": "REF_021/cuts/f03099_t103.300.jpg", "box_xyxy": [420, 480, 560, 576], "hsl": [17, 0.71, 0.68]},
+    {"name": "sunset_sky_top_b", "hex": "#ab6193", "frame": "REF_013/cuts/f03763_t062.717.jpg", "box_xyxy": [100, 0, 300, 96], "hsl": [319, 0.31, 0.53]},
+    {"name": "sunset_sky_horizon_b", "hex": "#ef8169", "frame": "REF_013/cuts/f03763_t062.717.jpg", "box_xyxy": [100, 480, 300, 560], "hsl": [11, 0.81, 0.68]},
+    {"name": "dusk_sky_top_purple", "hex": "#4e207c", "frame": "REF_005/cuts/f00224_t007.467.jpg", "box_xyxy": [400, 0, 600, 96], "hsl": [270, 0.59, 0.31]},
+    {"name": "dusk_sky_horizon", "hex": "#c44661", "frame": "REF_005/cuts/f00224_t007.467.jpg", "box_xyxy": [400, 576, 600, 640], "hsl": [347, 0.52, 0.52]},
+    {"name": "pastel_sky_top", "hex": "#e1b7b8", "frame": "REF_018/cuts/f00535_t019.137.jpg", "box_xyxy": [400, 0, 700, 96], "hsl": [359, 0.41, 0.80]},
+    {"name": "pastel_sky_horizon", "hex": "#eaaf8f", "frame": "REF_018/cuts/f00535_t019.137.jpg", "box_xyxy": [400, 480, 700, 560], "hsl": [21, 0.68, 0.74]},
+    {"name": "snow_pink_sky", "hex": "#eac2d5", "frame": "REF_016/cuts/f02078_t069.267.jpg", "box_xyxy": [320, 80, 720, 240], "hsl": [332, 0.49, 0.84]},
+    {"name": "sky_overcast_dusk", "hex": "#3e4362", "frame": "REF_003/cuts/f01732_t057.733.jpg", "box_xyxy": [120, 80, 920, 280], "hsl": [232, 0.23, 0.31]},
+    {"name": "fog_overcast_sky", "hex": "#8e8e8d", "frame": "REF_003/cuts/f00061_t002.033.jpg", "box_xyxy": [450, 0, 620, 200], "hsl": [60, 0.00, 0.56]},
+    {"name": "storm_sky", "hex": "#323a53", "frame": "REF_022/cuts/f01885_t031.417.jpg", "box_xyxy": [320, 100, 720, 300], "hsl": [225, 0.25, 0.26]},
+    {"name": "rain_sky_REF011", "hex": "#1f3972", "frame": "REF_011/cuts/f02569_t042.817.jpg", "box_xyxy": [120, 100, 320, 400], "hsl": [221, 0.57, 0.28]}
+  ],
+  "night": [
+    {"name": "night_sky_top", "hex": "#010821", "frame": "REF_020/cuts/f00370_t014.800.jpg", "box_xyxy": [450, 0, 600, 96], "hsl": [227, 0.94, 0.07]},
+    {"name": "night_sky_horizon", "hex": "#1f355a", "frame": "REF_020/cuts/f00370_t014.800.jpg", "box_xyxy": [450, 672, 600, 760], "hsl": [218, 0.49, 0.24]},
+    {"name": "night_sky_top_b", "hex": "#00011f", "frame": "REF_007/cuts/f01853_t030.883.jpg", "box_xyxy": [450, 0, 650, 96], "hsl": [238, 1.00, 0.06]},
+    {"name": "night_sky_horizon_b", "hex": "#142b5d", "frame": "REF_007/cuts/f01853_t030.883.jpg", "box_xyxy": [450, 576, 650, 660], "hsl": [221, 0.65, 0.22]},
+    {"name": "night_sky_top_c", "hex": "#1d2646", "frame": "REF_022/cuts/f02270_t037.833.jpg", "box_xyxy": [450, 0, 520, 96], "hsl": [227, 0.41, 0.19]},
+    {"name": "night_sky_horror", "hex": "#080e1e", "frame": "REF_009/cuts/f00307_t010.233.jpg", "box_xyxy": [450, 0, 620, 200], "hsl": [224, 0.58, 0.07]},
+    {"name": "night_snow_sky", "hex": "#05102f", "frame": "REF_016/cuts/f00991_t033.033.jpg", "box_xyxy": [200, 100, 500, 300], "hsl": [224, 0.81, 0.10]},
+    {"name": "moon_disc", "hex": "#bccce4", "frame": "REF_020/cuts/f00370_t014.800.jpg", "box_xyxy": [680, 340, 760, 400], "hsl": [216, 0.43, 0.82]},
+    {"name": "night_asphalt_cozy", "hex": "#061335", "frame": "REF_007/cuts/f01853_t030.883.jpg", "box_xyxy": [450, 1640, 650, 1900], "hsl": [223, 0.80, 0.12]},
+    {"name": "night_asphalt_horror", "hex": "#26262b", "frame": "REF_009/cuts/f00307_t010.233.jpg", "box_xyxy": [450, 1600, 620, 1900], "hsl": [240, 0.06, 0.16]},
+    {"name": "bedroom_night_wall_near_lamp", "hex": "#6d564d", "frame": "REF_009/cuts/f01074_t035.800.jpg", "box_xyxy": [120, 280, 320, 680], "hsl": [17, 0.17, 0.36]},
+    {"name": "bedroom_window_moonlight", "hex": "#4f739c", "frame": "REF_009/cuts/f01074_t035.800.jpg", "box_xyxy": [500, 280, 680, 480], "hsl": [212, 0.33, 0.46]},
+    {"name": "bedside_lamp_shade_unlit", "hex": "#303b4e", "frame": "REF_009/cuts/f01074_t035.800.jpg", "box_xyxy": [940, 920, 1000, 1000], "hsl": [218, 0.24, 0.25]},
+    {"name": "tv_lit_room_wall", "hex": "#4f2f30", "frame": "REF_022/cuts/f03245_t054.083.jpg", "box_xyxy": [200, 100, 300, 300], "hsl": [358, 0.25, 0.25]},
+    {"name": "tv_lit_skin", "hex": "#b4a6a1", "frame": "REF_022/cuts/f03245_t054.083.jpg", "box_xyxy": [700, 700, 750, 740], "hsl": [16, 0.11, 0.67]}
+  ],
+  "lights_emissive": [
+    {"name": "lamp_glow_core", "hex": "#f9f5ec", "frame": "REF_018/cuts/f00511_t018.279.jpg", "box_xyxy": [720, 420, 780, 480], "hsl": [42, 0.52, 0.95]},
+    {"name": "lamp_halo_80px_out", "hex": "#40291f", "frame": "REF_018/cuts/f00511_t018.279.jpg", "box_xyxy": [640, 330, 700, 400], "hsl": [18, 0.35, 0.19], "note": "bloom falls to near-background within ~80px at 1080 width (tight halo)"},
+    {"name": "lamp_head_warm", "hex": "#f3ae5d", "frame": "REF_022/cuts/f00024_t000.400.jpg", "box_xyxy": [480, 700, 600, 800], "hsl": [32, 0.86, 0.66]},
+    {"name": "window_lit_night", "hex": "#b28e5e", "frame": "REF_020/cuts/f00370_t014.800.jpg", "box_xyxy": [975, 680, 1005, 715], "hsl": [34, 0.35, 0.53]},
+    {"name": "bedroom_lamp_warm_spill", "hex": "#e3bb76", "frame": "REF_009/cuts/f01074_t035.800.jpg", "box_xyxy": [120, 1080, 200, 1160], "hsl": [38, 0.66, 0.68]},
+    {"name": "cabin_fire", "hex": "#dca446", "frame": "REF_011/cuts/f03995_t066.583.jpg", "box_xyxy": [530, 1040, 600, 1120], "hsl": [38, 0.68, 0.57]},
+    {"name": "stage_spot_beam", "hex": "#c7cfe6", "frame": "REF_020/cuts/f00135_t005.400.jpg", "box_xyxy": [660, 500, 720, 600], "hsl": [225, 0.38, 0.84]}
+  ],
+  "ground": [
+    {"name": "grass_lawn", "hex": "#5da23c", "frame": "REF_021/cuts/f01541_t051.367.jpg", "box_xyxy": [150, 1500, 300, 1600], "hsl": [101, 0.46, 0.43]},
+    {"name": "grass_field_stripe_light", "hex": "#7dba12", "frame": "REF_008/cuts/f01388_t023.133.jpg", "box_xyxy": [500, 960, 700, 1150], "hsl": [82, 0.82, 0.40]},
+    {"name": "grass_field_stripe_dark", "hex": "#409708", "frame": "REF_008/cuts/f01388_t023.133.jpg", "box_xyxy": [500, 1500, 700, 1900], "hsl": [97, 0.90, 0.31]},
+    {"name": "asphalt_day_cool", "hex": "#888996", "frame": "REF_021/cuts/f00053_t001.767.jpg", "box_xyxy": [300, 1500, 450, 1700], "hsl": [236, 0.06, 0.56]},
+    {"name": "asphalt_day_warm_graded", "hex": "#635555", "frame": "REF_017/cuts/f00896_t029.867.jpg", "box_xyxy": [620, 1700, 760, 1800], "hsl": [0, 0.08, 0.36]},
+    {"name": "sidewalk_day", "hex": "#c6c6d0", "frame": "REF_021/cuts/f01541_t051.367.jpg", "box_xyxy": [100, 1750, 350, 1900], "hsl": [240, 0.10, 0.80]},
+    {"name": "pastel_paving", "hex": "#c6a7ad", "frame": "REF_018/cuts/f00535_t019.137.jpg", "box_xyxy": [400, 1700, 700, 1900], "hsl": [348, 0.21, 0.72]},
+    {"name": "snow_ground_shade", "hex": "#a9a6be", "frame": "REF_016/cuts/f02078_t069.267.jpg", "box_xyxy": [320, 1680, 520, 1880], "hsl": [248, 0.16, 0.70]},
+    {"name": "storm_wet_road", "hex": "#464565", "frame": "REF_022/cuts/f01885_t031.417.jpg", "box_xyxy": [520, 1300, 620, 1400], "hsl": [242, 0.19, 0.33]},
+    {"name": "library_carpet", "hex": "#708151", "frame": "REF_008/cuts/f01247_t020.783.jpg", "box_xyxy": [200, 1680, 600, 1880], "hsl": [81, 0.23, 0.41]}
+  ],
+  "walls_buildings": [
+    {"name": "wall_white_siding_sun", "hex": "#dadadc", "frame": "REF_021/cuts/f01541_t051.367.jpg", "box_xyxy": [600, 700, 760, 780], "hsl": [240, 0.03, 0.86]},
+    {"name": "wall_white_siding_cast_shadow", "hex": "#8d9cae", "frame": "REF_021/cuts/f01541_t051.367.jpg", "box_xyxy": [820, 560, 1000, 640], "hsl": [213, 0.17, 0.62], "note": "linear lit:shadow ratio ~2.1; shadow is blue-tinted by sky fill"},
+    {"name": "wall_yellow_siding", "hex": "#e0ad55", "frame": "REF_013/cuts/f04259_t070.983.jpg", "box_xyxy": [50, 100, 300, 300], "hsl": [38, 0.69, 0.61]},
+    {"name": "door_white_under_warm_key", "hex": "#e6c5a8", "frame": "REF_013/cuts/f04259_t070.983.jpg", "box_xyxy": [850, 150, 950, 400], "hsl": [28, 0.55, 0.78]},
+    {"name": "wall_blue_house_dusk_overcast", "hex": "#56696f", "frame": "REF_003/cuts/f01732_t057.733.jpg", "box_xyxy": [560, 1000, 620, 1080], "hsl": [194, 0.13, 0.39]},
+    {"name": "wall_white_weathered_B+", "hex": "#d8c3bc", "frame": "REF_004/cuts/f00507_t008.450.jpg", "box_xyxy": [400, 160, 600, 280], "hsl": [15, 0.26, 0.79]},
+    {"name": "shop_wall_pink", "hex": "#d9a9af", "frame": "REF_017/cuts/f00896_t029.867.jpg", "box_xyxy": [20, 600, 120, 700], "hsl": [352, 0.39, 0.76]},
+    {"name": "library_wall_cream", "hex": "#e9d3be", "frame": "REF_008/cuts/f01247_t020.783.jpg", "box_xyxy": [680, 80, 800, 280], "hsl": [29, 0.49, 0.83]},
+    {"name": "cabin_wood_wall", "hex": "#884a1a", "frame": "REF_011/cuts/f03995_t066.583.jpg", "box_xyxy": [60, 580, 200, 780], "hsl": [26, 0.68, 0.32]}
+  ],
+  "fog": [
+    {"name": "fog_sky_light", "hex": "#dfdfe1", "frame": "REF_007/cuts/f03763_t062.717.jpg", "box_xyxy": [900, 0, 1060, 600], "hsl": [240, 0.03, 0.88]},
+    {"name": "fog_near_house_wall", "hex": "#abadb4", "frame": "REF_007/cuts/f03763_t062.717.jpg", "box_xyxy": [40, 380, 120, 480], "hsl": [227, 0.06, 0.69]},
+    {"name": "fog_far_house", "hex": "#ddd7ce", "frame": "REF_007/cuts/f03763_t062.717.jpg", "box_xyxy": [680, 580, 760, 660], "hsl": [36, 0.18, 0.84]},
+    {"name": "fog_road_near", "hex": "#666468", "frame": "REF_007/cuts/f03763_t062.717.jpg", "box_xyxy": [900, 1150, 1060, 1250], "hsl": [270, 0.02, 0.40]},
+    {"name": "fog_ground_mist_overcast", "hex": "#9f9f9c", "frame": "REF_003/cuts/f00061_t002.033.jpg", "box_xyxy": [80, 560, 200, 640], "hsl": [60, 0.01, 0.62]}
+  ],
+  "skin": [
+    {"name": "skin_light_orange_lit", "hex": "#f0be7a", "frame": "REF_013/cuts/f04259_t070.983.jpg", "box_xyxy": [620, 700, 670, 740], "hsl": [35, 0.80, 0.71]},
+    {"name": "skin_light_orange_mid", "hex": "#cb9b6c", "frame": "REF_021/cuts/f01541_t051.367.jpg", "box_xyxy": [470, 1100, 515, 1140], "hsl": [30, 0.48, 0.61]},
+    {"name": "skin_light_orange_closeup_day", "hex": "#af7d54", "frame": "REF_008/cuts/f00172_t002.867.jpg", "box_xyxy": [300, 1150, 450, 1250], "hsl": [27, 0.36, 0.51]},
+    {"name": "skin_light_orange_warm_lamp_night", "hex": "#cc813c", "frame": "REF_009/cuts/f01047_t034.900.jpg", "box_xyxy": [180, 1230, 300, 1330], "hsl": [29, 0.58, 0.52]},
+    {"name": "skin_warm_kitchen_B+", "hex": "#cb855a", "frame": "REF_004/cuts/f04995_t083.250.jpg", "box_xyxy": [320, 960, 380, 1020], "hsl": [23, 0.52, 0.57]},
+    {"name": "skin_under_moonlight_B+", "hex": "#a7aebe", "frame": "REF_004/cuts/f01491_t024.850.jpg", "box_xyxy": [200, 1200, 320, 1300], "hsl": [222, 0.15, 0.70]},
+    {"name": "skin_yellow_classic_shade", "hex": "#a07838", "frame": "REF_005/cuts/f01618_t053.933.jpg", "box_xyxy": [120, 1080, 220, 1180], "hsl": [37, 0.48, 0.42]},
+    {"name": "skin_yellow_classic", "hex": "#bb7c1c", "frame": "REF_011/cuts/f03830_t063.833.jpg", "box_xyxy": [320, 980, 400, 1060], "hsl": [36, 0.74, 0.42]},
+    {"name": "skin_dark", "hex": "#6f3122", "frame": "REF_018/cuts/f00035_t001.252.jpg", "box_xyxy": [420, 760, 500, 820], "hsl": [12, 0.53, 0.28]},
+    {"name": "skin_dark_b", "hex": "#552c1b", "frame": "REF_008/cuts/f00245_t004.083.jpg", "box_xyxy": [400, 700, 480, 760], "hsl": [18, 0.52, 0.22]}
+  ],
+  "character_materials": [
+    {"name": "protagonist_jacket_teal", "hex": "#076573", "frame": "REF_021/cuts/f01541_t051.367.jpg", "box_xyxy": [420, 1300, 480, 1450], "hsl": [188, 0.89, 0.24]},
+    {"name": "jeans_blue", "hex": "#1f3865", "frame": "REF_021/cuts/f01541_t051.367.jpg", "box_xyxy": [420, 1600, 520, 1750], "hsl": [219, 0.53, 0.26]},
+    {"name": "hair_brown", "hex": "#3c2017", "frame": "REF_021/cuts/f01541_t051.367.jpg", "box_xyxy": [500, 960, 580, 1000], "hsl": [15, 0.45, 0.16]}
+  ],
+  "ratios": {
+    "day_white_wall_lit_to_shadow_linear": 2.14,
+    "golden_hour_siding_to_step_shade_linear": 7.3,
+    "face_cheek_key_to_fill_linear": [1.01, 1.40, 2.24]
+  },
+  "video_tone_stats_Lstar_0to1": {
+    "method": "all 4fps samples, rows 4-62% of frame; L = CIE L*/100; S = HSV saturation",
+    "REF_001": {"meanL": 0.33, "p5": 0.05, "p95": 0.74, "meanS": 0.55, "nightFrac": 0.24},
+    "REF_002": {"meanL": 0.33, "p5": 0.06, "p95": 0.73, "meanS": 0.47, "nightFrac": 0.36},
+    "REF_003": {"meanL": 0.34, "p5": 0.08, "p95": 0.59, "meanS": 0.33, "nightFrac": 0.34},
+    "REF_004": {"meanL": 0.25, "p5": 0.05, "p95": 0.58, "meanS": 0.38, "nightFrac": 0.46},
+    "REF_005": {"meanL": 0.31, "p5": 0.09, "p95": 0.67, "meanS": 0.52, "nightFrac": 0.43},
+    "REF_006": {"meanL": 0.49, "p5": 0.12, "p95": 0.82, "meanS": 0.39, "nightFrac": 0.01},
+    "REF_007": {"meanL": 0.43, "p5": 0.11, "p95": 0.77, "meanS": 0.41, "nightFrac": 0.23},
+    "REF_008": {"meanL": 0.54, "p5": 0.09, "p95": 0.87, "meanS": 0.49, "nightFrac": 0.00},
+    "REF_009": {"meanL": 0.21, "p5": 0.01, "p95": 0.50, "meanS": 0.44, "nightFrac": 0.85},
+    "REF_010": {"meanL": 0.23, "p5": 0.03, "p95": 0.54, "meanS": 0.40, "nightFrac": 0.67},
+    "REF_011": {"meanL": 0.50, "p5": 0.20, "p95": 0.77, "meanS": 0.51, "nightFrac": 0.04},
+    "REF_012": {"meanL": 0.53, "p5": 0.12, "p95": 0.85, "meanS": 0.41, "nightFrac": 0.01},
+    "REF_013": {"meanL": 0.55, "p5": 0.16, "p95": 0.85, "meanS": 0.42, "nightFrac": 0.00},
+    "REF_015": {"meanL": 0.60, "p5": 0.19, "p95": 0.88, "meanS": 0.32, "nightFrac": 0.00},
+    "REF_016": {"meanL": 0.58, "p5": 0.16, "p95": 0.86, "meanS": 0.34, "nightFrac": 0.00},
+    "REF_017": {"meanL": 0.53, "p5": 0.19, "p95": 0.84, "meanS": 0.38, "nightFrac": 0.03},
+    "REF_018": {"meanL": 0.49, "p5": 0.12, "p95": 0.80, "meanS": 0.45, "nightFrac": 0.11},
+    "REF_020": {"meanL": 0.34, "p5": 0.04, "p95": 0.71, "meanS": 0.43, "nightFrac": 0.15},
+    "REF_021": {"meanL": 0.50, "p5": 0.16, "p95": 0.79, "meanS": 0.35, "nightFrac": 0.13},
+    "REF_022": {"meanL": 0.40, "p5": 0.11, "p95": 0.72, "meanS": 0.46, "nightFrac": 0.08}
+  }
+}

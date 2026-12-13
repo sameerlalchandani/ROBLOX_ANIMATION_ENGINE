@@ -1,0 +1,769 @@
+[
+ {
+  "start": 0.1,
+  "end": 1.19,
+  "text": "In this town",
+  "highlight": [
+   "town"
+  ],
+  "style": "story_pop",
+  "times": [
+   0.1,
+   0.3,
+   0.46
+  ]
+ },
+ {
+  "start": 1.19,
+  "end": 1.87,
+  "text": "every time you",
+  "highlight": [
+   "every"
+  ],
+  "style": "story_pop",
+  "times": [
+   1.22,
+   1.46,
+   1.72
+  ]
+ },
+ {
+  "start": 1.87,
+  "end": 2.79,
+  "text": "tell a lie",
+  "highlight": [
+   "tell"
+  ],
+  "style": "story_pop",
+  "times": [
+   1.9,
+   2.08,
+   2.24
+  ]
+ },
+ {
+  "start": 2.79,
+  "end": 3.39,
+  "text": "you shrink one",
+  "highlight": [
+   "shrink"
+  ],
+  "style": "story_pop",
+  "times": [
+   2.82,
+   2.94,
+   3.18
+  ]
+ },
+ {
+  "start": 3.39,
+  "end": 3.88,
+  "text": "inch",
+  "highlight": [],
+  "style": "story_pop",
+  "times": [
+   3.42
+  ]
+ },
+ {
+  "start": 4.704,
+  "end": 5.854,
+  "text": "Most grown-ups are",
+  "highlight": [
+   "grownups"
+  ],
+  "style": "story_pop",
+  "times": [
+   4.704,
+   5.024,
+   5.584
+  ]
+ },
+ {
+  "start": 5.854,
+  "end": 6.804,
+  "text": "about this tall",
+  "highlight": [
+   "tall"
+  ],
+  "style": "story_pop",
+  "times": [
+   5.884,
+   6.084,
+   6.304
+  ]
+ },
+ {
+  "start": 7.623,
+  "end": 8.213,
+  "text": "Our mayor is",
+  "highlight": [
+   "mayor"
+  ],
+  "style": "story_pop",
+  "times": [
+   7.623,
+   7.823,
+   8.043
+  ]
+ },
+ {
+  "start": 8.213,
+  "end": 8.903,
+  "text": "this tall",
+  "highlight": [
+   "tall"
+  ],
+  "style": "story_pop",
+  "times": [
+   8.243,
+   8.403
+  ]
+ },
+ {
+  "start": 9.747,
+  "end": 10.477,
+  "text": "I have never",
+  "highlight": [
+   "never"
+  ],
+  "style": "dialogue",
+  "times": [
+   9.747,
+   10.007,
+   10.187
+  ]
+ },
+ {
+  "start": 10.477,
+  "end": 11.197,
+  "text": "told a lie",
+  "highlight": [
+   "told"
+  ],
+  "style": "dialogue",
+  "times": [
+   10.507,
+   10.847,
+   11.027
+  ]
+ },
+ {
+  "start": 11.197,
+  "end": 12.167,
+  "text": "in my life!",
+  "highlight": [
+   "life"
+  ],
+  "style": "dialogue",
+  "times": [
+   11.227,
+   11.387,
+   11.567
+  ]
+ },
+ {
+  "start": 13.526,
+  "end": 14.096,
+  "text": "My dad is",
+  "highlight": [
+   "dad"
+  ],
+  "style": "story_pop",
+  "times": [
+   13.526,
+   13.746,
+   13.946
+  ]
+ },
+ {
+  "start": 14.096,
+  "end": 14.756,
+  "text": "the tallest man",
+  "highlight": [
+   "tallest"
+  ],
+  "style": "story_pop",
+  "times": [
+   14.126,
+   14.246,
+   14.486
+  ]
+ },
+ {
+  "start": 14.756,
+  "end": 15.446,
+  "text": "in town",
+  "highlight": [
+   "town"
+  ],
+  "style": "story_pop",
+  "times": [
+   14.786,
+   15.006
+  ]
+ },
+ {
+  "start": 16.31,
+  "end": 16.9,
+  "text": "He has never",
+  "highlight": [
+   "never"
+  ],
+  "style": "story_pop",
+  "times": [
+   16.31,
+   16.51,
+   16.67
+  ]
+ },
+ {
+  "start": 16.9,
+  "end": 17.54,
+  "text": "told a single",
+  "highlight": [
+   "single"
+  ],
+  "style": "story_pop",
+  "times": [
+   16.93,
+   17.21,
+   17.39
+  ]
+ },
+ {
+  "start": 17.54,
+  "end": 18.13,
+  "text": "lie",
+  "highlight": [],
+  "style": "story_pop",
+  "times": [
+   17.57
+  ]
+ },
+ {
+  "start": 18.881,
+  "end": 19.491,
+  "text": "Not about the",
+  "highlight": [],
+  "style": "story_pop",
+  "times": [
+   18.881,
+   19.141,
+   19.341
+  ]
+ },
+ {
+  "start": 19.491,
+  "end": 20.731,
+  "text": "bills",
+  "highlight": [],
+  "style": "story_pop",
+  "times": [
+   19.521
+  ]
+ },
+ {
+  "start": 20.731,
+  "end": 21.251,
+  "text": "Not about the",
+  "highlight": [],
+  "style": "story_pop",
+  "times": [
+   20.761,
+   20.861,
+   21.101
+  ]
+ },
+ {
+  "start": 21.251,
+  "end": 21.961,
+  "text": "cookie jar",
+  "highlight": [
+   "cookie"
+  ],
+  "style": "story_pop",
+  "times": [
+   21.281,
+   21.501
+  ]
+ },
+ {
+  "start": 22.8,
+  "end": 23.51,
+  "text": "Not even about",
+  "highlight": [
+   "even"
+  ],
+  "style": "story_pop",
+  "times": [
+   22.8,
+   23.06,
+   23.28
+  ]
+ },
+ {
+  "start": 23.51,
+  "end": 24.72,
+  "text": "Grandma's fish pudding",
+  "highlight": [
+   "pudding"
+  ],
+  "style": "story_pop",
+  "times": [
+   23.54,
+   24.1,
+   24.26
+  ]
+ },
+ {
+  "start": 25.609,
+  "end": 26.239,
+  "text": "He told her",
+  "highlight": [
+   "told"
+  ],
+  "style": "story_pop",
+  "times": [
+   25.609,
+   25.829,
+   26.049
+  ]
+ },
+ {
+  "start": 26.239,
+  "end": 26.919,
+  "text": "it tasted like",
+  "highlight": [
+   "tasted"
+  ],
+  "style": "story_pop",
+  "times": [
+   26.269,
+   26.429,
+   26.689
+  ]
+ },
+ {
+  "start": 26.919,
+  "end": 27.749,
+  "text": "a wet sock",
+  "highlight": [
+   "sock"
+  ],
+  "style": "story_pop",
+  "times": [
+   26.949,
+   27.089,
+   27.249
+  ]
+ },
+ {
+  "start": 28.813,
+  "end": 29.443,
+  "text": "So when Dad",
+  "highlight": [
+   "when"
+  ],
+  "style": "story_pop",
+  "times": [
+   28.813,
+   29.073,
+   29.273
+  ]
+ },
+ {
+  "start": 29.443,
+  "end": 30.843,
+  "text": "says something nice",
+  "highlight": [
+   "something"
+  ],
+  "style": "story_pop",
+  "times": [
+   29.473,
+   29.753,
+   30.053
+  ]
+ },
+ {
+  "start": 30.843,
+  "end": 31.363,
+  "text": "you know it's",
+  "highlight": [
+   "know"
+  ],
+  "style": "story_pop",
+  "times": [
+   30.873,
+   30.993,
+   31.153
+  ]
+ },
+ {
+  "start": 31.363,
+  "end": 31.813,
+  "text": "true",
+  "highlight": [
+   "true"
+  ],
+  "style": "story_pop",
+  "times": [
+   31.393
+  ]
+ },
+ {
+  "start": 32.592,
+  "end": 33.522,
+  "text": "Every night",
+  "highlight": [
+   "every"
+  ],
+  "style": "story_pop",
+  "times": [
+   32.592,
+   32.912
+  ]
+ },
+ {
+  "start": 33.522,
+  "end": 34.122,
+  "text": "I sing him",
+  "highlight": [
+   "sing"
+  ],
+  "style": "story_pop",
+  "times": [
+   33.552,
+   33.732,
+   33.952
+  ]
+ },
+ {
+  "start": 34.122,
+  "end": 34.832,
+  "text": "my song",
+  "highlight": [
+   "song"
+  ],
+  "style": "story_pop",
+  "times": [
+   34.152,
+   34.292
+  ]
+ },
+ {
+  "start": 35.656,
+  "end": 36.606,
+  "text": "Best singer in",
+  "highlight": [
+   "best"
+  ],
+  "style": "dialogue",
+  "times": [
+   35.656,
+   35.976,
+   36.316
+  ]
+ },
+ {
+  "start": 36.606,
+  "end": 37.366,
+  "text": "town",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   36.636
+  ]
+ },
+ {
+  "start": 37.366,
+  "end": 37.856,
+  "text": "buddy",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   37.396
+  ]
+ },
+ {
+  "start": 38.87,
+  "end": 40.44,
+  "text": "Dad doesn't lie",
+  "highlight": [
+   "doesn't"
+  ],
+  "style": "story_pop",
+  "times": [
+   38.87,
+   39.17,
+   39.53
+  ]
+ },
+ {
+  "start": 40.44,
+  "end": 40.98,
+  "text": "So I must",
+  "highlight": [
+   "must"
+  ],
+  "style": "story_pop",
+  "times": [
+   40.47,
+   40.71,
+   40.85
+  ]
+ },
+ {
+  "start": 40.98,
+  "end": 41.77,
+  "text": "be incredible",
+  "highlight": [
+   "incredible"
+  ],
+  "style": "story_pop",
+  "times": [
+   41.01,
+   41.19
+  ]
+ },
+ {
+  "start": 42.684,
+  "end": 43.494,
+  "text": "Tonight",
+  "highlight": [],
+  "style": "story_pop",
+  "times": [
+   42.684
+  ]
+ },
+ {
+  "start": 43.494,
+  "end": 44.034,
+  "text": "I sang at",
+  "highlight": [
+   "sang"
+  ],
+  "style": "story_pop",
+  "times": [
+   43.524,
+   43.644,
+   43.904
+  ]
+ },
+ {
+  "start": 44.034,
+  "end": 44.674,
+  "text": "the town talent",
+  "highlight": [
+   "talent"
+  ],
+  "style": "story_pop",
+  "times": [
+   44.064,
+   44.184,
+   44.404
+  ]
+ },
+ {
+  "start": 44.674,
+  "end": 45.204,
+  "text": "show",
+  "highlight": [],
+  "style": "story_pop",
+  "times": [
+   44.704
+  ]
+ },
+ {
+  "start": 45.99,
+  "end": 46.62,
+  "text": "The whole town",
+  "highlight": [
+   "whole"
+  ],
+  "style": "story_pop",
+  "times": [
+   45.99,
+   46.19,
+   46.39
+  ]
+ },
+ {
+  "start": 46.62,
+  "end": 47.86,
+  "text": "came",
+  "highlight": [],
+  "style": "story_pop",
+  "times": [
+   46.65
+  ]
+ },
+ {
+  "start": 47.86,
+  "end": 48.69,
+  "text": "Total silence",
+  "highlight": [
+   "silence"
+  ],
+  "style": "story_pop",
+  "times": [
+   47.89,
+   48.03
+  ]
+ },
+ {
+  "start": 49.934,
+  "end": 50.464,
+  "text": "Even the mayor",
+  "highlight": [
+   "mayor"
+  ],
+  "style": "story_pop",
+  "times": [
+   49.934,
+   50.194,
+   50.334
+  ]
+ },
+ {
+  "start": 50.464,
+  "end": 51.024,
+  "text": "said it was",
+  "highlight": [
+   "said"
+  ],
+  "style": "story_pop",
+  "times": [
+   50.494,
+   50.754,
+   50.894
+  ]
+ },
+ {
+  "start": 51.024,
+  "end": 51.594,
+  "text": "wonderful",
+  "highlight": [
+   "wonderful"
+  ],
+  "style": "story_pop",
+  "times": [
+   51.054
+  ]
+ },
+ {
+  "start": 52.545,
+  "end": 53.075,
+  "text": "I looked down",
+  "highlight": [
+   "looked"
+  ],
+  "style": "story_pop",
+  "times": [
+   52.545,
+   52.725,
+   52.885
+  ]
+ },
+ {
+  "start": 53.075,
+  "end": 53.745,
+  "text": "at Dad",
+  "highlight": [
+   "dad"
+  ],
+  "style": "story_pop",
+  "times": [
+   53.105,
+   53.285
+  ]
+ },
+ {
+  "start": 55.589,
+  "end": 56.159,
+  "text": "He was standing",
+  "highlight": [
+   "standing"
+  ],
+  "style": "story_pop",
+  "times": [
+   55.589,
+   55.789,
+   55.909
+  ]
+ },
+ {
+  "start": 56.159,
+  "end": 57.049,
+  "text": "on a box",
+  "highlight": [
+   "box"
+  ],
+  "style": "story_pop",
+  "times": [
+   56.189,
+   56.449,
+   56.549
+  ]
+ },
+ {
+  "start": 57.9,
+  "end": 58.65,
+  "text": "A very",
+  "highlight": [],
+  "style": "story_pop",
+  "times": [
+   57.9,
+   58.08
+  ]
+ },
+ {
+  "start": 58.65,
+  "end": 59.8,
+  "text": "very old box",
+  "highlight": [
+   "old"
+  ],
+  "style": "story_pop",
+  "times": [
+   58.68,
+   58.98,
+   59.24
+  ]
+ },
+ {
+  "start": 60.649,
+  "end": 61.599,
+  "text": "Best singer in",
+  "highlight": [
+   "best"
+  ],
+  "style": "dialogue",
+  "times": [
+   60.649,
+   60.969,
+   61.309
+  ]
+ },
+ {
+  "start": 61.599,
+  "end": 62.359,
+  "text": "town",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   61.629
+  ]
+ },
+ {
+  "start": 62.359,
+  "end": 62.849,
+  "text": "buddy",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   62.389
+  ]
+ }
+]

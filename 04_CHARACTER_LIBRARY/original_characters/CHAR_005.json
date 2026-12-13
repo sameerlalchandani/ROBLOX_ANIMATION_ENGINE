@@ -1,0 +1,42 @@
+{
+  "id": "CHAR_005",
+  "name": "Mayor Bramble",
+  "role": "the town mayor who makes the strange rules",
+  "skin": "#f0be7a",
+  "body": {
+    "build": "round",
+    "head": "tall"
+  },
+  "face": {
+    "style": "classic",
+    "browColor": "#8a8580"
+  },
+  "hair": {
+    "style": "receding",
+    "color": "#9a948d"
+  },
+  "facialHair": {
+    "style": "mustache",
+    "color": "#9a948d"
+  },
+  "outfit": {
+    "top": {
+      "color": "#2d3550",
+      "style": "collar",
+      "sleeves": "long",
+      "inner": "#f3f0e8"
+    },
+    "bottom": {
+      "color": "#2d3550",
+      "style": "pants"
+    },
+    "shoes": {
+      "color": "#1c1c1c"
+    }
+  },
+  "motion": {
+    "energy": 0.9,
+    "posture": -0.3
+  },
+  "voice": "VOICE_MAYOR"
+}

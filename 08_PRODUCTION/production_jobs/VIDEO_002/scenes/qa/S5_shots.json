@@ -1,0 +1,172 @@
+[
+ {
+  "shot": 0,
+  "t": [
+   0,
+   4.5
+  ],
+  "intent": "",
+  "subjects": [
+   "ARJUN",
+   "MEERA"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 0.67,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.087,
+      "ang": 48,
+      "hidden": 0,
+      "nx": -0.278,
+      "ny": -0.074
+     },
+     {
+      "id": "MEERA",
+      "frac": 0.088,
+      "ang": 28,
+      "hidden": 0,
+      "nx": -0.434,
+      "ny": 0.27
+     }
+    ]
+   },
+   {
+    "t": 2.25,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.09,
+      "ang": 50,
+      "hidden": 0,
+      "nx": -0.302,
+      "ny": -0.077
+     },
+     {
+      "id": "MEERA",
+      "frac": 0.089,
+      "ang": 39,
+      "hidden": 0,
+      "nx": -0.429,
+      "ny": 0.284
+     }
+    ]
+   },
+   {
+    "t": 3.82,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.089,
+      "ang": 61,
+      "hidden": 0,
+      "nx": -0.395,
+      "ny": -0.102
+     },
+     {
+      "id": "MEERA",
+      "frac": 0.086,
+      "ang": 50,
+      "hidden": 0,
+      "nx": -0.519,
+      "ny": 0.266
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 1,
+  "t": [
+   4.5,
+   10
+  ],
+  "intent": "",
+  "subjects": [
+   "ARJUN",
+   "MEERA"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 5.33,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.066,
+      "ang": 59,
+      "hidden": 0,
+      "nx": -0.107,
+      "ny": -0.114
+     },
+     {
+      "id": "MEERA",
+      "frac": 0.068,
+      "ang": 45,
+      "hidden": 0,
+      "nx": -0.236,
+      "ny": 0.217
+     }
+    ]
+   },
+   {
+    "t": 7.25,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.019,
+      "ang": 54,
+      "hidden": 0,
+      "nx": 0.399,
+      "ny": -0.239
+     },
+     {
+      "id": "MEERA",
+      "frac": 0.022,
+      "ang": 43,
+      "hidden": 0,
+      "nx": 0.341,
+      "ny": -0.106
+     }
+    ]
+   },
+   {
+    "t": 9.18,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.01,
+      "ang": 54,
+      "hidden": 0,
+      "nx": 0.467,
+      "ny": -0.263
+     },
+     {
+      "id": "MEERA",
+      "frac": 0.012,
+      "ang": 45,
+      "hidden": 0,
+      "nx": 0.433,
+      "ny": -0.185
+     },
+     {
+      "id": "V2",
+      "frac": 0.012,
+      "ang": 81,
+      "hidden": 0.4,
+      "nx": -0.392,
+      "ny": -0.185
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ }
+]

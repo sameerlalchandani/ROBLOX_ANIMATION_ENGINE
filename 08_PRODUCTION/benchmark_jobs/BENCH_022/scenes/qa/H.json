@@ -1,0 +1,12 @@
+{
+ "scene": "BENCH_022_H",
+ "frames": 100,
+ "every": 4,
+ "tol": 0.03,
+ "feetTol": 0.03,
+ "holdTol": 0.05,
+ "worldMeshes": 73,
+ "ground": 2,
+ "blocking": 0,
+ "groups": []
+}

@@ -1,0 +1,181 @@
+{
+ "id": "TURN_CHAR_001",
+ "fps": 30,
+ "width": 1080,
+ "height": 1350,
+ "duration": 1.0,
+ "world": {
+  "template": "studio",
+  "lighting": "interior"
+ },
+ "grade": {
+  "env": 0.7
+ },
+ "characters": [
+  {
+   "id": "CHAR_001",
+   "name": "Theo",
+   "role": "curious 10-year-old protagonist; narrates his own stories",
+   "skin": "#e9b98f",
+   "body": {
+    "build": "child",
+    "head": "block"
+   },
+   "face": {
+    "style": "classic",
+    "freckles": true,
+    "browColor": "#2a1b12"
+   },
+   "hair": {
+    "style": "curly",
+    "color": "#2f1d13"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e6a531",
+     "style": "hoodie",
+     "sleeves": "long",
+     "accent": "#fff4d6"
+    },
+    "bottom": {
+     "color": "#2c3e66",
+     "style": "shorts"
+    },
+    "socks": "#ffffff",
+    "shoes": {
+     "color": "#d8403a"
+    }
+   },
+   "motion": {
+    "energy": 1.15,
+    "posture": -0.1
+   },
+   "voice": "VOICE_THEO"
+  }
+ ],
+ "performance": {
+  "CHAR_001": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "neutral"
+    }
+   ]
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0.0,
+    "end": 0.2,
+    "kind": "static",
+    "from": [
+     0.0,
+     1.05,
+     4.2
+    ],
+    "lookAt": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 30,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 0.2,
+    "end": 0.4,
+    "kind": "static",
+    "from": [
+     2.4090210326743935,
+     1.05,
+     3.440438586013766
+    ],
+    "lookAt": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 30,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 0.4,
+    "end": 0.6000000000000001,
+    "kind": "static",
+    "from": [
+     4.2,
+     1.05,
+     2.571758278209442e-16
+    ],
+    "lookAt": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 30,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 0.6000000000000001,
+    "end": 0.8,
+    "kind": "static",
+    "from": [
+     5.143516556418884e-16,
+     1.05,
+     -4.2
+    ],
+    "lookAt": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 30,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 0.8,
+    "end": 1.0,
+    "kind": "static",
+    "from": [
+     -4.2,
+     1.05,
+     2.571758278209442e-16
+    ],
+    "lookAt": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 30,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   }
+  ]
+ }
+}

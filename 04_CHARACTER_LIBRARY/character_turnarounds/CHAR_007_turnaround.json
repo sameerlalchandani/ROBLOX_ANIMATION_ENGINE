@@ -1,0 +1,185 @@
+{
+ "id": "TURN_CHAR_007",
+ "fps": 30,
+ "width": 1080,
+ "height": 1350,
+ "duration": 1.0,
+ "world": {
+  "template": "studio",
+  "lighting": "interior"
+ },
+ "grade": {
+  "env": 0.7
+ },
+ "characters": [
+  {
+   "id": "CHAR_007",
+   "name": "Jax",
+   "role": "the neighbourhood show-off",
+   "skin": "#f0c8a0",
+   "body": {
+    "build": "slim",
+    "head": "block"
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#d9a441"
+   },
+   "hair": {
+    "style": "spiky",
+    "color": "#e8b84a"
+   },
+   "outfit": {
+    "top": {
+     "color": "#6a4bc4",
+     "style": "zip",
+     "sleeves": "long",
+     "accent": "#1f1f2b"
+    },
+    "bottom": {
+     "color": "#1f1f2b",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#33d17a"
+    }
+   },
+   "accessories": [
+    {
+     "type": "cap",
+     "color": "#1f1f2b"
+    }
+   ],
+   "motion": {
+    "energy": 1.1,
+    "posture": -0.4
+   },
+   "voice": "VOICE_JAX"
+  }
+ ],
+ "performance": {
+  "CHAR_007": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "neutral"
+    }
+   ]
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0.0,
+    "end": 0.2,
+    "kind": "static",
+    "from": [
+     0.0,
+     1.05,
+     4.2
+    ],
+    "lookAt": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 30,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 0.2,
+    "end": 0.4,
+    "kind": "static",
+    "from": [
+     2.4090210326743935,
+     1.05,
+     3.440438586013766
+    ],
+    "lookAt": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 30,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 0.4,
+    "end": 0.6000000000000001,
+    "kind": "static",
+    "from": [
+     4.2,
+     1.05,
+     2.571758278209442e-16
+    ],
+    "lookAt": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 30,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 0.6000000000000001,
+    "end": 0.8,
+    "kind": "static",
+    "from": [
+     5.143516556418884e-16,
+     1.05,
+     -4.2
+    ],
+    "lookAt": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 30,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 0.8,
+    "end": 1.0,
+    "kind": "static",
+    "from": [
+     -4.2,
+     1.05,
+     2.571758278209442e-16
+    ],
+    "lookAt": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 30,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   }
+  ]
+ }
+}

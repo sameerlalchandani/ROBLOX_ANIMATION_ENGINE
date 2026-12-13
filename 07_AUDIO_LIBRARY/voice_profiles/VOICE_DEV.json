@@ -1,0 +1,15 @@
+{
+  "voice_profile_id": "VOICE_DEV",
+  "provider": "elevenlabs",
+  "voice_id": null,
+  "model": "eleven_multilingual_v2",
+  "character_id": "CHAR_003",
+  "description": "adult man, deep, gentle, laughs at his own jokes",
+  "stability": 0.5,
+  "similarity": 0.8,
+  "style": 0.35,
+  "speed": 1.0,
+  "sapi_voice": "Microsoft David Desktop",
+  "sapi_rate": 0,
+  "pitch": 0.9
+}

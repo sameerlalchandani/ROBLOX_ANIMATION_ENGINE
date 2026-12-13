@@ -1,0 +1,243 @@
+{
+ "scene": "VIDEO_002_S1",
+ "frames": 315,
+ "every": 4,
+ "tol": 0.03,
+ "feetTol": 0.03,
+ "holdTol": 0.05,
+ "worldMeshes": 1240,
+ "ground": 4,
+ "blocking": 0,
+ "groups": [
+  {
+   "kind": "penetration",
+   "a": "V6",
+   "part": "hips",
+   "b": "chicken",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 5.867,
+   "t1": 6.533,
+   "frames": [
+    176,
+    176,
+    176,
+    180,
+    180,
+    180,
+    180,
+    180,
+    180,
+    180,
+    184,
+    184,
+    184,
+    184,
+    184,
+    184,
+    184,
+    184,
+    188,
+    188,
+    188,
+    188,
+    188,
+    188,
+    192,
+    192,
+    192,
+    196,
+    196,
+    196
+   ],
+   "maxDepth": 0.235,
+   "minDepth": 0.035,
+   "at": [
+    -8.14,
+    0.25,
+    1.86
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "V6",
+   "part": "kneeR",
+   "b": "chicken",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 6,
+   "t1": 6.533,
+   "frames": [
+    180,
+    180,
+    180,
+    180,
+    180,
+    180,
+    184,
+    188,
+    188,
+    188,
+    192,
+    192,
+    192,
+    196,
+    196
+   ],
+   "maxDepth": 0.159,
+   "minDepth": 0.033,
+   "at": [
+    -7.99,
+    0.18,
+    1.87
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "V6",
+   "part": "ankleR",
+   "b": "chicken",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 6.133,
+   "t1": 6.533,
+   "frames": [
+    184,
+    184,
+    184,
+    184,
+    184,
+    188,
+    192,
+    196
+   ],
+   "maxDepth": 0.119,
+   "minDepth": 0.052,
+   "at": [
+    -7.92,
+    0.16,
+    1.86
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "prop",
+   "a": "bk2",
+   "part": "Cylinder",
+   "b": "stall",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 5.2,
+   "t1": 7.2,
+   "frames": [
+    156,
+    160,
+    184,
+    184,
+    188,
+    212,
+    216
+   ],
+   "maxDepth": 0.031,
+   "minDepth": 0.031,
+   "at": [
+    -10.24,
+    1.87,
+    -1.65
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "prop",
+   "a": "bk2",
+   "part": "Torus",
+   "b": "stall",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 5.2,
+   "t1": 7.2,
+   "frames": [
+    156,
+    160,
+    164,
+    164,
+    180,
+    184,
+    184,
+    188,
+    192,
+    208,
+    208,
+    212,
+    216
+   ],
+   "maxDepth": 0.031,
+   "minDepth": 0.031,
+   "at": [
+    -10.24,
+    1.9,
+    -1.65
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "V6",
+   "part": "hipR",
+   "b": "chicken",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 6,
+   "t1": 6,
+   "frames": [
+    180
+   ],
+   "maxDepth": 0.031,
+   "minDepth": 0.031,
+   "at": [
+    -8.14,
+    0.37,
+    1.87
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "feet",
+   "a": "V6",
+   "part": "sole",
+   "b": "chicken",
+   "severity": "error",
+   "note": "sunk into the floor",
+   "allowed": null,
+   "static": false,
+   "t0": 6.267,
+   "t1": 6.267,
+   "frames": [
+    188
+   ],
+   "maxDepth": -0.23,
+   "minDepth": -0.23,
+   "at": [
+    -7.91,
+    0.02,
+    1.95
+   ],
+   "inView": false,
+   "blocking": false
+  }
+ ]
+}

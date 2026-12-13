@@ -1,0 +1,15 @@
+{
+  "voice_profile_id": "VOICE_PIP",
+  "provider": "elevenlabs",
+  "voice_id": null,
+  "model": "eleven_multilingual_v2",
+  "character_id": "CHAR_006",
+  "description": "5-year-old girl, blunt, sing-song",
+  "stability": 0.35,
+  "similarity": 0.8,
+  "style": 0.55,
+  "speed": 1.05,
+  "sapi_voice": "Microsoft Zira Desktop",
+  "sapi_rate": 2,
+  "pitch": 1.3
+}

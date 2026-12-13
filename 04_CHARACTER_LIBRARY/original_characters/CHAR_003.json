@@ -1,0 +1,53 @@
+{
+ "id": "CHAR_003",
+ "name": "Dev",
+ "role": "Theo's dad, gentle giant, terrible jokes",
+ "skin": "#b8794f",
+ "body": {
+  "build": "broad",
+  "head": "wide"
+ },
+ "face": {
+  "style": "classic",
+  "browColor": "#1e1510"
+ },
+ "hair": {
+  "style": "side_part",
+  "color": "#1e1510"
+ },
+ "facialHair": {
+  "style": "beard",
+  "color": "#1e1510"
+ },
+ "outfit": {
+  "top": {
+   "color": "#3e7d6e",
+   "pattern": "plaid",
+   "patternColor": "#1d4a42",
+   "style": "tee",
+   "sleeves": "short"
+  },
+  "bottom": {
+   "color": "#c9b48f",
+   "style": "shorts"
+  },
+  "socks": "#f2f2f2",
+  "shoes": {
+   "color": "#8c8c8c"
+  }
+ },
+ "accessories": [
+  {
+   "type": "glasses",
+   "color": "#1b1b1b"
+  },
+  {
+   "type": "watch"
+  }
+ ],
+ "motion": {
+  "energy": 0.95,
+  "posture": 0.0
+ },
+ "voice": "VOICE_DEV"
+}

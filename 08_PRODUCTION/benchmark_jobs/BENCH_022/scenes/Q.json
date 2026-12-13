@@ -1,0 +1,937 @@
+{
+ "id": "BENCH_022_Q",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "duration": 3.283,
+ "t0": 45.35,
+ "world": {
+  "template": "kitchen",
+  "lighting": "night",
+  "seed": 33,
+  "backZ": -6.7,
+  "depth": 12.0,
+  "width": 5.7,
+  "cx": 0.5,
+  "height": 2.7,
+  "winX": -0.82,
+  "winW": 1.3,
+  "winH": 1.25,
+  "winY": 1.66,
+  "fridge": "#6c84a0",
+  "counterEnd": 2.6,
+  "floor": "#5a4436",
+  "wall": "#7a8cac",
+  "ceiling": "#7890c4",
+  "downPower": 1.8,
+  "downDrop": 0.7,
+  "downlights": [
+   [
+    -1.2,
+    -4.5
+   ],
+   [
+    1.2,
+    -4.5
+   ],
+   [
+    -0.6,
+    -1.5
+   ],
+   [
+    -1.6,
+    1.0
+   ]
+  ],
+  "fills": [
+   {
+    "color": "#e4eaf6",
+    "intensity": 0.8,
+    "dir": [
+     0.2,
+     0.5,
+     1.0
+    ]
+   }
+  ],
+  "extras": [
+   {
+    "prop": "shelfUnit",
+    "args": [
+     {
+      "w": 1.8,
+      "h": 1.63,
+      "d": 0.45,
+      "shelves": 5
+     }
+    ],
+    "at": [
+     1.04,
+     0.0,
+     1.755
+    ],
+    "ry": -53
+   },
+   {
+    "prop": "stool",
+    "args": [
+     {
+      "h": 0.62
+     }
+    ],
+    "at": [
+     0.21,
+     0.0,
+     0.17
+    ]
+   },
+   {
+    "prop": "roundRug",
+    "args": [
+     1.0,
+     "#3c5cac"
+    ],
+    "at": [
+     -0.75,
+     0.0,
+     0.35
+    ]
+   },
+   {
+    "prop": "cookieJar",
+    "args": [
+     {
+      "radius": 0.14,
+      "height": 0.26
+     }
+    ],
+    "at": [
+     0.62,
+     1.69,
+     1.195
+    ],
+    "when": [
+     -1,
+     1.2
+    ]
+   },
+   {
+    "prop": "cookie",
+    "args": [
+     0.12,
+     90
+    ],
+    "at": [
+     -0.7,
+     0.018,
+     0.75
+    ],
+    "ry": 0,
+    "when": [
+     2.5,
+     99
+    ]
+   },
+   {
+    "prop": "cookie",
+    "args": [
+     0.12,
+     91
+    ],
+    "at": [
+     -0.35,
+     0.018,
+     0.95
+    ],
+    "ry": 40,
+    "when": [
+     2.54,
+     99
+    ]
+   },
+   {
+    "prop": "cookie",
+    "args": [
+     0.12,
+     92
+    ],
+    "at": [
+     -0.05,
+     0.018,
+     0.7
+    ],
+    "ry": 80,
+    "when": [
+     2.58,
+     99
+    ]
+   },
+   {
+    "prop": "cookie",
+    "args": [
+     0.12,
+     93
+    ],
+    "at": [
+     0.2,
+     0.018,
+     0.9
+    ],
+    "ry": 120,
+    "when": [
+     2.62,
+     99
+    ]
+   },
+   {
+    "prop": "cookie",
+    "args": [
+     0.12,
+     94
+    ],
+    "at": [
+     0.35,
+     0.018,
+     0.65
+    ],
+    "ry": 160,
+    "when": [
+     2.66,
+     99
+    ]
+   },
+   {
+    "prop": "cookie",
+    "args": [
+     0.12,
+     95
+    ],
+    "at": [
+     -0.55,
+     0.018,
+     1.1
+    ],
+    "ry": 200,
+    "when": [
+     2.7,
+     99
+    ]
+   },
+   {
+    "prop": "cookie",
+    "args": [
+     0.12,
+     96
+    ],
+    "at": [
+     0.05,
+     0.018,
+     1.15
+    ],
+    "ry": 240,
+    "when": [
+     2.74,
+     99
+    ]
+   },
+   {
+    "prop": "cookie",
+    "args": [
+     0.12,
+     97
+    ],
+    "at": [
+     -0.2,
+     0.018,
+     0.55
+    ],
+    "ry": 280,
+    "when": [
+     2.78,
+     99
+    ]
+   }
+  ]
+ },
+ "grade": {
+  "exposure": 1.1,
+  "saturation": 0.05,
+  "contrast": 0.08,
+  "vignette": 0.0,
+  "haze": 0.6,
+  "hazeColor": "#e6ebf4",
+  "hazeCenter": [
+   0.5,
+   0.5
+  ],
+  "hazeRange": [
+   0.6,
+   0.9
+  ],
+  "tint": [
+   0.96,
+   0.99,
+   1.05
+  ]
+ },
+ "characters": [
+  {
+   "id": "DAD33",
+   "name": "Dad (classic blocks, shot 33)",
+   "skin": "#d6a176",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.44,
+     "torsoD": 0.26,
+     "armW": 0.17,
+     "legW": 0.2,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#2a1c14"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#2a1c14"
+   },
+   "facialHair": {
+    "style": "beard",
+    "color": "#2a1c14"
+   },
+   "outfit": {
+    "top": {
+     "color": "#3a4a3e",
+     "pattern": "plaid",
+     "patternColor": "#161e1a",
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#a8a8ac",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#6a4024"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 1.0,
+    "posture": 0
+   }
+  },
+  {
+   "id": "MOM33",
+   "name": "Mom (classic blocks, shot 33)",
+   "skin": "#f1c48f",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.44,
+     "torsoD": 0.26,
+     "armW": 0.17,
+     "legW": 0.2,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#6b3d22"
+   },
+   "hair": {
+    "style": "long",
+    "color": "#7a4122",
+    "part": "center"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e7b9c8",
+     "pattern": "knit",
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#6a7486",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#f4f4f4"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  }
+ ],
+ "performance": {
+  "DAD33": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      0.21,
+      0.62,
+      0.17
+     ],
+     "facing": 40
+    },
+    {
+     "t": 1.15,
+     "at": [
+      0.21,
+      0.62,
+      0.17
+     ],
+     "facing": 40
+    },
+    {
+     "t": 1.27,
+     "at": [
+      0.21,
+      0.62,
+      0.17
+     ],
+     "facing": -5
+    }
+   ],
+   "still": true,
+   "holds": [
+    {
+     "prop": "cookieJar",
+     "opts": {
+      "radius": 0.14,
+      "height": 0.26
+     },
+     "side": "R",
+     "start": 1.2,
+     "end": 1.7,
+     "at": [
+      0.2,
+      -0.18,
+      0.1
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "prop": "cheekPuff",
+     "opts": {
+      "r": 0.1,
+      "color": "#d6a176"
+     },
+     "joint": "head",
+     "start": 2.1,
+     "end": 99,
+     "at": [
+      0.15,
+      0.12,
+      0.08
+     ]
+    },
+    {
+     "prop": "cheekPuff",
+     "opts": {
+      "r": 0.1,
+      "color": "#d6a176"
+     },
+     "joint": "head",
+     "start": 2.1,
+     "end": 99,
+     "at": [
+      -0.15,
+      0.12,
+      0.08
+     ]
+    }
+   ],
+   "actions": [
+    {
+     "clip": "reach_up",
+     "start": -1,
+     "end": 1.15,
+     "in": 0.001,
+     "out": 0.08,
+     "params": {
+      "flexL": 178,
+      "flexR": 35,
+      "bendL": 8,
+      "bendR": 120,
+      "abduct": 12,
+      "look": -14
+     }
+    },
+    {
+     "clip": "carry_front",
+     "start": 1.2,
+     "end": 1.75,
+     "in": 0.06,
+     "out": 0.1,
+     "params": {
+      "flex": 40,
+      "bend": 60
+     }
+    },
+    {
+     "clip": "carry_front",
+     "start": 1.95,
+     "end": 99,
+     "in": 0.1,
+     "params": {
+      "flex": 25,
+      "bend": 40
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "excited"
+    },
+    {
+     "t": 1.25,
+     "expr": "joy"
+    },
+    {
+     "t": 2.1,
+     "expr": "asleep"
+    }
+   ],
+   "scale": 1.07
+  },
+  "MOM33": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -0.52,
+      0.0,
+      0.29
+     ],
+     "facing": 55
+    },
+    {
+     "t": 1.35,
+     "at": [
+      -0.52,
+      0.0,
+      0.29
+     ],
+     "facing": 55
+    },
+    {
+     "t": 1.55,
+     "at": [
+      -0.5,
+      0.0,
+      0.29
+     ],
+     "facing": 25
+    }
+   ],
+   "still": true,
+   "holds": [
+    {
+     "prop": "cookieJar",
+     "opts": {
+      "radius": 0.14,
+      "height": 0.26
+     },
+     "side": "R",
+     "start": 1.7,
+     "end": 99,
+     "at": [
+      0.2,
+      -0.18,
+      0.1
+     ],
+     "rot": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "prop": "cheekPuff",
+     "opts": {
+      "r": 0.095,
+      "color": "#f1c48f"
+     },
+     "joint": "head",
+     "start": 2.15,
+     "end": 99,
+     "at": [
+      0.15,
+      0.12,
+      0.08
+     ]
+    },
+    {
+     "prop": "cheekPuff",
+     "opts": {
+      "r": 0.095,
+      "color": "#f1c48f"
+     },
+     "joint": "head",
+     "start": 2.15,
+     "end": 99,
+     "at": [
+      -0.15,
+      0.12,
+      0.08
+     ]
+    }
+   ],
+   "actions": [
+    {
+     "clip": "sit_down",
+     "start": -1,
+     "end": 1.45,
+     "in": 0.001,
+     "out": 0.15,
+     "params": {
+      "drop": 0.08,
+      "flex": 32,
+      "knee": 30,
+      "lean": 18,
+      "arms": 0
+     }
+    },
+    {
+     "clip": "carry_front",
+     "start": -1,
+     "end": 1.7,
+     "in": 0.001,
+     "out": 0.1,
+     "params": {
+      "flex": 50,
+      "bend": 35
+     }
+    },
+    {
+     "clip": "carry_front",
+     "start": 1.65,
+     "end": 99,
+     "in": 0.1,
+     "params": {
+      "flex": 22,
+      "bend": 55
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "nervous"
+    },
+    {
+     "t": 1.45,
+     "expr": "scared"
+    },
+    {
+     "t": 1.75,
+     "expr": "shocked"
+    },
+    {
+     "t": 2.15,
+     "expr": "asleep"
+    }
+   ],
+   "scale": 1.15
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0.0,
+    "end": 3.283,
+    "ref_shot": 33,
+    "kind": "dolly",
+    "from": [
+     0.0,
+     1.22,
+     4.71
+    ],
+    "to": [
+     0.0,
+     1.22,
+     4.11
+    ],
+    "lookAt": [
+     0.0,
+     1.031,
+     0.0
+    ],
+    "lookAtTo": [
+     0.0,
+     1.031,
+     0.0
+    ],
+    "ease": "linear",
+    "fov": 40,
+    "handheld": 0,
+    "dodge": false,
+    "dof": {
+     "enabled": false
+    },
+    "curves": {
+     "r": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.1098
+      ],
+      [
+       0.157,
+       0.2353
+      ],
+      [
+       0.3022,
+       0.2824
+      ],
+      [
+       0.3964,
+       0.3294
+      ],
+      [
+       0.4906,
+       0.3804
+      ],
+      [
+       0.5691,
+       0.4196
+      ],
+      [
+       0.6359,
+       0.4706
+      ],
+      [
+       0.6948,
+       0.5333
+      ],
+      [
+       0.8635,
+       0.7843
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "g": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0157,
+       0.0784
+      ],
+      [
+       0.1766,
+       0.2
+      ],
+      [
+       0.2982,
+       0.2588
+      ],
+      [
+       0.416,
+       0.3098
+      ],
+      [
+       0.4984,
+       0.3569
+      ],
+      [
+       0.573,
+       0.3961
+      ],
+      [
+       0.6555,
+       0.4588
+      ],
+      [
+       0.7262,
+       0.5255
+      ],
+      [
+       0.8949,
+       0.6902
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "b": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0235,
+       0.0784
+      ],
+      [
+       0.1844,
+       0.2235
+      ],
+      [
+       0.3884,
+       0.298
+      ],
+      [
+       0.514,
+       0.3725
+      ],
+      [
+       0.6122,
+       0.4314
+      ],
+      [
+       0.675,
+       0.4941
+      ],
+      [
+       0.7496,
+       0.549
+      ],
+      [
+       0.8321,
+       0.6431
+      ],
+      [
+       0.9694,
+       0.8196
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 0.167,
+   "text": "eat",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.167,
+   "end": 0.283,
+   "text": "the",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.283,
+   "end": 0.65,
+   "text": "cookies",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.65,
+   "end": 0.8,
+   "text": "from",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.8,
+   "end": 0.932,
+   "text": "the",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.932,
+   "end": 1.183,
+   "text": "top",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.183,
+   "end": 1.65,
+   "text": "shelf",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.65,
+   "end": 1.767,
+   "text": "the",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.767,
+   "end": 2.0,
+   "text": "ones",
+   "style": "single_pop"
+  },
+  {
+   "start": 2.0,
+   "end": 2.167,
+   "text": "that",
+   "style": "single_pop"
+  },
+  {
+   "start": 2.167,
+   "end": 2.417,
+   "text": "are",
+   "style": "single_pop"
+  },
+  {
+   "start": 2.417,
+   "end": 2.75,
+   "text": "for",
+   "style": "single_pop"
+  },
+  {
+   "start": 2.75,
+   "end": 3.283,
+   "text": "guests",
+   "style": "single_pop"
+  }
+ ],
+ "overlays": [],
+ "intro": {
+  "kind": "blurDissolve",
+  "mix": 0.1,
+  "blur": 0.2,
+  "sigma": 22
+ },
+ "outro": {
+  "kind": "blurOut",
+  "blur": 0.08,
+  "sigma": 8
+ },
+ "qa": {
+  "allow": [
+   {
+    "kind": "prop",
+    "a": "cheekPuff",
+    "b": ".head",
+    "why": "puffed cheeks: the spheres are half sunk into the face by design"
+   }
+  ]
+ }
+}

@@ -1,0 +1,803 @@
+ref_id,shot_no,start_s,length_s,size,subject,movement,angle,notes,confidence
+REF_001,1,0.0,3.067,close-up,"antagonist-type character, glowing chest number 847",unmeasured (full-frame change/low texture),eye-level frontal,cold-open hook: world rule shown on a body,medium
+REF_001,2,3.067,2.0,insert/object,chest number 673 on banana-costume character,pull-out,eye-level frontal,"rule demo montage; cam zoom -46.5% tx -2.5% ty -8.1% (chain, magnitude over-read)",medium
+REF_001,3,5.067,2.333,insert/object,chest number 936 on chain-wearing character,pull-out,eye-level frontal,rule demo montage; caption 'LEFT TO SAY'; cam zoom -18.7% tx -2.5% ty -1.5% (chain),medium
+REF_001,4,7.4,5.9,wide,"protagonist asleep in gaming chair, streamer room",push-in,slight high frontal symmetric,protagonist intro; cam zoom 16.1% tx 0.4% ty -8.9% (chain),medium
+REF_001,5,13.3,3.7,medium close-up,"protagonist yelling into mic, chest counter",static,slight low 3/4,"mouth wide, expressive; cam zoom 0.3% tx -0.1% ty -0.1% (chain)",medium
+REF_001,6,17.0,2.333,medium,"protagonist at mic, both arms up",push-in,eye-level frontal,gesture while talking; cam zoom 13.7% tx -0.3% ty -0.2% (chain),medium
+REF_001,7,19.333,0.9,wide,"podcast table with guests, ON AIR sign",static,high angle 3/4,location change; cam zoom -0.8% tx 0.0% ty 1.8% (direct),medium
+REF_001,8,20.233,0.833,close-up,protagonist laughing at mic,push-in,low frontal,big laugh face; cam zoom 3.1% tx 1.1% ty 0.3% (direct),medium
+REF_001,9,21.067,1.667,wide,"protagonist on couch with money stacks, city window",static,eye-level frontal symmetric,wealth montage; cam zoom -1.1% tx 0.2% ty 0.3% (direct),high
+REF_001,10,22.733,0.967,medium,"protagonist celebrating, arms up, money",static,low frontal,celebrate pose; cam zoom -0.4% tx -0.0% ty -0.2% (direct),medium
+REF_001,11,23.7,1.6,two-shot,"two bystanders staring, street",slow push-in,eye-level frontal,reaction cutaway; cam zoom 1.3% tx 0.6% ty 0.2% (chain),medium
+REF_001,12,25.3,0.833,establishing,"city street, tiny characters, sports car",slow push-in,eye-level,location; cam zoom 1.2% tx -0.1% ty 0.1% (direct),medium
+REF_001,13,26.133,2.067,over-the-shoulder,"headset and mic from behind protagonist, monitors",slow pull-out,OTS low,insert-like; cam zoom -1.3% tx -0.0% ty -0.0% (direct),medium
+REF_001,14,28.2,0.2,insert/object,chest screen glitching green,static/too short to measure,frontal,0.2 s flash shot; probable effect split,medium
+REF_001,15,28.4,2.133,insert/object,chest screen flashing orange/red,tilt/crane up,frontal,glitch beat; cam zoom 0.8% tx 0.5% ty 5.4% (chain),medium
+REF_001,16,30.533,0.6,medium close-up,"protagonist shocked, chest screen glitch",static,low frontal,shock face; cam zoom 0.1% tx -0.0% ty -0.0% (direct),medium
+REF_001,17,31.133,0.433,medium close-up,"protagonist shocked, counter reads 0",static/too short to measure,low frontal,"same framing as 16, counter change = the beat",medium
+REF_001,18,31.567,2.0,full,"protagonist running down hallway, seen from behind",push-in,eye-level rear,run cycle; cam zoom 6.7% tx 1.7% ty -0.6% (chain),medium
+REF_001,19,33.567,0.3,over-the-shoulder,baby from behind facing door,static/too short to measure,low rear,new character POV,medium
+REF_001,20,33.867,1.5,over-the-shoulder,protagonist in doorway past baby,pull-out,low (baby height),entrance; cam zoom -6.0% tx 0.4% ty -1.6% (chain),medium
+REF_001,21,35.367,1.5,medium,"baby sitting frontal, teddy",static,eye-level (baby height) frontal,reaction; cam zoom 0.0% tx -0.0% ty 0.0% (chain),medium
+REF_001,22,36.867,2.767,over-the-shoulder,"protagonist looking down at baby, frown",push-in,low angle past baby,emotional beat; cam zoom 6.6% tx 2.6% ty 3.0% (chain),medium
+REF_001,23,39.633,3.533,full,top-down protagonist kneeling with baby on floor,pull-out,high angle (bird's-eye),ending wide/high angle; cam zoom -10.3% tx 0.0% ty -1.3% (direct),high
+REF_002,1,0.0,1.3,establishing,"crowded street, aerial",slow push-in,high angle (aerial),cold-open world rule; cam zoom 2.4% tx -0.1% ty 0.3% (direct),medium
+REF_002,2,1.3,2.367,full,"cowboy walking toward camera, battery bar over head",unmeasured (full-frame change/low texture),eye-level frontal,rule demo montage,medium
+REF_002,3,3.667,1.8,close-up,"mohawk character smiling, battery over head",push-in,low frontal,rule demo; cam zoom 31.3% tx -0.4% ty -1.9% (chain),medium
+REF_002,4,5.467,1.467,close-up,"chef frowning, battery over head",handheld/shake,eye-level frontal,rule demo; cam zoom 0.4% tx 4.0% ty -0.3% (direct),high
+REF_002,5,6.933,2.267,full,"chef walking with pizza, street",static,eye-level 3/4,rule demo; cam zoom -0.0% tx -0.0% ty -0.0% (direct),medium
+REF_002,6,9.2,2.333,full,"student at desk in tiny room, framed by doorway",push-in,eye-level frontal,frame within frame; cam zoom 8.2% tx -0.1% ty 0.2% (direct),medium
+REF_002,7,11.533,2.133,full,protagonist asleep in bed,static,top-down (bird's-eye),protagonist intro; cam zoom 0.0% tx 0.0% ty -0.0% (direct),high
+REF_002,8,13.667,1.667,insert/object,glowing green 100% battery with lock above head,static,low frontal,key reveal; cam zoom -0.1% tx 0.1% ty -0.0% (chain),medium
+REF_002,9,15.333,2.267,full,"protagonist sitting up in bed, others' batteries behind",static,eye-level frontal symmetric,reveal; cam zoom -0.0% tx -0.0% ty 0.0% (chain),medium
+REF_002,10,17.6,2.633,wide,"night street, people sleeping on benches",pan/track right,high angle,world contrast; cam zoom -0.5% tx -7.5% ty -0.1% (direct),medium
+REF_002,11,20.233,2.167,full,empty bed in dark room,pan/track right,eye-level frontal,time montage; cam zoom -2.7% tx -37.1% ty -0.4% (chain),medium
+REF_002,12,22.4,1.967,over-the-shoulder,protagonist behind at trading monitors,static,OTS eye-level,work montage; cam zoom -0.0% tx 0.0% ty -0.0% (chain),medium
+REF_002,13,24.367,1.667,wide,"office, protagonist walking down central aisle",push-in,eye-level frontal symmetric,success montage; cam zoom 3.1% tx 0.1% ty -0.1% (direct),high
+REF_002,14,26.033,1.567,full,"protagonist rich, money stacks, chandelier",push-in,eye-level frontal symmetric,success peak; cam zoom 3.2% tx -0.0% ty -0.4% (chain),medium
+REF_002,15,27.6,0.767,insert/object,green locked battery,slow push-in,frontal,setup for twist; cam zoom 2.2% tx 0.0% ty 0.0% (direct),medium
+REF_002,16,28.367,0.633,insert/object,"battery turning red, particles",slow push-in,frontal,twist beat; cam zoom 1.5% tx 0.0% ty 0.0% (direct),medium
+REF_002,17,29.0,0.2,full,protagonist with red battery,static/too short to measure,eye-level frontal symmetric,twist,medium
+REF_002,18,29.2,1.233,medium close-up,"protagonist shocked, red light",push-in,low frontal,0.2 s shock flash; cam zoom 14.4% tx 0.1% ty -0.1% (chain),medium
+REF_002,19,30.433,1.733,full,protagonist collapsed on floor with money,static,high angle,fall; cam zoom 0.0% tx 0.0% ty 0.0% (direct),high
+REF_002,20,32.167,0.233,close-up,"protagonist face eyes closed, red battery above",static/too short to measure,eye-level frontal,detector split (battery colour flicker) 20-23 are one CU,medium
+REF_002,21,32.4,0.167,close-up,"same CU, battery flicker",static/too short to measure,eye-level frontal,split of 20,medium
+REF_002,22,32.567,0.2,close-up,"same CU, eyes open",static/too short to measure,eye-level frontal,split of 20,medium
+REF_002,23,32.767,0.733,close-up,"same CU, battery turns cyan",static,eye-level frontal,split of 20; cam zoom 0.0% tx 0.0% ty 0.0% (direct),medium
+REF_002,24,33.5,1.733,full,"protagonist standing, cyan battery",push-in,eye-level frontal,wake-up; cam zoom 17.7% tx 7.1% ty 3.6% (direct),high
+REF_002,25,35.233,1.267,over-the-shoulder,brother in hospital bed past protagonist,static,OTS,reveal; cam zoom -0.0% tx 0.0% ty -0.0% (direct),medium
+REF_002,26,36.5,1.633,medium,"protagonist seated beside bed, brother's chest battery",static,high 3/4,emotional; cam zoom 0.0% tx 0.5% ty -0.1% (direct),high
+REF_002,27,38.133,2.267,full,"brother in bed, battery charging, gaming desk behind",static,high angle,resolution; cam zoom -0.0% tx -0.0% ty -0.0% (direct),high
+REF_002,28,40.4,1.9,medium,protagonist hugging brother on bed,pull-out,high 3/4,ending embrace; cam zoom -18.8% tx -0.7% ty 0.6% (direct),high
+REF_003,1,0.0,0.167,full,"protagonist in bed under ceiling light strip, dark room",static/too short to measure,high angle frontal symmetric,cold open; dark,medium
+REF_003,2,0.167,1.767,medium,"protagonist sitting up in bed, same framing",slight drift,high frontal symmetric,0.17 s after #1; probable detector split on light flash; cam zoom -0.9% tx -2.1% ty -0.4% (chain),medium
+REF_003,3,1.933,2.033,establishing,"suburban street aerial, fog",pull-out,high angle (aerial) symmetric one-point perspective,world establishing; cam zoom -7.5% tx 1.8% ty -2.2% (direct),high
+REF_003,4,3.967,2.1,over-the-shoulder,protagonist from behind looking down street at walkers with numbers,push-in,OTS eye-level,"rule demo; cam zoom 53.3% tx -19.8% ty 1.4% (chain, magnitude over-read)",medium
+REF_003,5,6.067,1.333,group,"family of four on porch, numbers 4 above heads",static,eye-level frontal,rule demo; cam zoom 0.1% tx 0.0% ty -0.0% (direct),high
+REF_003,6,7.4,1.867,full,"old man in rocking chair with cat, number 1",slow push-in,eye-level frontal symmetric,rule demo; cam zoom 2.2% tx 0.4% ty 0.4% (direct),high
+REF_003,7,9.267,1.367,close-up,cat face (comic beat),tilt/crane down,eye-level frontal,insert punchline; cam zoom -2.5% tx 0.3% ty -11.1% (chain),medium
+REF_003,8,10.633,2.0,medium,"protagonist eating cereal alone, number 1",static,eye-level frontal,protagonist intro; cam zoom -0.4% tx 0.0% ty -0.2% (direct),high
+REF_003,9,12.633,1.733,wide,"blue house facade, locked-off",static,eye-level frontal symmetric,repetition device start (same frame reused 9-16); cam zoom 0.0% tx 0.0% ty 0.0% (direct),high
+REF_003,10,14.367,0.167,wide,same house facade,static/too short to measure,eye-level frontal symmetric,0.17 s; lighting flicker split,low
+REF_003,11,14.533,0.767,wide,same house facade,static,eye-level frontal symmetric,time-lapse repetition; cam zoom -0.0% tx 0.0% ty -0.0% (direct),medium
+REF_003,12,15.3,0.167,wide,same house facade,static/too short to measure,eye-level frontal symmetric,time-lapse repetition,medium
+REF_003,13,15.467,0.633,wide,"same house, protagonist in doorway number 0",static,eye-level frontal symmetric,repetition: character appears/disappears; cam zoom -0.0% tx 0.0% ty 0.0% (direct),medium
+REF_003,14,16.1,0.8,wide,"same house, empty door",static,eye-level frontal symmetric,repetition; cam zoom -0.0% tx -0.0% ty 0.0% (direct),medium
+REF_003,15,16.9,0.167,wide,same house darker,static/too short to measure,eye-level frontal symmetric,repetition,medium
+REF_003,16,17.067,2.167,wide,"same house, protagonist in doorway",push-in,eye-level frontal symmetric,0.17 s split; cam zoom 7.9% tx 4.6% ty -0.9% (direct),medium
+REF_003,17,19.233,1.633,close-up,"protagonist scratching head, red glowing 1 above",static,low frontal,confusion gesture; cam zoom -0.1% tx -0.1% ty -0.1% (chain),medium
+REF_003,18,20.867,2.367,over-the-shoulder,"neighbour house with figure in window, past protagonist",push-in,OTS,discovery; cam zoom 15.3% tx -0.0% ty 0.2% (direct),high
+REF_003,19,23.233,2.5,full,"protagonist running toward yellow house, number on door",static,eye-level rear,run; cam zoom 0.0% tx 0.0% ty 0.0% (direct),high
+REF_003,20,25.733,1.733,group,"family of three in doorway, numbers 3",static,eye-level frontal,group reaction; cam zoom -0.0% tx 0.1% ty 0.0% (direct),high
+REF_003,21,27.467,1.633,two-shot,"protagonist and dad at doorway, 3/4",static,eye-level 3/4,interaction; cam zoom -0.1% tx 0.1% ty -0.0% (chain),medium
+REF_003,22,29.1,1.133,close-up,"red-haired kid mouth open, number 2",static,low frontal,reaction; cam zoom 0.5% tx 0.5% ty -0.2% (direct),medium
+REF_003,23,30.233,2.4,two-shot,"protagonist and kid side by side, numbers 1 and 2",static,eye-level frontal,comparison; cam zoom -0.0% tx 0.2% ty -0.0% (direct),high
+REF_003,24,32.633,1.8,wide,blue house with dark figure in window,push-in,eye-level frontal symmetric,horror beat; cam zoom 9.6% tx 0.0% ty -0.1% (direct),high
+REF_003,25,34.433,1.433,insert/object,hand on door knob,unmeasured (full-frame change/low texture),eye-level,insert action,medium
+REF_003,26,35.867,1.667,wide,"empty living room, dark",unmeasured (full-frame change/low texture),eye-level frontal,search montage,medium
+REF_003,27,37.533,1.433,wide,"empty kitchen, dark",static,eye-level frontal,search montage; cam zoom -0.0% tx 0.0% ty -0.0% (direct),high
+REF_003,28,38.967,1.033,full,"protagonist at bottom of dark staircase, seen from above",static,high angle frontal symmetric,suspense; cam zoom -0.0% tx 0.0% ty -0.0% (direct),medium
+REF_003,29,40.0,0.3,full,same staircase framing,static/too short to measure,high angle frontal symmetric,repeat framing; caption beat,medium
+REF_003,30,40.3,3.467,wide,dark hallway with open door,push-in,eye-level frontal symmetric,POV-ish; cam zoom 11.0% tx 0.1% ty 0.3% (direct),medium
+REF_003,31,43.767,1.133,close-up,"protagonist hiding under bed, eyes visible",static,low (floor level),hide; cam zoom 0.0% tx 0.0% ty 0.0% (direct),medium
+REF_003,32,44.9,2.1,medium,"wardrobe doors, protagonist head bottom of frame",static,eye-level frontal,hide; cam zoom 0.9% tx -0.0% ty 0.3% (chain),medium
+REF_003,33,47.0,2.167,close-up,"protagonist teeth gritted, scared, ghost behind",slow pull-out,low frontal,scare reveal; cam zoom -1.7% tx -0.1% ty -0.2% (direct),high
+REF_003,34,49.167,1.733,over-the-shoulder,protagonist (red-lit) facing two shadow figures in doorway,push-in,OTS,horror reveal; cam zoom 6.4% tx -1.0% ty 0.4% (chain),medium
+REF_003,35,50.9,2.2,full,protagonist from behind climbing stairs with friend,unmeasured (full-frame change/low texture),eye-level rear,follow,low
+REF_003,36,53.1,2.133,full,"protagonist bursting out of door, arms out",push-in,eye-level frontal,exit action; cam zoom 6.8% tx -1.8% ty 3.3% (direct),high
+REF_003,37,55.233,2.4,medium close-up,"protagonist outside at dusk, red glowing 2 above",pull-out,low frontal,reveal; cam zoom -5.2% tx 1.3% ty -0.9% (chain),medium
+REF_003,38,57.633,1.733,wide,house exterior at dusk,static,eye-level frontal symmetric,time passing; cam zoom 0.0% tx -0.0% ty -0.0% (chain),medium
+REF_003,39,59.367,1.933,medium,"protagonist carrying boxes, house with figures in windows behind",static,eye-level frontal,move-out; cam zoom 0.0% tx -0.0% ty 0.0% (direct),high
+REF_003,40,61.3,2.233,wide,"moving truck, new family arriving",static,eye-level 3/4,new arrivals; cam zoom -0.0% tx -0.0% ty 0.0% (direct),high
+REF_003,41,63.533,3.7,group,"new family (dad, mum, kid) numbers 5",static,eye-level frontal symmetric,group intro; cam zoom -0.0% tx -0.0% ty -0.0% (direct),high
+REF_003,42,67.233,1.033,full,"protagonist walking past house, number 0",static,eye-level 3/4,walk; cam zoom -0.8% tx 1.8% ty -0.0% (direct),medium
+REF_003,43,68.267,1.833,close-up,"protagonist face frowning, headphones",static,eye-level frontal,reaction; cam zoom 1.0% tx -0.5% ty -0.1% (chain),medium
+REF_003,44,70.1,1.9,medium,upstairs window with creature waving,static,eye-level frontal symmetric,ending scare stinger; cam zoom 0.0% tx 0.0% ty 0.0% (direct),high
+REF_003,45,72.0,0.033,n/a,end-of-file artifact (1-2 frames),n/a,n/a,not on contact sheet,high
+REF_004,1,0.0,3.933,establishing,"old house at dusk, bare trees, ghost figure on porch","push-in (continuous dolly wide-to-porch, ~4-5x over 3.9 s, fast start then ease-out)",eye-level frontal symmetric,"cinematic cold open, long hold; validated visually; cam zoom 451.8% tx 6.0% ty 1.6% (chain, magnitude over-read)",high
+REF_004,2,3.933,4.467,full,"boy with backpack and nurse mum walking past porch, old man behind",push-in,eye-level 3/4,"character intro, shallow DOF; cam zoom 20.9% tx 0.0% ty 0.8% (chain)",medium
+REF_004,3,8.4,0.383,wide,"house facade day, kids passing, old man on porch",static/too short to measure,eye-level 3/4,repetition device start,medium
+REF_004,4,8.783,0.083,wide,"same framing, dusk grade",static/too short to measure,eye-level 3/4,"time-lapse via regrade, 0.38 s",medium
+REF_004,5,8.867,2.7,wide,"same framing, night grade",push-in,eye-level 3/4,"time-lapse step, 0.09 s; cam zoom 23.5% tx 0.5% ty 0.1% (direct)",high
+REF_004,6,11.567,1.367,wide,"house under red sky, old man waving",static,eye-level 3/4,ominous beat; cam zoom 0.3% tx -0.1% ty -0.0% (direct),high
+REF_004,7,12.933,3.333,two-shot,mum ruffling boy's hair at front door,push-in,eye-level 3/4,warm family beat; cam zoom 10.1% tx 1.9% ty 0.7% (chain),medium
+REF_004,8,16.267,5.067,over-the-shoulder,boy at bedroom window pulling curtain,push-in,eye-level rear 3/4,look out; cam zoom 6.0% tx 1.3% ty 0.7% (chain),medium
+REF_004,9,21.333,3.467,wide,"dark porch door, figure barely visible",push-in,"eye-level frontal symmetric, tele feel","POV-like look; cam zoom 348.2% tx -1.0% ty 0.9% (chain, magnitude over-read)",medium
+REF_004,10,24.8,0.667,close-up,"boy scared, big eyes, blue light",pan/track left,eye-level frontal,fear reaction; cam zoom -1.2% tx 6.8% ty 2.6% (direct),medium
+REF_004,11,25.467,2.3,close-up,same CU tighter,pull-out,eye-level frontal,punch-in on same angle; cam zoom -7.7% tx -5.6% ty -1.9% (chain),medium
+REF_004,12,27.767,0.883,medium,boy looking down at phone on bed,static,high angle,insert of action; cam zoom -0.1% tx 0.0% ty -0.3% (direct),medium
+REF_004,13,28.65,2.333,medium,"boy looking at phone glow, frown",static,eye-level frontal,phone light on face; cam zoom 0.1% tx 0.2% ty 1.2% (chain),medium
+REF_004,14,30.983,2.483,medium,"neighbour woman at window with phone, hand on mouth",static,eye-level frontal framed by window,cross-cut call; cam zoom 0.0% tx 0.0% ty 0.1% (direct),high
+REF_004,15,33.467,5.067,over-the-shoulder,"hand on curtain, house across street",tilt/crane down,OTS,look out; cam zoom 5.1% tx 0.2% ty -36.4% (chain),medium
+REF_004,16,38.533,2.633,close-up,boy peeking from behind curtain,static,eye-level frontal,fear; cam zoom -0.1% tx -0.0% ty -0.0% (direct),high
+REF_004,17,41.167,2.567,medium,"boy holding phone, frown",static,eye-level frontal,dialogue beat; cam zoom -0.2% tx -0.1% ty 0.4% (chain),medium
+REF_004,18,43.733,5.067,over-the-shoulder,ghost old man in street seen through window past boy,slow push-in,OTS,reveal; cam zoom 2.4% tx -0.8% ty 0.1% (direct),high
+REF_004,19,48.8,4.167,medium,boy standing in dark room,pan/track right,eye-level frontal symmetric,hold before scare; cam zoom -3.6% tx -8.3% ty -1.4% (chain),medium
+REF_004,20,52.967,5.067,two-shot,"boy with phone, grinning ghost looming behind",push-in,eye-level frontal,jump-scare composition; cam zoom 18.6% tx -2.6% ty 2.1% (chain),medium
+REF_004,21,58.033,5.067,wide,"house at night, lit window",push-in,low angle frontal,"calm beat; cam zoom 225.9% tx 3.2% ty 11.3% (chain, magnitude over-read)",medium
+REF_004,22,63.1,3.133,full,"old man at door arms raised, boy foreground",slow pull-out,eye-level frontal,confrontation; cam zoom -1.8% tx 0.7% ty 0.1% (chain),medium
+REF_004,23,66.233,4.7,over-the-shoulder,grinning creature face past boy,push-in,OTS,scare; cam zoom 23.1% tx -0.1% ty 0.9% (chain),medium
+REF_004,24,70.933,2.133,medium,"boy gripping window frame, teeth gritted",push-in,eye-level 3/4,fear; cam zoom 11.0% tx 5.2% ty -0.6% (direct),high
+REF_004,25,73.067,4.133,full,old man silhouette from behind in dark,static,eye-level rear,mystery; cam zoom 0.1% tx -0.5% ty -0.1% (chain),medium
+REF_004,26,77.2,0.167,insert/object,smoke cloud filling frame,static/too short to measure,frontal,transition texture,medium
+REF_004,27,77.367,0.767,insert/object,smoke cloud,static,frontal,0.17 s split of 26; cam zoom 0.0% tx 0.0% ty -0.0% (chain),medium
+REF_004,28,78.133,5.067,full,"ghost old man waving, glowing, fog",push-in,eye-level frontal symmetric,ghost reveal; cam zoom 9.5% tx 0.6% ty 1.9% (chain),medium
+REF_004,29,83.2,5.067,two-shot,"boy eating cereal, mum in background",push-in,eye-level 3/4,morning-after calm; cam zoom 15.0% tx 0.8% ty 0.6% (direct),high
+REF_004,30,88.267,2.217,medium,"boy eating cereal close, frontal",push-in,eye-level frontal,reaction; cam zoom 8.8% tx -4.8% ty 0.3% (chain),medium
+REF_004,31,90.483,2.85,wide,"boarded house FOR SALE, skeleton in window, framed through window",push-in,eye-level frontal,framed reveal; cam zoom 8.7% tx 0.0% ty -0.0% (chain),medium
+REF_004,32,93.333,2.833,full,"boy possessed, glowing eyes, arms raised in front of pink house",pull-out,low angle frontal symmetric,twist ending stinger; cam zoom -45.4% tx -0.1% ty -0.1% (direct),high
+REF_005,1,0.0,2.233,establishing,city block aerial with neon store and queue,push-in,high angle (aerial),cold open world; cam zoom 19.7% tx 6.5% ty -6.6% (chain),medium
+REF_005,2,2.233,2.833,group,"crowd queueing, protagonist sitting in folding chair",push-in,eye-level frontal,"world/premise; cam zoom 54.5% tx -1.1% ty -2.9% (chain, magnitude over-read)",medium
+REF_005,3,5.067,2.3,close-up,"protagonist smiling, headphones",push-in,low frontal,protagonist intro; cam zoom 12.1% tx 0.0% ty 0.1% (chain),medium
+REF_005,4,7.367,2.767,two-shot,two boys from behind watching sunset field,slow push-in,eye-level rear,"backstory, warm grade; cam zoom 1.5% tx 0.0% ty -0.1% (direct)",high
+REF_005,5,10.133,5.067,two-shot,two boys holding firefly jar,push-in,eye-level frontal 3/4,bond beat; cam zoom 5.3% tx 1.9% ty 5.3% (chain),medium
+REF_005,6,15.2,1.567,insert/object,firefly in tall grass,slight drift,low angle (ground),motif insert; cam zoom -0.7% tx 0.0% ty -2.0% (direct),high
+REF_005,7,16.767,2.833,over-the-shoulder,"friend in fg, protagonist gaming at desk in bg",static,OTS,room establishing; cam zoom -0.2% tx 0.2% ty 0.0% (chain),medium
+REF_005,8,19.6,2.467,insert/object,game case on wall,static,eye-level frontal,prop insert; cam zoom -0.0% tx -0.0% ty -0.0% (direct),high
+REF_005,9,22.067,2.6,two-shot,"boys facing each other in gaming room, pinky promise",static,eye-level OTS-ish,promise beat; cam zoom 0.1% tx -0.1% ty 0.0% (direct),high
+REF_005,10,24.667,2.233,two-shot,"protagonist smiling eyes closed, friend in fg",handheld/shake,low angle,warm beat; cam zoom -0.3% tx 2.3% ty 1.2% (chain),medium
+REF_005,11,26.9,2.833,group,"friend in hospital bed, protagonist and doctor",static,eye-level 3/4,illness turn; cam zoom 0.1% tx -0.1% ty 0.0% (direct),high
+REF_005,12,29.733,2.267,two-shot,"bald friend in bed smiling, protagonist beside",static,eye-level 3/4,illness; cam zoom 0.4% tx 0.1% ty 0.0% (direct),high
+REF_005,13,32.0,2.8,full,"bald friend in wheelchair by window, framed through door",push-in,eye-level frame-in-frame,decline; cam zoom 6.6% tx 0.1% ty 0.2% (direct),high
+REF_005,14,34.8,2.133,close-up,"friend lying in bed eyes closed, hand on blanket",static,high angle,death beat; cam zoom 0.1% tx 0.0% ty 0.1% (direct),high
+REF_005,15,36.933,3.667,insert/object,"console on shelf, shallow DOF",slow push-in,eye-level,grief montage; cam zoom 1.4% tx -0.2% ty -0.1% (chain),medium
+REF_005,16,40.6,5.6,full,protagonist reaching to shelf in dark room,static,eye-level 3/4,action; cam zoom 1.1% tx 0.1% ty 0.2% (chain),medium
+REF_005,17,46.2,2.567,insert/object,framed photo of friend with firefly jar,push-in,eye-level,memory insert; cam zoom 19.5% tx -0.1% ty 0.1% (direct),high
+REF_005,18,48.767,2.233,insert/object,window at night with glowing firefly,push-in,eye-level frontal,motif returns; cam zoom 3.1% tx 0.1% ty -0.1% (direct),high
+REF_005,19,51.0,2.833,insert/object,"photo frame on desk, firefly behind",static,eye-level 3/4 shallow DOF,motif; cam zoom 0.3% tx -0.0% ty 0.0% (chain),medium
+REF_005,20,53.833,1.933,extreme close-up,"protagonist crying, firefly on nose",slow pull-out,eye-level frontal,emotional peak; cam zoom -2.8% tx -0.1% ty 0.2% (direct),high
+REF_005,21,55.767,3.133,wide,protagonist gaming alone in dark room,static,eye-level 3/4,aftermath; cam zoom -0.0% tx -0.0% ty -0.0% (direct),high
+REF_005,22,58.9,2.067,over-the-shoulder,"playing game on TV, two chairs",push-in,OTS,ritual; cam zoom 8.3% tx 6.4% ty 0.8% (chain),medium
+REF_005,23,60.967,3.0,full,"protagonist in gaming chair holding controller, firefly near",static,eye-level 3/4,ritual; cam zoom 0.5% tx -0.5% ty 0.0% (direct),high
+REF_005,24,63.967,2.5,insert/object,"firefly on empty chair, sunset window",pan/track right,eye-level,"empty chair motif; cam zoom 2.4% tx -42.1% ty 11.9% (chain, magnitude over-read)",medium
+REF_005,25,66.467,6.267,wide,"protagonist in chair beside empty red chair, sunset",pull-out,eye-level 3/4,"ending hold on empty chair; cam zoom -57.3% tx 11.1% ty 6.4% (chain, magnitude over-read)",medium
+REF_006,1,0.0,3.1,establishing,"game store in parking lot, palm trees",slow push-in (~12-15%),eye-level frontal symmetric,cold open location; validated visually; cam zoom 11.5% tx 0.4% ty -0.0% (chain),high
+REF_006,2,3.1,1.967,insert/object,game poster with DELAYED sign,static,eye-level frontal,premise insert; cam zoom -0.0% tx -0.0% ty -0.0% (direct),high
+REF_006,3,5.067,2.433,close-up,"unshaven man with tired eyes, controller shirt",static,low frontal,protagonist intro; cam zoom -0.0% tx 0.0% ty -0.0% (direct),high
+REF_006,4,7.5,0.5,full,"man on couch amid chip bags, window behind",static/too short to measure,eye-level frontal symmetric,repetition device start (same frame 4-10),medium
+REF_006,5,8.0,0.4,full,"same couch framing, weather changes in window",static/too short to measure,eye-level frontal symmetric,time-lapse step,medium
+REF_006,6,8.4,0.333,full,"same couch framing, rain",static/too short to measure,eye-level frontal symmetric,time-lapse step 0.33 s,medium
+REF_006,7,8.733,0.167,full,"same couch framing, body wider",static/too short to measure,eye-level frontal symmetric,time-lapse step 0.57 s,medium
+REF_006,8,8.9,0.333,full,"same couch framing, brighter",static/too short to measure,eye-level frontal symmetric,time-lapse step 0.33 s,medium
+REF_006,9,9.233,0.3,full,"same couch framing, darker",static/too short to measure,eye-level frontal symmetric,time-lapse step 0.3 s,medium
+REF_006,10,9.533,0.6,full,same couch framing,static,eye-level frontal symmetric,time-lapse step; cam zoom -0.1% tx -0.0% ty -0.1% (direct),medium
+REF_006,11,10.133,1.567,medium,"man pushed into couch corner, chips everywhere, grinning",static,eye-level 3/4,gag payoff; cam zoom 0.0% tx 0.0% ty -0.0% (direct),high
+REF_006,12,11.7,1.333,wide,two block armies on green hills,slow pull-out,high angle,world-change montage; cam zoom -2.4% tx 3.3% ty -2.1% (chain),medium
+REF_006,13,13.033,2.167,full,soldiers waving white flags,static,low angle,montage; cam zoom 0.8% tx 0.3% ty -0.8% (chain),medium
+REF_006,14,15.2,1.733,wide,"presidential rally stage, crowd from behind",static,low angle frontal,montage gag; cam zoom -0.4% tx -0.0% ty -0.1% (direct),high
+REF_006,15,16.933,3.333,two-shot,kid and stern teacher at chalkboard,slow push-in,eye-level frontal,montage gag; cam zoom 1.3% tx -0.3% ty -0.4% (direct),high
+REF_006,16,20.267,1.733,full,graduate in cap and gown,unmeasured (full-frame change/low texture),low angle frontal,montage gag,medium
+REF_006,17,22.0,1.533,group,teacher with cheering kids,slow pull-out,eye-level frontal,montage gag; cam zoom -2.2% tx 0.5% ty 0.4% (direct),high
+REF_006,18,23.533,1.8,insert/object,cloning tube in lab,push-in,eye-level frontal symmetric,montage gag; cam zoom 15.7% tx -0.4% ty 1.6% (chain),medium
+REF_006,19,25.333,1.6,group,block creatures queueing outside store,static,eye-level frontal,montage gag; cam zoom 0.0% tx -0.0% ty 0.0% (direct),high
+REF_006,20,26.933,3.467,close-up,man in red hoodie looking at phone,slow pull-out,low frontal,montage; cam zoom -1.5% tx -0.2% ty -0.2% (chain),medium
+REF_006,21,30.4,1.633,group,family screaming hands on face,handheld/shake,eye-level frontal,reaction gag; cam zoom -0.0% tx -0.3% ty -0.1% (direct),high
+REF_006,22,32.033,0.767,full,scientist inside neon time portal ring,static,eye-level frontal symmetric,sci-fi beat; cam zoom 0.1% tx -0.0% ty 0.0% (direct),medium
+REF_006,23,32.8,0.767,full,portal ring swirling (scientist gone),static,eye-level frontal symmetric,"same frame, state change; cam zoom 0.1% tx -0.0% ty 0.0% (direct)",medium
+REF_006,24,33.567,1.9,over-the-shoulder,spiky-haired character from behind facing portal swirl,push-in,OTS,POV into portal; cam zoom 3.5% tx -0.6% ty 0.2% (chain),medium
+REF_006,25,35.467,1.0,over-the-shoulder,two scientists from behind at vault portal,static,OTS rear,setup; cam zoom 0.0% tx 0.0% ty -0.0% (direct),medium
+REF_006,26,36.467,0.233,insert/object,portal flash white with silhouettes,static/too short to measure,frontal symmetric,flash 0.23 s,medium
+REF_006,27,36.7,2.0,insert/object,portal swirl empty,static,frontal symmetric,payoff (never came back); cam zoom 0.0% tx 0.0% ty 0.0% (direct),high
+REF_006,28,38.7,1.833,establishing,game store at dawn,static,eye-level 3/4,time skip; cam zoom -0.0% tx 0.0% ty -0.0% (direct),high
+REF_006,29,40.533,1.567,group,whole town crowd crying (tear streams),static,high angle,group reaction; cam zoom 0.0% tx 0.0% ty -0.0% (chain),medium
+REF_006,30,42.1,1.667,wide,row of cars with headlights,static,low angle,gag; cam zoom 0.4% tx -0.0% ty 0.1% (direct),high
+REF_006,31,43.767,1.833,group,crowd with grandma cheering,static,eye-level frontal,reaction; cam zoom -0.1% tx -0.1% ty -0.0% (chain),medium
+REF_006,32,45.6,1.467,close-up,man from behind getting off couch,static,eye-level rear,action start; cam zoom 0.4% tx -0.2% ty 0.1% (chain),medium
+REF_006,33,47.067,2.533,full,"man walking down path toward camera, store behind",static,eye-level frontal symmetric,walk; cam zoom -0.0% tx 0.0% ty 0.0% (chain),medium
+REF_006,34,49.6,1.333,full,man from behind entering house door,static,eye-level rear symmetric,ending callback gag; cam zoom 0.0% tx 0.0% ty 0.0% (direct),high
+REF_007,1,0.0,1.983,establishing,"school gym hall with stage, chairs",push-in,high angle frontal symmetric,cold open location; cam zoom 3.5% tx 0.0% ty -0.0% (direct),high
+REF_007,2,1.983,2.083,group,"kids lined up at stage, red-haired kid and protagonist behind podium",push-in,low angle frontal,premise; cam zoom 4.9% tx -0.2% ty -0.2% (direct),high
+REF_007,3,4.067,2.2,insert/object,empty wooden podium on stage,handheld/shake,eye-level frontal,anticipation insert; cam zoom 0.7% tx -0.3% ty 1.3% (chain),medium
+REF_007,4,6.267,1.5,full,kid in cloud outfit posing (flying power),tilt/crane down,low angle frontal,power demo montage; cam zoom -1.7% tx -0.1% ty -8.0% (chain),medium
+REF_007,5,7.767,1.0,group,"girl lifting podium overhead, flying kid, cheering kids",static,eye-level frontal,power demo; cam zoom -1.0% tx -0.3% ty 0.2% (direct),medium
+REF_007,6,8.767,0.733,full,protagonist walking to podium,pan/track right,eye-level 3/4,turn begins; cam zoom 2.5% tx -15.1% ty 0.6% (direct),medium
+REF_007,7,9.5,0.5,close-up,protagonist smiling behind podium,static/too short to measure,eye-level frontal,0.5 s then repeat,medium
+REF_007,8,10.0,1.917,close-up,same CU,handheld/shake,eye-level frontal,split/held CU; cam zoom 0.7% tx -0.2% ty -2.0% (direct),medium
+REF_007,9,11.917,1.9,group,"line of kids standing on stage, antagonist with flame",push-in,eye-level frontal,audience; cam zoom 6.1% tx -0.1% ty 0.0% (direct),high
+REF_007,10,13.817,1.733,wide,"seated audience silent, dark hall",static,eye-level frontal symmetric,silence beat; cam zoom 0.0% tx 0.0% ty 0.0% (direct),high
+REF_007,11,15.55,1.75,close-up,"antagonist laughing in seat, kids laughing",static,low frontal,mockery reaction; cam zoom -0.1% tx 0.0% ty 0.0% (direct),high
+REF_007,12,17.3,1.55,over-the-shoulder,"antagonist's shoulder fg, protagonist at podium in bg",static,OTS,power dynamic; cam zoom -0.2% tx 0.0% ty 0.2% (chain),medium
+REF_007,13,18.85,1.717,group,kids laughing at camera,static,eye-level frontal,mockery group; cam zoom 0.0% tx -0.0% ty -0.1% (direct),high
+REF_007,14,20.567,1.233,group,"same kids, smirking",static,eye-level frontal,reaction; cam zoom -0.7% tx 0.7% ty -0.1% (chain),medium
+REF_007,15,21.8,1.083,close-up,"antagonist smirking, hand on chin",handheld/shake,low frontal,taunt; cam zoom -0.2% tx 0.1% ty -0.8% (direct),medium
+REF_007,16,22.883,1.567,medium close-up,protagonist sad behind podium,slow push-in,eye-level frontal,hurt reaction; cam zoom 2.2% tx -1.6% ty 1.7% (chain),medium
+REF_007,17,24.45,1.017,wide,kids arguing on playground with watchtower,static,high angle,montage; cam zoom 0.0% tx 0.0% ty 0.0% (direct),medium
+REF_007,18,25.467,1.517,full,protagonist walking down street alone,slow pull-out,eye-level frontal symmetric one-point,walk montage; cam zoom -2.4% tx -0.1% ty 0.1% (direct),high
+REF_007,19,26.983,0.783,full,protagonist walking up hill path,static,high angle,walk montage; cam zoom 0.0% tx -0.0% ty 0.0% (direct),medium
+REF_007,20,27.767,1.217,full,protagonist from behind walking into tunnel,slow push-in,eye-level rear symmetric,walk montage; cam zoom 2.8% tx 0.0% ty 0.0% (direct),medium
+REF_007,21,28.983,1.85,over-the-shoulder,protagonist drawing maps at desk with lamp,push-in,OTS high,practice montage; cam zoom 9.7% tx -0.8% ty 0.2% (chain),medium
+REF_007,22,30.833,3.317,wide,protagonist walking down street at night,static,eye-level frontal symmetric one-point,walk montage; cam zoom -0.0% tx -0.0% ty -0.0% (direct),high
+REF_007,23,34.15,1.567,close-up,protagonist eyes closed smiling under lamp,push-in,low frontal,calm; cam zoom 10.7% tx -1.7% ty 0.7% (chain),medium
+REF_007,24,35.717,1.75,two-shot,"protagonist fg, antagonist with fire in hand",handheld/shake,eye-level OTS,taunt; cam zoom 0.0% tx 2.8% ty 0.4% (direct),high
+REF_007,25,37.467,1.717,full,antagonist holding flame at night street,static,low angle 3/4,smirk; cam zoom -0.1% tx 0.0% ty -0.0% (direct),high
+REF_007,26,39.183,2.367,establishing,"empty street daytime, one-point",static,eye-level frontal symmetric,time skip; cam zoom 0.1% tx -0.0% ty 0.0% (chain),medium
+REF_007,27,41.55,0.733,close-up,"protagonist smiling, hand wave",static,eye-level 3/4,day; cam zoom -0.1% tx 0.0% ty -0.5% (direct),medium
+REF_007,28,42.283,1.567,group,"kids in fog, groping",unmeasured (full-frame change/low texture),eye-level frontal,fog arrives,medium
+REF_007,29,43.85,1.417,close-up,"antagonist reaching hand to camera, smug",static,eye-level frontal,power fails; cam zoom 0.4% tx 0.7% ty 0.0% (chain),medium
+REF_007,30,45.267,1.5,full,strong girl standing confused in fog,push-in,eye-level frontal,power fails; cam zoom 3.9% tx 2.2% ty 4.1% (chain),medium
+REF_007,31,46.767,0.333,wide,"white fog, nothing visible",static/too short to measure,eye-level,empty frame for 'NOTHING',medium
+REF_007,32,47.1,0.1,wide,flying kid stuck in tree in fog,static/too short to measure,eye-level frontal,gag,medium
+REF_007,33,47.2,1.75,full,"same tree, closer",tilt/crane up,eye-level frontal,punch-in on same subject; cam zoom 1.4% tx -0.1% ty 7.7% (chain),medium
+REF_007,34,48.95,1.05,group,"kids walking lost in fog, one-point road",push-in,eye-level frontal symmetric,lost; cam zoom 13.9% tx -0.1% ty -0.3% (chain),medium
+REF_007,35,50.0,0.617,group,same framing,unmeasured (full-frame change/low texture),eye-level frontal symmetric,split/repeat,low
+REF_007,36,50.617,1.533,close-up,"protagonist neutral, determined",static,eye-level frontal,turning point; cam zoom -0.2% tx -0.5% ty 0.0% (direct),high
+REF_007,37,52.15,3.683,medium,"antagonist panicking, fingers in mouth",unmeasured (full-frame change/low texture),eye-level frontal,role reversal,medium
+REF_007,38,55.833,2.65,close-up,"antagonist whispering, hands clasped",handheld/shake,low angle,plea; cam zoom -0.8% tx 0.1% ty -3.2% (chain),medium
+REF_007,39,58.483,1.517,two-shot,antagonist from behind facing protagonist in fog,push-in,eye-level 3/4,confrontation; cam zoom 7.3% tx -5.1% ty 0.1% (chain),medium
+REF_007,40,60.0,0.417,two-shot,same two-shot,static/too short to measure,eye-level 3/4,hold,medium
+REF_007,41,60.417,0.833,insert/object,two hands reaching to hold,static,eye-level,hand-hold insert; cam zoom 0.2% tx -0.5% ty -0.1% (chain),medium
+REF_007,42,61.25,1.417,medium,"protagonist smiling, offering hand",handheld/shake,eye-level frontal,payoff; cam zoom -0.6% tx -0.7% ty -0.2% (direct),high
+REF_007,43,62.667,0.35,group,protagonist leading line of kids down foggy street,static/too short to measure,eye-level 3/4,tracking line; 43-53 likely one shot split by fog/light flicker,medium
+REF_007,44,63.017,0.4,group,"same line, darker",static/too short to measure,eye-level 3/4,flicker split,low
+REF_007,45,63.417,0.133,group,same line,static/too short to measure,eye-level 3/4,flicker split,low
+REF_007,46,63.55,0.083,group,same line,static/too short to measure,eye-level 3/4,flicker split,low
+REF_007,47,63.633,0.417,group,"same line, dark",static/too short to measure,eye-level 3/4,flicker split,low
+REF_007,48,64.05,1.133,group,same line,static,eye-level 3/4,flicker split; cam zoom 0.5% tx -0.1% ty -0.0% (direct),medium
+REF_007,49,65.183,0.4,group,same line,static/too short to measure,eye-level 3/4,flicker split,low
+REF_007,50,65.583,0.133,group,same line,static/too short to measure,eye-level 3/4,flicker split,low
+REF_007,51,65.717,0.083,group,same line,static/too short to measure,eye-level 3/4,flicker split,low
+REF_007,52,65.8,0.417,group,same line dark,static/too short to measure,eye-level 3/4,flicker split,low
+REF_007,53,66.217,2.967,group,same line,pull-out,eye-level 3/4,flicker split; cam zoom -4.3% tx 0.1% ty 0.3% (chain),medium
+REF_007,54,69.183,5.3,two-shot,"protagonist and antagonist side by side, antagonist smiling",handheld/shake,eye-level 3/4,reconciliation; cam zoom 0.1% tx 0.0% ty -1.1% (direct),high
+REF_007,55,74.483,1.733,establishing,"street at dusk, fog clearing",static,eye-level frontal symmetric,time skip; cam zoom -0.0% tx -0.0% ty -0.0% (direct),high
+REF_007,56,76.217,2.733,group,protagonist from behind facing grateful parents at house,static,eye-level OTS,thanks; cam zoom 0.2% tx -0.1% ty -0.1% (chain),medium
+REF_007,57,78.95,1.65,over-the-shoulder,antagonist walking toward protagonist,slow push-in,eye-level OTS,final exchange; cam zoom 1.3% tx -0.1% ty 0.2% (chain),medium
+REF_007,58,80.6,1.65,close-up,antagonist sly smile,handheld/shake,eye-level frontal,'softly' line; cam zoom -1.0% tx 0.1% ty -2.2% (direct),high
+REF_007,59,82.25,1.05,close-up,protagonist smiling,static,eye-level frontal,warm reply; cam zoom 1.0% tx -0.0% ty 0.0% (direct),medium
+REF_007,60,83.3,1.783,group,kids gathered on street at dusk around protagonist,static,high angle frontal,community; cam zoom 0.0% tx -0.0% ty 0.0% (chain),medium
+REF_007,61,85.083,3.267,close-up,"protagonist smiling, no caption","crane-out (CU to aerial, ~1.5 s, then hold)",eye-level frontal,silent end hold; validated visually,high
+REF_008,1,0.0,0.883,wide,"protagonist walking on sidewalk, health bar over head, street",push-in,eye-level 3/4,cold open; rule shown; cam zoom 3.9% tx -0.0% ty 0.1% (direct),medium
+REF_008,2,0.883,1.933,two-shot,"two passers-by walking, health bars",unmeasured (full-frame change/low texture),eye-level 3/4,rule demo,medium
+REF_008,3,2.817,1.217,close-up,"protagonist smiling, green bar above head",push-in,low frontal,rule demo; cam zoom 6.1% tx 0.4% ty -0.4% (direct),medium
+REF_008,4,4.033,1.217,medium close-up,"kid with arm sling grimacing, red bar, sweat drop",push-in,low frontal,rule demo (hurt); cam zoom 7.2% tx -0.2% ty 0.4% (direct),medium
+REF_008,5,5.25,0.8,full,"girl with knee bandage walking, bar",static,eye-level frontal,rule demo; cam zoom 0.0% tx 0.0% ty 0.0% (direct),medium
+REF_008,6,6.05,1.117,medium,"girl sitting smiling, bar",handheld/shake,low frontal,rule demo; cam zoom 1.1% tx -0.5% ty 0.6% (direct),medium
+REF_008,7,7.167,1.867,full,"kid on bike with helmet, yellow bar",pan/track right,eye-level frontal,rule demo; cam zoom 2.6% tx -15.0% ty 0.2% (chain),medium
+REF_008,8,9.033,1.25,medium,"protagonist standing frowning, bar",static,eye-level frontal,protagonist intro; cam zoom -1.0% tx -0.3% ty -0.7% (direct),medium
+REF_008,9,10.283,1.933,group,"three kids walking, bars",lateral track with walkers,eye-level 3/4,"crowd; validated visually; cam zoom 16.5% tx -78.4% ty -0.4% (chain, magnitude over-read)",high
+REF_008,10,12.217,2.35,over-the-shoulder,protagonist past girl's head,static,OTS,dialogue; cam zoom -0.3% tx -0.4% ty 0.0% (direct),high
+REF_008,11,14.567,1.183,full,protagonist from behind walking away on sidewalk,static,eye-level rear,isolation; cam zoom -0.2% tx 0.9% ty -2.0% (chain),medium
+REF_008,12,15.75,4.983,medium,football kid walking in school hallway with others,pull-out,eye-level frontal,second character intro; cam zoom -28.5% tx 0.5% ty -2.2% (chain),medium
+REF_008,13,20.733,2.35,full,football kid alone at library table,slow push-in,eye-level 3/4,isolation; cam zoom 2.1% tx 0.0% ty 0.0% (chain),medium
+REF_008,14,23.083,1.483,wide,empty football field,slow push-in,eye-level one-point,location cutaway (caption lags picture); cam zoom 1.2% tx 0.0% ty 0.1% (direct),high
+REF_008,15,24.567,2.567,two-shot,football kid laughing with friend at lockers,static,low 3/4,mask smile; cam zoom 0.8% tx -0.2% ty 2.0% (chain),medium
+REF_008,16,27.133,3.95,wide,kid at kitchen table with mum,static,high angle,home life; cam zoom -0.3% tx -0.2% ty -0.1% (chain),medium
+REF_008,17,31.083,2.2,close-up,"protagonist worried, bar above",static,eye-level frontal,reaction; cam zoom -0.6% tx 0.1% ty 1.8% (chain),medium
+REF_008,18,33.283,1.2,wide,library room establishing,static,eye-level frontal,location; cam zoom -0.0% tx -0.0% ty 0.0% (direct),medium
+REF_008,19,34.483,2.3,wide,protagonist approaching football kid at table,static,eye-level 3/4,approach; cam zoom -0.0% tx -0.0% ty 0.0% (direct),high
+REF_008,20,36.783,2.467,over-the-shoulder,protagonist past football kid's shoulder,static,OTS,dialogue; cam zoom 0.0% tx 0.0% ty 0.0% (direct),high
+REF_008,21,39.25,0.85,over-the-shoulder,football kid with lunchbox past protagonist,static,OTS reverse,shot/reverse-shot; cam zoom 1.0% tx 0.1% ty 0.1% (chain),medium
+REF_008,22,40.1,1.567,close-up,"protagonist looking, concerned",slight drift,eye-level frontal,dialogue; cam zoom -0.5% tx 2.3% ty 0.4% (direct),high
+REF_008,23,41.667,3.0,close-up,football kid blank stare,handheld/shake,eye-level frontal,reaction; cam zoom 0.6% tx -0.1% ty 0.2% (direct),high
+REF_008,24,44.667,5.467,wide,"both at table, profile",push-in,eye-level side,two-shot profile; cam zoom 25.4% tx -18.2% ty 5.2% (chain),medium
+REF_008,25,50.133,0.7,extreme close-up,"football kid crying, bar above (camera above head)",static,high angle,emotional peak; cam zoom 0.0% tx -0.3% ty 0.0% (chain),medium
+REF_008,26,50.833,2.033,close-up,protagonist frowning,static,eye-level frontal,reaction; cam zoom 0.8% tx -0.1% ty 0.5% (chain),medium
+REF_008,27,52.867,2.317,wide,"both at library table, bars",pull-out,eye-level 3/4,resolution; cam zoom -10.7% tx -1.0% ty -0.2% (direct),high
+REF_008,28,55.183,2.033,full,two kids walking on sidewalk,static,eye-level frontal,world reprise; cam zoom 0.0% tx -0.0% ty -0.0% (direct),high
+REF_008,29,57.217,2.167,two-shot,"kids walking past camera, crowd behind",static,eye-level 3/4,world reprise; cam zoom 0.0% tx -0.0% ty -0.0% (direct),high
+REF_008,30,59.383,1.917,two-shot,protagonist and football kid smiling side by side,push-in,eye-level frontal,friendship payoff; cam zoom 12.3% tx -1.3% ty 0.4% (chain),medium
+REF_008,31,61.3,1.167,full,two friends walking away from camera,unmeasured (full-frame change/low texture),eye-level rear,ending walk-away,medium
+REF_008,32,62.467,0.05,insert/object,black frame,static/too short to measure,n/a,end black (1 s),medium
+REF_009,1,0.0,4.8,establishing,"night street aerial, streetlights",push-in,high angle (aerial) one-point,"cold open, horror grade; cam zoom 262.2% tx -42.8% ty 9.1% (chain, magnitude over-read)",medium
+REF_009,2,4.8,0.267,wide,dark house facade door,static/too short to measure,eye-level frontal,rule setup,low
+REF_009,3,5.067,5.067,wide,dark hallway to front door with light behind glass,push-in,eye-level frontal symmetric,"suspense; cam zoom 47.9% tx 4.0% ty 3.2% (chain, magnitude over-read)",medium
+REF_009,4,10.133,5.067,establishing,"empty night road one-point, moon",push-in,eye-level frontal symmetric,ominous hold; cam zoom 21.8% tx -0.1% ty 0.4% (chain),medium
+REF_009,5,15.2,2.633,wide,"house at night, lit upstairs window",push-in,eye-level frontal symmetric,location; cam zoom 10.4% tx 0.0% ty -0.2% (direct),high
+REF_009,6,17.833,2.433,wide,"neighbouring house daytime, family",push-in,eye-level frontal symmetric,flashback/backstory; cam zoom 4.8% tx 0.0% ty -0.1% (direct),high
+REF_009,7,20.267,6.967,wide,same house at night,slow push-in,eye-level frontal symmetric,"time cut same framing; validated visually; registration over-reads; cam zoom 236.6% tx -79.8% ty 0.1% (chain, magnitude over-read)",high
+REF_009,8,27.233,3.167,medium,protagonist sitting on bed staring,push-in,eye-level 3/4,protagonist; cam zoom 15.3% tx -0.8% ty 0.0% (chain),medium
+REF_009,9,30.4,2.067,wide,"dark bedroom with sleeping child, through doorway",static,eye-level frame-in-frame,bedtime; cam zoom -0.1% tx -0.0% ty -0.0% (direct),high
+REF_009,10,32.467,2.333,over-the-shoulder,"protagonist in bed, dad in doorway",static,OTS,goodnight; cam zoom -0.1% tx 0.1% ty -0.0% (direct),high
+REF_009,11,34.8,0.9,close-up,"protagonist worried, teeth showing",static,eye-level frontal,fear; cam zoom -0.3% tx 0.5% ty -0.1% (direct),medium
+REF_009,12,35.7,0.433,full,"protagonist sitting up in bed, window light",static/too short to measure,eye-level frontal symmetric,2 AM,medium
+REF_009,13,36.133,4.467,full,"same, pushed in",push-in,eye-level frontal symmetric,punch-in same angle; cam zoom 11.2% tx 0.9% ty -0.4% (chain),medium
+REF_009,14,40.6,2.833,close-up,protagonist mouth open scared,push-in,eye-level 3/4,listen; cam zoom 9.6% tx 0.9% ty 0.9% (direct),high
+REF_009,15,43.433,3.1,over-the-shoulder,protagonist looking at closet doors,slight drift,OTS,knock source; cam zoom -0.4% tx -2.7% ty -0.0% (chain),medium
+REF_009,16,46.533,2.0,insert/object,"closet doors, low angle",static,low 3/4,ominous; cam zoom -0.0% tx 0.0% ty 0.0% (direct),high
+REF_009,17,48.533,1.567,over-the-shoulder,"protagonist in bed, closet in bg",unmeasured (full-frame change/low texture),OTS high,fear,medium
+REF_009,18,50.1,1.033,extreme close-up,closet slats very close,unmeasured (full-frame change/low texture),eye-level,insert,low
+REF_009,19,51.133,1.4,close-up,protagonist teeth gritted terror,handheld/shake,eye-level frontal,fear peak; cam zoom 0.3% tx -0.0% ty -0.6% (direct),high
+REF_009,20,52.533,2.067,over-the-shoulder,closet past protagonist head,push-in,OTS,whisper; cam zoom 8.5% tx -0.5% ty 0.1% (chain),medium
+REF_009,21,54.6,5.733,wide,dark bedroom through doorway,push-in,eye-level frame-in-frame,repeat of 9; cam zoom 3.6% tx 0.0% ty 0.1% (chain),medium
+REF_009,22,60.333,2.333,over-the-shoulder,bedroom door creaking open with shadow,static,OTS,reveal; cam zoom -0.0% tx 0.0% ty -0.0% (direct),high
+REF_009,23,62.667,1.833,full,silhouette man in doorway,static,eye-level frontal,threat; cam zoom -0.0% tx 0.0% ty 0.0% (direct),high
+REF_009,24,64.5,1.767,close-up,"protagonist sweat drop, terrified",handheld/shake,eye-level frontal,fear; cam zoom -0.1% tx 0.1% ty -0.1% (direct),high
+REF_009,25,66.267,1.9,insert/object,closet doors,push-in,eye-level frontal,second threat; cam zoom 9.3% tx -0.3% ty 0.2% (chain),medium
+REF_009,26,68.167,1.567,full,"grinning fake dad in doorway, black eyes",push-in,eye-level frontal symmetric,reveal; cam zoom 5.5% tx -0.1% ty -0.1% (direct),high
+REF_009,27,69.733,1.7,wide,"bedroom high angle, child in bed, figure by closet",pull-out,high angle,geography; cam zoom -7.1% tx -0.3% ty -0.1% (direct),high
+REF_009,28,71.433,1.967,medium,"protagonist in bed sweat, scared",static,eye-level frontal,fear; cam zoom 0.0% tx -0.0% ty 0.0% (direct),high
+REF_009,29,73.4,1.333,full,grinning fake dad doorway,static,eye-level frontal symmetric,repeat framing; cam zoom 0.0% tx -0.0% ty -0.0% (direct),high
+REF_009,30,74.733,0.9,close-up,grinning fake dad face very close,slow push-in,eye-level frontal,end scare + CTA caption 'follow for part'; cam zoom 2.1% tx -0.0% ty 0.0% (direct),medium
+REF_010,1,0.0,4.8,establishing,night street aerial (reused from REF_009 opening),push-in,high angle (aerial) one-point,"part-2 recap opening; cam zoom 331.7% tx -51.9% ty 10.2% (chain, magnitude over-read)",medium
+REF_010,2,4.8,0.267,wide,dark house facade door,static/too short to measure,eye-level frontal,recap,low
+REF_010,3,5.067,5.767,wide,dark hallway to front door,push-in,eye-level frontal symmetric,"recap; cam zoom 43.0% tx 4.7% ty 2.8% (chain, magnitude over-read)",medium
+REF_010,4,10.833,2.2,full,silhouette man in bedroom doorway,static,eye-level frontal symmetric,recap threat; cam zoom 0.0% tx 0.0% ty 0.0% (direct),high
+REF_010,5,13.033,2.067,close-up,protagonist sweat drop terrified,handheld/shake,eye-level frontal,fear; cam zoom -0.2% tx 2.3% ty -0.0% (chain),medium
+REF_010,6,15.1,2.3,insert/object,closet slats,push-in,eye-level,threat 2; cam zoom 10.6% tx -0.0% ty 0.2% (direct),high
+REF_010,7,17.4,1.833,full,grinning fake dad in doorway,push-in,eye-level frontal,threat; cam zoom 5.4% tx -0.1% ty -0.1% (direct),high
+REF_010,8,19.233,2.033,wide,"bedroom high angle, child and figure",pull-out,high angle,geography; cam zoom -6.9% tx -0.3% ty -0.1% (direct),high
+REF_010,9,21.267,1.633,medium,"protagonist in bed, sweat",static,eye-level frontal symmetric,fear; cam zoom 0.0% tx 0.0% ty -0.0% (direct),high
+REF_010,10,22.9,3.933,close-up,grinning fake dad face,push-in,eye-level frontal,threat; cam zoom 12.3% tx -3.1% ty 0.8% (chain),medium
+REF_010,11,26.833,2.833,close-up,protagonist in bed eyes closed sad,static,high angle,exhaustion; cam zoom 0.9% tx -0.1% ty -0.2% (direct),high
+REF_010,12,29.667,1.567,close-up,grinning fake dad face,push-in,eye-level frontal,repetition of 10; cam zoom 8.1% tx -3.1% ty 0.9% (direct),high
+REF_010,13,31.233,1.867,close-up,protagonist in bed eyes closed,slow push-in,high angle,repetition of 11 (A/B alternation); cam zoom 1.7% tx -0.3% ty -0.4% (chain),medium
+REF_010,14,33.1,1.667,wide,fake dad standing in dark room,static,eye-level 3/4,threat; cam zoom 0.4% tx -0.0% ty -0.0% (direct),high
+REF_010,15,34.767,0.967,close-up,protagonist teeth gritted,static,eye-level frontal,fear; cam zoom 1.0% tx -0.2% ty 0.9% (direct),medium
+REF_010,16,35.733,3.633,wide,closet and door in room,static,eye-level 3/4,search; cam zoom -0.5% tx -1.2% ty 0.0% (chain),medium
+REF_010,17,39.367,3.6,insert/object,"slippers on floor, DON'T SLEEP scratched on wall",tilt/crane up,eye-level,clue reveal; cam zoom -10.6% tx 2.5% ty 24.5% (chain),medium
+REF_010,18,42.967,1.867,insert/object,scratched SLEEP letters close,pan/track right,eye-level,clue insert; cam zoom 4.0% tx -17.6% ty -0.4% (chain),medium
+REF_010,19,44.833,2.833,wide,kitchen breakfast table with family,static,high angle,morning; cam zoom -0.2% tx 0.0% ty -0.0% (direct),high
+REF_010,20,47.667,2.3,group,dad and mum at breakfast with pancakes,static,eye-level 3/4,normal day; cam zoom 0.0% tx 0.1% ty -0.0% (direct),high
+REF_010,21,49.967,1.467,close-up,protagonist frowning,static,eye-level frontal,doubt; cam zoom 0.1% tx 0.0% ty -0.1% (direct),high
+REF_010,22,51.433,2.633,medium,protagonist sitting on bed holding blanket,static,eye-level 3/4,night returns; cam zoom -0.5% tx 0.2% ty 0.0% (direct),high
+REF_010,23,54.067,2.767,insert/object,closet door close,handheld/shake,low 3/4,voice from closet; cam zoom -0.7% tx 1.0% ty -0.2% (chain),medium
+REF_010,24,56.833,3.767,over-the-shoulder,"protagonist sad fg, dad in doorway bg",push-in,OTS,reveal; cam zoom 29.1% tx -0.1% ty -0.6% (chain),medium
+REF_010,25,60.6,1.833,close-up,protagonist sad-worried,unmeasured (full-frame change/low texture),eye-level frontal,reaction,medium
+REF_010,26,62.433,1.067,wide,"bedroom high angle, child in bed",static,high angle,geography; cam zoom 0.0% tx 0.0% ty 0.0% (direct),medium
+REF_010,27,63.5,3.667,wide,fake parents with tall shadow ghost behind,static,eye-level frontal,reveal; cam zoom -0.0% tx -0.0% ty -0.0% (direct),high
+REF_010,28,67.167,8.4,extreme close-up,"protagonist droopy eyes, sad",pan/track right,eye-level frontal,"exhaustion; cam zoom 68.0% tx -130.3% ty -6.2% (chain, magnitude over-read)",medium
+REF_010,29,75.567,2.7,wide,row of kids on porch at night,push-in,eye-level frontal,reveal of victims; cam zoom 6.7% tx -0.0% ty 0.1% (direct),high
+REF_010,30,78.267,0.9,medium,"protagonist in bed, blanket to chin",static,eye-level frontal symmetric,time-lapse device start (30-35); cam zoom 0.9% tx -0.0% ty 0.0% (direct),medium
+REF_010,31,79.167,0.267,medium,"same, daylight window",static/too short to measure,eye-level frontal symmetric,time-lapse 0.27 s,medium
+REF_010,32,79.433,0.3,medium,"same, night",static/too short to measure,eye-level frontal symmetric,time-lapse 0.3 s,medium
+REF_010,33,79.733,0.4,medium,"same, day",static/too short to measure,eye-level frontal symmetric,time-lapse,medium
+REF_010,34,80.133,0.333,medium,"same, day",static/too short to measure,eye-level frontal symmetric,time-lapse,medium
+REF_010,35,80.467,0.5,medium,"same, night",static/too short to measure,eye-level frontal symmetric,time-lapse,medium
+REF_010,36,80.967,1.6,extreme close-up,"protagonist eyes half closed, bags",slow push-in,eye-level frontal,exhaustion; cam zoom 1.9% tx 0.1% ty 3.0% (chain),medium
+REF_010,37,82.567,0.467,POV,black frame (eyes closed),static/too short to measure,POV,blink device start: black/POV alternation 37-43,medium
+REF_010,38,83.033,0.433,POV,"fake parents at foot of bed, vignette",static/too short to measure,POV from pillow,blink reveal,medium
+REF_010,39,83.467,0.4,POV,black (blink),static/too short to measure,POV,blink,medium
+REF_010,40,83.867,0.433,POV,parents closer,static/too short to measure,POV,blink,medium
+REF_010,41,84.3,0.267,POV,black (blink),static/too short to measure,POV,blink,medium
+REF_010,42,84.567,0.467,POV,parents leaning in close,static/too short to measure,POV,blink,medium
+REF_010,43,85.033,0.367,POV,black (blink),static/too short to measure,POV,blink,medium
+REF_010,44,85.4,0.767,POV,tall smiling shadow creature at foot of bed,unmeasured (full-frame change/low texture),POV low,end scare,medium
+REF_010,45,86.167,0.067,n/a,end-of-file artifact (1-2 frames),n/a,n/a,not on contact sheet,high
+REF_011,1,0.0,2.633,group,rich townsfolk posing in front of mansion with BUY sign,pan/track right,eye-level frontal,cold open world; cam zoom -4.7% tx -39.7% ty 0.3% (chain),medium
+REF_011,2,2.633,0.733,insert/object,BUY shop facade with giant button sign,static,eye-level frontal symmetric,rule insert; cam zoom 0.0% tx -0.0% ty 0.0% (chain),medium
+REF_011,3,3.367,1.233,wide,"empty lawn, protagonist small at edge with hammer",handheld/shake,eye-level 3/4,protagonist intro; cam zoom 0.3% tx -3.6% ty 0.0% (chain),medium
+REF_011,4,4.6,1.767,medium,protagonist with hammer by wooden frame,push-in,eye-level frontal,protagonist; cam zoom 17.4% tx 0.0% ty 1.5% (chain),medium
+REF_011,5,6.367,1.217,wide,"mansion with BUY sign, rich characters",static,eye-level 3/4,world; cam zoom 0.0% tx -0.0% ty 0.0% (chain),medium
+REF_011,6,7.583,2.183,wide,mansion row and empty lot,push-in,eye-level 3/4,world; cam zoom 4.6% tx -0.1% ty -0.0% (chain),medium
+REF_011,7,9.767,2.017,full,princess in gown under BUY sign,slow pull-out,eye-level frontal,rule demo; cam zoom -1.5% tx -0.3% ty -0.3% (chain),medium
+REF_011,8,11.783,1.517,group,three rich kids at mansion door,static,eye-level 3/4,rule demo; cam zoom -0.0% tx 0.0% ty -0.0% (direct),high
+REF_011,9,13.3,2.133,insert/object,gold BEST BUILDER trophy held up,pan/track left,low,prop insert; cam zoom 2.2% tx 9.6% ty -1.3% (chain),medium
+REF_011,10,15.433,1.333,full,rich kid in sunglasses under BUY sign,static,eye-level frontal,rule demo; cam zoom -0.0% tx -0.0% ty -0.0% (direct),medium
+REF_011,11,16.767,2.217,full,rich kid with dog,pull-out,eye-level 3/4,rule demo; cam zoom -3.7% tx -0.8% ty -1.7% (chain),medium
+REF_011,12,18.983,1.817,medium,grandpa holding BUY button,static,eye-level frontal,gag; cam zoom 0.0% tx -0.0% ty -0.0% (direct),high
+REF_011,13,20.8,2.117,medium close-up,protagonist smiling with hammer,static,eye-level frontal,contrast; cam zoom 0.1% tx 0.0% ty 0.0% (direct),high
+REF_011,14,22.917,1.2,insert/object,"wooden planks of deck, shallow DOF",static,low angle,build insert; cam zoom 0.0% tx 0.0% ty 0.0% (chain),medium
+REF_011,15,24.117,0.833,wide,"lot with deck, protagonist building",static,eye-level frontal symmetric,time-lapse device start (15-20); cam zoom 0.0% tx -0.0% ty -0.0% (direct),medium
+REF_011,16,24.95,0.083,wide,"same lot, frame grows, sunset",static/too short to measure,eye-level frontal symmetric,time-lapse step,medium
+REF_011,17,25.033,0.083,wide,same lot,static/too short to measure,eye-level frontal symmetric,time-lapse 0.08 s,medium
+REF_011,18,25.117,0.133,wide,same lot,static/too short to measure,eye-level frontal symmetric,time-lapse 0.13 s,medium
+REF_011,19,25.25,0.083,wide,"same lot, day",static/too short to measure,eye-level frontal symmetric,time-lapse step,medium
+REF_011,20,25.333,0.717,wide,same lot with protagonist,static,eye-level frontal symmetric,time-lapse step; cam zoom 0.0% tx -0.0% ty 0.0% (direct),medium
+REF_011,21,26.05,1.583,group,rich kids on red carpet at mansion,push-in,low frontal,show event; cam zoom 23.4% tx -0.1% ty 1.2% (direct),high
+REF_011,22,27.633,1.417,group,"rich kids posing, confetti, mansion",push-in,low frontal,show event; cam zoom 7.4% tx -0.1% ty -0.2% (direct),high
+REF_011,23,29.05,0.167,insert/object,gold double doors closed,static/too short to measure,eye-level frontal symmetric,reveal setup,medium
+REF_011,24,29.217,0.75,full,"gold doors open, rich kid in gold suit",slow push-in,eye-level frontal symmetric,reveal; cam zoom 1.2% tx -0.0% ty -0.0% (direct),medium
+REF_011,25,29.967,1.033,wide,pool with water slide,pan/track right,eye-level 3/4,montage; cam zoom 2.1% tx -29.9% ty -11.3% (chain),medium
+REF_011,26,31.0,0.833,medium,princess floating in pool ring with drink,static,eye-level frontal,montage gag; cam zoom 0.6% tx -0.0% ty -0.4% (chain),medium
+REF_011,27,31.833,0.85,group,rich kids posing on carpet,static,eye-level frontal,montage; cam zoom 1.0% tx 0.2% ty -0.1% (direct),medium
+REF_011,28,32.683,1.533,wide,"tiny wooden cabin among mansions, aerial",static,high angle,contrast reveal; cam zoom 0.8% tx -0.1% ty 0.0% (direct),high
+REF_011,29,34.217,1.667,medium,protagonist at cabin door with hammer,push-in,eye-level frontal,proud; cam zoom 14.6% tx -2.0% ty -0.0% (chain),medium
+REF_011,30,35.883,1.167,group,rich kids laughing at cabin,static,eye-level frontal,mockery; cam zoom 0.3% tx -0.0% ty 0.1% (direct),medium
+REF_011,31,37.05,1.75,medium,protagonist smiling at door,slow push-in,eye-level frontal,unbothered; cam zoom 2.0% tx -0.1% ty 0.3% (chain),medium
+REF_011,32,38.8,0.783,wide,"cabin among mansions, aerial",static,high angle frontal symmetric,repetition device; sky darkens 32-35; cam zoom 1.1% tx 0.0% ty 0.0% (direct),medium
+REF_011,33,39.583,0.083,wide,"same, darker",static/too short to measure,high angle,time-lapse step,medium
+REF_011,34,39.667,0.083,wide,same,static/too short to measure,high angle,0.08 s split,low
+REF_011,35,39.75,2.083,wide,"same, night storm",push-in,high angle,time-lapse step; cam zoom 3.8% tx -0.0% ty 0.1% (chain),medium
+REF_011,36,41.833,0.933,insert/object,BUY sign glowing in storm,unmeasured (full-frame change/low texture),low,disaster setup,medium
+REF_011,37,42.767,1.733,wide,"BUY shop in storm, lightning",push-in,eye-level frontal,disaster; cam zoom 5.7% tx 0.0% ty 0.0% (direct),high
+REF_011,38,44.5,3.317,wide,cabin/mansions with green lightning sweep,unmeasured (full-frame change/low texture),high angle,disaster VFX,medium
+REF_011,39,47.817,0.083,group,rich characters in storm,static/too short to measure,eye-level frontal,before vanish,medium
+REF_011,40,47.9,2.4,group,same characters dissolving into green wireframe,unmeasured (full-frame change/low texture),eye-level frontal,"VFX vanish, same framing",medium
+REF_011,41,50.3,0.967,insert/object,gold trophy in rain,static,eye-level,loss; cam zoom 0.2% tx 0.0% ty 0.0% (chain),medium
+REF_011,42,51.267,2.033,close-up,grandpa with mustache,handheld/shake,eye-level frontal,loss; cam zoom 1.2% tx -0.2% ty -1.1% (chain),medium
+REF_011,43,53.3,0.75,wide,night sky with glowing particles,unmeasured (full-frame change/low texture),low angle,disaster aftermath,medium
+REF_011,44,54.05,1.217,group,townsfolk now default yellow avatars in rain,static,eye-level frontal,aftermath; cam zoom 0.7% tx 0.0% ty 0.1% (direct),medium
+REF_011,45,55.267,0.783,close-up,default avatar boy sad in rain,static,eye-level frontal,reaction; cam zoom 0.4% tx 0.1% ty 0.0% (direct),medium
+REF_011,46,56.05,0.75,close-up,princess default avatar hands on head,static,eye-level frontal,reaction; cam zoom 0.5% tx 0.1% ty -0.0% (direct),medium
+REF_011,47,56.8,0.8,close-up,grandpa default avatar sad,slow push-in,eye-level frontal,reaction; cam zoom 1.4% tx 0.1% ty -0.7% (chain),medium
+REF_011,48,57.6,2.233,over-the-shoulder,lit wooden cabin past townsfolk,push-in,OTS,only one house; cam zoom 8.5% tx 0.1% ty 0.0% (chain),medium
+REF_011,49,59.833,1.167,full,"protagonist in doorway arms wide, rain",unmeasured (full-frame change/low texture),eye-level frontal symmetric,welcome,medium
+REF_011,50,61.0,2.783,medium,default avatar stepping into cabin,pan/track left,eye-level 3/4,shelter; cam zoom 2.9% tx 25.2% ty -0.2% (chain),medium
+REF_011,51,63.783,1.05,close-up,"protagonist smiling, storm behind",static,low frontal,dialogue; cam zoom 0.1% tx -0.7% ty -0.2% (chain),medium
+REF_011,52,64.833,1.7,medium,"protagonist gesturing, pointing up",unmeasured (full-frame change/low texture),eye-level 3/4,talking gesture,medium
+REF_011,53,66.533,0.35,wide,cabin interior with everyone by fire,static/too short to measure,high angle frontal symmetric,warmth,medium
+REF_011,54,66.883,0.233,wide,"same, morning light",static/too short to measure,high angle frontal symmetric,time cut same framing,medium
+REF_011,55,67.117,0.083,wide,"cabin aerial morning, puddles",static/too short to measure,high angle,morning,medium
+REF_011,56,67.2,1.367,wide,same aerial,slow pull-out,high angle,0.08 s split; cam zoom -2.4% tx 0.3% ty -0.2% (direct),medium
+REF_011,57,68.567,2.233,group,protagonist teaching townsfolk behind fence,static,eye-level frontal,teaching; cam zoom 0.0% tx -0.0% ty -0.0% (chain),medium
+REF_011,58,70.8,1.033,medium,grandpa hammering fence,static,eye-level frontal,montage; cam zoom -0.2% tx -0.5% ty 0.1% (chain),medium
+REF_011,59,71.833,1.167,medium,"princess hammering, tongue out",static,eye-level 3/4,montage gag; cam zoom -0.0% tx -0.1% ty 0.0% (direct),medium
+REF_011,60,73.0,0.583,insert/object,crooked wooden trophy,unmeasured (full-frame change/low texture),eye-level,callback,medium
+REF_011,61,73.583,0.8,medium,"princess holding melted wooden trophy, angry",static,eye-level frontal,gag; cam zoom -0.8% tx 0.6% ty -1.8% (direct),medium
+REF_011,62,74.383,1.0,insert/object,BEST BUILDER plaque on wooden trophy,static,eye-level,insert; cam zoom -0.0% tx -0.0% ty 0.0% (direct),medium
+REF_011,63,75.383,1.25,two-shot,princess and protagonist with wooden trophy,static,eye-level 3/4,warm; cam zoom -0.0% tx -0.1% ty 0.0% (direct),high
+REF_011,64,76.633,2.5,wide,cabin aerial,static,high angle,time cut; cam zoom 1.0% tx 1.2% ty -0.1% (chain),medium
+REF_011,65,79.133,1.283,insert/object,BUY shop returns,static,eye-level frontal symmetric,twist setup; cam zoom 0.0% tx 0.0% ty -0.0% (direct),high
+REF_011,66,80.417,1.083,wide,BUY shop on plaza,static,eye-level frontal symmetric,twist; cam zoom -0.0% tx -0.0% ty 0.0% (direct),medium
+REF_011,67,81.5,0.917,full,default avatar walking past BUY shop,static,eye-level 3/4,nobody ran; cam zoom -0.4% tx -0.7% ty -0.6% (direct),medium
+REF_011,68,82.417,1.083,wide,"town building together, aerial",static,high angle,payoff; cam zoom -0.0% tx -0.0% ty 0.0% (direct),medium
+REF_011,69,83.5,3.417,over-the-shoulder,protagonist from behind at window with BUY sign,static,OTS,temptation; cam zoom 0.0% tx -0.0% ty -0.0% (direct),high
+REF_011,70,86.917,0.633,medium,"protagonist pressing button, sparkle burst",static,eye-level 3/4,choice VFX; cam zoom -0.0% tx -0.0% ty -0.0% (direct),medium
+REF_011,71,87.55,2.7,close-up,protagonist eyes closed smiling,pull-out,low frontal,content; cam zoom -9.1% tx 0.6% ty 1.0% (chain),medium
+REF_011,72,90.25,0.95,over-the-shoulder,window view of town past protagonist,static,OTS,ending look-out; cam zoom 0.0% tx -0.0% ty 0.0% (direct),medium
+REF_012,1,0.0,3.5,extreme close-up,red-haired freckled character face with bath sponge,pull-out,eye-level frontal,"cold open on face; alt caption style (lowercase italic); cam zoom -47.2% tx 1.1% ty -16.4% (chain, magnitude over-read)",medium
+REF_012,2,3.5,0.867,close-up,"split screen: dad and kid faces stacked, same nose",static,eye-level frontal,vertical split-screen comparison; cam zoom 0.1% tx 0.0% ty -0.0% (chain),medium
+REF_012,3,4.367,2.967,two-shot,blue-haired dad grilling with blue-haired kid,static,eye-level 3/4,rule demo; cam zoom 0.1% tx -0.0% ty 0.1% (chain),medium
+REF_012,4,7.333,1.183,over-the-shoulder,protagonist from behind facing yellow house,static,eye-level rear,protagonist intro; cam zoom 0.0% tx -0.0% ty 0.0% (direct),medium
+REF_012,5,8.517,2.183,two-shot,blond dad with glasses and protagonist on porch,push-in,eye-level frontal,contrast; cam zoom 11.8% tx 0.2% ty -0.5% (chain),medium
+REF_012,6,10.7,2.617,medium,protagonist on porch talking,push-in,eye-level 3/4,dialogue; cam zoom 14.8% tx 0.6% ty 1.8% (chain),medium
+REF_012,7,13.317,3.083,extreme close-up,protagonist unibrow eye very close,pan/track right,eye-level frontal,"gag insert on feature; cam zoom 0.3% tx -79.0% ty 0.1% (chain, magnitude over-read)",medium
+REF_012,8,16.4,1.333,close-up,"protagonist sipping juice box, unibrow",static,eye-level frontal,gag; cam zoom 0.8% tx 0.1% ty 0.2% (chain),medium
+REF_012,9,17.733,3.5,wide,"porch view down street, shallow DOF",handheld/shake,eye-level 3/4,location; cam zoom -0.7% tx -3.8% ty -0.4% (chain),medium
+REF_012,10,21.233,0.833,two-shot,"protagonist on steps with cereal, mailman waving",static,eye-level frontal symmetric,repetition device (10-12 same framing); cam zoom 0.5% tx -0.0% ty -0.0% (direct),medium
+REF_012,11,22.067,0.783,two-shot,"same framing, sandwich",slow push-in,eye-level frontal symmetric,repetition (times of day); cam zoom 1.4% tx -0.6% ty 0.6% (chain),medium
+REF_012,12,22.85,3.0,two-shot,"same framing, evening grade",push-in,eye-level frontal symmetric,repetition; cam zoom 5.6% tx 0.1% ty 0.2% (chain),medium
+REF_012,13,25.85,3.883,wide,"birthday party living room, protagonist with cake",push-in,eye-level frontal,montage; cam zoom 7.2% tx -0.3% ty 0.3% (direct),high
+REF_012,14,29.733,1.533,close-up,"protagonist with party hat frowning, mailman holding gift",push-in,eye-level frontal,gag; cam zoom 5.0% tx -0.4% ty -0.0% (direct),high
+REF_012,15,31.267,4.7,wide,"protagonist sick in bed, mailman photo",push-in,eye-level 3/4,montage; cam zoom 6.0% tx -2.0% ty 0.4% (direct),high
+REF_012,16,35.967,2.167,medium,"mailman driving car, through window",handheld/shake,eye-level 3/4,montage; cam zoom 0.8% tx -4.5% ty 0.1% (chain),medium
+REF_012,17,38.133,2.183,establishing,yellow house street,static,eye-level 3/4,location; cam zoom 0.0% tx 0.0% ty 0.0% (direct),high
+REF_012,18,40.317,1.917,two-shot,mum with mug and protagonist at door,push-in,eye-level frontal,dialogue; cam zoom 5.5% tx -1.3% ty -0.1% (direct),high
+REF_012,19,42.233,2.75,extreme close-up,"protagonist suspicious, eyebrow",pan/track left,eye-level frontal,suspicion; cam zoom -0.1% tx 26.0% ty 2.0% (chain),medium
+REF_012,20,44.983,1.45,wide,twins on swing set,static,eye-level frontal symmetric,montage evidence; cam zoom 0.1% tx -0.0% ty 0.0% (chain),medium
+REF_012,21,46.433,1.75,full,kid from behind at basketball hoop,handheld/shake,low rear,montage evidence; cam zoom 0.1% tx 0.0% ty 1.4% (chain),medium
+REF_012,22,48.183,2.183,wide,kid with lamppost on street,push-in,eye-level,montage evidence; cam zoom 17.3% tx 0.0% ty 0.1% (chain),medium
+REF_012,23,50.367,2.45,over-the-shoulder,protagonist head fg looking at street,static,OTS,investigate; cam zoom 0.8% tx 0.9% ty -0.1% (chain),medium
+REF_012,24,52.817,2.05,medium,protagonist hands behind head smiling,static,eye-level frontal,plan; cam zoom 0.4% tx -0.1% ty -0.2% (chain),medium
+REF_012,25,54.867,2.95,insert/object,bush leaves close,static,eye-level,hiding; cam zoom 0.0% tx 0.0% ty 0.0% (direct),high
+REF_012,26,57.817,5.0,POV,binocular-mask view of house and car,pan/track left,POV,binocular vignette mask; cam zoom -0.3% tx 17.6% ty 2.5% (chain),medium
+REF_012,27,62.817,6.1,full,mailman at door saluting,handheld/shake,low frontal,stakeout; cam zoom -0.0% tx -0.0% ty 0.0% (direct),high
+REF_012,28,68.917,0.883,insert/object,window curtains and bin,static,eye-level frontal,insert; cam zoom -0.0% tx 0.0% ty 0.0% (direct),medium
+REF_012,29,69.8,2.617,establishing,"yellow house street, curtains closed",static,eye-level 3/4,location; cam zoom 0.1% tx 0.0% ty 0.0% (direct),high
+REF_012,30,72.417,2.75,close-up,protagonist with binoculars in bush,static,eye-level frontal,stakeout gag; cam zoom 0.0% tx -0.0% ty -0.0% (direct),high
+REF_012,31,75.167,0.083,close-up,protagonist imagining: thought bubble of mailman on treadmill,static/too short to measure,eye-level frontal,imagination bubble dissolve,medium
+REF_012,32,75.25,1.467,insert/object,"thought bubble fills frame (mailman treadmill, mum)",handheld/shake,eye-level,bubble zoom; cam zoom 0.0% tx 0.0% ty 0.0% (direct),high
+REF_012,33,76.717,0.083,insert/object,bubble dissolving back to bush,static/too short to measure,eye-level,dissolve out,medium
+REF_012,34,76.8,0.917,medium,protagonist in bush,static,eye-level frontal,0.08 s split after dissolve; cam zoom 0.0% tx 0.0% ty -0.0% (chain),medium
+REF_012,35,77.717,2.133,full,protagonist from behind climbing bin to window,static,eye-level rear,action; cam zoom 0.0% tx -0.0% ty 0.0% (chain),medium
+REF_012,36,79.85,1.767,full,"protagonist pressed against window, side",static,eye-level side,action; cam zoom 0.1% tx -0.0% ty -0.0% (chain),medium
+REF_012,37,81.617,2.083,close-up,protagonist face squashed between curtains/doors,push-in,eye-level frontal,end cliffhanger gag; cam zoom 14.3% tx 0.1% ty 0.0% (chain),medium
+REF_013,1,0.0,2.017,extreme close-up,freckled red-haired character with sponge (recap open),pull-out,eye-level frontal,part-2 recap; alt caption style; cam zoom -37.7% tx 1.1% ty -11.4% (chain),medium
+REF_013,2,2.017,1.55,two-shot,blue-haired dad and kid at grill,static,eye-level 3/4,recap; cam zoom -0.0% tx 0.0% ty -0.0% (direct),high
+REF_013,3,3.567,1.283,close-up,"protagonist sipping juice box, unibrow",slight drift,eye-level frontal,recap; cam zoom 0.6% tx 3.0% ty 1.3% (chain),medium
+REF_013,4,4.85,3.5,wide,porch view down street,pan/track right,eye-level 3/4,recap; cam zoom 14.5% tx -21.6% ty -1.0% (chain),medium
+REF_013,5,8.35,0.833,two-shot,"protagonist on steps, mailman waving",static,eye-level frontal symmetric,recap repetition; cam zoom 1.2% tx -0.0% ty -0.0% (direct),medium
+REF_013,6,9.183,0.783,two-shot,same framing,static,eye-level frontal symmetric,repetition; cam zoom 0.6% tx -0.0% ty 0.0% (direct),medium
+REF_013,7,9.967,2.25,two-shot,"same framing, evening",push-in,eye-level frontal symmetric,repetition; cam zoom 3.6% tx -0.1% ty 0.1% (chain),medium
+REF_013,8,12.217,4.733,POV,binocular-mask view of house and car,static (subject motion: car moves inside binocular mask),POV,binocular vignette; validated visually; cam zoom 0.0% tx 17.5% ty 2.3% (chain),high
+REF_013,9,16.95,4.733,full,mailman at door sniffing,handheld/shake,eye-level 3/4,stakeout; cam zoom -0.0% tx 0.0% ty 0.0% (direct),high
+REF_013,10,21.683,0.883,insert/object,window curtains with bin,static,eye-level frontal,insert; cam zoom 0.0% tx -0.0% ty -0.0% (direct),medium
+REF_013,11,22.567,2.617,establishing,yellow house street,static,eye-level 3/4,location; cam zoom 0.1% tx 0.0% ty 0.0% (direct),high
+REF_013,12,25.183,2.033,full,protagonist from behind at window,static,eye-level rear,action; cam zoom 0.0% tx 0.0% ty 0.0% (direct),high
+REF_013,13,27.217,1.767,full,protagonist pressed against window,static,eye-level side,action; cam zoom -0.0% tx -0.0% ty 0.0% (direct),high
+REF_013,14,28.983,1.867,close-up,protagonist squashed between door edges,push-in,eye-level frontal,gag; cam zoom 18.7% tx 0.0% ty 0.1% (chain),medium
+REF_013,15,30.85,3.167,wide,messy living room interior,slow push-in,eye-level frontal,clue; cam zoom 2.0% tx -0.0% ty -0.1% (direct),high
+REF_013,16,34.017,2.083,establishing,house with car arriving,static,eye-level 3/4,arrival; cam zoom 0.1% tx 0.0% ty 0.0% (chain),medium
+REF_013,17,36.1,1.867,medium,dad driving car with glasses,static,eye-level 3/4,cross-cut; cam zoom -0.0% tx -0.0% ty -0.0% (direct),high
+REF_013,18,37.967,2.05,wide,dad in doorway of messy living room,handheld/shake,eye-level frontal,discovery; cam zoom -0.0% tx 4.0% ty 0.1% (chain),medium
+REF_013,19,40.017,2.15,close-up,"dad with glasses, frown",push-in,eye-level frontal,reaction; cam zoom 7.1% tx 0.2% ty 1.9% (chain),medium
+REF_013,20,42.167,0.7,insert/object,lunch bag with heart note,slight drift,eye-level,prop insert; cam zoom -0.8% tx 3.9% ty 1.1% (chain),medium
+REF_013,21,42.867,1.267,close-up,"dad hand on chin, thinking",static,eye-level 3/4,thinking gesture; cam zoom 0.2% tx 0.0% ty 0.1% (direct),high
+REF_013,22,44.133,3.367,full,"dad in doorway, steam from ears",push-in,eye-level frontal symmetric,anger; cam zoom 13.0% tx -3.2% ty 6.9% (chain),medium
+REF_013,23,47.5,0.667,insert/object,gold door knob,static,eye-level,insert; cam zoom -0.0% tx -0.0% ty 0.0% (direct),medium
+REF_013,24,48.167,1.017,full,"mum in red dress with suitcase at door, messy hair",static,eye-level frontal,reveal; cam zoom 0.0% tx -0.0% ty 0.0% (direct),medium
+REF_013,25,49.183,0.683,close-up,"mailman face in round door window, blushing sweat",unmeasured (full-frame change/low texture),eye-level frontal,gag frame-in-frame,medium
+REF_013,26,49.867,2.767,medium,protagonist on bin with juice box at window,handheld/shake,eye-level frontal,reaction; cam zoom 0.0% tx 0.0% ty -0.0% (direct),high
+REF_013,27,52.633,1.0,two-shot,protagonist and mum on bin at window,static,eye-level frontal symmetric,wait; cam zoom 0.0% tx -0.0% ty -0.0% (direct),medium
+REF_013,28,53.633,2.45,establishing,"house exterior, two on bin",handheld/shake,eye-level frontal symmetric,time; cam zoom 0.0% tx -0.4% ty -0.2% (chain),medium
+REF_013,29,56.083,2.167,two-shot,"protagonist and mum on bin, closer",handheld/shake,eye-level frontal symmetric,punch-in same angle; cam zoom 0.1% tx -0.1% ty 2.9% (chain),medium
+REF_013,30,58.25,1.467,close-up,protagonist frowning,slow push-in,eye-level frontal,reaction; cam zoom 1.3% tx 3.1% ty 0.3% (chain),medium
+REF_013,31,59.717,1.7,close-up,mum blank,static,eye-level frontal,reaction; cam zoom 0.1% tx -0.0% ty 0.0% (direct),high
+REF_013,32,61.417,1.25,establishing,house with smoke from chimney,static,eye-level 3/4,gag (house shook); cam zoom -0.0% tx 0.0% ty -0.0% (direct),high
+REF_013,33,62.667,0.683,establishing,same house at sunset,static,eye-level 3/4,time cut same framing; cam zoom -0.0% tx 0.0% ty 0.0% (chain),medium
+REF_013,34,63.35,1.633,insert/object,closed front door,push-in,eye-level frontal,wait; cam zoom 32.4% tx 4.1% ty -1.3% (direct),high
+REF_013,35,64.983,3.167,close-up,exhausted mailman messy hair,push-in,eye-level frontal,gag payoff; cam zoom 15.3% tx 15.0% ty -2.5% (chain),medium
+REF_013,36,68.15,1.917,two-shot,dad and mailman on porch,push-in,eye-level 3/4,gag; cam zoom 20.1% tx 6.1% ty -1.3% (chain),medium
+REF_013,37,70.067,0.867,establishing,house at sunset,static,eye-level 3/4,time; cam zoom -0.1% tx 0.0% ty -0.0% (chain),medium
+REF_013,38,70.933,3.55,full,"protagonist on steps, autumn leaves",pan/track right,eye-level frontal,nine months later; cam zoom 3.1% tx -36.8% ty -0.1% (chain),medium
+REF_013,39,74.483,1.117,extreme close-up,baby with blonde hair and glasses (top of head),slight drift,high angle,reveal tease; cam zoom 0.1% tx 0.0% ty 4.2% (chain),medium
+REF_013,40,75.6,2.5,extreme close-up,baby face with round glasses,push-in,eye-level frontal,end punchline reveal; cam zoom 10.0% tx -0.1% ty 0.2% (direct),high
+REF_015,1,0.0,2.033,extreme close-up,freckled red-haired character with sponge (series recap),pull-out,eye-level frontal,"part-3 recap; lowercase italic caption style; cam zoom -47.1% tx -0.2% ty -15.3% (chain, magnitude over-read)",medium
+REF_015,2,2.033,1.533,two-shot,blue-haired dad and kid at grill,static,eye-level 3/4,recap; cam zoom -0.0% tx -0.0% ty -0.0% (direct),high
+REF_015,3,3.567,1.3,close-up,protagonist sipping juice box,pull-out,eye-level frontal,recap; cam zoom -3.5% tx 2.9% ty 0.9% (chain),medium
+REF_015,4,4.867,3.5,wide,porch view down street,pan/track right,eye-level 3/4,recap; cam zoom 13.3% tx -21.8% ty -0.9% (chain),medium
+REF_015,5,8.367,3.8,POV,binocular-mask view of house and car,pan/track left,POV,recap; cam zoom 0.3% tx 17.5% ty 2.5% (chain),medium
+REF_015,6,12.167,1.5,two-shot,mailman and mum at doorway smiling,static,eye-level frontal,recap; cam zoom -0.0% tx 0.0% ty -0.0% (direct),high
+REF_015,7,13.667,0.9,insert/object,curtained window and bin,static,eye-level frontal,recap; cam zoom -0.0% tx 0.0% ty 0.0% (direct),medium
+REF_015,8,14.567,4.2,establishing,yellow house street,static,eye-level 3/4,recap; cam zoom 0.4% tx -0.0% ty 1.8% (chain),medium
+REF_015,9,18.767,1.633,wide,dad in doorway of messy room,pan/track left,eye-level frontal,recap; cam zoom 0.0% tx 9.6% ty -0.0% (chain),medium
+REF_015,10,20.4,1.533,full,dad steaming in doorway with mum,slow push-in,eye-level frontal symmetric,recap; cam zoom 1.8% tx -0.5% ty 0.3% (chain),medium
+REF_015,11,21.933,0.6,insert/object,gold door knob,static/too short to measure,eye-level,recap,medium
+REF_015,12,22.533,0.633,close-up,mailman in round window blushing,unmeasured (full-frame change/low texture),eye-level frontal,recap gag,medium
+REF_015,13,23.167,1.567,establishing,house exterior,static,eye-level frontal,recap; cam zoom -0.1% tx -0.3% ty -0.3% (direct),high
+REF_015,14,24.733,0.4,close-up,exhausted mailman,static/too short to measure,eye-level frontal,recap,medium
+REF_015,15,25.133,0.3,two-shot,dad and mailman on porch,static/too short to measure,eye-level 3/4,recap,medium
+REF_015,16,25.433,2.1,full,"protagonist on steps, leaves",pan/track right,eye-level frontal,recap; cam zoom -0.1% tx -34.9% ty -0.0% (direct),high
+REF_015,17,27.533,1.067,extreme close-up,baby top of head with glasses,slight drift,high angle,recap; cam zoom -0.5% tx 0.1% ty 4.4% (chain),medium
+REF_015,18,28.6,3.267,extreme close-up,"baby face with glasses, hand on chin",push-in,eye-level frontal,new episode starts; cam zoom 7.2% tx 0.3% ty -5.2% (chain),medium
+REF_015,19,31.867,0.833,wide,kitchen with mum and cookie jars,snap zoom in,eye-level 3/4,location; cam zoom 15.1% tx -0.1% ty 0.3% (direct),medium
+REF_015,20,32.7,1.733,insert/object,cookie jar over bin,static,eye-level,prop insert; cam zoom 0.0% tx -0.1% ty 0.1% (chain),medium
+REF_015,21,34.433,0.8,medium close-up,mum frowning holding cookie,static,low 3/4,action; cam zoom 0.0% tx 0.1% ty -0.0% (direct),medium
+REF_015,22,35.233,0.633,insert/object,cookie dropping into bin,unmeasured (full-frame change/low texture),eye-level,action insert,medium
+REF_015,23,35.867,2.233,insert/object,hand marking calendar,push-in,eye-level,time insert; cam zoom 15.5% tx 0.1% ty 4.9% (chain),medium
+REF_015,24,38.1,2.067,medium,"mum angry, determined",unmeasured (full-frame change/low texture),eye-level frontal,decision,medium
+REF_015,25,40.167,1.767,medium,mum with headband on phone in kitchen,static,eye-level 3/4,hire; cam zoom -0.2% tx 0.0% ty -0.0% (direct),high
+REF_015,26,41.933,1.367,insert/object,giant leg/shoe stepping in snow,unmeasured (full-frame change/low texture),low angle,reveal by parts,medium
+REF_015,27,43.3,1.167,full,"muscular trainer smiling, whistle",unmeasured (full-frame change/low texture),low angle frontal,character reveal,medium
+REF_015,28,44.467,2.533,medium,trainer flexing,push-in,low angle frontal,reveal; cam zoom 4.0% tx 1.1% ty 1.6% (chain),medium
+REF_015,29,47.0,0.767,medium,dad in car looking out,static,eye-level 3/4,reaction; cam zoom -0.0% tx -0.0% ty -0.0% (direct),medium
+REF_015,30,47.767,1.3,wide,"car in driveway, snowy street",static,eye-level 3/4,morning; cam zoom 0.0% tx 0.0% ty 0.0% (direct),medium
+REF_015,31,49.067,0.467,close-up,protagonist in snow scarf frowning,static/too short to measure,eye-level frontal,stakeout,medium
+REF_015,32,49.533,0.833,wide,car leaving street,static,eye-level 3/4,departure; cam zoom 0.0% tx -0.0% ty 0.0% (chain),medium
+REF_015,33,50.367,0.533,insert/object,stopwatch close,static,eye-level frontal,time gag; cam zoom -0.2% tx -0.1% ty -0.0% (direct),medium
+REF_015,34,50.9,2.333,establishing,snowy house street,tilt/crane up,eye-level 3/4,time; cam zoom -9.1% tx 2.6% ty 13.9% (chain),medium
+REF_015,35,53.233,1.933,full,trainer exiting red monster truck,push-in,low angle,arrival; cam zoom 3.1% tx -0.1% ty -0.3% (chain),medium
+REF_015,36,55.167,0.6,full,mum at door waving,static,eye-level frontal,greeting; cam zoom -0.0% tx 0.0% ty 0.0% (direct),medium
+REF_015,37,55.767,0.7,medium,trainer jumping through window,static,eye-level frontal framed by window,gag; cam zoom 0.0% tx -0.0% ty -0.0% (direct),medium
+REF_015,38,56.467,2.033,establishing,house with monster truck in drive,static,eye-level 3/4,wait; cam zoom 0.0% tx 0.0% ty 0.0% (direct),high
+REF_015,39,58.5,0.8,full,protagonist sitting in snow with stopwatch,static,high angle,wait; cam zoom 0.3% tx 0.2% ty 0.3% (direct),medium
+REF_015,40,59.3,2.2,establishing,same house with truck,static,eye-level 3/4,repetition; cam zoom -0.0% tx -0.1% ty -0.1% (direct),high
+REF_015,41,61.5,1.333,close-up,"protagonist behind snow pile, truck behind",slow push-in,eye-level frontal,stakeout; cam zoom 1.6% tx 3.2% ty 0.4% (chain),medium
+REF_015,42,62.833,0.667,wide,car returning down street,pan/track left,eye-level 3/4,threat; cam zoom -0.6% tx 11.7% ty -0.2% (direct),medium
+REF_015,43,63.5,0.767,medium,dad in car shocked,static,eye-level frontal through windscreen,reaction; cam zoom -0.1% tx 0.5% ty -0.5% (direct),medium
+REF_015,44,64.267,1.333,establishing,house with truck and car,static,eye-level 3/4,collision course; cam zoom 0.6% tx 0.2% ty -0.1% (chain),medium
+REF_015,45,65.6,0.967,close-up,"protagonist mouth open, truck behind",static,eye-level frontal,reaction; cam zoom 0.0% tx -0.2% ty -0.2% (direct),medium
+REF_015,46,66.567,0.7,close-up,protagonist covering face with hands,unmeasured (full-frame change/low texture),eye-level frontal,facepalm,medium
+REF_015,47,67.267,1.867,full,dad getting out of car by truck,static,eye-level 3/4,confrontation; cam zoom 0.0% tx 0.0% ty -0.0% (direct),high
+REF_015,48,69.133,0.767,insert/object,front door ajar,slow push-in,eye-level frontal,tension; cam zoom 1.3% tx 0.3% ty -0.1% (chain),medium
+REF_015,49,69.9,1.333,establishing,house street wide,slow push-in,eye-level 3/4,door closed; cam zoom 2.2% tx 0.0% ty -0.0% (direct),high
+REF_015,50,71.233,1.1,medium,dad at window,static,eye-level frontal framed,reaction; cam zoom -0.0% tx -0.0% ty 0.0% (chain),medium
+REF_015,51,72.333,0.7,close-up,"protagonist in snow pile, snow on hair",static,eye-level frontal,reaction; cam zoom -0.6% tx 0.6% ty -1.7% (direct),medium
+REF_015,52,73.033,0.633,establishing,house with truck,slow pull-out,eye-level 3/4,time; cam zoom -1.3% tx -0.9% ty 0.1% (chain),medium
+REF_015,53,73.667,1.367,close-up,protagonist teeth gritted in snow,handheld/shake,eye-level frontal,reaction; cam zoom -1.0% tx -1.2% ty -2.1% (direct),high
+REF_015,54,75.033,5.133,establishing,"house, truck damaged",tilt/crane down,eye-level 3/4,end gag; cam zoom -8.8% tx 14.1% ty -20.2% (chain),medium
+REF_016,1,0.0,1.533,extreme close-up,freckled character with sponge (series recap),pull-out,eye-level frontal,part-4 fast recap (shots 1-15 avg ~1 s); cam zoom -25.0% tx 0.1% ty -7.3% (chain),medium
+REF_016,2,1.533,1.567,two-shot,blue-haired dad and kid at grill,static,eye-level 3/4,recap; cam zoom -0.0% tx 0.4% ty 0.0% (chain),medium
+REF_016,3,3.1,0.7,close-up,protagonist sipping juice box,static,eye-level frontal,recap; cam zoom 0.0% tx -0.0% ty 0.0% (direct),medium
+REF_016,4,3.8,1.1,medium,mailman at mailbox,static,eye-level frontal,recap; cam zoom -0.1% tx -0.0% ty -0.0% (direct),medium
+REF_016,5,4.9,1.5,POV,binocular-mask view,pan/track left,POV,recap; cam zoom -0.0% tx 6.1% ty 0.5% (direct),high
+REF_016,6,6.4,1.5,two-shot,mailman and mum at door,static,eye-level frontal,recap; cam zoom -0.0% tx -0.0% ty -0.0% (direct),high
+REF_016,7,7.9,0.9,insert/object,curtained window and bin,static,eye-level frontal,recap; cam zoom 0.0% tx 0.0% ty 0.0% (direct),medium
+REF_016,8,8.8,2.4,establishing,yellow house street,static,eye-level 3/4,recap; cam zoom 0.1% tx 0.0% ty 0.0% (direct),high
+REF_016,9,11.2,1.267,wide,dad in messy room doorway,pan/track right,eye-level frontal,recap; cam zoom 0.1% tx -13.8% ty 0.1% (chain),medium
+REF_016,10,12.467,0.767,insert/object,gold door knob,static,eye-level,recap; cam zoom -0.2% tx -0.3% ty 0.0% (direct),medium
+REF_016,11,13.233,0.833,close-up,mailman in round window,slight drift,eye-level frontal,recap; cam zoom -0.6% tx 4.8% ty 1.9% (direct),medium
+REF_016,12,14.067,1.8,establishing,house exterior,handheld/shake,eye-level frontal,recap; cam zoom -0.0% tx 0.1% ty 0.0% (chain),medium
+REF_016,13,15.867,1.6,full,"protagonist on steps, leaves",pan/track right,eye-level frontal,recap; cam zoom 0.1% tx -30.5% ty 0.0% (direct),high
+REF_016,14,17.467,1.067,extreme close-up,baby head with glasses,slow push-in,high angle,recap; cam zoom 1.3% tx 1.7% ty 3.6% (direct),medium
+REF_016,15,18.533,2.5,extreme close-up,baby face with glasses,push-in,eye-level frontal,recap; cam zoom 5.2% tx -0.3% ty -5.8% (chain),medium
+REF_016,16,21.033,2.033,medium,mum frowning in kitchen,unmeasured (full-frame change/low texture),eye-level frontal,recap part 3,medium
+REF_016,17,23.067,1.6,insert/object,giant leg in snow,tilt/crane up,low angle,recap; cam zoom -2.3% tx -0.5% ty 9.1% (chain),medium
+REF_016,18,24.667,0.8,establishing,snowy house street,static,eye-level 3/4,recap; cam zoom 0.0% tx -0.0% ty 0.0% (direct),medium
+REF_016,19,25.467,1.667,full,trainer exiting monster truck,push-in,low angle,recap; cam zoom 3.3% tx -0.0% ty -0.3% (chain),medium
+REF_016,20,27.133,0.767,establishing,house with truck and car,static,eye-level 3/4,recap; cam zoom -0.2% tx -0.1% ty -0.0% (direct),medium
+REF_016,21,27.9,1.7,close-up,protagonist in snow pile,handheld/shake,eye-level frontal,recap; cam zoom 0.7% tx -0.5% ty -1.8% (chain),medium
+REF_016,22,29.6,2.8,establishing,house with damaged truck,slow push-in,eye-level 3/4,recap end; cam zoom 2.7% tx 1.0% ty 0.2% (chain),medium
+REF_016,23,32.4,0.267,establishing,house at sunset with truck,static/too short to measure,eye-level 3/4,new episode; time-lapse start (23-25),medium
+REF_016,24,32.667,0.267,establishing,"same, dusk",static/too short to measure,eye-level 3/4,0.27 s time-lapse step,medium
+REF_016,25,32.933,0.2,establishing,"same, night",static/too short to measure,eye-level 3/4,0.2 s time-lapse step,medium
+REF_016,26,33.133,1.0,full,mum in headband at door,static,eye-level frontal symmetric,routine; cam zoom 0.0% tx -0.1% ty -0.0% (chain),medium
+REF_016,27,34.133,0.533,full,trainer at door grinning,tilt/crane down,eye-level frontal symmetric,same framing swap (A/B); cam zoom -0.4% tx 0.0% ty -7.3% (direct),medium
+REF_016,28,34.667,0.867,insert/object,wall clock at noon,push-in,eye-level frontal,time insert; cam zoom 5.2% tx -0.0% ty 0.1% (direct),medium
+REF_016,29,35.533,0.567,insert/object,"window, curtains closed",unmeasured (full-frame change/low texture),eye-level frontal,insert,medium
+REF_016,30,36.1,1.667,establishing,house with truck,static,eye-level 3/4,location; cam zoom -0.0% tx 0.0% ty -0.0% (direct),high
+REF_016,31,37.767,1.567,medium,"protagonist on bin, chin in hands",static,eye-level frontal,bored waiting; cam zoom -0.2% tx 0.3% ty 0.1% (chain),medium
+REF_016,32,39.333,1.967,close-up,protagonist profile with scarf,push-in,eye-level side,listen; cam zoom 11.6% tx 4.4% ty 7.3% (chain),medium
+REF_016,33,41.3,1.533,full,mailman jogging in running shoes,slight drift,eye-level 3/4,arrival; cam zoom 0.8% tx 2.8% ty 0.0% (chain),medium
+REF_016,34,42.833,1.2,over-the-shoulder,mailman shoulder close,slight drift,OTS,detail; cam zoom -0.1% tx 4.2% ty 1.7% (direct),medium
+REF_016,35,44.033,1.367,full,"protagonist on bin, house behind",static,eye-level frontal,wait; cam zoom -0.5% tx 0.2% ty -0.0% (chain),medium
+REF_016,36,45.4,1.667,full,mailman from behind at door,handheld/shake,eye-level rear,entry; cam zoom -0.1% tx 0.1% ty 0.0% (direct),high
+REF_016,37,47.067,1.133,insert/object,window with curtains closing,static,eye-level frontal,repetition gag; cam zoom -0.0% tx -0.0% ty -0.0% (direct),medium
+REF_016,38,48.2,1.2,establishing,house with truck,static,eye-level 3/4,repetition gag; cam zoom -0.1% tx 0.0% ty -0.1% (direct),medium
+REF_016,39,49.4,1.2,medium,"protagonist on bin, frown",static,eye-level frontal,wait; cam zoom -0.3% tx -0.2% ty -0.5% (chain),medium
+REF_016,40,50.6,1.967,establishing,house with truck,slow pull-out,eye-level 3/4,repetition; cam zoom -2.1% tx -0.4% ty -0.7% (direct),high
+REF_016,41,52.567,2.133,medium,protagonist on bin,unmeasured (full-frame change/low texture),eye-level frontal,repetition,medium
+REF_016,42,54.7,0.867,full,bald neighbour in robe on phone,static,eye-level 3/4,new character; cam zoom 0.1% tx -0.0% ty -0.0% (direct),medium
+REF_016,43,55.567,1.367,close-up,neighbour angry on phone,slow pull-out,low 3/4,call; cam zoom -1.5% tx 0.9% ty -3.1% (direct),high
+REF_016,44,56.933,1.133,establishing,house with truck,static,eye-level 3/4,wait; cam zoom -0.0% tx -0.0% ty -0.0% (direct),medium
+REF_016,45,58.067,0.433,insert/object,police car light bar,static/too short to measure,eye-level,arrival insert,medium
+REF_016,46,58.5,0.433,insert/object,same light bar,static/too short to measure,eye-level,siren flash split,low
+REF_016,47,58.933,0.3,two-shot,"two officers at door, protagonist bottom corner",static/too short to measure,eye-level rear 3/4,arrival,medium
+REF_016,48,59.233,0.3,two-shot,same,static/too short to measure,eye-level rear,light flash split,low
+REF_016,49,59.533,0.367,two-shot,officer kicking door,static/too short to measure,eye-level 3/4,action,medium
+REF_016,50,59.9,0.767,two-shot,"officer kicking door open, partner with donut",static,eye-level 3/4,action; cam zoom -1.0% tx -0.6% ty 0.8% (direct),medium
+REF_016,51,60.667,1.767,wide,family in doorway past officers,slow push-in,eye-level OTS,reveal; cam zoom 1.5% tx -0.6% ty -0.1% (chain),medium
+REF_016,52,62.433,2.8,group,"mum, dad, trainer sweaty red faces",pan/track right,eye-level frontal,"gag reveal; cam zoom 0.2% tx -44.1% ty -0.2% (chain, magnitude over-read)",medium
+REF_016,53,65.233,1.3,group,line-up of sweaty adults on porch,static,eye-level frontal,gag; cam zoom -0.2% tx -0.0% ty 0.9% (chain),medium
+REF_016,54,66.533,2.633,wide,jail cell with adults behind bars,static,eye-level 3/4,consequence; cam zoom -0.0% tx -0.0% ty -0.0% (direct),high
+REF_016,55,69.167,1.667,wide,"protagonist on bench outside police station, sunset",static,eye-level 3/4,aftermath; cam zoom -0.0% tx 0.0% ty 0.0% (chain),medium
+REF_016,56,70.833,1.667,medium,protagonist on bench sipping juice,static,eye-level 3/4,aftermath; cam zoom -0.0% tx -0.0% ty -0.0% (direct),high
+REF_016,57,72.5,2.0,wide,same bench wide,static,eye-level 3/4,repeat; cam zoom 0.2% tx -0.0% ty 0.1% (direct),high
+REF_016,58,74.5,1.2,close-up,"jail bars, character peeking",push-in,eye-level frontal,end gag; cam zoom 3.3% tx -1.0% ty 0.4% (chain),medium
+REF_017,1,0.0,1.033,establishing,town square aerial with monument,push-in,high angle (aerial),cold open; lowercase italic captions; cam zoom 5.3% tx -0.1% ty -2.9% (direct),medium
+REF_017,2,1.033,3.3,group,"mailman, grandma, baker in front of flower shop",pan/track right,eye-level frontal,"rule demo; cam zoom 6.5% tx -84.5% ty 2.1% (chain, magnitude over-read)",medium
+REF_017,3,4.333,1.8,group,townsfolk line from side,static,eye-level 3/4,rule demo; cam zoom 0.0% tx 0.0% ty 0.0% (direct),high
+REF_017,4,6.133,2.433,insert/object,big stone monument with sign,push-in,low frontal symmetric,key prop; cam zoom 7.4% tx -0.1% ty 5.9% (direct),high
+REF_017,5,8.567,3.333,wide,"classroom, kid at desk",push-in,eye-level frontal,location; cam zoom 6.7% tx -0.0% ty -0.1% (direct),high
+REF_017,6,11.9,0.167,close-up,"kid red-faced straining, low ceiling angle",static/too short to measure,low angle,gag build,medium
+REF_017,7,12.067,1.733,insert/object,light beam from kid's head to ceiling,static,low angle,VFX gag; cam zoom 0.0% tx 0.0% ty -0.0% (direct),high
+REF_017,8,13.8,0.933,wide,"classroom chaos, papers flying",static,high angle,chaos; cam zoom -0.0% tx -0.0% ty -0.0% (direct),medium
+REF_017,9,14.733,0.633,medium,"kid glowing eyes with beam up, frozen",unmeasured (full-frame change/low texture),eye-level frontal symmetric,VFX,medium
+REF_017,10,15.367,0.833,full,old teacher fainting at chalkboard,static,eye-level frontal,reaction; cam zoom 0.0% tx -0.0% ty 0.0% (direct),medium
+REF_017,11,16.2,1.033,medium,student with exploded calculator,unmeasured (full-frame change/low texture),eye-level frontal,reaction gag,medium
+REF_017,12,17.233,0.633,medium,"kid with beam, same as 9",unmeasured (full-frame change/low texture),eye-level frontal symmetric,repeat framing,medium
+REF_017,13,17.867,0.233,insert/object,fire alarm bell,static/too short to measure,eye-level frontal,gag insert,medium
+REF_017,14,18.1,0.667,insert/object,fire alarm bell red light,slow push-in,eye-level frontal,0.23 s light flash split; cam zoom 1.7% tx -0.0% ty 0.1% (direct),medium
+REF_017,15,18.767,0.433,wide,classroom red alarm light,static/too short to measure,high angle,chaos,medium
+REF_017,16,19.2,1.267,medium,kid with beam through broken ceiling,static,eye-level frontal symmetric,escalation; cam zoom -0.0% tx 0.0% ty -0.0% (direct),medium
+REF_017,17,20.467,1.7,wide,"mayor's office, chair from behind",push-in,eye-level frontal symmetric,location; cam zoom 3.1% tx 0.2% ty 0.0% (chain),medium
+REF_017,18,22.167,0.5,insert/object,key turning in door lock,static,eye-level,insert; cam zoom 0.1% tx -0.0% ty 0.0% (direct),medium
+REF_017,19,22.667,0.6,close-up,dad with glasses sweating,static,eye-level frontal,reaction; cam zoom -0.1% tx 0.1% ty -0.2% (direct),medium
+REF_017,20,23.267,0.867,wide,"mayor's office, dad facing mayor at desk",static,eye-level frontal symmetric OTS,dialogue; cam zoom 0.0% tx -0.0% ty 0.0% (direct),medium
+REF_017,21,24.133,0.667,close-up,mayor with monocle and chain,static,eye-level frontal,dialogue; cam zoom 0.9% tx -0.0% ty 0.1% (direct),medium
+REF_017,22,24.8,0.9,extreme close-up,dad's face with glasses,slow push-in,eye-level frontal,reaction; cam zoom 1.7% tx -0.1% ty -0.2% (direct),medium
+REF_017,23,25.7,1.067,wide,same office framing as 20,static,eye-level frontal symmetric,repeat framing; cam zoom 0.0% tx -0.0% ty 0.0% (direct),medium
+REF_017,24,26.767,1.267,two-shot,"mayor leaning to dad, whispering",static,eye-level 3/4,secret; cam zoom 0.6% tx 0.3% ty -0.3% (chain),medium
+REF_017,25,28.033,0.767,medium,mailman red-faced straining,static,eye-level frontal,gag montage; cam zoom 0.3% tx 0.0% ty 0.0% (direct),medium
+REF_017,26,28.8,0.5,medium,grandma straining sweat,static/too short to measure,eye-level frontal,gag montage,medium
+REF_017,27,29.3,0.467,close-up,baker sweat sparkle,static/too short to measure,eye-level frontal,gag montage,medium
+REF_017,28,29.767,1.067,wide,"townsfolk lined on street, crosswalk",static,eye-level frontal symmetric one-point,group; cam zoom 0.2% tx -0.0% ty 0.0% (direct),medium
+REF_017,29,30.833,0.2,wide,same frame in black-and-white,static/too short to measure,eye-level frontal symmetric,flashback grade,medium
+REF_017,30,31.033,0.167,wide,same frame desaturating back,static/too short to measure,eye-level frontal symmetric,grade transition split,low
+REF_017,31,31.2,0.433,wide,same frame colour,static/too short to measure,eye-level frontal symmetric,return,medium
+REF_017,32,31.633,2.167,group,townsfolk line from side,static,eye-level 3/4,repeat; cam zoom -0.0% tx 0.0% ty -0.0% (direct),high
+REF_017,33,33.8,2.167,establishing,"square packed with crowd, aerial",slight drift,high angle (aerial),event; cam zoom -1.0% tx -0.0% ty 3.1% (direct),high
+REF_017,34,35.967,1.2,wide,"stage with dad and mayor, crowd backs",static,eye-level rear,event; cam zoom 0.0% tx 0.0% ty -0.0% (direct),medium
+REF_017,35,37.167,0.633,group,crowd facing stage,static,high angle,countdown; cam zoom 0.2% tx -0.0% ty -0.2% (direct),medium
+REF_017,36,37.8,2.8,wide,same as 34,static,eye-level rear,repeat framing; cam zoom -0.1% tx -0.0% ty -0.0% (chain),medium
+REF_017,37,40.6,2.733,medium,dad arms raised straining,unmeasured (full-frame change/low texture),eye-level frontal,effort,medium
+REF_017,38,43.333,0.967,medium,grandma glowing straining,static,eye-level frontal,effort VFX; cam zoom -0.4% tx 0.0% ty -0.2% (chain),medium
+REF_017,39,44.3,0.7,group,townsfolk line on stage,static,eye-level frontal,effort; cam zoom -0.1% tx 0.0% ty -0.0% (direct),medium
+REF_017,40,45.0,1.6,wide,whole town in square with monument,static,eye-level frontal,effort; cam zoom -0.0% tx 0.1% ty 0.2% (chain),medium
+REF_017,41,46.6,2.167,wide,"sky cracking, beam to monument",static,low angle frontal symmetric,VFX climax; cam zoom -0.5% tx -0.1% ty -1.2% (direct),high
+REF_017,42,48.767,0.267,close-up,dad glowing eyes smiling,static/too short to measure,low frontal,climax,medium
+REF_017,43,49.033,0.367,insert/object,bright beam from head,static/too short to measure,eye-level,VFX,medium
+REF_017,44,49.4,1.9,wide,gods in sky with beams,static,low angle,climax VFX; cam zoom 0.0% tx -0.0% ty -0.0% (direct),high
+REF_017,45,51.3,0.233,insert/object,white frame,static/too short to measure,n/a,white flash transition 0.23 s,medium
+REF_017,46,51.533,0.167,wide,street with light flash,static/too short to measure,eye-level one-point,after flash,medium
+REF_017,47,51.7,2.267,wide,street flash brightening,tilt/crane up,eye-level one-point,flash split; cam zoom -0.2% tx 0.1% ty 10.6% (direct),medium
+REF_017,48,53.967,2.467,establishing,"town aerial, crater/monument",pull-out,high angle (aerial),aftermath; cam zoom -5.2% tx -0.9% ty 2.7% (chain),medium
+REF_017,49,56.433,1.7,establishing,"town chunk floating on moon, earth in sky",static,eye-level,twist; cam zoom 0.3% tx 0.2% ty 0.5% (direct),high
+REF_017,50,58.133,2.0,group,"mum watering plant, dad on moon",static,eye-level frontal,end gag; cam zoom -0.0% tx 0.0% ty -0.0% (direct),high
+REF_018,1,0.0,1.145,wide,"downtown street with shops, sidewalk",push-in,eye-level 3/4,cold open; one-word lowercase caption style; cam zoom 4.3% tx -0.2% ty -0.8% (direct),medium
+REF_018,2,1.145,1.538,medium,"kid in purple holding phone, frowning",static,low frontal,rule demo; cam zoom 0.4% tx -0.8% ty -0.5% (direct),high
+REF_018,3,2.683,1.18,medium,"businessman with coffee, neutral",static,low frontal,rule demo; cam zoom 0.1% tx 0.2% ty -0.0% (chain),medium
+REF_018,4,3.863,2.182,insert/object,"giant legs straddling camera, street beyond",tilt up (legs to face reveal),low angle (worm's-eye),creature reveal by parts; validated visually; cam zoom -7.9% tx -0.3% ty 36.0% (chain),high
+REF_018,5,6.045,1.395,full,businessman walking with coffee and phone,static,eye-level frontal,walk; cam zoom 0.0% tx -0.0% ty 0.0% (direct),high
+REF_018,6,7.44,1.395,wide,"purple horned giant behind businessman bending, burger shop",static,low 3/4,giant reveal; cam zoom -0.1% tx -0.0% ty 0.1% (chain),medium
+REF_018,7,8.835,0.894,two-shot,giant looming behind grinning businessman,static,low frontal,threat comedy; cam zoom -0.0% tx -0.0% ty -0.0% (direct),medium
+REF_018,8,9.73,1.538,full,man in white shirt dropping keys,static,eye-level frontal,rule demo; cam zoom -0.0% tx -0.0% ty -0.0% (direct),high
+REF_018,9,11.268,0.393,close-up,stubbled man smirking,static/too short to measure,eye-level frontal,rule demo,medium
+REF_018,10,11.661,1.431,wide,street with keys on ground and red car,static,low angle,consequence; cam zoom -0.0% tx -0.0% ty -0.0% (chain),medium
+REF_018,11,13.092,1.967,insert/object,"gold coin on ground, people behind",slow push-in,low angle (ground),prop; cam zoom 1.4% tx 0.2% ty -0.1% (direct),high
+REF_018,12,15.059,1.145,medium,mustached man with donut grinning,static,low frontal,new character; cam zoom -0.0% tx 0.0% ty -0.0% (direct),medium
+REF_018,13,16.204,0.501,full,man dropping donut on sidewalk,static/too short to measure,eye-level frontal symmetric,action,medium
+REF_018,14,16.705,0.501,close-up,"man horrified, giant behind",static/too short to measure,eye-level frontal,reaction,medium
+REF_018,15,17.206,0.429,full,"man dropping sandwich, sunset",static/too short to measure,eye-level frontal symmetric,"repetition (same framing, time of day)",medium
+REF_018,16,17.635,0.537,close-up,"man defeated, giant behind",slow pull-out,eye-level frontal,repetition reaction; cam zoom -1.4% tx 0.0% ty -0.6% (direct),medium
+REF_018,17,18.171,0.286,full,man dropping phone at night,static/too short to measure,eye-level frontal symmetric,repetition,medium
+REF_018,18,18.458,0.215,close-up,"man grinning, giant behind",static/too short to measure,eye-level frontal,repetition reaction,medium
+REF_018,19,18.672,0.358,full,giant squashing man,static/too short to measure,low angle frontal,gag payoff,medium
+REF_018,20,19.03,2.075,wide,couple in plaza with flower arch at sunset,slow push-in,eye-level frontal symmetric,new scene; cam zoom 2.8% tx 0.0% ty -0.1% (chain),medium
+REF_018,21,21.105,1.681,over-the-shoulder,girl smiling past boy's shoulder,slow push-in,OTS,proposal; cam zoom 2.3% tx -2.3% ty 0.9% (chain),medium
+REF_018,22,22.786,2.611,insert/object,"ring in hand, arch behind",handheld/shake,eye-level,prop insert; cam zoom 0.8% tx -0.0% ty -0.9% (chain),medium
+REF_018,23,25.397,2.039,medium,boy frowning in front of arch,unmeasured (full-frame change/low texture),eye-level frontal symmetric,reaction,medium
+REF_018,24,27.436,0.537,medium,"same framing, boy relieved",static/too short to measure,eye-level frontal symmetric,expression swap same framing,medium
+REF_018,25,27.973,1.824,full,boy bending to pick up ring,static,eye-level 3/4,action; cam zoom -0.0% tx -0.0% ty -0.0% (direct),high
+REF_018,26,29.797,1.216,group,girl and friends with gifts,static,eye-level frontal,reaction; cam zoom -0.1% tx 0.0% ty -0.0% (direct),medium
+REF_018,27,31.013,1.037,full,giant behind kneeling boy,slow push-in,low frontal symmetric,gag payoff; cam zoom 2.7% tx -0.1% ty -1.4% (chain),medium
+REF_018,28,32.05,1.288,insert/object,black frame with caption,unmeasured (full-frame change/low texture),n/a,end black card,medium
+REF_020,1,0.0,0.72,establishing,"night street one-point, moon",slow push-in,eye-level frontal symmetric,cold open; one-word lowercase captions; cam zoom 1.5% tx 0.0% ty 0.0% (direct),medium
+REF_020,2,0.72,1.16,insert/object,eyes peering through dark window,push-in,eye-level frontal,gag; cam zoom 5.3% tx -0.3% ty 0.1% (chain),medium
+REF_020,3,1.88,3.4,full,ghost dancer bursting from window,pull-out,low angle frontal,"character reveal; cam zoom -41.2% tx -39.3% ty -2.4% (chain, magnitude over-read)",medium
+REF_020,4,5.28,2.72,wide,dancer on neon stage with spotlight,pan/track right,eye-level frontal,backstory; cam zoom -0.0% tx -28.4% ty -0.0% (direct),high
+REF_020,5,8.0,0.96,wide,empty stage spotlight,static,eye-level frontal symmetric,absence; cam zoom 0.0% tx -0.0% ty 0.0% (direct),medium
+REF_020,6,8.96,1.0,full,ghost dancer floating outside house,pan/track left,eye-level 3/4,haunting; cam zoom 3.9% tx 13.6% ty -2.9% (direct),medium
+REF_020,7,9.96,1.6,wide,family hiding in closet,slow push-in,eye-level frontal symmetric,reaction; cam zoom 1.4% tx 0.1% ty 0.1% (chain),medium
+REF_020,8,11.56,3.12,medium,mayor at podium,tilt/crane down,low frontal symmetric,"authority; cam zoom -8.8% tx -0.5% ty -45.3% (chain, magnitude over-read)",medium
+REF_020,9,14.68,4.88,two-shot,angry old man with ghost dancer in street,push-in,eye-level 3/4,conflict; cam zoom 19.6% tx -0.1% ty 1.1% (chain),medium
+REF_020,10,19.56,3.08,over-the-shoulder,boy in bed looking out window,push-in,OTS,protagonist; cam zoom 6.7% tx -6.5% ty 0.2% (chain),medium
+REF_020,11,22.64,3.6,over-the-shoulder,"boy at window, dancer in street",static,OTS,POV look; cam zoom 0.9% tx -0.1% ty -0.0% (direct),high
+REF_020,12,26.24,2.32,full,dancer in night street moonwalk,slow push-in,eye-level frontal symmetric,dance; cam zoom 1.8% tx 0.0% ty 0.1% (direct),high
+REF_020,13,28.56,1.92,full,"dancer spinning in spotlights, sparkle ring",static,eye-level frontal symmetric,dance VFX; cam zoom 0.3% tx 0.1% ty -0.0% (direct),high
+REF_020,14,30.48,3.48,full,ghost floating past house wall,pull-out,eye-level 3/4,haunting; cam zoom -11.2% tx -14.5% ty 5.6% (chain),medium
+REF_020,15,33.96,0.84,full,"dancer in street, moon",slow pull-out,eye-level frontal symmetric,repeat framing; cam zoom -1.6% tx -0.0% ty -0.1% (direct),medium
+REF_020,16,34.8,1.68,over-the-shoulder,dancer from behind looking at house windows,unmeasured (full-frame change/low texture),OTS,windows closed,medium
+REF_020,17,36.48,6.16,full,"dancer clapping in spotlight, boy in window",pan/track right,eye-level 3/4,clap; cam zoom 0.2% tx -5.4% ty -0.7% (chain),medium
+REF_020,18,42.64,2.28,over-the-shoulder,"boy at window, dancer in spotlight below",pan/track left,OTS,watch; cam zoom -3.3% tx 37.3% ty 2.2% (chain),medium
+REF_020,19,44.92,0.44,medium,"boy shocked at window, dawn",unmeasured (full-frame change/low texture),eye-level 3/4,reaction,medium
+REF_020,20,45.36,0.24,medium,"boy at window night, mugs",static/too short to measure,eye-level 3/4,time-lapse same framing,medium
+REF_020,21,45.6,3.52,medium,"same, dawn",pull-out,eye-level 3/4,time-lapse 0.23 s; cam zoom -4.6% tx 0.6% ty 0.1% (chain),medium
+REF_020,22,49.12,0.12,insert/object,black end frame,static/too short to measure,n/a,end black,medium
+REF_021,1,0.0,1.667,full,"run-down green house at night with $12,000 price tag",static,eye-level frontal symmetric,cold open; NO captions in this video; floating price-tag UI; cam zoom 0.1% tx 0.1% ty 0.0% (direct),high
+REF_021,2,1.667,2.367,establishing,"long suburban road one-point, mountains",static,eye-level frontal symmetric,world; cam zoom -0.0% tx 0.0% ty -0.0% (direct),high
+REF_021,3,4.033,2.667,two-shot,"couple in front of lilac house, $98,000,000 tag",slow push-in,eye-level frontal symmetric,rule demo; cam zoom 1.2% tx 2.3% ty -2.1% (chain),medium
+REF_021,4,6.7,4.2,wide,"houses with large price tags $45,200",pan/track right,eye-level frontal,"price tag montage; cam zoom -1.2% tx -257.8% ty -0.3% (chain, magnitude over-read)",medium
+REF_021,5,10.9,10.0,two-shot,"couple waving on porch, $20,000 tag",tilt/crane up,eye-level frontal symmetric,"rule demo; cam zoom 2.0% tx -1.5% ty 52.0% (chain, magnitude over-read)",medium
+REF_021,6,20.9,10.0,establishing,mountain cave with winding stairs at sunset,push-in,eye-level frontal,"mystery location; cam zoom 66.3% tx -0.9% ty 2.8% (chain, magnitude over-read)",medium
+REF_021,7,30.9,2.767,wide,"road with destroyed house, giant footprints",push-in,eye-level frontal symmetric one-point,disaster; cam zoom 8.4% tx 0.2% ty -0.6% (direct),high
+REF_021,8,33.667,7.2,full,"people entering mint house, $19,950",pan/track right,eye-level frontal symmetric,"montage; cam zoom -1.0% tx -114.5% ty -0.4% (chain, magnitude over-read)",medium
+REF_021,9,40.867,10.4,wide,"blue house door, $11,800",push-in,eye-level frontal symmetric,montage; cam zoom 17.1% tx -10.6% ty 2.9% (chain),medium
+REF_021,10,51.267,11.933,full,"protagonist waving by white house with boxes, $68",pan/track right,eye-level frontal,protagonist intro; cam zoom 0.6% tx -9.5% ty -0.1% (chain),medium
+REF_021,11,63.2,10.0,medium,protagonist in kitchen with eggs and nuts,pan/track right,eye-level frontal,"routine; cam zoom 12.2% tx -81.6% ty 0.8% (chain, magnitude over-read)",medium
+REF_021,12,73.2,5.033,medium,protagonist walking toward camera at sunset,pull-out,eye-level frontal symmetric,walk; cam zoom -8.3% tx -0.2% ty -0.9% (chain),medium
+REF_021,13,78.233,4.967,over-the-shoulder,"old man on porch of green house, $8 tag, past protagonist",push-in,OTS,meeting; cam zoom 3.9% tx -0.1% ty 0.1% (direct),high
+REF_021,14,83.2,7.367,two-shot,protagonist and old man on porch at night,pan/track right,eye-level 3/4,dialogue; cam zoom 5.8% tx -10.8% ty 0.8% (chain),medium
+REF_021,15,90.567,12.633,wide,interior with big rock on rug,push-in,eye-level frontal symmetric,"reveal; cam zoom 47.8% tx 8.3% ty -1.5% (chain, magnitude over-read)",medium
+REF_021,16,103.2,2.167,establishing,road at sunset one-point,unmeasured (full-frame change/low texture),eye-level frontal symmetric,time,medium
+REF_021,17,105.367,2.867,insert/object,crystal geode interior glowing,push-in,eye-level,reveal VFX; cam zoom 6.3% tx -0.4% ty -6.5% (chain),medium
+REF_021,18,108.233,2.1,two-shot,miner and woman at lilac house,slow push-in,eye-level 3/4,reaction; cam zoom 2.0% tx 0.6% ty 0.1% (chain),medium
+REF_021,19,110.333,3.6,two-shot,two women with dumbbells and rock on table,push-in,eye-level frontal,gag; cam zoom 6.9% tx 1.8% ty 0.8% (chain),medium
+REF_021,20,113.933,2.767,two-shot,protagonist and old man with split geodes,slow push-in,eye-level frontal symmetric,payoff; cam zoom 1.8% tx -0.6% ty -0.2% (chain),medium
+REF_021,21,116.7,1.667,full,"green house at night, tag blank",static,eye-level frontal symmetric,bookend: same framing as shot 1; cam zoom -0.1% tx -0.3% ty -0.2% (direct),high
+REF_022,1,0.0,0.35,insert/object,street lamp silhouette against moon,static/too short to measure,low angle frontal,cold open; one-word captions,medium
+REF_022,2,0.35,0.717,insert/object,same lamp lit,unmeasured (full-frame change/low texture),low angle frontal,state change same frame (lamp on),medium
+REF_022,3,1.067,1.8,wide,night street motion-blurred,whip/fast move with motion blur,eye-level,"whip/fast move; validated visually; cam zoom 63.8% tx -0.7% ty -4.7% (chain, magnitude over-read)",medium
+REF_022,4,2.867,2.033,insert/object,door knob and lock,unmeasured (full-frame change/low texture),eye-level frontal,insert,medium
+REF_022,5,4.9,1.033,two-shot,boy in star pyjamas and mum at door,static,eye-level frontal,character intro; cam zoom 0.2% tx 0.2% ty -0.1% (direct),medium
+REF_022,6,5.933,1.517,over-the-shoulder,back of boy head facing night sky,tilt/crane up,eye-level rear,look; cam zoom 2.7% tx 0.1% ty 7.7% (direct),high
+REF_022,7,7.45,0.883,two-shot,"boy talking, mum at door",unmeasured (full-frame change/low texture),eye-level frontal,dialogue,medium
+REF_022,8,8.333,0.967,insert/object,door lock,static,eye-level frontal,repeat insert; cam zoom -0.1% tx -0.0% ty -0.0% (direct),medium
+REF_022,9,9.3,0.8,full,boy locked out at blue door,slow pull-out,eye-level frontal symmetric,predicament; cam zoom -2.0% tx -0.1% ty -0.0% (chain),medium
+REF_022,10,10.1,2.667,full,"boy walking down night street, hands together",pull-out,eye-level frontal symmetric,walk; cam zoom -16.9% tx 0.4% ty 1.2% (chain),medium
+REF_022,11,12.767,4.383,full,dissolve door/street double exposure,push-in,eye-level frontal,cross-dissolve; cam zoom 35.4% tx -0.2% ty -1.3% (chain),medium
+REF_022,12,17.15,2.2,wide,playground slide at night,push-in,eye-level 3/4,location; cam zoom 16.5% tx 0.1% ty -0.1% (chain),medium
+REF_022,13,19.35,1.517,full,dog walking to doghouse,push-in,eye-level rear,gag; cam zoom 5.3% tx -3.9% ty 1.0% (chain),medium
+REF_022,14,20.867,1.35,full,dog at doghouse,static,eye-level 3/4,gag; cam zoom -0.0% tx -0.0% ty -0.0% (direct),high
+REF_022,15,22.217,1.367,insert/object,padlock on doghouse door,static,eye-level frontal,gag insert; cam zoom 0.1% tx 0.0% ty 0.0% (chain),medium
+REF_022,16,23.583,0.617,wide,locked doghouse in yard,static,eye-level,gag; cam zoom 0.4% tx 0.0% ty 0.0% (direct),medium
+REF_022,17,24.2,1.033,insert/object,padlock close,static,eye-level frontal,repeat; cam zoom -0.0% tx 0.0% ty -0.0% (direct),medium
+REF_022,18,25.233,3.1,group,kids in pyjamas on night street,pull-out,eye-level frontal symmetric,reveal of others; cam zoom -13.4% tx 0.2% ty 0.4% (chain),medium
+REF_022,19,28.333,3.033,establishing,house at night,handheld/shake,eye-level frontal symmetric,location; cam zoom 0.4% tx -0.2% ty -0.0% (chain),medium
+REF_022,20,31.367,0.967,establishing,stormy street with kids,static,eye-level frontal symmetric one-point,storm; cam zoom 0.0% tx -0.4% ty 0.2% (direct),medium
+REF_022,21,32.333,0.883,establishing,same with lightning,static,eye-level frontal symmetric,lightning flash; cam zoom -0.1% tx -0.1% ty -0.1% (direct),medium
+REF_022,22,33.217,2.0,medium,boy hugging lamp post in rain,static,eye-level 3/4,misery; cam zoom -0.5% tx 0.2% ty 0.0% (direct),high
+REF_022,23,35.217,1.117,full,boy hugging lamp post near house,static,eye-level 3/4,misery; cam zoom -0.1% tx -0.0% ty -0.1% (chain),medium
+REF_022,24,36.333,1.45,insert/object,lit window with curtains,static,eye-level frontal symmetric,parents inside; cam zoom 0.7% tx 0.9% ty -0.2% (direct),high
+REF_022,25,37.783,0.667,establishing,valentine street with kids camp,static,eye-level frontal symmetric one-point,time-lapse device start (25-30); cam zoom -0.0% tx -0.0% ty -0.0% (direct),medium
+REF_022,26,38.45,0.55,establishing,"same, dawn",static/too short to measure,eye-level frontal symmetric,time-lapse step,medium
+REF_022,27,39.0,0.167,establishing,"same, day",static/too short to measure,eye-level frontal symmetric,time-lapse step,medium
+REF_022,28,39.167,0.433,establishing,"same, dusk",static,eye-level frontal symmetric,time-lapse 0.17 s; cam zoom 0.0% tx -0.0% ty 0.0% (direct),medium
+REF_022,29,39.6,0.4,establishing,"same, night",static/too short to measure,eye-level frontal symmetric,time-lapse step,medium
+REF_022,30,40.0,3.8,establishing,"same, night",pan/track right,eye-level frontal symmetric,time-lapse step; cam zoom 2.4% tx -17.9% ty -11.9% (chain),medium
+REF_022,31,43.8,0.717,group,kids on slide with pillows,static,eye-level frontal,gang intro; cam zoom -0.2% tx 0.6% ty 0.1% (direct),medium
+REF_022,32,44.517,0.833,medium,red-haired kid with pillow on slide,slow push-in,eye-level frontal,character; cam zoom 2.9% tx 0.1% ty 0.8% (chain),medium
+REF_022,33,45.35,3.283,full,blurred dissolve of family scene,push-in,eye-level,cross-dissolve to flashback; cam zoom 13.5% tx 4.6% ty 0.1% (chain),medium
+REF_022,34,48.633,1.083,wide,slide at night low angle,static,low angle,location; cam zoom -0.0% tx -0.0% ty -0.0% (direct),medium
+REF_022,35,49.717,3.433,over-the-shoulder,girl from behind looking at lit window,push-in,OTS,secret; cam zoom 30.0% tx -0.1% ty -0.4% (chain),medium
+REF_022,36,53.15,0.883,close-up,"kid with glasses, hand on chin, smirk",static,eye-level frontal,scheming; cam zoom -0.2% tx 0.0% ty 0.0% (direct),medium
+REF_022,37,54.033,1.1,two-shot,parents gaming on couch with popcorn,push-in,eye-level frontal symmetric,reveal; cam zoom 3.6% tx -0.0% ty 0.0% (direct),medium
+REF_022,38,55.133,2.05,medium,"mum at kitchen counter, kid in fg",push-in,eye-level frontal,flashback; cam zoom 10.2% tx 0.2% ty 0.2% (chain),medium
+REF_022,39,57.183,2.567,medium,"dad watering lawn, kid at fence",push-in,low frontal,flashback; cam zoom 10.5% tx 1.0% ty 0.4% (direct),high
+REF_022,40,59.75,2.317,wide,"dad with hose over fence, neighbours",push-in,eye-level frontal symmetric,flashback; cam zoom 10.4% tx -0.1% ty -1.5% (chain),medium
+REF_022,41,62.067,1.867,close-up,"boy shocked, dad behind",push-in,eye-level frontal,reaction; cam zoom 13.1% tx -0.1% ty 0.2% (chain),medium
+REF_022,42,63.933,2.067,wide,slide with flashlight on top,static,eye-level 3/4,meeting; cam zoom -0.0% tx -0.0% ty -0.0% (direct),high
+REF_022,43,66.0,0.567,full,"boy on slide top with flashlight, kids around",static/too short to measure,low angle frontal symmetric,leader,medium
+REF_022,44,66.567,2.567,full,"same slide, flashlight beam",push-in,low angle frontal symmetric,repeat; cam zoom 7.5% tx -0.2% ty -3.5% (direct),high
+REF_022,45,69.133,1.2,group,kids with baby stroller at slide,static,eye-level frontal,gag; cam zoom -0.0% tx -0.0% ty 0.0% (chain),medium
+REF_022,46,70.333,1.2,insert/object,top-down map drawn in sand with flashlight,static,top-down,plan; cam zoom -0.0% tx 0.0% ty -0.0% (direct),medium
+REF_022,47,71.533,1.6,close-up,boy pointing at watch,static,eye-level frontal,plan; cam zoom 0.0% tx 0.0% ty -0.0% (direct),high
+REF_022,48,73.133,1.2,insert/object,top-down sand map with arrows,static,top-down,plan; cam zoom 0.2% tx -0.0% ty -0.0% (chain),medium
+REF_022,49,74.333,1.117,establishing,kids marching down night street,static,eye-level frontal symmetric one-point,mission; cam zoom -0.0% tx -0.0% ty -0.0% (direct),medium
+REF_022,50,75.45,0.467,full,red-haired kid with pillow at house,static/too short to measure,eye-level frontal,split up,medium
+REF_022,51,75.917,0.467,full,girl in bunny slippers at house,static,eye-level frontal,split up; cam zoom 0.8% tx 0.4% ty 0.0% (direct),medium
+REF_022,52,76.383,0.467,full,kid with glasses sneaking,unmeasured (full-frame change/low texture),eye-level 3/4,split up,medium
+REF_022,53,76.85,0.717,wide,dark kitchen with open window,static,eye-level frontal symmetric,infiltration; cam zoom -0.0% tx -0.0% ty -0.0% (direct),medium
+REF_022,54,77.567,0.783,wide,dark hallway with door,unmeasured (full-frame change/low texture),eye-level frontal symmetric,infiltration,medium
+REF_022,55,78.35,1.433,full,"boy at bedroom door, light under door",push-in,eye-level 3/4,infiltration; cam zoom 11.4% tx 5.0% ty 0.3% (chain),medium
+REF_022,56,79.783,0.567,insert/object,girl hand on pink door knob,unmeasured (full-frame change/low texture),eye-level,action insert,medium
+REF_022,57,80.35,0.467,insert/object,kid with glasses hand on handle,static/too short to measure,eye-level,action insert,medium
+REF_022,58,80.817,0.4,insert/object,hand on knob close,static/too short to measure,eye-level,action insert,medium
+REF_022,59,81.217,0.65,insert/object,quad split-screen of four hands on knobs,unmeasured (full-frame change/low texture),eye-level,split-screen sync,medium
+REF_022,60,81.867,1.683,close-up,red-haired kid angry with walkie-talkie,push-in,eye-level frontal,signal; cam zoom 6.4% tx -0.3% ty 1.0% (chain),medium
+REF_022,61,83.55,0.433,close-up,boy with walkie at door knob,static/too short to measure,eye-level 3/4,signal,medium
+REF_022,62,83.983,3.033,insert/object,quad split-screen of four kids at doors,static,eye-level rear,split-screen sync; cam zoom -0.1% tx 0.0% ty 0.0% (chain),medium
+REF_022,63,87.017,0.15,insert/object,black frame,static/too short to measure,n/a,black beat before payoff,medium
+REF_022,64,87.167,1.583,establishing,empty night street,static,eye-level frontal symmetric one-point,end hold; cam zoom 0.1% tx -0.0% ty -0.0% (direct),high
+REF_022,65,88.75,0.033,n/a,end-of-file artifact (1-2 frames),n/a,n/a,not on contact sheet,high

@@ -1,0 +1,173 @@
+{
+ "id": "cast_test",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 2,
+ "world": {
+  "template": "studio",
+  "lighting": "interior"
+ },
+ "grade": {},
+ "characters": [
+  {
+   "id": "KID",
+   "name": "Narrator kid",
+   "skin": "#f3c592",
+   "body": {
+    "build": "child",
+    "head": "block",
+    "neck": true
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3a2416"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#5b341f",
+    "sweep": 0.35
+   },
+   "outfit": {
+    "top": {
+     "color": "#1f2b66",
+     "pattern": "stars",
+     "patternColor": "#f4f1ff",
+     "density": 5,
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#1f2b66",
+     "pattern": "stars",
+     "patternColor": "#f4f1ff",
+     "density": 5,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#a7abb4"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "MOM",
+   "name": "Mom",
+   "skin": "#f1c48f",
+   "body": {
+    "build": "slim",
+    "head": "block",
+    "neck": true
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#6b3d22"
+   },
+   "hair": {
+    "style": "long",
+    "color": "#8a4a26",
+    "part": "center"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e7b9c8",
+     "pattern": "knit",
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#9fa3aa",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#f4f4f4"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  }
+ ],
+ "performance": {
+  "KID": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -0.45,
+      0,
+      0.3
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "surprised",
+     "intensity": 0.8
+    }
+   ],
+   "noAutoListen": true
+  },
+  "MOM": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      0.45,
+      0,
+      -0.2
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "happy",
+     "intensity": 0.45
+    }
+   ],
+   "actions": [
+    {
+     "start": 0,
+     "end": 2,
+     "clip": "point_up",
+     "params": {
+      "side": "R"
+     }
+    }
+   ],
+   "noAutoListen": true
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0,
+    "end": 2,
+    "kind": "static",
+    "from": [
+     0,
+     1.25,
+     2.6
+    ],
+    "lookAt": [
+     0,
+     1.2,
+     0
+    ],
+    "fov": 30,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   }
+  ]
+ }
+}

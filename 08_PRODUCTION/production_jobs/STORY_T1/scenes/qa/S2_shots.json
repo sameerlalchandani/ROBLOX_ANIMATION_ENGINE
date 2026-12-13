@@ -1,0 +1,442 @@
+[
+ {
+  "shot": 0,
+  "t": [
+   0,
+   2.459
+  ],
+  "intent": "establish",
+  "subjects": [
+   "KABIR"
+  ],
+  "block": false,
+  "clutter": 0.29,
+  "notes": [],
+  "samples": [
+   {
+    "t": 0.37,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.054,
+      "ang": 2,
+      "hidden": 0,
+      "nx": -0.005,
+      "ny": 0.274
+     }
+    ]
+   },
+   {
+    "t": 1.23,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.054,
+      "ang": 0,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.274
+     }
+    ]
+   },
+   {
+    "t": 2.09,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.054,
+      "ang": 1,
+      "hidden": 0,
+      "nx": 0.005,
+      "ny": 0.274
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 1,
+  "t": [
+   2.459,
+   5.553
+  ],
+  "intent": "",
+  "subjects": [
+   "MRS_ROY"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 2.92,
+    "vis": [
+     {
+      "id": "MRS_ROY",
+      "frac": 0.262,
+      "ang": 7,
+      "hidden": 0,
+      "nx": -0.012,
+      "ny": 0.183
+     }
+    ]
+   },
+   {
+    "t": 4.01,
+    "vis": [
+     {
+      "id": "MRS_ROY",
+      "frac": 0.28,
+      "ang": 13,
+      "hidden": 0,
+      "nx": -0.002,
+      "ny": 0.195
+     }
+    ]
+   },
+   {
+    "t": 5.09,
+    "vis": [
+     {
+      "id": "MRS_ROY",
+      "frac": 0.299,
+      "ang": 15,
+      "hidden": 0,
+      "nx": 0.058,
+      "ny": 0.21
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 2,
+  "t": [
+   5.553,
+   7.567
+  ],
+  "intent": "",
+  "subjects": [
+   "KABIR"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 5.86,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.153,
+      "ang": 8,
+      "hidden": 0,
+      "nx": 0.049,
+      "ny": 0.285
+     }
+    ]
+   },
+   {
+    "t": 6.56,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.14,
+      "ang": 1,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.267
+     }
+    ]
+   },
+   {
+    "t": 7.26,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.131,
+      "ang": 1,
+      "hidden": 0,
+      "nx": -0.004,
+      "ny": 0.25
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 3,
+  "t": [
+   7.567,
+   10.167
+  ],
+  "intent": "reveal",
+  "subjects": [
+   "MOM"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 9.34,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.102,
+      "ang": 16,
+      "hidden": 0,
+      "nx": 0.006,
+      "ny": 0.4
+     }
+    ]
+   },
+   {
+    "t": 9.7,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.102,
+      "ang": 0,
+      "hidden": 0,
+      "nx": 0.002,
+      "ny": 0.399
+     }
+    ]
+   },
+   {
+    "t": 10.06,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.102,
+      "ang": 0,
+      "hidden": 0,
+      "nx": -0.001,
+      "ny": 0.399
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 4,
+  "t": [
+   10.167,
+   11.317
+  ],
+  "intent": "",
+  "subjects": [
+   "MOM"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 10.34,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.161,
+      "ang": 5,
+      "hidden": 0,
+      "nx": -0.009,
+      "ny": 0.318
+     }
+    ]
+   },
+   {
+    "t": 10.74,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.161,
+      "ang": 25,
+      "hidden": 0.2,
+      "nx": 0,
+      "ny": 0.319
+     }
+    ]
+   },
+   {
+    "t": 11.14,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.164,
+      "ang": 21,
+      "hidden": 0,
+      "nx": 0.031,
+      "ny": 0.315
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 5,
+  "t": [
+   11.317,
+   12.596
+  ],
+  "intent": "",
+  "subjects": [
+   "KABIR"
+  ],
+  "block": false,
+  "clutter": 0.12,
+  "notes": [],
+  "samples": [
+   {
+    "t": 11.51,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.161,
+      "ang": 12,
+      "hidden": 0,
+      "nx": -0.014,
+      "ny": 0.318
+     },
+     {
+      "id": "MRS_ROY",
+      "frac": 0.127,
+      "ang": 11,
+      "hidden": 0,
+      "nx": -1.026,
+      "ny": 0.559
+     }
+    ]
+   },
+   {
+    "t": 11.96,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.161,
+      "ang": 11,
+      "hidden": 0,
+      "nx": 0.001,
+      "ny": 0.319
+     },
+     {
+      "id": "MRS_ROY",
+      "frac": 0.127,
+      "ang": 12,
+      "hidden": 0,
+      "nx": -1.024,
+      "ny": 0.558
+     }
+    ]
+   },
+   {
+    "t": 12.4,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.161,
+      "ang": 12,
+      "hidden": 0,
+      "nx": -0.012,
+      "ny": 0.319
+     },
+     {
+      "id": "MRS_ROY",
+      "frac": 0.127,
+      "ang": 11,
+      "hidden": 0,
+      "nx": -1.043,
+      "ny": 0.56
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 6,
+  "t": [
+   12.596,
+   14.79
+  ],
+  "intent": "establish",
+  "subjects": [
+   "KABIR"
+  ],
+  "block": false,
+  "clutter": 0.27,
+  "notes": [],
+  "samples": [
+   {
+    "t": 12.93,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.078,
+      "ang": 39,
+      "hidden": 0,
+      "nx": -0.012,
+      "ny": 0.437
+     },
+     {
+      "id": "MRS_ROY",
+      "frac": 0.062,
+      "ang": 14,
+      "hidden": 1,
+      "nx": 0.085,
+      "ny": 0.315
+     }
+    ]
+   },
+   {
+    "t": 13.69,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.078,
+      "ang": 39,
+      "hidden": 0,
+      "nx": -0.004,
+      "ny": 0.38
+     },
+     {
+      "id": "MRS_ROY",
+      "frac": 0.062,
+      "ang": 13,
+      "hidden": 1,
+      "nx": 0.081,
+      "ny": 0.313
+     }
+    ]
+   },
+   {
+    "t": 14.46,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.078,
+      "ang": 40,
+      "hidden": 0,
+      "nx": 0.007,
+      "ny": 0.398
+     },
+     {
+      "id": "MRS_ROY",
+      "frac": 0.061,
+      "ang": 13,
+      "hidden": 1,
+      "nx": 0.083,
+      "ny": 0.312
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ }
+]

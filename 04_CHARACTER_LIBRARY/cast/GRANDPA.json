@@ -1,0 +1,62 @@
+{
+ "id": "GRANDPA",
+ "name": "grandpa, 70s",
+ "skin": "#9a6a44",
+ "body": {
+  "build": "classic_adult",
+  "head": "block",
+  "neck": false,
+  "dims": {
+   "torsoW": 0.55,
+   "torsoD": 0.299,
+   "armW": 0.196,
+   "legW": 0.26,
+   "legUp": 0.27,
+   "legLo": 0.25,
+   "armUp": 0.3,
+   "armLo": 0.26
+  }
+ },
+ "face": {
+  "style": "classic",
+  "browColor": "#c9c4bd"
+ },
+ "hair": {
+  "style": "bald"
+ },
+ "facialHair": {
+  "style": "mustache",
+  "color": "#c9c4bd"
+ },
+ "outfit": {
+  "top": {
+   "color": "#c8b88a",
+   "style": "cardigan",
+   "sleeves": "long"
+  },
+  "bottom": {
+   "color": "#6a5a4a",
+   "style": "pants"
+  },
+  "shoes": {
+   "color": "#3a2a20"
+  }
+ },
+ "accessories": [
+  {
+   "type": "glasses",
+   "color": "#2a2a2a"
+  }
+ ],
+ "motion": {
+  "energy": 0.7,
+  "posture": 0.3
+ },
+ "stage": {
+  "scale": 1.12
+ },
+ "tags": [
+  "adult",
+  "elder"
+ ]
+}

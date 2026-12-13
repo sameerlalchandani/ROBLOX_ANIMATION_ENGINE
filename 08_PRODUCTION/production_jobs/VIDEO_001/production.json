@@ -1,0 +1,1055 @@
+{
+ "id": "VIDEO_001",
+ "slug": "best_singer_in_town",
+ "title": "Best Singer in Town",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "lead_in": 0.1,
+ "tail": 0.35,
+ "cast": [
+  "CHAR_001",
+  "CHAR_002",
+  "CHAR_003",
+  "CHAR_005",
+  "CHAR_007"
+ ],
+ "voices": {
+  "NARRATOR": "VOICE_NARRATOR_THEO",
+  "CHAR_003": "VOICE_DEV",
+  "CHAR_005": "VOICE_MAYOR"
+ },
+ "scenes": {
+  "S1": {
+   "world": {
+    "template": "suburb_street",
+    "seed": 7,
+    "lighting": "day",
+    "extras": [
+     {
+      "prop": "crate",
+      "anchor": "hero_yard",
+      "offset": [
+       0.6,
+       0,
+       0.6
+      ],
+      "name": "box",
+      "args": [
+       0.7,
+       0.45,
+       0.55,
+       true,
+       "8 YRS"
+      ]
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "count": 7,
+     "seed": 11,
+     "layout": "cluster",
+     "anchor": "sidewalk_n",
+     "offset": [
+      9,
+      0,
+      0.2
+     ],
+     "facing": 0,
+     "spacing": 1.0,
+     "kidRatio": 0.3,
+     "adultHeight": [
+      0.74,
+      0.82
+     ],
+     "expr": "neutral"
+    }
+   ],
+   "base_expression": {
+    "CHAR_003": "neutral",
+    "CHAR_005": "happy"
+   }
+  },
+  "S2": {
+   "world": {
+    "template": "living_room",
+    "lighting": "interior",
+    "extras": [
+     {
+      "prop": "dish",
+      "anchor": "sofa",
+      "offset": [
+       0.2,
+       0.42,
+       1.4
+      ],
+      "name": "pudding"
+     }
+    ]
+   },
+   "base_expression": {
+    "CHAR_003": "neutral",
+    "CHAR_002": "happy"
+   }
+  },
+  "S3": {
+   "world": {
+    "template": "studio",
+    "stage": true,
+    "color": "#545a74",
+    "lighting": "interior",
+    "extras": [
+     {
+      "prop": "crate",
+      "anchor": "audience",
+      "offset": [
+       -1.4,
+       0,
+       -0.4
+      ],
+      "name": "box",
+      "args": [
+       0.7,
+       0.45,
+       0.55,
+       true,
+       "8 YRS"
+      ]
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "count": 30,
+     "seed": 21,
+     "layout": "rows",
+     "anchor": "audience",
+     "offset": [
+      0,
+      0,
+      4.0
+     ],
+     "facing": 180,
+     "spacing": 1.0,
+     "kidRatio": 0.3,
+     "adultHeight": [
+      0.74,
+      0.86
+     ],
+     "expr": "neutral"
+    }
+   ],
+   "base_expression": {
+    "CHAR_001": "excited",
+    "CHAR_003": "happy",
+    "CHAR_005": "happy"
+   }
+  }
+ },
+ "beats": [
+  {
+   "id": "B01",
+   "scene": "S1",
+   "narration": "In this town, every time you tell a lie, you shrink one inch.",
+   "highlight": [
+    "shrink"
+   ],
+   "emphasis": [
+    "lie",
+    "shrink"
+   ],
+   "shots": [
+    {
+     "preset": "street_axis"
+    },
+    {
+     "preset": "medium",
+     "subject": "CHAR_007",
+     "at_word": 8
+    }
+   ],
+   "performance": {
+    "CHAR_007": {
+     "anchor": "sidewalk_n",
+     "offset": [
+      3.2,
+      0,
+      0.2
+     ],
+     "facing": 0,
+     "expr": "smug",
+     "actions": [
+      {
+       "clip": "gesture_talk",
+       "at": 0.2,
+       "dur": 2.4,
+       "params": {
+        "big": true
+       }
+      }
+     ],
+     "expr_keys": [
+      {
+       "at_word": 10,
+       "expr": "shocked"
+      }
+     ],
+     "shrink": {
+      "at_word": 10,
+      "to": 0.93
+     }
+    },
+    "CHAR_005": {
+     "anchor": "sidewalk_n",
+     "offset": [
+      -2.5,
+      0,
+      0.3
+     ],
+     "facing": 0,
+     "scale": 0.42
+    },
+    "CHAR_003": {
+     "anchor": "box_top",
+     "facing": 0
+    },
+    "CHAR_001": {
+     "anchor": "hero_yard",
+     "offset": [
+      -0.5,
+      0,
+      1.2
+     ],
+     "face_target": "CHAR_003"
+    }
+   }
+  },
+  {
+   "id": "B02",
+   "scene": "S1",
+   "narration": "Most grown-ups are about this tall.",
+   "highlight": [
+    "tall"
+   ],
+   "shot": {
+    "preset": "group",
+    "subjects": [
+     "CROWD_11_0",
+     "CROWD_11_2",
+     "CROWD_11_4"
+    ],
+    "dist": 5.0,
+    "height": 0.4
+   }
+  },
+  {
+   "id": "B03",
+   "scene": "S1",
+   "narration": "Our mayor is this tall.",
+   "highlight": [
+    "mayor"
+   ],
+   "shot": {
+    "preset": "high_angle",
+    "subject": "CHAR_005",
+    "dist": 2.0,
+    "height": 1.05,
+    "fov": 40,
+    "abs": true
+   },
+   "performance": {
+    "CHAR_005": {
+     "expr": "joy",
+     "actions": [
+      {
+       "clip": "wave",
+       "at": 0.15,
+       "dur": 1.3
+      }
+     ],
+     "gaze": "camera"
+    }
+   }
+  },
+  {
+   "id": "B04",
+   "scene": "S1",
+   "line": {
+    "speaker": "CHAR_005",
+    "text": "I have never told a lie in my life!",
+    "emotion": "smug"
+   },
+   "highlight": [
+    "never"
+   ],
+   "hold": 0.6,
+   "shot": {
+    "preset": "low_angle",
+    "subject": "CHAR_005"
+   },
+   "performance": {
+    "CHAR_005": {
+     "expr": "smug",
+     "actions": [
+      {
+       "clip": "hands_on_hips",
+       "at": 0.1,
+       "dur": 1.8
+      }
+     ],
+     "expr_keys": [
+      {
+       "at_word": 8,
+       "expr": "shocked"
+      }
+     ],
+     "shrink": {
+      "at_word": 8,
+      "to": 0.38
+     }
+    }
+   }
+  },
+  {
+   "id": "B05",
+   "scene": "S1",
+   "narration": "My dad is the tallest man in town.",
+   "highlight": [
+    "tallest"
+   ],
+   "shot": {
+    "preset": "low_angle",
+    "subject": "CHAR_003",
+    "dist": 2.2
+   },
+   "performance": {
+    "CHAR_003": {
+     "expr": "determined",
+     "actions": [
+      {
+       "clip": "cross_arms",
+       "at": 0.2,
+       "dur": 2.0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "B06",
+   "scene": "S1",
+   "narration": "He has never told a single lie.",
+   "highlight": [
+    "never"
+   ],
+   "shots": [
+    {
+     "preset": "close_up",
+     "subject": "CHAR_001"
+    },
+    {
+     "preset": "medium",
+     "subject": "CHAR_003",
+     "at_word": 4
+    }
+   ],
+   "performance": {
+    "CHAR_001": {
+     "expr": "excited",
+     "gaze": "CHAR_003.head"
+    },
+    "CHAR_003": {
+     "gaze": "CHAR_001.head",
+     "actions": [
+      {
+       "clip": "nod",
+       "at_word": 4,
+       "dur": 0.9
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "B07",
+   "scene": "S2",
+   "narration": "Not about the bills. Not about the cookie jar.",
+   "highlight": [
+    "cookie"
+   ],
+   "shots": [
+    {
+     "preset": "medium",
+     "subject": "CHAR_003"
+    },
+    {
+     "preset": "close_up",
+     "subject": "CHAR_001",
+     "at_word": 4
+    }
+   ],
+   "performance": {
+    "CHAR_003": {
+     "anchor": "sofa",
+     "offset": [
+      0,
+      0,
+      0.1
+     ],
+     "facing": 0,
+     "sit": true,
+     "expr": "neutral"
+    },
+    "CHAR_001": {
+     "anchor": "room_center",
+     "offset": [
+      -1.3,
+      0,
+      1.3
+     ],
+     "face_target": "CHAR_003",
+     "expr": "suspicious"
+    },
+    "CHAR_002": {
+     "anchor": "room_front",
+     "offset": [
+      2.6,
+      0,
+      0.6
+     ],
+     "facing": 200
+    }
+   }
+  },
+  {
+   "id": "B08",
+   "scene": "S2",
+   "narration": "Not even about Grandma's fish pudding.",
+   "highlight": [
+    "pudding"
+   ],
+   "shots": [
+    {
+     "preset": "full_body",
+     "subject": "CHAR_002"
+    },
+    {
+     "preset": "insert",
+     "anchor": "pudding",
+     "offset": [
+      0.25,
+      0.55,
+      0.9
+     ],
+     "look": [
+      0,
+      0.05,
+      0
+     ],
+     "at_word": 3
+    }
+   ],
+   "performance": {
+    "CHAR_002": {
+     "walk_to": {
+      "anchor": "sofa",
+      "offset": [
+       1.1,
+       0,
+       1.6
+      ],
+      "dur": 1.4,
+      "face_target": "CHAR_003"
+     },
+     "expr": "joy",
+     "actions": [
+      {
+       "clip": "open_palms",
+       "at": 1.5,
+       "dur": 1.2
+      }
+     ]
+    },
+    "CHAR_003": {
+     "sit": true
+    }
+   }
+  },
+  {
+   "id": "B09",
+   "scene": "S2",
+   "narration": "He told her it tasted like a wet sock.",
+   "highlight": [
+    "sock"
+   ],
+   "hold": 0.5,
+   "shots": [
+    {
+     "preset": "medium",
+     "subject": "CHAR_003"
+    },
+    {
+     "preset": "close_up",
+     "subject": "CHAR_002",
+     "at_word": 6
+    }
+   ],
+   "performance": {
+    "CHAR_003": {
+     "sit": true,
+     "face_target": "CHAR_002",
+     "actions": [
+      {
+       "clip": "shrug",
+       "at": 0.3,
+       "dur": 1.2
+      }
+     ]
+    },
+    "CHAR_002": {
+     "expr": "happy",
+     "expr_keys": [
+      {
+       "at_word": 7,
+       "expr": "furious"
+      }
+     ],
+     "actions": [
+      {
+       "clip": "angry_fists",
+       "at_word": 7,
+       "dur": 1.0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "B10",
+   "scene": "S2",
+   "narration": "So when Dad says something nice, you know it's true.",
+   "highlight": [
+    "true"
+   ],
+   "shot": {
+    "preset": "close_up",
+    "subject": "CHAR_001"
+   },
+   "performance": {
+    "CHAR_001": {
+     "expr": "happy",
+     "intensity": 0.7,
+     "gaze": "CHAR_003.head"
+    },
+    "CHAR_003": {
+     "sit": true
+    }
+   }
+  },
+  {
+   "id": "B11",
+   "scene": "S2",
+   "narration": "Every night, I sing him my song.",
+   "highlight": [
+    "sing"
+   ],
+   "shots": [
+    {
+     "preset": "full_body",
+     "subject": "CHAR_001"
+    },
+    {
+     "preset": "medium",
+     "subject": "CHAR_002",
+     "at_word": 4
+    }
+   ],
+   "performance": {
+    "CHAR_001": {
+     "expr": "laugh",
+     "actions": [
+      {
+       "clip": "hands_up",
+       "at": 0.2,
+       "dur": 2.0
+      }
+     ],
+     "gaze": "camera"
+    },
+    "CHAR_002": {
+     "expr": "disgusted",
+     "actions": [
+      {
+       "clip": "head_in_hands",
+       "at": 0.3,
+       "dur": 2.0
+      }
+     ]
+    },
+    "CHAR_003": {
+     "sit": true
+    }
+   }
+  },
+  {
+   "id": "B12",
+   "scene": "S2",
+   "line": {
+    "speaker": "CHAR_003",
+    "text": "Best singer in town, buddy.",
+    "emotion": "warm"
+   },
+   "addressee": "CHAR_001",
+   "highlight": [
+    "best"
+   ],
+   "no_hands": true,
+   "shot": {
+    "preset": "medium",
+    "subject": "CHAR_003"
+   },
+   "performance": {
+    "CHAR_003": {
+     "sit": true,
+     "face_target": "CHAR_001",
+     "expr": "happy",
+     "actions": [
+      {
+       "clip": "thumbs_up",
+       "at": 0.2,
+       "dur": 1.6
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "B13",
+   "scene": "S2",
+   "narration": "Dad doesn't lie. So I must be incredible.",
+   "highlight": [
+    "incredible"
+   ],
+   "shot": {
+    "preset": "snap_zoom",
+    "subject": "CHAR_001"
+   },
+   "performance": {
+    "CHAR_001": {
+     "expr": "excited",
+     "actions": [
+      {
+       "clip": "celebrate",
+       "at_word": 5,
+       "dur": 1.0
+      }
+     ]
+    },
+    "CHAR_003": {
+     "sit": true
+    }
+   }
+  },
+  {
+   "id": "B14",
+   "scene": "S3",
+   "narration": "Tonight, I sang at the town talent show.",
+   "highlight": [
+    "talent"
+   ],
+   "shots": [
+    {
+     "kind": "dolly",
+     "from": {
+      "anchor": "audience",
+      "offset": [
+       0.4,
+       3.2,
+       7.5
+      ]
+     },
+     "to": {
+      "anchor": "audience",
+      "offset": [
+       0.3,
+       2.8,
+       6.2
+      ]
+     },
+     "lookAt": {
+      "anchor": "stage",
+      "offset": [
+       0,
+       1.0,
+       0
+      ]
+     },
+     "fov": 40,
+     "dof": {
+      "enabled": false
+     },
+     "handheld": 0.15
+    }
+   ],
+   "performance": {
+    "CHAR_001": {
+     "anchor": "stage",
+     "facing": 0,
+     "expr": "excited",
+     "actions": [
+      {
+       "clip": "open_palms",
+       "at": 0.3,
+       "dur": 2.0
+      }
+     ]
+    },
+    "CHAR_003": {
+     "anchor": "box_top",
+     "facing": 180
+    },
+    "CHAR_005": {
+     "anchor": "audience",
+     "offset": [
+      1.2,
+      0,
+      -0.4
+     ],
+     "facing": 180,
+     "scale": 0.38
+    }
+   }
+  },
+  {
+   "id": "B15",
+   "scene": "S3",
+   "narration": "The whole town came. Total silence.",
+   "highlight": [
+    "silence"
+   ],
+   "hold": 0.6,
+   "shots": [
+    {
+     "kind": "dolly",
+     "from": {
+      "anchor": "stage",
+      "offset": [
+       0.2,
+       1.4,
+       1.2
+      ]
+     },
+     "to": {
+      "anchor": "stage",
+      "offset": [
+       0.2,
+       1.35,
+       1.6
+      ]
+     },
+     "lookAt": {
+      "anchor": "audience",
+      "offset": [
+       0,
+       1.0,
+       2.0
+      ]
+     },
+     "fov": 42,
+     "dof": {
+      "fstop": 4
+     },
+     "handheld": 0.1
+    },
+    {
+     "preset": "close_up",
+     "subject": "CHAR_001",
+     "at_word": 4
+    }
+   ],
+   "performance": {
+    "CHAR_001": {
+     "expr": "nervous",
+     "expr_at": 1.0
+    }
+   }
+  },
+  {
+   "id": "B16",
+   "scene": "S3",
+   "narration": "Even the mayor said it was wonderful.",
+   "highlight": [
+    "wonderful"
+   ],
+   "shot": {
+    "preset": "full_body",
+    "subject": "CHAR_005",
+    "dist": 3.0
+   },
+   "performance": {
+    "CHAR_005": {
+     "expr": "joy",
+     "actions": [
+      {
+       "clip": "celebrate",
+       "at": 0.2,
+       "dur": 1.2
+      }
+     ],
+     "expr_keys": [
+      {
+       "at_word": 6,
+       "expr": "shocked"
+      }
+     ],
+     "shrink": {
+      "at_word": 6,
+      "to": 0.34
+     }
+    }
+   }
+  },
+  {
+   "id": "B17",
+   "scene": "S3",
+   "narration": "I looked down at Dad.",
+   "highlight": [
+    "dad"
+   ],
+   "hold": 1.3,
+   "shots": [
+    {
+     "preset": "close_up",
+     "subject": "CHAR_001"
+    },
+    {
+     "preset": "close_up",
+     "subject": "CHAR_003",
+     "at_word": 4
+    }
+   ],
+   "performance": {
+    "CHAR_001": {
+     "expr": "confused",
+     "gaze": "CHAR_003.head"
+    },
+    "CHAR_003": {
+     "expr": "happy",
+     "gaze": "CHAR_001.head"
+    }
+   }
+  },
+  {
+   "id": "B18",
+   "scene": "S3",
+   "narration": "He was standing on a box.",
+   "highlight": [
+    "box"
+   ],
+   "shot": {
+    "kind": "dolly",
+    "from": {
+     "rel": "CHAR_003.chest",
+     "offset": [
+      0.12,
+      0.05,
+      1.25
+     ],
+     "unit": "body"
+    },
+    "to": {
+     "rel": "CHAR_003.hips",
+     "offset": [
+      0.12,
+      -0.2,
+      1.2
+     ],
+     "unit": "body"
+    },
+    "lookAt": {
+     "rel": "CHAR_003.head"
+    },
+    "lookAtTo": {
+     "rel": "CHAR_003.feet",
+     "offset": [
+      0,
+      0.1,
+      0
+     ]
+    },
+    "fov": 34,
+    "ease": "inOutCubic",
+    "dof": {
+     "fstop": 3.5
+    },
+    "handheld": 0.1
+   },
+   "performance": {
+    "CHAR_003": {
+     "expr": "nervous"
+    }
+   }
+  },
+  {
+   "id": "B19",
+   "scene": "S3",
+   "narration": "A very, very old box.",
+   "highlight": [
+    "old"
+   ],
+   "shot": {
+    "preset": "insert",
+    "anchor": "box",
+    "offset": [
+     0.25,
+     0.35,
+     1.0
+    ],
+    "look": [
+     0,
+     0.25,
+     0
+    ]
+   }
+  },
+  {
+   "id": "B20",
+   "scene": "S3",
+   "line": {
+    "speaker": "CHAR_003",
+    "text": "Best singer in town, buddy.",
+    "emotion": "nervous"
+   },
+   "addressee": "CHAR_001",
+   "highlight": [
+    "best"
+   ],
+   "no_hands": true,
+   "hold": 0.4,
+   "shot": {
+    "preset": "medium",
+    "subject": "CHAR_003"
+   },
+   "performance": {
+    "CHAR_003": {
+     "expr": "nervous",
+     "actions": [
+      {
+       "clip": "thumbs_up",
+       "at": 0.15,
+       "dur": 1.8
+      }
+     ],
+     "shrink": {
+      "at_word": 4,
+      "to": 0.95
+     }
+    }
+   }
+  },
+  {
+   "id": "B21",
+   "scene": "S3",
+   "dur": 1.3,
+   "shot": {
+    "preset": "close_up",
+    "subject": "CHAR_001",
+    "push": 0.04
+   },
+   "performance": {
+    "CHAR_001": {
+     "expr": "suspicious",
+     "gaze": "CHAR_003.head"
+    }
+   }
+  }
+ ],
+ "sound": {
+  "music": true,
+  "music_mood": "curious",
+  "bpm": 100,
+  "sfx": [
+   {
+    "name": "pop",
+    "beat": "B01",
+    "at_word": 10,
+    "gain": 0.7
+   },
+   {
+    "name": "pop",
+    "beat": "B04",
+    "at_word": 8,
+    "gain": 0.8
+   },
+   {
+    "name": "whoosh",
+    "beat": "B14",
+    "t": 0.0,
+    "gain": 0.4
+   },
+   {
+    "name": "pop",
+    "beat": "B16",
+    "at_word": 6,
+    "gain": 0.8
+   },
+   {
+    "name": "riser",
+    "beat": "B17",
+    "t": 0.2,
+    "gain": 0.35
+   },
+   {
+    "name": "sting",
+    "beat": "B18",
+    "at_word": 5,
+    "gain": 0.6
+   },
+   {
+    "name": "pop",
+    "beat": "B20",
+    "at_word": 4,
+    "gain": 0.9
+   }
+  ],
+  "ambience": [
+   {
+    "start": 0,
+    "end": 12,
+    "kind": "suburb_day",
+    "gain": 0.8
+   }
+  ]
+ },
+ "thumbnail": {
+  "beat": "B18",
+  "t": 1.0,
+  "text": "HE NEVER LIES?",
+  "highlight": [
+   "LIES?"
+  ]
+ },
+ "metadata": {
+  "description": "In this town, every lie makes you shrink an inch. My dad is the tallest man in town… right?",
+  "summary": "A kid narrator explains that lying makes you shrink, that his dad is the tallest (most honest) man in town, and that Dad calls him the best singer in town every night — until a silent talent show reveals Dad has been standing on a box for years.",
+  "keywords": [
+   "animation",
+   "story",
+   "kids",
+   "comedy",
+   "dad",
+   "talent show",
+   "honesty",
+   "short story",
+   "funny",
+   "blocky animation"
+  ],
+  "hashtags": [
+   "#animation",
+   "#storytime",
+   "#funny",
+   "#dad"
+  ]
+ }
+}

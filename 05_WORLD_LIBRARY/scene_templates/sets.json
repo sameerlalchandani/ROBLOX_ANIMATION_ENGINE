@@ -1,0 +1,1378 @@
+{
+ "_doc": "Set library (13 Dec). Each set = a full world spec (template + props as extras + its lighting) plus marks: named floor spots where people stand, with a facing in degrees. Camera convention for rooms: the open side is +Z; stand the cast between z = -0.5 and 2 and let autoframe find the angles. Use: world = sets[name]['world']; overlay a mood (moods.json) for grade/face light.",
+ "bedroom_day": {
+  "desc": "kid's bedroom by day: bed, desk, wardrobe, window, poster, rug",
+  "mood": "day",
+  "world": {
+   "template": "den",
+   "lighting": "day",
+   "backZ": -1.5,
+   "width": 5.2,
+   "depth": 7.0,
+   "height": 2.7,
+   "wall": "#a9cbe6",
+   "floor": "#c89a6a",
+   "ceiling": "#f2f0ea",
+   "hemi": [
+    "#fff4e6",
+    "#d8b890",
+    1.3
+   ],
+   "sunIntensity": 0.0,
+   "sunShadow": false,
+   "fills": [
+    {
+     "color": "#ffeedc",
+     "intensity": 1.4,
+     "dir": [
+      0.2,
+      0.5,
+      1.0
+     ]
+    },
+    {
+     "color": "#dfeaff",
+     "intensity": 0.6,
+     "dir": [
+      -0.5,
+      0.6,
+      -0.4
+     ]
+    }
+   ],
+   "extras": [
+    {
+     "prop": "bed",
+     "args": [
+      {
+       "duvet": "#4a78c8"
+      }
+     ],
+     "at": [
+      -1.35,
+      0,
+      -0.45
+     ]
+    },
+    {
+     "prop": "nightstand",
+     "args": [
+      {
+       "on": false
+      }
+     ],
+     "at": [
+      -0.45,
+      0,
+      -1.25
+     ]
+    },
+    {
+     "prop": "wallWindow",
+     "args": [
+      {
+       "w": 1.2,
+       "h": 1.1,
+       "curtain": "#e8c040"
+      }
+     ],
+     "at": [
+      0.4,
+      1.65,
+      -1.46
+     ]
+    },
+    {
+     "prop": "studyDesk",
+     "args": [
+      {
+       "seed": 3
+      }
+     ],
+     "at": [
+      0.45,
+      0,
+      -1.18
+     ]
+    },
+    {
+     "prop": "wardrobe",
+     "args": [
+      {}
+     ],
+     "at": [
+      1.85,
+      0,
+      -1.2
+     ]
+    },
+    {
+     "prop": "poster",
+     "args": [
+      {
+       "seed": 2
+      }
+     ],
+     "at": [
+      -1.35,
+      1.65,
+      -1.48
+     ]
+    },
+    {
+     "prop": "rugRect",
+     "args": [
+      {
+       "w": 2.2,
+       "d": 1.5,
+       "color": "#e8803a",
+       "inner": "#f4c070"
+      }
+     ],
+     "at": [
+      0.1,
+      0,
+      0.7
+     ]
+    }
+   ]
+  },
+  "grade": {
+   "exposure": 1.05,
+   "saturation": 0.05,
+   "vignette": 0.25,
+   "tint": [
+    1.03,
+    1.0,
+    0.95
+   ]
+  },
+  "marks": {
+   "center": {
+    "at": [
+     0.8,
+     0,
+     0.9
+    ],
+    "facing": 0
+   },
+   "bed_side": {
+    "at": [
+     -0.6,
+     0,
+     0.6
+    ],
+    "facing": 20
+   },
+   "desk": {
+    "at": [
+     0.35,
+     0,
+     -0.55
+    ],
+    "facing": 180
+   },
+   "door": {
+    "at": [
+     1.6,
+     0,
+     2.2
+    ],
+    "facing": 200
+   }
+  }
+ },
+ "bedroom_night": {
+  "desc": "the same bedroom at night: lamp on, moon window, cool fill",
+  "mood": "cozy",
+  "world": {
+   "template": "den",
+   "lighting": "night",
+   "backZ": -1.5,
+   "width": 5.2,
+   "depth": 7.0,
+   "height": 2.7,
+   "wall": "#4a5a86",
+   "floor": "#6a4a34",
+   "ceiling": "#343e5e",
+   "hemi": [
+    "#8a96c8",
+    "#2a2430",
+    1.4
+   ],
+   "sunIntensity": 0.0,
+   "sunShadow": false,
+   "lamp": {
+    "at": [
+     -0.45,
+     0.85,
+     -1.0
+    ],
+    "color": "#ffb878",
+    "intensity": 5.0,
+    "distance": 4.5
+   },
+   "fills": [
+    {
+     "color": "#b8c8ff",
+     "intensity": 1.6,
+     "dir": [
+      0.1,
+      0.4,
+      1.0
+     ]
+    }
+   ],
+   "extras": [
+    {
+     "prop": "bed",
+     "args": [
+      {
+       "duvet": "#3a5aa8"
+      }
+     ],
+     "at": [
+      -1.35,
+      0,
+      -0.45
+     ]
+    },
+    {
+     "prop": "nightstand",
+     "args": [
+      {
+       "on": true
+      }
+     ],
+     "at": [
+      -0.45,
+      0,
+      -1.25
+     ]
+    },
+    {
+     "prop": "wallWindow",
+     "args": [
+      {
+       "w": 1.2,
+       "h": 1.1,
+       "night": true,
+       "curtain": "#c8a040"
+      }
+     ],
+     "at": [
+      0.4,
+      1.65,
+      -1.46
+     ]
+    },
+    {
+     "prop": "studyDesk",
+     "args": [
+      {
+       "seed": 3
+      }
+     ],
+     "at": [
+      0.45,
+      0,
+      -1.18
+     ]
+    },
+    {
+     "prop": "wardrobe",
+     "args": [
+      {}
+     ],
+     "at": [
+      1.85,
+      0,
+      -1.2
+     ]
+    },
+    {
+     "prop": "poster",
+     "args": [
+      {
+       "seed": 2
+      }
+     ],
+     "at": [
+      -1.35,
+      1.65,
+      -1.48
+     ]
+    },
+    {
+     "prop": "rugRect",
+     "args": [
+      {
+       "w": 2.2,
+       "d": 1.5,
+       "color": "#c86a3a",
+       "inner": "#e8a860"
+      }
+     ],
+     "at": [
+      0.1,
+      0,
+      0.7
+     ]
+    }
+   ]
+  },
+  "grade": {
+   "exposure": 1.15,
+   "saturation": -0.15,
+   "vignette": 0.35,
+   "tint": [
+    1.0,
+    0.99,
+    1.03
+   ]
+  },
+  "marks": {
+   "center": {
+    "at": [
+     0.8,
+     0,
+     0.9
+    ],
+    "facing": 0
+   },
+   "bed_side": {
+    "at": [
+     -0.6,
+     0,
+     0.6
+    ],
+    "facing": 20
+   },
+   "desk": {
+    "at": [
+     0.35,
+     0,
+     -0.55
+    ],
+    "facing": 180
+   },
+   "door": {
+    "at": [
+     1.6,
+     0,
+     2.2
+    ],
+    "facing": 200
+   }
+  }
+ },
+ "classroom_day": {
+  "desc": "primary-school classroom: chalkboard, teacher's desk, rows of kid desks, cubbies, clock, windows",
+  "mood": "day",
+  "world": {
+   "template": "den",
+   "lighting": "day",
+   "backZ": -3.0,
+   "width": 8.0,
+   "depth": 10.0,
+   "height": 3.0,
+   "wall": "#f0dca8",
+   "floor": "#b88a5a",
+   "ceiling": "#f6f4ee",
+   "hemi": [
+    "#fff6ea",
+    "#d8c098",
+    1.4
+   ],
+   "sunIntensity": 0.0,
+   "sunShadow": false,
+   "fills": [
+    {
+     "color": "#fff0dc",
+     "intensity": 1.4,
+     "dir": [
+      0.1,
+      0.5,
+      1.0
+     ]
+    },
+    {
+     "color": "#e0ecff",
+     "intensity": 0.7,
+     "dir": [
+      0.9,
+      0.5,
+      0.2
+     ]
+    }
+   ],
+   "extras": [
+    {
+     "prop": "chalkboard",
+     "args": [
+      {
+       "w": 3.4
+      }
+     ],
+     "at": [
+      0,
+      1.55,
+      -2.96
+     ]
+    },
+    {
+     "prop": "wallClock",
+     "args": [
+      {}
+     ],
+     "at": [
+      2.6,
+      2.45,
+      -2.96
+     ]
+    },
+    {
+     "prop": "teacherDesk",
+     "args": [
+      {}
+     ],
+     "at": [
+      -2.2,
+      0,
+      -1.6
+     ],
+     "ry": 15
+    },
+    {
+     "prop": "cubbyShelf",
+     "args": [
+      {
+       "nx": 4,
+       "ny": 2
+      }
+     ],
+     "at": [
+      2.7,
+      0,
+      -2.75
+     ]
+    },
+    {
+     "prop": "wallWindow",
+     "args": [
+      {
+       "w": 1.6,
+       "h": 1.3
+      }
+     ],
+     "at": [
+      -3.96,
+      1.7,
+      0.0
+     ],
+     "ry": 90
+    },
+    {
+     "prop": "wallWindow",
+     "args": [
+      {
+       "w": 1.6,
+       "h": 1.3
+      }
+     ],
+     "at": [
+      -3.96,
+      1.7,
+      2.6
+     ],
+     "ry": 90
+    },
+    {
+     "prop": "poster",
+     "args": [
+      {
+       "seed": 4,
+       "w": 0.7,
+       "h": 0.9
+      }
+     ],
+     "at": [
+      3.96,
+      1.6,
+      -0.5
+     ],
+     "ry": -90
+    },
+    {
+     "prop": "schoolDesk",
+     "args": [
+      {
+       "book": "#d84a3a"
+      }
+     ],
+     "at": [
+      -1.3,
+      0,
+      0.2
+     ]
+    },
+    {
+     "prop": "schoolDesk",
+     "args": [
+      {
+       "chairColor": "#3a9a5a",
+       "frame": "#3a9a5a"
+      }
+     ],
+     "at": [
+      0.0,
+      0,
+      0.2
+     ]
+    },
+    {
+     "prop": "schoolDesk",
+     "args": [
+      {
+       "book": "#e8c040"
+      }
+     ],
+     "at": [
+      1.3,
+      0,
+      0.2
+     ]
+    },
+    {
+     "prop": "schoolDesk",
+     "args": [
+      {
+       "chairColor": "#e8803a",
+       "frame": "#e8803a"
+      }
+     ],
+     "at": [
+      -1.3,
+      0,
+      1.7
+     ]
+    },
+    {
+     "prop": "schoolDesk",
+     "args": [
+      {
+       "book": "#3a78c8"
+      }
+     ],
+     "at": [
+      0.0,
+      0,
+      1.7
+     ]
+    },
+    {
+     "prop": "schoolDesk",
+     "args": [
+      {
+       "chairColor": "#3a9a5a",
+       "frame": "#3a9a5a"
+      }
+     ],
+     "at": [
+      1.3,
+      0,
+      1.7
+     ]
+    }
+   ]
+  },
+  "grade": {
+   "exposure": 1.05,
+   "saturation": 0.05,
+   "vignette": 0.25,
+   "tint": [
+    1.03,
+    1.0,
+    0.96
+   ]
+  },
+  "marks": {
+   "board": {
+    "at": [
+     0.2,
+     0,
+     -2.2
+    ],
+    "facing": 0
+   },
+   "teacher": {
+    "at": [
+     -1.4,
+     0,
+     -1.9
+    ],
+    "facing": 10
+   },
+   "seat_front_mid": {
+    "at": [
+     0.0,
+     0,
+     0.62
+    ],
+    "facing": 180
+   },
+   "seat_back_left": {
+    "at": [
+     -1.3,
+     0,
+     2.12
+    ],
+    "facing": 180
+   },
+   "aisle": {
+    "at": [
+     0.65,
+     0,
+     1.0
+    ],
+    "facing": 180
+   }
+  }
+ },
+ "shop_day": {
+  "desc": "corner shop: counter with register, goods shelves, drinks fridge, fruit stand",
+  "mood": "day",
+  "grade": {
+   "exposure": 1.05,
+   "saturation": 0.05,
+   "vignette": 0.25,
+   "tint": [
+    1.02,
+    1.0,
+    0.97
+   ],
+   "contrast": 0.06
+  },
+  "world": {
+   "template": "den",
+   "lighting": "day",
+   "sunIntensity": 0.0,
+   "sunShadow": false,
+   "backZ": -3.0,
+   "width": 7.0,
+   "depth": 9.0,
+   "height": 3.0,
+   "wall": "#f4e8c8",
+   "floor": "#c8b8a0",
+   "ceiling": "#f6f4ee",
+   "hemi": [
+    "#fff6ea",
+    "#d8c8a8",
+    1.4
+   ],
+   "fills": [
+    {
+     "color": "#fff0dc",
+     "intensity": 1.4,
+     "dir": [
+      0.1,
+      0.5,
+      1.0
+     ]
+    },
+    {
+     "color": "#e0ecff",
+     "intensity": 0.7,
+     "dir": [
+      0.9,
+      0.5,
+      0.2
+     ]
+    }
+   ],
+   "extras": [
+    {
+     "prop": "shopCounter",
+     "args": [
+      {
+       "w": 2.2
+      }
+     ],
+     "at": [
+      -1.6,
+      0,
+      -1.2
+     ],
+     "ry": 20
+    },
+    {
+     "prop": "goodsShelf",
+     "args": [
+      {
+       "seed": 3
+      }
+     ],
+     "at": [
+      0.6,
+      0,
+      -2.75
+     ]
+    },
+    {
+     "prop": "goodsShelf",
+     "args": [
+      {
+       "seed": 8,
+       "label": "#3a78c8"
+      }
+     ],
+     "at": [
+      2.5,
+      0,
+      -2.75
+     ]
+    },
+    {
+     "prop": "fridgeCase",
+     "args": [
+      {}
+     ],
+     "at": [
+      3.2,
+      0,
+      -0.6
+     ],
+     "ry": -90
+    },
+    {
+     "prop": "fruitStand",
+     "args": [
+      {}
+     ],
+     "at": [
+      -3.0,
+      0,
+      1.2
+     ],
+     "ry": 60
+    },
+    {
+     "prop": "goodsShelf",
+     "args": [
+      {
+       "seed": 5,
+       "w": 1.4
+      }
+     ],
+     "at": [
+      -3.25,
+      0,
+      -1.6
+     ],
+     "ry": 90
+    },
+    {
+     "prop": "poster",
+     "args": [
+      {
+       "seed": 3,
+       "w": 1.4,
+       "h": 0.5,
+       "color": "#d84a3a"
+      }
+     ],
+     "at": [
+      -0.8,
+      2.1,
+      -2.97
+     ]
+    }
+   ]
+  },
+  "marks": {
+   "customer": {
+    "at": [
+     0.4,
+     0,
+     0.6
+    ],
+    "facing": 0
+   },
+   "shopkeeper": {
+    "at": [
+     -1.4,
+     0,
+     -1.85
+    ],
+    "facing": 0
+   },
+   "shelf": {
+    "at": [
+     1.4,
+     0,
+     -1.8
+    ],
+    "facing": 180
+   },
+   "door": {
+    "at": [
+     1.5,
+     0,
+     2.8
+    ],
+    "facing": 180
+   }
+  }
+ },
+ "hospital_day": {
+  "desc": "hospital room: bed with a patient spot, IV stand, heart monitor, curtain, window",
+  "mood": "day",
+  "grade": {
+   "exposure": 0.95,
+   "saturation": 0.08,
+   "vignette": 0.25,
+   "tint": [
+    0.98,
+    1.01,
+    1.02
+   ],
+   "contrast": 0.08
+  },
+  "world": {
+   "template": "den",
+   "lighting": "day",
+   "sunIntensity": 0.0,
+   "sunShadow": false,
+   "backZ": -2.0,
+   "width": 6.0,
+   "depth": 8.0,
+   "height": 2.8,
+   "wall": "#a8d8cc",
+   "floor": "#8aa2ac",
+   "ceiling": "#f6f8f8",
+   "hemi": [
+    "#f4fbff",
+    "#a8b8b8",
+    1.15
+   ],
+   "fills": [
+    {
+     "color": "#fff0dc",
+     "intensity": 1.4,
+     "dir": [
+      0.1,
+      0.5,
+      1.0
+     ]
+    },
+    {
+     "color": "#e0ecff",
+     "intensity": 0.7,
+     "dir": [
+      0.9,
+      0.5,
+      0.2
+     ]
+    }
+   ],
+   "extras": [
+    {
+     "prop": "hospitalBed",
+     "args": [
+      {}
+     ],
+     "at": [
+      -1.2,
+      0,
+      -0.6
+     ]
+    },
+    {
+     "prop": "ivStand",
+     "args": [
+      {}
+     ],
+     "at": [
+      -2.1,
+      0,
+      -1.3
+     ]
+    },
+    {
+     "prop": "vitalsMonitor",
+     "args": [
+      {}
+     ],
+     "at": [
+      -0.2,
+      0,
+      -1.55
+     ]
+    },
+    {
+     "prop": "privacyCurtain",
+     "args": [
+      {
+       "w": 1.6
+      }
+     ],
+     "at": [
+      1.9,
+      0,
+      -0.4
+     ],
+     "ry": 90
+    },
+    {
+     "prop": "wallWindow",
+     "args": [
+      {
+       "w": 1.4,
+       "h": 1.1
+      }
+     ],
+     "at": [
+      0.9,
+      1.6,
+      -1.96
+     ]
+    },
+    {
+     "prop": "chairBlock",
+     "args": [
+      {}
+     ],
+     "at": [
+      1.0,
+      0,
+      -0.9
+     ],
+     "ry": -30
+    },
+    {
+     "prop": "wallClock",
+     "args": [
+      {
+       "rim": "#3a78c8"
+      }
+     ],
+     "at": [
+      -0.9,
+      2.2,
+      -1.96
+     ]
+    }
+   ]
+  },
+  "marks": {
+   "bedside": {
+    "at": [
+     0.15,
+     0,
+     0.3
+    ],
+    "facing": 0
+   },
+   "doctor": {
+    "at": [
+     -0.3,
+     0,
+     1.6
+    ],
+    "facing": 0
+   },
+   "bed": {
+    "at": [
+     -1.2,
+     0.75,
+     -0.6
+    ],
+    "facing": 0
+   },
+   "door": {
+    "at": [
+     1.6,
+     0,
+     2.6
+    ],
+    "facing": 180
+   }
+  }
+ },
+ "office_day": {
+  "desc": "open office: desks with monitors, chairs, filing cabinets, water cooler, plants",
+  "mood": "day",
+  "grade": {
+   "exposure": 0.95,
+   "saturation": 0.06,
+   "vignette": 0.25,
+   "tint": [
+    0.99,
+    1.0,
+    1.01
+   ],
+   "contrast": 0.08
+  },
+  "world": {
+   "template": "den",
+   "lighting": "day",
+   "sunIntensity": 0.0,
+   "sunShadow": false,
+   "backZ": -3.0,
+   "width": 8.0,
+   "depth": 10.0,
+   "height": 3.0,
+   "wall": "#e8d8b8",
+   "floor": "#4a5a78",
+   "ceiling": "#f6f6f4",
+   "hemi": [
+    "#fff8ee",
+    "#a8a8a8",
+    1.15
+   ],
+   "fills": [
+    {
+     "color": "#fff0dc",
+     "intensity": 1.4,
+     "dir": [
+      0.1,
+      0.5,
+      1.0
+     ]
+    },
+    {
+     "color": "#e0ecff",
+     "intensity": 0.7,
+     "dir": [
+      0.9,
+      0.5,
+      0.2
+     ]
+    }
+   ],
+   "extras": [
+    {
+     "prop": "officeDesk",
+     "args": [
+      {}
+     ],
+     "at": [
+      -2.0,
+      0,
+      -1.8
+     ]
+    },
+    {
+     "prop": "officeDesk",
+     "args": [
+      {
+       "mug": "#3a78c8",
+       "chairColor": "#3a5a8a"
+      }
+     ],
+     "at": [
+      0.2,
+      0,
+      -1.8
+     ]
+    },
+    {
+     "prop": "officeDesk",
+     "args": [
+      {
+       "screen": "#a8e0b0"
+      }
+     ],
+     "at": [
+      2.4,
+      0,
+      -1.8
+     ]
+    },
+    {
+     "prop": "filingCabinet",
+     "args": [
+      {}
+     ],
+     "at": [
+      3.6,
+      0,
+      0.2
+     ],
+     "ry": -90
+    },
+    {
+     "prop": "filingCabinet",
+     "args": [
+      {
+       "color": "#7a8a98"
+      }
+     ],
+     "at": [
+      3.6,
+      0,
+      0.8
+     ],
+     "ry": -90
+    },
+    {
+     "prop": "waterCooler",
+     "args": [
+      {}
+     ],
+     "at": [
+      -3.6,
+      0,
+      0.4
+     ],
+     "ry": 90
+    },
+    {
+     "prop": "pottedPlant",
+     "args": [
+      1.3
+     ],
+     "at": [
+      -3.5,
+      0,
+      -2.6
+     ]
+    },
+    {
+     "prop": "wallWindow",
+     "args": [
+      {
+       "w": 2.2,
+       "h": 1.2
+      }
+     ],
+     "at": [
+      -1.0,
+      1.75,
+      -2.96
+     ]
+    },
+    {
+     "prop": "wallWindow",
+     "args": [
+      {
+       "w": 2.2,
+       "h": 1.2
+      }
+     ],
+     "at": [
+      2.0,
+      1.75,
+      -2.96
+     ]
+    },
+    {
+     "prop": "wallClock",
+     "args": [
+      {
+       "rim": "#2e3442"
+      }
+     ],
+     "at": [
+      0.5,
+      2.5,
+      -2.96
+     ]
+    }
+   ]
+  },
+  "marks": {
+   "desk": {
+    "at": [
+     0.6,
+     0,
+     -0.4
+    ],
+    "facing": 0
+   },
+   "visitor": {
+    "at": [
+     -0.8,
+     0,
+     0.5
+    ],
+    "facing": 0
+   },
+   "cooler": {
+    "at": [
+     -2.8,
+     0,
+     0.6
+    ],
+    "facing": 90
+   },
+   "door": {
+    "at": [
+     0.5,
+     0,
+     3.5
+    ],
+    "facing": 180
+   }
+  }
+ },
+ "forest_day": {
+  "desc": "forest clearing: ring of trees, path, log, rocks, mushrooms",
+  "mood": "day",
+  "grade": {
+   "exposure": 1.0,
+   "saturation": 0.04,
+   "vignette": 0.3,
+   "tint": [
+    1.0,
+    1.01,
+    0.97
+   ]
+  },
+  "world": {
+   "template": "forest",
+   "lighting": "day",
+   "seed": 31
+  },
+  "marks": {
+   "left": {
+    "at": [
+     -0.6,
+     0,
+     0.2
+    ],
+    "facing": 0
+   },
+   "right": {
+    "at": [
+     0.9,
+     0,
+     0.0
+    ],
+    "facing": 0
+   },
+   "log": {
+    "at": [
+     -2.2,
+     0.44,
+     -0.8
+    ],
+    "facing": 30
+   },
+   "path": {
+    "at": [
+     0.0,
+     0,
+     -5.0
+    ],
+    "facing": 0
+   }
+  }
+ },
+ "beach_day": {
+  "desc": "sunny beach: sand, sea with foam, palms, umbrella and towel, sandcastle",
+  "mood": "day",
+  "grade": {
+   "exposure": 1.0,
+   "saturation": 0.06,
+   "vignette": 0.22,
+   "tint": [
+    1.01,
+    1.0,
+    0.98
+   ]
+  },
+  "world": {
+   "template": "beach",
+   "lighting": "day",
+   "seed": 12
+  },
+  "marks": {
+   "left": {
+    "at": [
+     -0.6,
+     0,
+     0.4
+    ],
+    "facing": 0
+   },
+   "right": {
+    "at": [
+     0.9,
+     0,
+     0.2
+    ],
+    "facing": 0
+   },
+   "shore": {
+    "at": [
+     0,
+     0,
+     -5.6
+    ],
+    "facing": 0
+   },
+   "towel": {
+    "at": [
+     2.1,
+     0,
+     -0.6
+    ],
+    "facing": 0
+   }
+  }
+ },
+ "city_street_day": {
+  "desc": "city pavement: shopfronts across the road, lamps, bench, bin, traffic light, crossing",
+  "mood": "day",
+  "grade": {
+   "exposure": 1.0,
+   "saturation": 0.04,
+   "vignette": 0.25,
+   "tint": [
+    1.0,
+    1.0,
+    0.99
+   ]
+  },
+  "world": {
+   "template": "city_street",
+   "lighting": "day",
+   "seed": 7
+  },
+  "marks": {
+   "left": {
+    "at": [
+     -0.6,
+     0.16,
+     0.4
+    ],
+    "facing": 0
+   },
+   "right": {
+    "at": [
+     0.9,
+     0.16,
+     0.2
+    ],
+    "facing": 0
+   },
+   "curb": {
+    "at": [
+     0,
+     0.16,
+     -1.6
+    ],
+    "facing": 180
+   },
+   "bench": {
+    "at": [
+     -3.2,
+     0.16,
+     1.0
+    ],
+    "facing": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "CHAR_006",
+  "name": "Pip",
+  "role": "Theo's little sister, says the quiet part loud",
+  "skin": "#e8b27a",
+  "body": {
+    "build": "child",
+    "head": "round",
+    "height": 0.86
+  },
+  "face": {
+    "style": "classic",
+    "freckles": true,
+    "browColor": "#2a1b12",
+    "lashes": true
+  },
+  "hair": {
+    "style": "bun",
+    "color": "#3a2416"
+  },
+  "outfit": {
+    "top": {
+      "color": "#f29bb8",
+      "style": "dress",
+      "sleeves": "short",
+      "accent": "#ffffff"
+    },
+    "bottom": {
+      "color": "#f29bb8",
+      "style": "skirt"
+    },
+    "socks": "#ffffff",
+    "shoes": {
+      "color": "#f2c230"
+    }
+  },
+  "accessories": [
+    {
+      "type": "bow",
+      "color": "#e0533d"
+    }
+  ],
+  "motion": {
+    "energy": 1.25
+  },
+  "voice": "VOICE_PIP"
+}

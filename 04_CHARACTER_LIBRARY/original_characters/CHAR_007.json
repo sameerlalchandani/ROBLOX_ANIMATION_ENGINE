@@ -1,0 +1,44 @@
+{
+  "id": "CHAR_007",
+  "name": "Jax",
+  "role": "the neighbourhood show-off",
+  "skin": "#e6b07c",
+  "body": {
+    "build": "slim",
+    "head": "block"
+  },
+  "face": {
+    "style": "classic",
+    "browColor": "#d9a441"
+  },
+  "hair": {
+    "style": "spiky",
+    "color": "#e8b84a"
+  },
+  "outfit": {
+    "top": {
+      "color": "#6a4bc4",
+      "style": "zip",
+      "sleeves": "long",
+      "accent": "#1f1f2b"
+    },
+    "bottom": {
+      "color": "#1f1f2b",
+      "style": "pants"
+    },
+    "shoes": {
+      "color": "#33d17a"
+    }
+  },
+  "accessories": [
+    {
+      "type": "cap",
+      "color": "#1f1f2b"
+    }
+  ],
+  "motion": {
+    "energy": 1.1,
+    "posture": -0.4
+  },
+  "voice": "VOICE_JAX"
+}

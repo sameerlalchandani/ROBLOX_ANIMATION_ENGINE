@@ -1,0 +1,4 @@
+{
+ "_doc": "rae.shotlab regions/colormatch presets: key = reference shot number (or any preset name), value = {region: [x0, y0, x1, y1]} at 540x960. 'all' is added automatically.",
+ "41": {"sky": [200, 0, 420, 60], "hair": [150, 180, 400, 300], "face": [160, 380, 420, 600], "jacket": [0, 700, 150, 960], "tee": [220, 700, 320, 960], "bgL": [0, 200, 80, 500], "bgR": [440, 260, 540, 560]}
+}

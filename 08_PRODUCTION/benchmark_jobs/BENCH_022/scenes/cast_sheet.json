@@ -1,0 +1,296 @@
+{
+ "id": "cast_sheet",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 5,
+ "world": {
+  "template": "studio",
+  "lighting": "interior"
+ },
+ "grade": {},
+ "characters": [
+  {
+   "id": "KID",
+   "name": "Narrator kid",
+   "skin": "#f3c592",
+   "body": {
+    "build": "child",
+    "head": "block",
+    "neck": true
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3a2416"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#5b341f",
+    "sweep": 0.35
+   },
+   "outfit": {
+    "top": {
+     "color": "#1f2b66",
+     "pattern": "stars",
+     "patternColor": "#f4f1ff",
+     "density": 5,
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#1f2b66",
+     "pattern": "stars",
+     "patternColor": "#f4f1ff",
+     "density": 5,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#a7abb4"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "MOM",
+   "name": "Mom",
+   "skin": "#f1c48f",
+   "body": {
+    "build": "slim",
+    "head": "block",
+    "neck": true
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#6b3d22"
+   },
+   "hair": {
+    "style": "long",
+    "color": "#7a4122",
+    "part": "center"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e7b9c8",
+     "pattern": "knit",
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#9fa3aa",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#f4f4f4"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  }
+ ],
+ "performance": {
+  "KID": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -1.2,
+      0,
+      0
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "neutral"
+    },
+    {
+     "t": 1,
+     "expr": "surprised",
+     "intensity": 0.8
+    }
+   ],
+   "noAutoListen": true
+  },
+  "MOM": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      1.2,
+      0,
+      0
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "smile"
+    }
+   ],
+   "actions": [
+    {
+     "start": 0,
+     "end": 5,
+     "clip": "point_up",
+     "params": {
+      "side": "R"
+     }
+    }
+   ],
+   "noAutoListen": true
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0,
+    "end": 1,
+    "kind": "static",
+    "from": {
+     "rel": "KID.head",
+     "offset": [
+      0,
+      0,
+      1.5
+     ],
+     "frame": "world"
+    },
+    "lookAt": {
+     "rel": "KID.head",
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "frame": "world"
+    },
+    "fov": 28,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 1,
+    "end": 2,
+    "kind": "static",
+    "from": {
+     "rel": "KID.chest",
+     "offset": [
+      0,
+      0,
+      3.0
+     ],
+     "frame": "world"
+    },
+    "lookAt": {
+     "rel": "KID.chest",
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "frame": "world"
+    },
+    "fov": 32,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 2,
+    "end": 3,
+    "kind": "static",
+    "from": {
+     "rel": "MOM.head",
+     "offset": [
+      0,
+      0,
+      1.6
+     ],
+     "frame": "world"
+    },
+    "lookAt": {
+     "rel": "MOM.head",
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "frame": "world"
+    },
+    "fov": 28,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 3,
+    "end": 4,
+    "kind": "static",
+    "from": {
+     "rel": "MOM.handR",
+     "offset": [
+      0,
+      0,
+      0.9
+     ],
+     "frame": "world"
+    },
+    "lookAt": {
+     "rel": "MOM.handR",
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "frame": "world"
+    },
+    "fov": 30,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 4,
+    "end": 5,
+    "kind": "static",
+    "from": {
+     "rel": "MOM.chest",
+     "offset": [
+      0,
+      0,
+      3.4
+     ],
+     "frame": "world"
+    },
+    "lookAt": {
+     "rel": "MOM.chest",
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "frame": "world"
+    },
+    "fov": 34,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,432 @@
+{
+ "id": "BENCH_022_T",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "duration": 0.883,
+ "t0": 53.15,
+ "world": {
+  "template": "playground",
+  "lighting": "night",
+  "seed": 12,
+  "stars": {
+   "n": 9000,
+   "gain": 2.5
+  },
+  "sky": [
+   "#141a33",
+   "#1c2a4a",
+   "#2c4268"
+  ],
+  "slide": {
+   "angle": 37,
+   "width": 0.78,
+   "lipY": 0.16,
+   "length": 2.9,
+   "wallH": 0.22,
+   "wallT": 0.09,
+   "floorT": 0.06,
+   "lipR": 0.06,
+   "rough": 0.7,
+   "run": 0.35,
+   "bendStep": 0.2,
+   "bendN": 7,
+   "color": "#5a4a58"
+  },
+  "slideAt": [
+   0,
+   0,
+   0.2
+  ],
+  "slideYaw": -26,
+  "lamps": [],
+  "lampScale": 0.85,
+  "treeAt": [
+   -4.6,
+   0,
+   -19
+  ],
+  "treeScale": 0.75,
+  "lampLight": 9,
+  "lampReach": 14,
+  "grassColor": "#34444c",
+  "houseStart": -70,
+  "streetX": -2.3,
+  "pathOff": 1.2,
+  "roadOff": 0.6,
+  "roadW": 2.4,
+  "houseOff": 1.9,
+  "house": {
+   "wall": "#7d8494",
+   "siding": "#7d8494",
+   "widthRange": [
+    4.2,
+    5.0
+   ],
+   "depth": 5,
+   "floorHeight": 2.5
+  },
+  "houseTurn": 50,
+  "bed": [
+   6,
+   8
+  ],
+  "bedAt": [
+   0.6,
+   0,
+   -2.0
+  ],
+  "spots": [],
+  "fills": [
+   {
+    "color": "#9fb0e0",
+    "intensity": 0.1,
+    "dir": [
+     0.3,
+     0.6,
+     1.0
+    ]
+   },
+   {
+    "color": "#ffb48c",
+    "intensity": 0.75,
+    "dir": [
+     -0.45,
+     0.45,
+     1.0
+    ]
+   }
+  ],
+  "extras": []
+ },
+ "grade": {
+  "saturation": -0.05,
+  "exposure": 1.2,
+  "contrast": 0.06
+ },
+ "characters": [
+  {
+   "id": "JACK36",
+   "name": "Jack, shot 36 close-up (spiky blond, round wire glasses, gamepad pyjamas)",
+   "skin": "#f0c8a0",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#2a2018",
+    "eyeSpacing": 0.17,
+    "eyeSize": 0.12,
+    "browThickness": 0.034
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#dcb460",
+    "sweep": 0.35,
+    "tuft": "spike"
+   },
+   "outfit": {
+    "top": {
+     "color": "#357a40",
+     "pattern": "gamepads",
+     "patternColor": "#1f3d26",
+     "density": 4,
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#357a40",
+     "pattern": "gamepads",
+     "patternColor": "#1f3d26",
+     "density": 4,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#e8e8ec"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   },
+   "accessories": [
+    {
+     "type": "glasses",
+     "color": "#151515",
+     "size": 0.185,
+     "spacing": 0.235,
+     "round": true,
+     "wire": 0.008
+    }
+   ]
+  }
+ ],
+ "performance": {
+  "JACK36": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      0.554,
+      0.0,
+      0.273
+     ],
+     "facing": 0
+    }
+   ],
+   "scale": 1.2,
+   "still": true,
+   "actions": [
+    {
+     "clip": "push_glasses",
+     "start": 0,
+     "end": 9,
+     "in": 0.0,
+     "params": {
+      "side": "R",
+      "rise": 0.095,
+      "flex0": 59.8,
+      "flex1": 87.8,
+      "bend": 30,
+      "swing": -57.3,
+      "turn": 0,
+      "wrist": 0.7
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "determined",
+     "params": {
+      "mouthSkew": 0.5
+     }
+    },
+    {
+     "t": 0.5,
+     "expr": "grumpy",
+     "params": {
+      "lidUpper": 0.42,
+      "smile": 0.15,
+      "mouthSkew": 0.5
+     },
+     "dur": 0.1
+    }
+   ]
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0.0,
+    "end": 0.883,
+    "ref_shot": 36,
+    "kind": "static",
+    "from": [
+     0.554,
+     1.46,
+     1.7730000000000001
+    ],
+    "lookAt": [
+     0.554,
+     1.46,
+     0.273
+    ],
+    "fov": 40,
+    "handheld": 0,
+    "dodge": false,
+    "moon": {
+     "dir": [
+      0.0911,
+      0.2622,
+      -0.9607
+     ],
+     "size": 2.39,
+     "glow": 1.2
+    },
+    "dof": {
+     "enabled": true,
+     "focus": [
+      0.554,
+      1.46,
+      0.47300000000000003
+     ],
+     "fstop": 2.0,
+     "bokeh": 1.4
+    },
+    "curves": {
+     "r": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0431
+      ],
+      [
+       0.0393,
+       0.102
+      ],
+      [
+       0.0669,
+       0.1294
+      ],
+      [
+       0.0905,
+       0.1647
+      ],
+      [
+       0.1847,
+       0.2706
+      ],
+      [
+       0.3378,
+       0.4235
+      ],
+      [
+       0.5535,
+       0.6078
+      ],
+      [
+       0.6674,
+       0.7176
+      ],
+      [
+       0.7773,
+       0.8392
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "g": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0039,
+       0.0431
+      ],
+      [
+       0.106,
+       0.1608
+      ],
+      [
+       0.1571,
+       0.2039
+      ],
+      [
+       0.1885,
+       0.251
+      ],
+      [
+       0.2122,
+       0.302
+      ],
+      [
+       0.2554,
+       0.3451
+      ],
+      [
+       0.4006,
+       0.451
+      ],
+      [
+       0.5066,
+       0.549
+      ],
+      [
+       0.6439,
+       0.7373
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "b": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0039,
+       0.051
+      ],
+      [
+       0.0668,
+       0.149
+      ],
+      [
+       0.1022,
+       0.1843
+      ],
+      [
+       0.1415,
+       0.2275
+      ],
+      [
+       0.2318,
+       0.2902
+      ],
+      [
+       0.3456,
+       0.3451
+      ],
+      [
+       0.3849,
+       0.4039
+      ],
+      [
+       0.4517,
+       0.4667
+      ],
+      [
+       0.7302,
+       0.7647
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "captions": [
+  {
+   "start": 0.333,
+   "end": 0.517,
+   "text": "thinks",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.517,
+   "end": 0.683,
+   "text": "they",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.683,
+   "end": 0.883,
+   "text": "play",
+   "style": "single_pop"
+  }
+ ],
+ "overlays": [],
+ "glints": [
+  {
+   "t0": 0.27,
+   "t1": 0.6,
+   "x": 395,
+   "y": 400,
+   "r": 70
+  }
+ ]
+}

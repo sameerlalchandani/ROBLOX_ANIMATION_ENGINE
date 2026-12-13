@@ -1,0 +1,1652 @@
+[
+{
+"w": "In",
+"s_transcript": 0.0,
+"s_screen": 0.033
+},
+{
+"w": "this",
+"s_transcript": 0.2,
+"s_screen": 0.233
+},
+{
+"w": "town,",
+"s_transcript": 0.38,
+"s_screen": 0.45
+},
+{
+"w": "parents",
+"s_transcript": 1.12,
+"s_screen": 0.833
+},
+{
+"w": "send",
+"s_transcript": 1.12,
+"s_screen": 1.2
+},
+{
+"w": "their",
+"s_transcript": 1.36,
+"s_screen": 1.4
+},
+{
+"w": "kids",
+"s_transcript": 1.52,
+"s_screen": 1.567
+},
+{
+"w": "outside",
+"s_transcript": 1.74,
+"s_screen": 1.883
+},
+{
+"w": "every",
+"s_transcript": 2.24,
+"s_screen": 2.4
+},
+{
+"w": "single",
+"s_transcript": 2.78,
+"s_screen": 2.917
+},
+{
+"w": "night.",
+"s_transcript": 3.18,
+"s_screen": 3.367
+},
+{
+"w": "You",
+"s_transcript": 3.88,
+"s_screen": 3.8
+},
+{
+"w": "see,",
+"s_transcript": 3.92,
+"s_screen": 3.967
+},
+{
+"w": "every",
+"s_transcript": 4.3,
+"s_screen": 4.283
+},
+{
+"w": "night",
+"s_transcript": 4.52,
+"s_screen": 4.6
+},
+{
+"w": "at",
+"s_transcript": 4.7,
+"s_screen": 4.735,
+"interp": true
+},
+{
+"w": "nine,",
+"s_transcript": 4.84,
+"s_screen": 4.9
+},
+{
+"w": "Mom",
+"s_transcript": 5.48,
+"s_screen": 5.367
+},
+{
+"w": "says,",
+"s_transcript": 5.5,
+"s_screen": 5.65
+},
+{
+"w": "Go",
+"s_transcript": 6.1,
+"s_screen": 6.0
+},
+{
+"w": "count",
+"s_transcript": 6.16,
+"s_screen": 6.2
+},
+{
+"w": "the",
+"s_transcript": 6.36,
+"s_screen": 6.433
+},
+{
+"w": "stars,",
+"s_transcript": 6.54,
+"s_screen": 6.567
+},
+{
+"w": "sweetheart.",
+"s_transcript": 7.0,
+"s_screen": 6.933
+},
+{
+"w": "All",
+"s_transcript": 7.54,
+"s_screen": 7.517
+},
+{
+"w": "of",
+"s_transcript": 7.72,
+"s_screen": 7.75
+},
+{
+"w": "them.",
+"s_transcript": 7.88,
+"s_screen": 7.917
+},
+{
+"w": "Then",
+"s_transcript": 8.26,
+"s_screen": 8.283
+},
+{
+"w": "she",
+"s_transcript": 8.42,
+"s_screen": 8.483
+},
+{
+"w": "locks",
+"s_transcript": 8.6,
+"s_screen": 8.633
+},
+{
+"w": "the",
+"s_transcript": 8.82,
+"s_screen": 8.917
+},
+{
+"w": "door",
+"s_transcript": 9.04,
+"s_screen": 9.05
+},
+{
+"w": "twice.",
+"s_transcript": 9.3,
+"s_screen": 9.45
+},
+{
+"w": "So",
+"s_transcript": 10.02,
+"s_screen": 10.0
+},
+{
+"w": "every",
+"s_transcript": 10.14,
+"s_screen": 10.2
+},
+{
+"w": "kid",
+"s_transcript": 10.48,
+"s_screen": 10.55
+},
+{
+"w": "in",
+"s_transcript": 10.68,
+"s_screen": 10.683
+},
+{
+"w": "town",
+"s_transcript": 10.82,
+"s_screen": 10.833
+},
+{
+"w": "ends",
+"s_transcript": 11.06,
+"s_screen": 11.15
+},
+{
+"w": "up",
+"s_transcript": 11.32,
+"s_screen": 11.35
+},
+{
+"w": "on",
+"s_transcript": 11.48,
+"s_screen": 11.483
+},
+{
+"w": "the",
+"s_transcript": 11.62,
+"s_screen": 11.633
+},
+{
+"w": "street",
+"s_transcript": 11.72,
+"s_screen": 11.8
+},
+{
+"w": "in",
+"s_transcript": 12.0,
+"s_screen": 12.067
+},
+{
+"w": "pajamas.",
+"s_transcript": 12.22,
+"s_screen": 12.217
+},
+{
+"w": "The",
+"s_transcript": 12.94,
+"s_screen": 12.917
+},
+{
+"w": "baby",
+"s_transcript": 13.02,
+"s_screen": 13.076,
+"interp": true
+},
+{
+"w": "next",
+"s_transcript": 13.18,
+"s_screen": 13.317
+},
+{
+"w": "door",
+"s_transcript": 13.46,
+"s_screen": 13.517
+},
+{
+"w": "gets",
+"s_transcript": 13.7,
+"s_screen": 13.8
+},
+{
+"w": "dropped",
+"s_transcript": 13.9,
+"s_screen": 14.0
+},
+{
+"w": "on",
+"s_transcript": 14.22,
+"s_screen": 14.267
+},
+{
+"w": "our",
+"s_transcript": 14.4,
+"s_screen": 14.4
+},
+{
+"w": "porch",
+"s_transcript": 14.54,
+"s_screen": 14.567
+},
+{
+"w": "with",
+"s_transcript": 14.84,
+"s_screen": 14.95
+},
+{
+"w": "a",
+"s_transcript": 15.02,
+"s_screen": 15.067
+},
+{
+"w": "note",
+"s_transcript": 15.16,
+"s_screen": 15.226,
+"interp": true
+},
+{
+"w": "that",
+"s_transcript": 15.32,
+"s_screen": 15.4
+},
+{
+"w": "says,",
+"s_transcript": 15.5,
+"s_screen": 15.567
+},
+{
+"w": "Back",
+"s_transcript": 16.04,
+"s_screen": 16.075,
+"interp": true
+},
+{
+"w": "by",
+"s_transcript": 16.18,
+"s_screen": 16.283
+},
+{
+"w": "morning.",
+"s_transcript": 16.46,
+"s_screen": 16.533
+},
+{
+"w": "Kevin",
+"s_transcript": 17.18,
+"s_screen": 17.0
+},
+{
+"w": "brings",
+"s_transcript": 17.24,
+"s_screen": 17.4
+},
+{
+"w": "his",
+"s_transcript": 17.52,
+"s_screen": 17.6
+},
+{
+"w": "pillow",
+"s_transcript": 17.72,
+"s_screen": 17.767
+},
+{
+"w": "and",
+"s_transcript": 18.0,
+"s_screen": 18.117
+},
+{
+"w": "sleeps",
+"s_transcript": 18.26,
+"s_screen": 18.317
+},
+{
+"w": "on",
+"s_transcript": 18.48,
+"s_screen": 18.55
+},
+{
+"w": "the",
+"s_transcript": 18.7,
+"s_screen": 18.717
+},
+{
+"w": "slide.",
+"s_transcript": 18.84,
+"s_screen": 18.85
+},
+{
+"w": "Even",
+"s_transcript": 19.42,
+"s_screen": 19.35
+},
+{
+"w": "the",
+"s_transcript": 19.56,
+"s_screen": 19.6
+},
+{
+"w": "dogs",
+"s_transcript": 19.74,
+"s_screen": 19.767
+},
+{
+"w": "get",
+"s_transcript": 20.04,
+"s_screen": 20.15
+},
+{
+"w": "sent",
+"s_transcript": 20.3,
+"s_screen": 20.4
+},
+{
+"w": "out.",
+"s_transcript": 20.56,
+"s_screen": 20.6
+},
+{
+"w": "Our",
+"s_transcript": 21.0,
+"s_screen": 20.967
+},
+{
+"w": "dog",
+"s_transcript": 21.18,
+"s_screen": 21.233
+},
+{
+"w": "started",
+"s_transcript": 21.4,
+"s_screen": 21.517
+},
+{
+"w": "sleeping",
+"s_transcript": 21.74,
+"s_screen": 21.833
+},
+{
+"w": "in",
+"s_transcript": 22.06,
+"s_screen": 22.15
+},
+{
+"w": "the",
+"s_transcript": 22.26,
+"s_screen": 22.267
+},
+{
+"w": "doghouse.",
+"s_transcript": 22.38,
+"s_screen": 22.432,
+"interp": true
+},
+{
+"w": "Then",
+"s_transcript": 23.18,
+"s_screen": 23.2
+},
+{
+"w": "he",
+"s_transcript": 23.3,
+"s_screen": 23.35
+},
+{
+"w": "put",
+"s_transcript": 23.4,
+"s_screen": 23.43,
+"interp": true
+},
+{
+"w": "a",
+"s_transcript": 23.54,
+"s_screen": 23.55
+},
+{
+"w": "lock",
+"s_transcript": 23.7,
+"s_screen": 23.717
+},
+{
+"w": "on",
+"s_transcript": 23.92,
+"s_screen": 23.95
+},
+{
+"w": "it.",
+"s_transcript": 24.14,
+"s_screen": 24.167
+},
+{
+"w": "He",
+"s_transcript": 24.42,
+"s_screen": 24.4
+},
+{
+"w": "has",
+"s_transcript": 24.6,
+"s_screen": 24.633
+},
+{
+"w": "seen",
+"s_transcript": 24.78,
+"s_screen": 24.85
+},
+{
+"w": "enough.",
+"s_transcript": 25.08,
+"s_screen": 25.25
+},
+{
+"w": "Then",
+"s_transcript": 25.78,
+"s_screen": 25.717
+},
+{
+"w": "every",
+"s_transcript": 25.94,
+"s_screen": 26.05
+},
+{
+"w": "curtain",
+"s_transcript": 26.36,
+"s_screen": 26.433
+},
+{
+"w": "closes",
+"s_transcript": 26.64,
+"s_screen": 26.767
+},
+{
+"w": "and",
+"s_transcript": 27.08,
+"s_screen": 27.283
+},
+{
+"w": "all",
+"s_transcript": 27.46,
+"s_screen": 27.483
+},
+{
+"w": "the",
+"s_transcript": 27.74,
+"s_screen": 27.8
+},
+{
+"w": "parents",
+"s_transcript": 27.9,
+"s_screen": 27.917
+},
+{
+"w": "start",
+"s_transcript": 28.2,
+"s_screen": 28.317
+},
+{
+"w": "hushing.",
+"s_transcript": 28.5,
+"s_screen": 28.6
+},
+{
+"w": "Hus,",
+"s_transcript": 28.9,
+"s_screen": 29.083
+},
+{
+"w": "hus,",
+"s_transcript": 29.44,
+"s_screen": 29.567
+},
+{
+"w": "hus,",
+"s_transcript": 29.96,
+"s_screen": 30.1
+},
+{
+"w": "hus,",
+"s_transcript": 30.0,
+"s_screen": 30.317
+},
+{
+"w": "hus,",
+"s_transcript": 30.32,
+"s_screen": 30.517
+},
+{
+"w": "hus.",
+"s_transcript": 30.96,
+"s_screen": 30.883
+},
+{
+"w": "Once,",
+"s_transcript": 31.08,
+"s_screen": 31.19,
+"interp": true
+},
+{
+"w": "Dad",
+"s_transcript": 31.32,
+"s_screen": 31.4
+},
+{
+"w": "sent",
+"s_transcript": 31.6,
+"s_screen": 31.717
+},
+{
+"w": "us",
+"s_transcript": 31.84,
+"s_screen": 31.867
+},
+{
+"w": "out",
+"s_transcript": 31.98,
+"s_screen": 32.0
+},
+{
+"w": "in",
+"s_transcript": 32.16,
+"s_screen": 32.2
+},
+{
+"w": "a",
+"s_transcript": 32.3,
+"s_screen": 32.417
+},
+{
+"w": "hurricane.",
+"s_transcript": 32.44,
+"s_screen": 32.487,
+"interp": true
+},
+{
+"w": "Kevin",
+"s_transcript": 33.26,
+"s_screen": 33.117
+},
+{
+"w": "flew",
+"s_transcript": 33.36,
+"s_screen": 33.517
+},
+{
+"w": "past",
+"s_transcript": 33.74,
+"s_screen": 33.833
+},
+{
+"w": "my",
+"s_transcript": 34.0,
+"s_screen": 34.083
+},
+{
+"w": "window,",
+"s_transcript": 34.22,
+"s_screen": 34.283
+},
+{
+"w": "still",
+"s_transcript": 34.68,
+"s_screen": 34.883
+},
+{
+"w": "holding",
+"s_transcript": 34.88,
+"s_screen": 35.033
+},
+{
+"w": "his",
+"s_transcript": 35.24,
+"s_screen": 35.283
+},
+{
+"w": "pillow.",
+"s_transcript": 35.42,
+"s_screen": 35.45
+},
+{
+"w": "It",
+"s_transcript": 36.0,
+"s_screen": 35.917
+},
+{
+"w": "was",
+"s_transcript": 36.0,
+"s_screen": 36.033
+},
+{
+"w": "Dad's",
+"s_transcript": 36.16,
+"s_screen": 36.2
+},
+{
+"w": "birthday.",
+"s_transcript": 36.54,
+"s_screen": 36.533
+},
+{
+"w": "On",
+"s_transcript": 37.16,
+"s_screen": 37.15
+},
+{
+"w": "Valentine's",
+"s_transcript": 37.28,
+"s_screen": 37.333
+},
+{
+"w": "Day,",
+"s_transcript": 38.0,
+"s_screen": 38.018,
+"interp": true
+},
+{
+"w": "they",
+"s_transcript": 38.22,
+"s_screen": 38.2
+},
+{
+"w": "sent",
+"s_transcript": 38.34,
+"s_screen": 38.4
+},
+{
+"w": "us",
+"s_transcript": 38.52,
+"s_screen": 38.55
+},
+{
+"w": "out",
+"s_transcript": 38.68,
+"s_screen": 38.717
+},
+{
+"w": "for",
+"s_transcript": 38.84,
+"s_screen": 38.867
+},
+{
+"w": "the",
+"s_transcript": 38.98,
+"s_screen": 39.0
+},
+{
+"w": "whole",
+"s_transcript": 39.12,
+"s_screen": 39.167
+},
+{
+"w": "weekend.",
+"s_transcript": 39.4,
+"s_screen": 39.483
+},
+{
+"w": "And",
+"s_transcript": 40.12,
+"s_screen": 40.083
+},
+{
+"w": "every",
+"s_transcript": 40.2,
+"s_screen": 40.267
+},
+{
+"w": "fall,",
+"s_transcript": 40.58,
+"s_screen": 40.65
+},
+{
+"w": "half",
+"s_transcript": 41.14,
+"s_screen": 41.083
+},
+{
+"w": "the",
+"s_transcript": 41.26,
+"s_screen": 41.35
+},
+{
+"w": "kids",
+"s_transcript": 41.46,
+"s_screen": 41.508,
+"interp": true
+},
+{
+"w": "on",
+"s_transcript": 41.6,
+"s_screen": 41.667
+},
+{
+"w": "our",
+"s_transcript": 41.76,
+"s_screen": 41.8
+},
+{
+"w": "street",
+"s_transcript": 41.92,
+"s_screen": 42.0
+},
+{
+"w": "get",
+"s_transcript": 42.18,
+"s_screen": 42.267
+},
+{
+"w": "a",
+"s_transcript": 42.4,
+"s_screen": 42.4
+},
+{
+"w": "new",
+"s_transcript": 42.52,
+"s_screen": 42.517
+},
+{
+"w": "baby",
+"s_transcript": 42.74,
+"s_screen": 42.767
+},
+{
+"w": "brother.",
+"s_transcript": 43.0,
+"s_screen": 43.083
+},
+{
+"w": "We",
+"s_transcript": 43.58,
+"s_screen": 43.55
+},
+{
+"w": "all",
+"s_transcript": 43.72,
+"s_screen": 43.75
+},
+{
+"w": "have",
+"s_transcript": 43.88,
+"s_screen": 43.917
+},
+{
+"w": "a",
+"s_transcript": 44.04,
+"s_screen": 44.067
+},
+{
+"w": "theory.",
+"s_transcript": 44.16,
+"s_screen": 44.196,
+"interp": true
+},
+{
+"w": "Kevin",
+"s_transcript": 44.68,
+"s_screen": 44.6
+},
+{
+"w": "thinks",
+"s_transcript": 44.86,
+"s_screen": 45.0
+},
+{
+"w": "they",
+"s_transcript": 45.14,
+"s_screen": 45.2
+},
+{
+"w": "eat",
+"s_transcript": 45.32,
+"s_screen": 45.35
+},
+{
+"w": "the",
+"s_transcript": 45.5,
+"s_screen": 45.517
+},
+{
+"w": "cookies",
+"s_transcript": 45.64,
+"s_screen": 45.633
+},
+{
+"w": "from",
+"s_transcript": 45.9,
+"s_screen": 46.0
+},
+{
+"w": "the",
+"s_transcript": 46.1,
+"s_screen": 46.15
+},
+{
+"w": "top",
+"s_transcript": 46.24,
+"s_screen": 46.282,
+"interp": true
+},
+{
+"w": "shelf,",
+"s_transcript": 46.44,
+"s_screen": 46.533
+},
+{
+"w": "the",
+"s_transcript": 47.0,
+"s_screen": 47.0
+},
+{
+"w": "ones",
+"s_transcript": 47.1,
+"s_screen": 47.117
+},
+{
+"w": "that",
+"s_transcript": 47.28,
+"s_screen": 47.35
+},
+{
+"w": "are",
+"s_transcript": 47.48,
+"s_screen": 47.517
+},
+{
+"w": "for",
+"s_transcript": 47.66,
+"s_screen": 47.767
+},
+{
+"w": "guests.",
+"s_transcript": 47.96,
+"s_screen": 48.1
+},
+{
+"w": "Zoe",
+"s_transcript": 49.0,
+"s_screen": 48.8
+},
+{
+"w": "thinks",
+"s_transcript": 49.0,
+"s_screen": 49.15
+},
+{
+"w": "they",
+"s_transcript": 49.28,
+"s_screen": 49.35
+},
+{
+"w": "have",
+"s_transcript": 49.46,
+"s_screen": 49.467
+},
+{
+"w": "a",
+"s_transcript": 49.58,
+"s_screen": 49.6
+},
+{
+"w": "secret",
+"s_transcript": 49.7,
+"s_screen": 49.717
+},
+{
+"w": "dance",
+"s_transcript": 49.98,
+"s_screen": 50.083
+},
+{
+"w": "party.",
+"s_transcript": 50.3,
+"s_screen": 50.4
+},
+{
+"w": "She",
+"s_transcript": 50.86,
+"s_screen": 50.833
+},
+{
+"w": "once",
+"s_transcript": 50.96,
+"s_screen": 51.0
+},
+{
+"w": "saw",
+"s_transcript": 51.12,
+"s_screen": 51.2
+},
+{
+"w": "Dad's",
+"s_transcript": 51.4,
+"s_screen": 51.433
+},
+{
+"w": "shadow",
+"s_transcript": 51.78,
+"s_screen": 51.8
+},
+{
+"w": "doing",
+"s_transcript": 52.04,
+"s_screen": 52.233
+},
+{
+"w": "the",
+"s_transcript": 52.36,
+"s_screen": 52.433
+},
+{
+"w": "worm.",
+"s_transcript": 52.58,
+"s_screen": 52.567
+},
+{
+"w": "Jack",
+"s_transcript": 53.22,
+"s_screen": 53.117
+},
+{
+"w": "thinks",
+"s_transcript": 53.36,
+"s_screen": 53.483
+},
+{
+"w": "they",
+"s_transcript": 53.62,
+"s_screen": 53.667
+},
+{
+"w": "play",
+"s_transcript": 53.82,
+"s_screen": 53.833
+},
+{
+"w": "video",
+"s_transcript": 54.02,
+"s_screen": 54.083
+},
+{
+"w": "games",
+"s_transcript": 54.34,
+"s_screen": 54.4
+},
+{
+"w": "without",
+"s_transcript": 54.62,
+"s_screen": 54.683
+},
+{
+"w": "us.",
+"s_transcript": 54.92,
+"s_screen": 55.0
+},
+{
+"w": "I",
+"s_transcript": 55.36,
+"s_screen": 55.367
+},
+{
+"w": "asked",
+"s_transcript": 55.5,
+"s_screen": 55.517
+},
+{
+"w": "Mom.",
+"s_transcript": 55.7,
+"s_screen": 55.767
+},
+{
+"w": "She",
+"s_transcript": 56.24,
+"s_screen": 56.2
+},
+{
+"w": "said,",
+"s_transcript": 56.36,
+"s_screen": 56.433
+},
+{
+"w": "we're",
+"s_transcript": 56.68,
+"s_screen": 56.783
+},
+{
+"w": "just",
+"s_transcript": 56.96,
+"s_screen": 56.983
+},
+{
+"w": "busy.",
+"s_transcript": 57.12,
+"s_screen": 57.161,
+"interp": true
+},
+{
+"w": "I",
+"s_transcript": 57.74,
+"s_screen": 57.717
+},
+{
+"w": "asked",
+"s_transcript": 57.88,
+"s_screen": 57.883
+},
+{
+"w": "Dad.",
+"s_transcript": 58.1,
+"s_screen": 58.167
+},
+{
+"w": "He",
+"s_transcript": 58.38,
+"s_screen": 58.6
+},
+{
+"w": "said,",
+"s_transcript": 58.72,
+"s_screen": 58.767
+},
+{
+"w": "you'll",
+"s_transcript": 59.2,
+"s_screen": 59.15
+},
+{
+"w": "find",
+"s_transcript": 59.42,
+"s_screen": 59.4
+},
+{
+"w": "out",
+"s_transcript": 59.6,
+"s_screen": 59.633
+},
+{
+"w": "when",
+"s_transcript": 59.82,
+"s_screen": 59.867
+},
+{
+"w": "you're",
+"s_transcript": 60.0,
+"s_screen": 60.033
+},
+{
+"w": "older.",
+"s_transcript": 60.18,
+"s_screen": 60.167
+},
+{
+"w": "Then",
+"s_transcript": 60.7,
+"s_screen": 60.633
+},
+{
+"w": "he",
+"s_transcript": 60.78,
+"s_screen": 60.8
+},
+{
+"w": "high",
+"s_transcript": 60.92,
+"s_screen": 60.924,
+"interp": true
+},
+{
+"w": "-fived",
+"s_transcript": 61.16,
+"s_screen": 61.15
+},
+{
+"w": "the",
+"s_transcript": 61.36,
+"s_screen": 61.433
+},
+{
+"w": "neighbor.",
+"s_transcript": 61.56,
+"s_screen": 61.583
+},
+{
+"w": "I",
+"s_transcript": 62.08,
+"s_screen": 62.033
+},
+{
+"w": "couldn't",
+"s_transcript": 62.18,
+"s_screen": 62.2
+},
+{
+"w": "wait",
+"s_transcript": 62.46,
+"s_screen": 62.483
+},
+{
+"w": "that",
+"s_transcript": 62.68,
+"s_screen": 62.75
+},
+{
+"w": "long.",
+"s_transcript": 62.9,
+"s_screen": 62.967
+},
+{
+"w": "So",
+"s_transcript": 63.5,
+"s_screen": 63.35
+},
+{
+"w": "last",
+"s_transcript": 63.52,
+"s_screen": 63.567
+},
+{
+"w": "night,",
+"s_transcript": 63.76,
+"s_screen": 63.883
+},
+{
+"w": "I",
+"s_transcript": 64.14,
+"s_screen": 64.117
+},
+{
+"w": "called",
+"s_transcript": 64.3,
+"s_screen": 64.317
+},
+{
+"w": "a",
+"s_transcript": 64.5,
+"s_screen": 64.55
+},
+{
+"w": "meeting",
+"s_transcript": 64.64,
+"s_screen": 64.683
+},
+{
+"w": "on",
+"s_transcript": 64.84,
+"s_screen": 64.95
+},
+{
+"w": "the",
+"s_transcript": 65.08,
+"s_screen": 65.067
+},
+{
+"w": "slide.",
+"s_transcript": 65.2,
+"s_screen": 65.25
+},
+{
+"w": "Every",
+"s_transcript": 65.78,
+"s_screen": 65.717
+},
+{
+"w": "kid",
+"s_transcript": 66.06,
+"s_screen": 66.117
+},
+{
+"w": "in",
+"s_transcript": 66.26,
+"s_screen": 66.283
+},
+{
+"w": "town,",
+"s_transcript": 66.44,
+"s_screen": 66.45
+},
+{
+"w": "even",
+"s_transcript": 66.9,
+"s_screen": 66.883
+},
+{
+"w": "the",
+"s_transcript": 67.06,
+"s_screen": 67.117
+},
+{
+"w": "baby,",
+"s_transcript": 67.24,
+"s_screen": 67.267
+},
+{
+"w": "came",
+"s_transcript": 67.74,
+"s_screen": 67.667
+},
+{
+"w": "in",
+"s_transcript": 67.86,
+"s_screen": 67.9
+},
+{
+"w": "his",
+"s_transcript": 67.98,
+"s_screen": 67.978,
+"interp": true
+},
+{
+"w": "stroller.",
+"s_transcript": 68.14,
+"s_screen": 68.15
+},
+{
+"w": "The",
+"s_transcript": 68.68,
+"s_screen": 68.667
+},
+{
+"w": "plan",
+"s_transcript": 68.78,
+"s_screen": 68.811,
+"interp": true
+},
+{
+"w": "was",
+"s_transcript": 69.04,
+"s_screen": 69.15
+},
+{
+"w": "simple.",
+"s_transcript": 69.24,
+"s_screen": 69.333
+},
+{
+"w": "At",
+"s_transcript": 69.76,
+"s_screen": 69.75
+},
+{
+"w": "10",
+"s_transcript": 69.88,
+"s_screen": 69.933
+},
+{
+"w": "o",
+"s_transcript": 70.08,
+"s_screen": 70.128,
+"interp": true
+},
+{
+"w": "'clock,",
+"s_transcript": 70.18,
+"s_screen": 70.235,
+"interp": true
+},
+{
+"w": "we",
+"s_transcript": 70.52,
+"s_screen": 70.55
+},
+{
+"w": "all",
+"s_transcript": 70.66,
+"s_screen": 70.733
+},
+{
+"w": "sneak",
+"s_transcript": 70.98,
+"s_screen": 71.117
+},
+{
+"w": "back",
+"s_transcript": 71.28,
+"s_screen": 71.383
+},
+{
+"w": "home.",
+"s_transcript": 71.56,
+"s_screen": 71.65
+},
+{
+"w": "And",
+"s_transcript": 72.06,
+"s_screen": 72.017
+},
+{
+"w": "we",
+"s_transcript": 72.16,
+"s_screen": 72.2
+},
+{
+"w": "all",
+"s_transcript": 72.3,
+"s_screen": 72.335,
+"interp": true
+},
+{
+"w": "opened",
+"s_transcript": 72.6,
+"s_screen": 72.633
+},
+{
+"w": "the",
+"s_transcript": 72.86,
+"s_screen": 72.917
+},
+{
+"w": "door",
+"s_transcript": 73.0,
+"s_screen": 73.021,
+"interp": true
+},
+{
+"w": "at",
+"s_transcript": 73.22,
+"s_screen": 73.267
+},
+{
+"w": "the",
+"s_transcript": 73.38,
+"s_screen": 73.383
+},
+{
+"w": "same",
+"s_transcript": 73.6,
+"s_screen": 73.55
+},
+{
+"w": "time.",
+"s_transcript": 73.82,
+"s_screen": 73.917
+},
+{
+"w": "10",
+"s_transcript": 74.44,
+"s_screen": 74.417
+},
+{
+"w": "o",
+"s_transcript": 74.56,
+"s_screen": 74.584,
+"interp": true
+},
+{
+"w": "'clock,",
+"s_transcript": 74.68,
+"s_screen": 74.719,
+"interp": true
+},
+{
+"w": "we",
+"s_transcript": 75.02,
+"s_screen": 75.083
+},
+{
+"w": "split",
+"s_transcript": 75.2,
+"s_screen": 75.233
+},
+{
+"w": "up.",
+"s_transcript": 75.48,
+"s_screen": 75.517
+},
+{
+"w": "I",
+"s_transcript": 75.82,
+"s_screen": 75.8
+},
+{
+"w": "climbed",
+"s_transcript": 75.98,
+"s_screen": 76.033
+},
+{
+"w": "in",
+"s_transcript": 76.24,
+"s_screen": 76.317
+},
+{
+"w": "through",
+"s_transcript": 76.46,
+"s_screen": 76.467
+},
+{
+"w": "the",
+"s_transcript": 76.6,
+"s_screen": 76.633
+},
+{
+"w": "kitchen",
+"s_transcript": 76.76,
+"s_screen": 76.792,
+"interp": true
+},
+{
+"w": "window,",
+"s_transcript": 76.96,
+"s_screen": 77.033
+},
+{
+"w": "up",
+"s_transcript": 77.5,
+"s_screen": 77.433
+},
+{
+"w": "the",
+"s_transcript": 77.6,
+"s_screen": 77.667
+},
+{
+"w": "stairs.",
+"s_transcript": 77.78,
+"s_screen": 77.85
+},
+{
+"w": "All",
+"s_transcript": 78.36,
+"s_screen": 78.35
+},
+{
+"w": "over",
+"s_transcript": 78.58,
+"s_screen": 78.633
+},
+{
+"w": "town,",
+"s_transcript": 78.84,
+"s_screen": 78.883
+},
+{
+"w": "little",
+"s_transcript": 79.32,
+"s_screen": 79.317
+},
+{
+"w": "hands",
+"s_transcript": 79.48,
+"s_screen": 79.6
+},
+{
+"w": "grabbed",
+"s_transcript": 79.88,
+"s_screen": 80.0
+},
+{
+"w": "the",
+"s_transcript": 80.18,
+"s_screen": 80.267
+},
+{
+"w": "door",
+"s_transcript": 80.4,
+"s_screen": 80.4
+},
+{
+"w": "handles.",
+"s_transcript": 80.58,
+"s_screen": 80.65
+},
+{
+"w": "Kevin",
+"s_transcript": 81.22,
+"s_screen": 81.167
+},
+{
+"w": "whispered",
+"s_transcript": 81.34,
+"s_screen": 81.483
+},
+{
+"w": "on",
+"s_transcript": 81.66,
+"s_screen": 81.8
+},
+{
+"w": "the",
+"s_transcript": 81.88,
+"s_screen": 81.917
+},
+{
+"w": "walkie",
+"s_transcript": 82.0,
+"s_screen": 82.051,
+"interp": true
+},
+{
+"w": "-talkie.",
+"s_transcript": 82.3,
+"s_screen": 82.317
+},
+{
+"w": "Three,",
+"s_transcript": 82.84,
+"s_screen": 82.767
+},
+{
+"w": "two,",
+"s_transcript": 83.34,
+"s_screen": 83.383
+},
+{
+"w": "one.",
+"s_transcript": 83.92,
+"s_screen": 84.05
+},
+{
+"w": "And",
+"s_transcript": 84.62,
+"s_screen": 84.6
+},
+{
+"w": "every",
+"s_transcript": 84.78,
+"s_screen": 84.8
+},
+{
+"w": "kid",
+"s_transcript": 85.16,
+"s_screen": 85.233
+},
+{
+"w": "in",
+"s_transcript": 85.38,
+"s_screen": 85.404,
+"interp": true
+},
+{
+"w": "town",
+"s_transcript": 85.58,
+"s_screen": 85.619,
+"interp": true
+},
+{
+"w": "opened",
+"s_transcript": 85.82,
+"s_screen": 85.865,
+"interp": true
+},
+{
+"w": "the",
+"s_transcript": 86.1,
+"s_screen": 86.126,
+"interp": true
+},
+{
+"w": "door",
+"s_transcript": 86.32,
+"s_screen": 86.347,
+"interp": true
+},
+{
+"w": "and",
+"s_transcript": 86.6,
+"s_screen": 86.619,
+"interp": true
+},
+{
+"w": "hush,",
+"s_transcript": 87.02,
+"s_screen": 87.017
+},
+{
+"w": "hush,",
+"s_transcript": 87.42,
+"s_screen": 87.45
+},
+{
+"w": "hush,",
+"s_transcript": 87.66,
+"s_screen": 87.65
+},
+{
+"w": "hush,",
+"s_transcript": 88.08,
+"s_screen": 88.15
+},
+{
+"w": "hush.",
+"s_transcript": 88.4,
+"s_screen": 88.4
+}
+]

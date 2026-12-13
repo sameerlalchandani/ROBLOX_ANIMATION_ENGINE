@@ -1,0 +1,1291 @@
+{
+ "id": "VIDEO_002_S5",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 10.0,
+ "world": {
+  "template": "village",
+  "lighting": "day",
+  "seed": 11,
+  "sky": [
+   "#1a62d0",
+   "#4f9ae8",
+   "#a8d4f4"
+  ],
+  "sunDir": [
+   -0.45,
+   0.62,
+   0.55
+  ],
+  "fills": [
+   {
+    "color": "#fff4e6",
+    "intensity": 0.7,
+    "dir": [
+     0.3,
+     0.4,
+     1.0
+    ]
+   }
+  ],
+  "cottages": [
+   {
+    "x": -26
+   },
+   {
+    "x": -19.5
+   },
+   {
+    "x": 4.5,
+    "wall": "#e2b27a"
+   },
+   {
+    "x": 12.0,
+    "hero": true,
+    "wall": "#d9a06a",
+    "shutter": "#2f7f8a",
+    "width": 4.4
+   },
+   {
+    "x": 19.5,
+    "wall": "#cfa070",
+    "roof": "#a84a2a"
+   },
+   {
+    "x": 26.5,
+    "wall": "#e6c08a"
+   }
+  ],
+  "glow": false,
+  "chickens": 4,
+  "wet": true,
+  "river": {
+   "flow": 0.6,
+   "color": "#5a9ab0"
+  },
+  "laundry": {
+   "wind": [
+    [
+     0,
+     0.1
+    ]
+   ],
+   "cloths": [
+    "#d8402a",
+    "#f4e4c4",
+    "#2a6ab0",
+    "#e8b82a",
+    "#3a9a5a"
+   ]
+  },
+  "fog": [
+   "#cfe4f4",
+   90,
+   360
+  ],
+  "sunIntensity": 2.8,
+  "hemi": [
+   "#cfe2f8",
+   "#5a6a4a",
+   1.0
+  ],
+  "extras": [
+   {
+    "prop": "rainbow",
+    "args": [
+     {
+      "radius": 60,
+      "width": 5,
+      "opacity": 0.45
+     }
+    ],
+    "at": [
+     -4,
+     -30,
+     -110
+    ]
+   },
+   {
+    "prop": "drape",
+    "args": [
+     {
+      "w": 0.46,
+      "d": 0.24,
+      "len": 0.32,
+      "color": "#f2ecdc",
+      "border": "#c84a2a",
+      "thick": 0.04
+     }
+    ],
+    "name": "towel",
+    "when": [
+     0.75,
+     99
+    ],
+    "hold": {
+     "char": "ARJUN",
+     "bone": "chest",
+     "offset": [
+      0,
+      0.48,
+      0
+     ]
+    }
+   },
+   {
+    "prop": "broom",
+    "name": "broom",
+    "hold": {
+     "char": "V2",
+     "bone": "handR",
+     "rot": [
+      -20,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "prop": "kulhad",
+    "name": "tea7",
+    "hold": {
+     "char": "V7",
+     "bone": "handR"
+    }
+   },
+   {
+    "prop": "kulhad",
+    "name": "tea3",
+    "hold": {
+     "char": "V3",
+     "bone": "handL"
+    }
+   },
+   {
+    "prop": "dog",
+    "name": "bholu",
+    "args": [
+     {
+      "scale": 0.85,
+      "color": "#c88a3e",
+      "earColor": "#9a6428",
+      "muzzle": "#e8c898",
+      "collar": "#c0282a",
+      "paw": "FL",
+      "lid": 0.2
+     }
+    ],
+    "at": [
+     13.25,
+     0,
+     -0.75
+    ],
+    "path": [
+     {
+      "t": 0,
+      "at": [
+       13.25,
+       0,
+       -0.75
+      ],
+      "facing": -60
+     }
+    ],
+    "stride": 0.6
+   },
+   {
+    "prop": "puddle",
+    "args": [
+     0,
+     1.1
+    ],
+    "at": [
+     9.4,
+     0.015,
+     0.4
+    ]
+   },
+   {
+    "prop": "puddle",
+    "args": [
+     1,
+     1.1
+    ],
+    "at": [
+     14.6,
+     0.015,
+     -0.3
+    ]
+   },
+   {
+    "prop": "puddle",
+    "args": [
+     2,
+     1.1
+    ],
+    "at": [
+     5.5,
+     0.015,
+     0.6
+    ]
+   },
+   {
+    "prop": "puddle",
+    "args": [
+     3,
+     1.1
+    ],
+    "at": [
+     18.5,
+     0.015,
+     0.2
+    ]
+   },
+   {
+    "prop": "puddle",
+    "args": [
+     4,
+     1.1
+    ],
+    "at": [
+     1.0,
+     0.015,
+     -0.5
+    ]
+   },
+   {
+    "prop": "puddle",
+    "args": [
+     5,
+     1.1
+    ],
+    "at": [
+     -4,
+     0.015,
+     0.5
+    ]
+   },
+   {
+    "prop": "puddle",
+    "args": [
+     6,
+     1.1
+    ],
+    "at": [
+     24,
+     0.015,
+     -0.4
+    ]
+   }
+  ],
+  "anim": [
+   {
+    "name": "dog_root",
+    "keys": [
+     {
+      "t": 0,
+      "rz": 0
+     },
+     {
+      "t": 1.9,
+      "rz": 0
+     },
+     {
+      "t": 2.0,
+      "rz": -22
+     },
+     {
+      "t": 2.07,
+      "rz": 22
+     },
+     {
+      "t": 2.14,
+      "rz": -22
+     },
+     {
+      "t": 2.21,
+      "rz": 22
+     },
+     {
+      "t": 2.2800000000000002,
+      "rz": -22
+     },
+     {
+      "t": 2.35,
+      "rz": 22
+     },
+     {
+      "t": 2.42,
+      "rz": -22
+     },
+     {
+      "t": 2.49,
+      "rz": 22
+     },
+     {
+      "t": 2.56,
+      "rz": -22
+     },
+     {
+      "t": 2.63,
+      "rz": 22
+     },
+     {
+      "t": 2.7,
+      "rz": -22
+     },
+     {
+      "t": 2.77,
+      "rz": 22
+     },
+     {
+      "t": 2.84,
+      "rz": -22
+     },
+     {
+      "t": 2.91,
+      "rz": 22
+     },
+     {
+      "t": 2.98,
+      "rz": -22
+     },
+     {
+      "t": 3.05,
+      "rz": 22
+     },
+     {
+      "t": 3.2,
+      "rz": 0
+     }
+    ]
+   },
+   {
+    "name": "dog_tail",
+    "keys": [
+     {
+      "t": 0,
+      "rz": 0
+     },
+     {
+      "t": 3.3,
+      "rz": -28
+     },
+     {
+      "t": 3.46,
+      "rz": 28
+     },
+     {
+      "t": 3.6199999999999997,
+      "rz": -28
+     },
+     {
+      "t": 3.78,
+      "rz": 28
+     },
+     {
+      "t": 3.94,
+      "rz": -28
+     },
+     {
+      "t": 4.1,
+      "rz": 28
+     },
+     {
+      "t": 4.26,
+      "rz": -28
+     },
+     {
+      "t": 4.42,
+      "rz": 28
+     },
+     {
+      "t": 4.58,
+      "rz": -28
+     },
+     {
+      "t": 4.74,
+      "rz": 28
+     },
+     {
+      "t": 4.9,
+      "rz": -28
+     },
+     {
+      "t": 5.06,
+      "rz": 28
+     },
+     {
+      "t": 5.22,
+      "rz": -28
+     },
+     {
+      "t": 5.38,
+      "rz": 28
+     },
+     {
+      "t": 5.54,
+      "rz": -28
+     },
+     {
+      "t": 5.699999999999999,
+      "rz": 28
+     },
+     {
+      "t": 5.859999999999999,
+      "rz": -28
+     },
+     {
+      "t": 6.02,
+      "rz": 28
+     },
+     {
+      "t": 6.18,
+      "rz": -28
+     },
+     {
+      "t": 6.34,
+      "rz": 28
+     },
+     {
+      "t": 6.5,
+      "rz": -28
+     },
+     {
+      "t": 6.66,
+      "rz": 28
+     },
+     {
+      "t": 6.82,
+      "rz": -28
+     },
+     {
+      "t": 6.98,
+      "rz": 28
+     },
+     {
+      "t": 7.14,
+      "rz": -28
+     },
+     {
+      "t": 7.3,
+      "rz": 28
+     },
+     {
+      "t": 7.46,
+      "rz": -28
+     },
+     {
+      "t": 7.62,
+      "rz": 28
+     },
+     {
+      "t": 7.78,
+      "rz": -28
+     },
+     {
+      "t": 7.9399999999999995,
+      "rz": 28
+     },
+     {
+      "t": 8.1,
+      "rz": -28
+     },
+     {
+      "t": 8.26,
+      "rz": 28
+     },
+     {
+      "t": 8.42,
+      "rz": -28
+     },
+     {
+      "t": 8.58,
+      "rz": 28
+     },
+     {
+      "t": 8.74,
+      "rz": -28
+     },
+     {
+      "t": 8.9,
+      "rz": 28
+     },
+     {
+      "t": 9.059999999999999,
+      "rz": -28
+     },
+     {
+      "t": 9.219999999999999,
+      "rz": 28
+     },
+     {
+      "t": 9.379999999999999,
+      "rz": -28
+     },
+     {
+      "t": 9.54,
+      "rz": 28
+     }
+    ]
+   }
+  ]
+ },
+ "grade": {
+  "exposure": 1.0,
+  "saturation": 0.14,
+  "contrast": 0.06,
+  "vignette": 0.1,
+  "tint": [
+   1.06,
+   1.01,
+   0.92
+  ],
+  "curves": {
+   "r": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.1643
+    ],
+    [
+     0.2,
+     0.258
+    ],
+    [
+     0.3,
+     0.3249
+    ],
+    [
+     0.4,
+     0.3636
+    ],
+    [
+     0.5,
+     0.484
+    ],
+    [
+     0.6,
+     0.581
+    ],
+    [
+     0.7,
+     0.6785
+    ],
+    [
+     0.8,
+     0.7762
+    ],
+    [
+     0.9,
+     0.9394
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "g": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.1476
+    ],
+    [
+     0.2,
+     0.2088
+    ],
+    [
+     0.3,
+     0.2701
+    ],
+    [
+     0.4,
+     0.3464
+    ],
+    [
+     0.5,
+     0.4502
+    ],
+    [
+     0.6,
+     0.5562
+    ],
+    [
+     0.7,
+     0.66
+    ],
+    [
+     0.8,
+     0.7755
+    ],
+    [
+     0.9,
+     0.8654
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "b": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.1402
+    ],
+    [
+     0.2,
+     0.2138
+    ],
+    [
+     0.3,
+     0.3033
+    ],
+    [
+     0.4,
+     0.3931
+    ],
+    [
+     0.5,
+     0.4788
+    ],
+    [
+     0.6,
+     0.5684
+    ],
+    [
+     0.7,
+     0.6683
+    ],
+    [
+     0.8,
+     0.8157
+    ],
+    [
+     0.9,
+     0.9952
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ]
+  }
+ },
+ "characters": [
+  {
+   "id": "ARJUN",
+   "name": "Arjun, ~10 (mustard tee, brown shorts, sandals)",
+   "skin": "#c98a5a",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#1e1410"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#3b2a1f",
+    "sweep": 0.45,
+    "fringeLen": 0.55,
+    "fringeN": 6,
+    "fringeW": 0.6
+   },
+   "outfit": {
+    "top": {
+     "color": "#d8a630",
+     "sleeves": "short"
+    },
+    "bottom": {
+     "color": "#7a5232",
+     "style": "shorts"
+    },
+    "shoes": {
+     "color": "#6a4428"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "MEERA",
+   "name": "Meera, late 30s (indigo sari, woven border, low bun)",
+   "skin": "#b9805a",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.44,
+     "torsoD": 0.26,
+     "armW": 0.17,
+     "legW": 0.2,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#16100c"
+   },
+   "hair": {
+    "style": "bun",
+    "color": "#3a281d",
+    "part": "center",
+    "low": true,
+    "strands": true
+   },
+   "outfit": {
+    "top": {
+     "color": "#2a3a7a",
+     "style": "sari",
+     "accent": "#d8a632",
+     "inner": "#3a4a8c",
+     "pallu": "#2a3a7a",
+     "sleeves": "short"
+    },
+    "bottom": {
+     "color": "#2a3a7a",
+     "style": "sari",
+     "border": "#d8a632"
+    },
+    "shoes": {
+     "color": "#5a3a24"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "V2",
+   "name": "villager 2",
+   "skin": "#8d5a3b",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.44,
+     "torsoD": 0.26,
+     "armW": 0.17,
+     "legW": 0.2,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#6b3d22"
+   },
+   "hair": {
+    "style": "bun",
+    "color": "#2e2019",
+    "part": "center",
+    "low": true
+   },
+   "outfit": {
+    "top": {
+     "color": "#e8902a",
+     "style": "sari",
+     "accent": "#e8c040",
+     "inner": "#f2d070"
+    },
+    "bottom": {
+     "color": "#e8902a",
+     "style": "sari",
+     "border": "#e8c040"
+    },
+    "shoes": {
+     "color": "#5a3a24"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "V3",
+   "name": "villager 3",
+   "skin": "#b9805a",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.55,
+     "torsoD": 0.299,
+     "armW": 0.196,
+     "legW": 0.26,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#2a1c14"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#30221a",
+    "volume": 0.8,
+    "fringeLen": 0.35,
+    "sweep": 0.25,
+    "seed": 3
+   },
+   "facialHair": {
+    "style": "mustache",
+    "color": "#1a120c"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e8c070",
+     "sleeves": "long",
+     "pattern": null
+    },
+    "bottom": {
+     "color": "#f2ead8",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#5a3a24"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 1.0,
+    "posture": 0
+   }
+  },
+  {
+   "id": "V7",
+   "name": "villager 7",
+   "skin": "#a8703f",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.55,
+     "torsoD": 0.299,
+     "armW": 0.196,
+     "legW": 0.26,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#2a1c14"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#30221a",
+    "volume": 0.8,
+    "fringeLen": 0.35,
+    "sweep": 0.25,
+    "seed": 7
+   },
+   "facialHair": {
+    "style": "mustache",
+    "color": "#1a120c"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e8c070",
+     "sleeves": "long",
+     "pattern": null
+    },
+    "bottom": {
+     "color": "#6a5a4a",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#5a3a24"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 1.0,
+    "posture": 0
+   }
+  }
+ ],
+ "performance": {
+  "ARJUN": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      12.15,
+      0,
+      -0.95
+     ],
+     "facing": 5
+    }
+   ],
+   "still": true,
+   "actions": [
+    {
+     "clip": "hands_clasped",
+     "start": 0,
+     "end": 3.1,
+     "params": {
+      "flex": 30
+     }
+    },
+    {
+     "clip": "laugh",
+     "start": 3.1,
+     "end": 10,
+     "in": 0.2
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "smile"
+    },
+    {
+     "t": 2.0,
+     "expr": "surprised"
+    },
+    {
+     "t": 3.0,
+     "expr": "laugh"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "target": "camera"
+    },
+    {
+     "t": 1.9,
+     "target": "bholu"
+    }
+   ],
+   "scale": 0.92
+  },
+  "MEERA": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      11.9,
+      0.35,
+      -1.85
+     ],
+     "facing": 8
+    }
+   ],
+   "still": true,
+   "actions": [
+    {
+     "clip": "push_out",
+     "start": 0.3,
+     "end": 2.6,
+     "in": 0.35,
+     "out": 0.4,
+     "params": {
+      "flex": 62,
+      "bend": 42
+     }
+    },
+    {
+     "clip": "laugh",
+     "start": 3.1,
+     "end": 10,
+     "in": 0.25
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "smile"
+    },
+    {
+     "t": 3.0,
+     "expr": "laugh"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "target": "ARJUN.head"
+    },
+    {
+     "t": 2.0,
+     "target": "bholu"
+    }
+   ],
+   "scale": 1.2
+  },
+  "V2": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      4.6,
+      0.35,
+      -2.5
+     ],
+     "facing": 30
+    },
+    {
+     "t": 10,
+     "at": [
+      5.4,
+      0.35,
+      -2.4
+     ],
+     "facing": 60,
+     "gait": "slide"
+    }
+   ],
+   "still": true,
+   "actions": [
+    {
+     "clip": "bend_over",
+     "start": -1,
+     "end": 99,
+     "params": {
+      "lean": 35
+     }
+    },
+    {
+     "clip": "hold_object",
+     "start": -1,
+     "end": 99,
+     "params": {
+      "side": "R",
+      "flex": 40,
+      "bend": 30
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "smile"
+    }
+   ],
+   "scale": 1.2
+  },
+  "V7": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      18.9,
+      0.35,
+      -2.45
+     ],
+     "facing": -40
+    }
+   ],
+   "still": true,
+   "actions": [
+    {
+     "clip": "hold_object",
+     "start": -1,
+     "end": 99,
+     "params": {
+      "side": "R",
+      "flex": 60,
+      "bend": 95
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "smile"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "target": "V3.head"
+    }
+   ],
+   "scale": 1.2
+  },
+  "V3": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      17.6,
+      0,
+      -0.7
+     ],
+     "facing": 50
+    }
+   ],
+   "still": true,
+   "actions": [
+    {
+     "clip": "hold_object",
+     "start": -1,
+     "end": 99,
+     "params": {
+      "side": "L",
+      "flex": 60,
+      "bend": 95
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "laugh"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "target": "V7.head"
+    }
+   ],
+   "scale": 1.2
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0,
+    "end": 4.5,
+    "kind": "dolly",
+    "from": [
+     12.4,
+     1.35,
+     3.1
+    ],
+    "lookAt": [
+     12.4,
+     1.25,
+     -1.3
+    ],
+    "fov": 44,
+    "ease": "inOutSine",
+    "handheld": 0,
+    "dodge": false,
+    "dof": {
+     "enabled": true,
+     "focus": [
+      12.2,
+      1.0,
+      -1.2
+     ],
+     "range": 2.0,
+     "bokeh": 2.5
+    },
+    "to": [
+     12.4,
+     1.33,
+     2.8
+    ]
+   },
+   {
+    "start": 4.5,
+    "end": 10.0,
+    "kind": "dolly",
+    "from": [
+     12.4,
+     1.33,
+     2.8
+    ],
+    "lookAt": [
+     12.4,
+     1.25,
+     -1.3
+    ],
+    "fov": 44,
+    "ease": "inOutSine",
+    "handheld": 0,
+    "dodge": false,
+    "dof": {
+     "enabled": false
+    },
+    "to": [
+     10.0,
+     14.0,
+     26.0
+    ],
+    "lookAtTo": [
+     8.0,
+     1.0,
+     -12.0
+    ],
+    "fovTo": 48
+   }
+  ]
+ },
+ "qa": {
+  "allow": [
+   {
+    "kind": "penetration",
+    "a": "MEERA",
+    "b": "ARJUN",
+    "t": [
+     0,
+     3.2
+    ],
+    "why": "she wraps the towel round his shoulders"
+   },
+   {
+    "kind": "penetration",
+    "a": "MEERA",
+    "b": "cottage",
+    "part": "head",
+    "why": "the back of her sculpted bun brushes the door lintel behind her; hidden by her own head from the front camera"
+   },
+   {
+    "kind": "prop",
+    "a": "towel",
+    "b": "MEERA",
+    "t": [
+     0,
+     3.2
+    ],
+    "why": "her hands on the towel"
+   },
+   {
+    "kind": "prop",
+    "a": "towel",
+    "b": "ARJUN",
+    "why": "a worn towel lies on his shoulders under the head and against his arms"
+   }
+  ]
+ }
+}

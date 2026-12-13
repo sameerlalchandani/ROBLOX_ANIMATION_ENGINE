@@ -1,0 +1,37 @@
+{
+ "scene": "BENCH_022_W",
+ "frames": 154,
+ "every": 4,
+ "tol": 0.03,
+ "feetTol": 0.03,
+ "holdTol": 0.05,
+ "worldMeshes": 84,
+ "ground": 1,
+ "blocking": 0,
+ "groups": [
+  {
+   "kind": "prop",
+   "a": "fence",
+   "part": "Buffer",
+   "b": "gableHouse",
+   "severity": "error",
+   "allowed": "the far picket fence runs into the house corner (a join, 9 m off)",
+   "static": true,
+   "t0": 0,
+   "t1": 0,
+   "frames": [
+    0,
+    0
+   ],
+   "maxDepth": 0.148,
+   "minDepth": 0.123,
+   "at": [
+    -0.86,
+    0.15,
+    -8.42
+   ],
+   "inView": true,
+   "blocking": false
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "scene": "BENCH_022_R",
+ "frames": 65,
+ "every": 4,
+ "tol": 0.03,
+ "feetTol": 0.03,
+ "holdTol": 0.05,
+ "worldMeshes": 522,
+ "ground": 3,
+ "blocking": 0,
+ "groups": [
+  {
+   "kind": "feet",
+   "a": "ZOE",
+   "part": "sole",
+   "b": "mulch",
+   "severity": "error",
+   "note": "floating",
+   "allowed": "Zoe hops in (keyed path y arc, 48.63-48.98) and lands in loose mulch (soles ~4 cm in)",
+   "static": false,
+   "t0": 0,
+   "t1": 1.067,
+   "frames": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48,
+    52,
+    56,
+    60,
+    64
+   ],
+   "maxDepth": 0.207,
+   "minDepth": -0.04,
+   "at": [
+    1.53,
+    0.22,
+    1.22
+   ],
+   "inView": true,
+   "blocking": false
+  }
+ ]
+}

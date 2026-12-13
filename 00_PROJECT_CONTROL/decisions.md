@@ -1,0 +1,27 @@
+# Decisions log
+
+Each entry records a decision, the reason for it, and its date. The newest entries are at the bottom.
+
+| # | Date | Decision | Why |
+|---|---|---|---|
+| 1 | 2026-12-06 | No Blender. The pipeline is code-first: Three.js in headless Chrome, orchestrated from Python. | Owner's ruling. Measured tests show raster Three.js reaches the target look at 0.3 s/frame (CODE_FIRST_ARCHITECTURE_REPORT.md). |
+| 2 | 2026-12-06 | References were downloaded with yt-dlp, without login or cookies. Two age-restricted reels (REF_014, REF_019) were skipped. | Owner approved the downloads. Using the owner's logged-in session would breach the read-only rule for his Instagram. |
+| 3 | 2026-12-06 | The Instagram profile in the built-in browser is read-only: no likes, follows, comments, DMs or saves. | Owner's explicit instruction. |
+| 4 | 2026-12-07 | Raster rendering is the production path. The WebGPU path tracer is kept only as an optional hero/still mode. | PT runs about 32× slower, and without a denoiser its faces come out grainier. Raster matches the bright, clean reference look. |
+| 5 | 2026-12-07 | Characters use the "classic" face decal by default: black oval eyes with one highlight, no 3D nose, no ears, no neck. Facial hair is painted on. Hands are boxes. | Measured in CHARACTER_FINDINGS §1–3. The earlier sphere nose, neck cylinder and anime eyes were off-model. |
+| 6 | 2026-12-07 | Hair is built from tapered locks (cylinders, wide at the root and blunt at the tip) over a cap. Spheres are kept only for curly and afro styles. | References: hair is sculpted clumps and is the main silhouette cue. Cone spikes looked like spikes, not hair. |
+| 7 | 2026-12-07 | Captions always use the script text, aligned to recognised word timing. | Whisper misheard placeholder voices ("Theo" came out as "Feel", "ten dollars" as "$10"). |
+| 8 | 2026-12-07 | Dialogue captions use the same style as narration: uppercase, white text with a 16% black stroke, and the keyword in yellow #F8EC0B. | References use a single caption look throughout. |
+| 9 | 2026-12-07 | Camera offsets are measured in head widths (close shots) or body heights (wide shots), and scale with the character's current size. | The same preset now frames kids, adults and a knee-high mayor correctly. |
+| 10 | 2026-12-07 | Each shot fixes its camera to the character's settled facing at the start of the shot. Characters standing between camera and subject trigger an automatic dodge, and two-shots and group shots auto-fit their subjects to the frame width. | QA found three problems: the camera swung during an in-place turn, a head blocked a snap zoom, and characters fell outside a portrait two-shot. |
+| 11 | 2026-12-07 | Mixing: a continuous music bed about 8 dB under the voice, a light 2–3 dB duck, and two-pass loudnorm to -14 LUFS / -1 dBTP. | AUDIO_FINDINGS: references keep the bed continuous, with no measurable ducking, at -14.1 to -14.5 LUFS. Single-pass loudnorm undershot (-17 LUFS) on short clips. |
+| 12 | 2026-12-07 | Timing defaults: lead-in 0.1 s, line hold 0.27 s, tail 0.35 s. Each video gets one deliberate pause of 0.6–2.6 s before the reveal. | STORY_FINDINGS: voice onset 0.07–0.13 s, gap between sentences 0.29 s, 0.31 s after the last word. |
+| 13 | 2026-12-07 | The originality check compares at word level (≥0.7 on lines of 5+ words) and flags any shared 5-word sequence. | Character-level matching flagged generic grammar ("The whole town came" vs "The whole town cried"). A planted copy is still caught. |
+| 14 | 2026-12-07 | Voice: ElevenLabs `/with-timestamps` drives exact visemes. Until the owner provides a key, Windows SAPI is used, labelled as placeholder everywhere it appears. | The brief requires ElevenLabs and no hardcoded keys. The owner provides credentials separately. |
+| 15 | 2026-12-07 | Stories stay all-ages. No innuendo, although the most-liked reference reels use it. | It is a brand call, and the owner has not decided it yet. The naive-narrator mechanic works without innuendo. |
+| 16 | 2026-12-07 | VIDEO_001 has 13% direct speech, against a reference median of 3% and maximum of 17%. | The three spoken lines are the callbacks the twist relies on: the mayor's lie, and Dad's line twice. |
+| 17 | 2026-12-07 | Expressions swap in 0.05 s, not 0.22 s. Talk gestures are about 2× larger and faster. | ANIMATION_FINDINGS §3, §5: reference faces swap on a frame; on-screen speakers gesture every 0.3–0.5 s with 60–100° arm swings. |
+| 18 | 2026-12-07 | A shot that contains a shrink locks its frame at its first frame and bumps the camera on the pop. Presets take `abs: true` to frame a scaled character at adult size. | The camera framing scaled with the character, so the shrink gag never showed and the knee-high mayor looked full-size. |
+| 19 | 2026-12-07 | Medium shots look at chest +0.30 m from 2.6 m, giving headroom above hats and hair. | Caps and big hair touched the frame top in the first animatic. |
+| 20 | 2026-12-07 | A caption never starts before its beat's cut. Crowd beards use dark colours only. | A one-frame caption led the cut. Painted ginger beards read as lipstick. |
+| 21 | 2026-12-07 | Captions switch to reference style A: bold (not black) weight, 3.5% outline plus soft shadow, karaoke cursor in #f3ff1a, hard swaps, block centred at 0.775 H. Style C is kept as `single_pop`. | TYPOGRAPHY_FINDINGS §1–7, checked by eye on REF_001 and REF_006. Our old 16% stroke, static keyword and pop matched none of the three reference styles. |

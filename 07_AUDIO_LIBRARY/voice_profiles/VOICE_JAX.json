@@ -1,0 +1,15 @@
+{
+  "voice_profile_id": "VOICE_JAX",
+  "provider": "elevenlabs",
+  "voice_id": null,
+  "model": "eleven_multilingual_v2",
+  "character_id": "CHAR_007",
+  "description": "12-year-old boy, smug, drawling",
+  "stability": 0.45,
+  "similarity": 0.8,
+  "style": 0.5,
+  "speed": 0.98,
+  "sapi_voice": "Microsoft David Desktop",
+  "sapi_rate": 1,
+  "pitch": 1.2
+}

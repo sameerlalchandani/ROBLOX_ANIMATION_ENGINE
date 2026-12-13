@@ -1,0 +1,122 @@
+{
+ "BOY": {
+  "name": "boy, ~10",
+  "tags": [
+   "kid",
+   "hero"
+  ],
+  "scale": 0.92
+ },
+ "GIRL": {
+  "name": "girl, ~10",
+  "tags": [
+   "kid",
+   "hero"
+  ],
+  "scale": 0.92
+ },
+ "SCHOOLKID": {
+  "name": "schoolkid with backpack, ~10",
+  "tags": [
+   "kid",
+   "school"
+  ],
+  "scale": 0.92
+ },
+ "TEEN_BOY": {
+  "name": "teen boy, ~15",
+  "tags": [
+   "teen"
+  ],
+  "scale": 0.98
+ },
+ "TEEN_GIRL": {
+  "name": "teen girl, ~15",
+  "tags": [
+   "teen"
+  ],
+  "scale": 0.98
+ },
+ "BULLY": {
+  "name": "bully / rival, ~15",
+  "tags": [
+   "teen",
+   "villain"
+  ],
+  "scale": 1.02
+ },
+ "MOM": {
+  "name": "mom, 30s",
+  "tags": [
+   "adult",
+   "parent"
+  ],
+  "scale": 1.2
+ },
+ "DAD": {
+  "name": "dad, 30s",
+  "tags": [
+   "adult",
+   "parent"
+  ],
+  "scale": 1.2
+ },
+ "GRANDMA": {
+  "name": "grandma, 70s",
+  "tags": [
+   "adult",
+   "elder"
+  ],
+  "scale": 1.12
+ },
+ "GRANDPA": {
+  "name": "grandpa, 70s",
+  "tags": [
+   "adult",
+   "elder"
+  ],
+  "scale": 1.12
+ },
+ "TEACHER": {
+  "name": "teacher, 40s",
+  "tags": [
+   "adult",
+   "school"
+  ],
+  "scale": 1.2
+ },
+ "SHOPKEEPER": {
+  "name": "shopkeeper, 50s",
+  "tags": [
+   "adult",
+   "town"
+  ],
+  "scale": 1.2
+ },
+ "POLICE": {
+  "name": "police officer",
+  "tags": [
+   "adult",
+   "town",
+   "uniform"
+  ],
+  "scale": 1.2
+ },
+ "DOCTOR": {
+  "name": "doctor",
+  "tags": [
+   "adult",
+   "town",
+   "uniform"
+  ],
+  "scale": 1.2
+ },
+ "BIG_MAN": {
+  "name": "big man (worker, uncle, bodyguard)",
+  "tags": [
+   "adult",
+   "town"
+  ],
+  "scale": 1.25
+ }
+}

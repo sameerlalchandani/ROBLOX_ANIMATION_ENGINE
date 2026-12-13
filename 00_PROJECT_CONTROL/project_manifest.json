@@ -1,0 +1,51 @@
+{
+  "project": "ROBLOX_ANIMATION_ENGINE",
+  "created": "2026-12-06",
+  "updated": "2026-12-07",
+  "owner_rules": [
+    "no Blender",
+    "original stories/characters only",
+    "ElevenLabs key via env/.secrets.env only",
+    "ask before paid calls, publishing, uploads, irreversible actions",
+    "script approval before full production",
+    "Instagram profile read-only"
+  ],
+  "folders": {
+    "00_PROJECT_CONTROL": "manifest, decisions, progress, backlog, research log, environment report",
+    "01_REFERENCE_LIBRARY": "20 reference reels + frames, audio, transcripts, catalogue, scene breakdowns",
+    "02_RESEARCH": "findings per discipline + technical benchmarks",
+    "03_SKILLS": "10 Skills + shared production spec",
+    "04_CHARACTER_LIBRARY": "character configs, schema, turnarounds",
+    "05_WORLD_LIBRARY": "world template test renders",
+    "06_ANIMATION_LIBRARY": "(clips live in engine code; see AnimationDirector.CLIPS)",
+    "07_AUDIO_LIBRARY": "voice profiles, generated dialogue cache",
+    "08_PRODUCTION": "production jobs (script, production.json, compiled scenes, audio)",
+    "09_RENDERING": "scene renders, previews, logs",
+    "10_QUALITY_CONTROL": "scorecards, improvement logs, frame evidence",
+    "11_FINAL_OUTPUT": "delivery packages + archive",
+    "12_AUTOMATION": "engine (Three.js) + python package rae + ingest scripts",
+    "13_DOCUMENTATION": "how-to and architecture docs"
+  },
+  "entry_points": {
+    "produce_preview": "cd 12_AUTOMATION/python && set PYTHONPATH=. && python -P -m rae.produce VIDEO_### --preview",
+    "produce_final": "python -P -m rae.produce VIDEO_### --skip-compile",
+    "render_scene": "node 12_AUTOMATION/engine/render/render.mjs --scene <scene.json> --out <mp4> [--scale 0.5] [--stills a,b --stills-dir d] [--mode pt]",
+    "ingest_refs": "python -P 12_AUTOMATION/video_processing/ingest_references.py <ROOT>",
+    "originality": "python -P 03_SKILLS/roblox_story_writer/scripts/originality_check.py <script.md>"
+  },
+  "videos": {
+    "VIDEO_001": {
+      "title": "Best Singer in Town",
+      "status": "script awaiting approval; animatic in progress"
+    },
+    "TEST_PIPE": {
+      "title": "pipeline test",
+      "status": "done (test only)"
+    }
+  },
+  "tool_versions": {
+    "python": "3.13.5",
+    "node": "v22.23.2",
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+  }
+}

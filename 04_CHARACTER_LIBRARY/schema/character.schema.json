@@ -1,0 +1,245 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Character",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "skin",
+    "body",
+    "outfit"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^CHAR_[0-9]{3}$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    },
+    "skin": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "body": {
+      "type": "object",
+      "properties": {
+        "build": {
+          "enum": [
+            "slim",
+            "average",
+            "broad",
+            "round",
+            "child"
+          ]
+        },
+        "head": {
+          "enum": [
+            "block",
+            "tall",
+            "wide",
+            "round"
+          ]
+        },
+        "height": {
+          "type": "number",
+          "minimum": 0.6,
+          "maximum": 1.3
+        }
+      }
+    },
+    "face": {
+      "type": "object",
+      "properties": {
+        "style": {
+          "enum": [
+            "classic",
+            "dynamic"
+          ]
+        },
+        "eyeColor": {
+          "type": "string"
+        },
+        "browColor": {
+          "type": "string"
+        },
+        "eyeSpacing": {
+          "type": "number"
+        },
+        "eyeSize": {
+          "type": "number"
+        },
+        "freckles": {
+          "type": "boolean"
+        },
+        "lashes": {
+          "type": "boolean"
+        },
+        "nose": {
+          "enum": [
+            "button",
+            "block",
+            "none"
+          ]
+        }
+      }
+    },
+    "hair": {
+      "type": "object",
+      "properties": {
+        "style": {
+          "enum": [
+            "crop",
+            "curly",
+            "afro",
+            "bob",
+            "long",
+            "bun",
+            "spiky",
+            "ponytail",
+            "side_part",
+            "receding",
+            "bald"
+          ]
+        },
+        "color": {
+          "type": "string"
+        },
+        "hat": {
+          "type": "string"
+        }
+      }
+    },
+    "facialHair": {
+      "type": "object",
+      "properties": {
+        "style": {
+          "enum": [
+            "none",
+            "beard",
+            "full_beard",
+            "mustache"
+          ]
+        },
+        "color": {
+          "type": "string"
+        }
+      }
+    },
+    "outfit": {
+      "type": "object",
+      "properties": {
+        "top": {
+          "type": "object",
+          "properties": {
+            "color": {
+              "type": "string"
+            },
+            "pattern": {
+              "enum": [
+                "solid",
+                "plaid",
+                "stripes"
+              ]
+            },
+            "patternColor": {
+              "type": "string"
+            },
+            "style": {
+              "enum": [
+                "tee",
+                "hoodie",
+                "cardigan",
+                "zip",
+                "tee_graphic",
+                "dress",
+                "collar",
+                "tank"
+              ]
+            },
+            "sleeves": {
+              "enum": [
+                "short",
+                "long"
+              ]
+            },
+            "accent": {
+              "type": "string"
+            },
+            "inner": {
+              "type": "string"
+            }
+          }
+        },
+        "bottom": {
+          "type": "object",
+          "properties": {
+            "color": {
+              "type": "string"
+            },
+            "style": {
+              "enum": [
+                "pants",
+                "shorts",
+                "skirt"
+              ]
+            }
+          }
+        },
+        "socks": {
+          "type": "string"
+        },
+        "shoes": {
+          "type": "object",
+          "properties": {
+            "color": {
+              "type": "string"
+            },
+            "sole": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "accessories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "enum": [
+              "glasses",
+              "cap",
+              "necklace",
+              "watch",
+              "headband",
+              "bow",
+              "backpack"
+            ]
+          },
+          "color": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "motion": {
+      "type": "object",
+      "properties": {
+        "energy": {
+          "type": "number"
+        },
+        "posture": {
+          "type": "number"
+        }
+      }
+    },
+    "voice": {
+      "type": "string"
+    }
+  }
+}

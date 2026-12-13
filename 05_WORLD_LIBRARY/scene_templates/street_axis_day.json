@@ -1,0 +1,44 @@
+{
+ "id": "STREET_day",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 1,
+ "world": {
+  "template": "suburb_street",
+  "seed": 7,
+  "lighting": "day"
+ },
+ "characters": [],
+ "performance": {},
+ "camera": {
+  "shots": [
+   {
+    "start": 0,
+    "end": 1,
+    "kind": "static",
+    "from": {
+     "anchor": "street_center",
+     "offset": [
+      -30,
+      5.0,
+      0
+     ]
+    },
+    "lookAt": {
+     "anchor": "street_center",
+     "offset": [
+      10,
+      1.0,
+      0
+     ]
+    },
+    "fov": 46,
+    "dof": {
+     "enabled": false
+    },
+    "handheld": 0
+   }
+  ]
+ }
+}

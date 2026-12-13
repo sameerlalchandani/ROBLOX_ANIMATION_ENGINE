@@ -1,0 +1,600 @@
+{
+ "id": "BENCH_022_W",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "duration": 2.567,
+ "t0": 57.183,
+ "world": {
+  "template": "backyard",
+  "lighting": "day",
+  "seed": 39,
+  "sky": [
+   "#1a62d0",
+   "#3f8ee6",
+   "#7cb8ee"
+  ],
+  "lawn": "#3fae2a",
+  "sunDir": [
+   -0.6,
+   0.6,
+   -0.25
+  ],
+  "fills": [
+   {
+    "color": "#fff2e0",
+    "intensity": 0.8,
+    "dir": [
+     0.3,
+     0.4,
+     1.0
+    ]
+   }
+  ],
+  "doghouse": false,
+  "fences": [],
+  "bushes": [],
+  "stones": 0,
+  "houseAt": [
+   -4.78,
+   0,
+   -9.73
+  ],
+  "houseYaw": -70,
+  "houseScale": 1.0,
+  "house": {
+   "seed": 39,
+   "wall": "#d6d3cc",
+   "roof": "#6a5a50",
+   "floors": 2,
+   "width": 6,
+   "depth": 7,
+   "floorHeight": 2.6,
+   "barge": false,
+   "whiteBelt": false,
+   "chimney": false,
+   "curtains": false
+  },
+  "extras": [
+   {
+    "prop": "gableHouse",
+    "args": [
+     {
+      "seed": 40,
+      "wall": "#e6e0cc",
+      "roof": "#6a5a50",
+      "floors": 2,
+      "width": 6,
+      "depth": 7,
+      "floorHeight": 2.6,
+      "barge": false,
+      "chimney": false,
+      "curtains": false
+     }
+    ],
+    "at": [
+     7.5,
+     0,
+     -15.47
+    ],
+    "ry": -90
+   },
+   {
+    "prop": "voxelTree",
+    "args": [
+     11,
+     1.1,
+     "#5a8a3c"
+    ],
+    "at": [
+     -0.5,
+     0,
+     -14.0
+    ]
+   },
+   {
+    "prop": "voxelTree",
+    "args": [
+     12,
+     1.0,
+     "#5e8e40"
+    ],
+    "at": [
+     1.0,
+     0,
+     -18.0
+    ]
+   },
+   {
+    "prop": "voxelTree",
+    "args": [
+     13,
+     1.1,
+     "#5a8a3c"
+    ],
+    "at": [
+     2.2,
+     0,
+     -14.0
+    ]
+   },
+   {
+    "prop": "picketFence",
+    "args": [
+     8.9
+    ],
+    "at": [
+     -0.84,
+     0,
+     -6.6
+    ],
+    "ry": 88.95,
+    "scale": 1.1
+   },
+   {
+    "prop": "grassTufts",
+    "args": [
+     [
+      4,
+      1.6
+     ],
+     7000,
+     6,
+     "#8ab84a"
+    ],
+    "at": [
+     -0.3,
+     0,
+     1.5
+    ],
+    "scale": 0.6
+   },
+   {
+    "prop": "hoseNozzle",
+    "name": "wNozzle",
+    "args": [
+     {
+      "tilt": 22
+     }
+    ],
+    "scale": 0.87,
+    "hold": {
+     "char": "DADDAY",
+     "bone": "handL",
+     "twoHanded": true,
+     "rot": [
+      9.4,
+      130.3,
+      73.3
+     ]
+    }
+   },
+   {
+    "prop": "waterSpray",
+    "args": [
+     {
+      "length": 0.62,
+      "spread": 0.1,
+      "n": 40,
+      "dir": [
+       0,
+       -1,
+       0.35
+      ],
+      "opacity": 0.18,
+      "width": 0.003
+     }
+    ],
+    "hold": {
+     "prop": "wNozzle",
+     "socket": "tip"
+    },
+    "when": [
+     -1,
+     1.437
+    ]
+   },
+   {
+    "prop": "waterSpray",
+    "args": [
+     {
+      "length": 0.62,
+      "spread": 0.1,
+      "n": 40,
+      "dir": [
+       0,
+       -1,
+       0.35
+      ],
+      "opacity": 0.18,
+      "width": 0.003
+     }
+    ],
+    "hold": {
+     "prop": "wNozzle",
+     "socket": "tip"
+    },
+    "when": [
+     1.897,
+     99
+    ]
+   },
+   {
+    "prop": "hose",
+    "args": [
+     {}
+    ],
+    "tether": {
+     "prop": "wNozzle",
+     "tail": [
+      [
+       0.625,
+       0.025,
+       0.6
+      ],
+      [
+       1.205,
+       0.025,
+       0.63
+      ],
+      [
+       2.455,
+       0.025,
+       -0.47
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "grade": {
+  "exposure": 0.9,
+  "saturation": 0.15,
+  "contrast": 0.05,
+  "vignette": 0.1,
+  "tint": [
+   1.08,
+   1.02,
+   0.9
+  ]
+ },
+ "characters": [
+  {
+   "id": "DADDAY",
+   "name": "Dad, garden (shot 39: broader build, same plaid)",
+   "skin": "#d6a176",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.55,
+     "torsoD": 0.299,
+     "armW": 0.196,
+     "legW": 0.26,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#2a1c14"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#2a1c14"
+   },
+   "facialHair": {
+    "style": "beard",
+    "color": "#2a1c14"
+   },
+   "outfit": {
+    "top": {
+     "color": "#8a9884",
+     "pattern": "plaid",
+     "patternColor": "#46523f",
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#b4b2b2",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#6a4024"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 1.0,
+    "posture": 0
+   }
+  },
+  {
+   "id": "KIDYARD",
+   "name": "Narrator kid, sunlit garden (shot 39: brighter teal jacket)",
+   "skin": "#e8b080",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3a2416"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#553626",
+    "sweep": 0.35,
+    "fringeLen": 0.5,
+    "fringeN": 5,
+    "fringeW": 0.6
+   },
+   "outfit": {
+    "top": {
+     "color": "#2c8a96",
+     "style": "cardigan",
+     "inner": "#f2f2ee",
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#26304c",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#2a2a30"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  }
+ ],
+ "performance": {
+  "DADDAY": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "facing": 0
+    }
+   ],
+   "scale": 1.15,
+   "still": true,
+   "actions": [
+    {
+     "clip": "hold_gamepad",
+     "start": -1,
+     "end": 1.467,
+     "out": 0.12,
+     "params": {
+      "flex": 0,
+      "abduct": 35,
+      "bend": 60,
+      "swing": -95,
+      "mash": 0,
+      "sway": 0,
+      "lean": 0,
+      "look": 0
+     }
+    },
+    {
+     "clip": "pat_head",
+     "start": 1.417,
+     "end": 1.917,
+     "in": 0.1,
+     "out": 0.15,
+     "params": {
+      "side": "R"
+     }
+    },
+    {
+     "clip": "hold_gamepad",
+     "start": 1.867,
+     "end": 9,
+     "in": 0.15,
+     "params": {
+      "flex": 0,
+      "abduct": 35,
+      "bend": 60,
+      "swing": -95,
+      "mash": 0,
+      "sway": 0,
+      "lean": 0,
+      "look": -10
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "smile"
+    },
+    {
+     "t": 1.117,
+     "expr": "happy",
+     "params": {
+      "lidUpper": 0.9
+     },
+     "dur": 0.1
+    },
+    {
+     "t": 1.417,
+     "expr": "smile",
+     "dur": 0.1
+    },
+    {
+     "t": 1.867,
+     "expr": "laugh",
+     "dur": 0.12
+    }
+   ]
+  },
+  "KIDYARD": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -1.15,
+      0.0,
+      -0.75
+     ],
+     "facing": 35
+    },
+    {
+     "t": 0.817,
+     "at": [
+      -0.73,
+      0.0,
+      -0.2
+     ],
+     "facing": 35,
+     "gait": "walk",
+     "ease": "outSine"
+    },
+    {
+     "t": 1.067,
+     "at": [
+      -0.73,
+      0.0,
+      -0.2
+     ],
+     "facing": 25,
+     "turn": 0.25
+    },
+    {
+     "t": 9,
+     "at": [
+      -0.73,
+      0.0,
+      -0.2
+     ],
+     "facing": 25
+    }
+   ],
+   "scale": 0.83,
+   "face": [
+    {
+     "t": 0,
+     "expr": "neutral",
+     "params": {
+      "smile": -0.3
+     }
+    },
+    {
+     "t": 0.717,
+     "expr": "grumpy",
+     "dur": 0.15
+    },
+    {
+     "t": 1.517,
+     "expr": "grumpy",
+     "params": {
+      "lidUpper": 0.95
+     },
+     "dur": 0.08
+    },
+    {
+     "t": 1.917,
+     "expr": "grumpy",
+     "dur": 0.1
+    }
+   ]
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0.0,
+    "end": 2.567,
+    "ref_shot": 39,
+    "kind": "static",
+    "from": [
+     -0.3,
+     0.656,
+     3.7065
+    ],
+    "lookAt": [
+     -0.3,
+     0.951,
+     0.0
+    ],
+    "fov": 40,
+    "handheld": 0,
+    "dodge": false,
+    "dof": {
+     "enabled": false
+    }
+   }
+  ]
+ },
+ "captions": [
+  {
+   "start": 0.534,
+   "end": 0.7,
+   "text": "i",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.7,
+   "end": 0.984,
+   "text": "asked",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.984,
+   "end": 1.417,
+   "text": "dad",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.417,
+   "end": 1.584,
+   "text": "he",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.584,
+   "end": 1.967,
+   "text": "said",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.967,
+   "end": 2.217,
+   "text": "you'll",
+   "style": "single_pop"
+  },
+  {
+   "start": 2.217,
+   "end": 2.45,
+   "text": "find",
+   "style": "single_pop"
+  },
+  {
+   "start": 2.45,
+   "end": 2.567,
+   "text": "out",
+   "style": "single_pop"
+  }
+ ],
+ "overlays": [],
+ "qa": {
+  "allow": [
+   {
+    "kind": "prop",
+    "a": "fence",
+    "b": "gableHouse",
+    "why": "the far picket fence runs into the house corner (a join, 9 m off)"
+   }
+  ]
+ }
+}

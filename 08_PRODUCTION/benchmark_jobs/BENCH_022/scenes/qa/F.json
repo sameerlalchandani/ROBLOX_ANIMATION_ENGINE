@@ -1,0 +1,51 @@
+{
+ "scene": "BENCH_022_F",
+ "frames": 353,
+ "every": 4,
+ "tol": 0.03,
+ "feetTol": 0.03,
+ "holdTol": 0.05,
+ "worldMeshes": 158,
+ "ground": 1,
+ "blocking": 1,
+ "groups": [
+  {
+   "kind": "prop",
+   "a": "muzzle",
+   "part": "RoundedBox",
+   "b": "doghouse",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 3.2,
+   "t1": 3.8,
+   "frames": [
+    192,
+    192,
+    196,
+    196,
+    196,
+    212,
+    212,
+    216,
+    216,
+    220,
+    220,
+    224,
+    224,
+    228,
+    228,
+    228
+   ],
+   "maxDepth": 0.094,
+   "minDepth": 0.03,
+   "at": [
+    -0.16,
+    0.08,
+    0.49
+   ],
+   "inView": true,
+   "blocking": true
+  }
+ ]
+}

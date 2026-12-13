@@ -1,0 +1,152 @@
+{
+ "scene": "BENCH_022_B",
+ "frames": 434,
+ "every": 4,
+ "tol": 0.03,
+ "feetTol": 0.03,
+ "holdTol": 0.05,
+ "worldMeshes": 171,
+ "ground": 2,
+ "blocking": 0,
+ "groups": [
+  {
+   "kind": "feet",
+   "a": "KID",
+   "part": "sole",
+   "b": "nothing below",
+   "severity": "error",
+   "note": "no floor under the feet",
+   "allowed": null,
+   "static": false,
+   "t0": 3.067,
+   "t1": 4.533,
+   "frames": [
+    184,
+    188,
+    192,
+    196,
+    200,
+    204,
+    208,
+    212,
+    216,
+    220,
+    224,
+    228,
+    232,
+    236,
+    240,
+    244,
+    248,
+    252,
+    256,
+    260,
+    264,
+    268,
+    272
+   ],
+   "maxDepth": null,
+   "minDepth": null,
+   "at": [
+    -0.04,
+    -0.01,
+    2.76
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "KID",
+   "part": "elbowL",
+   "b": "porch",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 1.067,
+   "t1": 1.067,
+   "frames": [
+    64
+   ],
+   "maxDepth": 0.092,
+   "minDepth": 0.092,
+   "at": [
+    0.51,
+    0.6,
+    -0.11
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "KID",
+   "part": "wristL",
+   "b": "porch",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 1.067,
+   "t1": 1.067,
+   "frames": [
+    64
+   ],
+   "maxDepth": 0.077,
+   "minDepth": 0.077,
+   "at": [
+    0.51,
+    0.51,
+    -0.09
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "KID",
+   "part": "shoulderL",
+   "b": "porch",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 1.067,
+   "t1": 1.133,
+   "frames": [
+    64,
+    68
+   ],
+   "maxDepth": 0.071,
+   "minDepth": 0.035,
+   "at": [
+    0.51,
+    0.75,
+    -0.14
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "MOM",
+   "part": "indexL",
+   "b": "porch",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 1.667,
+   "t1": 1.667,
+   "frames": [
+    100
+   ],
+   "maxDepth": 0.046,
+   "minDepth": 0.046,
+   "at": [
+    0.51,
+    0.55,
+    -0.15
+   ],
+   "inView": false,
+   "blocking": false
+  }
+ ]
+}

@@ -1,0 +1,509 @@
+{
+ "id": "LINEUP",
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "duration": 2,
+ "world": {
+  "template": "studio",
+  "lighting": "interior"
+ },
+ "grade": {
+  "env": 0.7
+ },
+ "characters": [
+  {
+   "id": "CHAR_001",
+   "name": "Theo",
+   "role": "curious 10-year-old protagonist; narrates his own stories",
+   "skin": "#e8b27a",
+   "body": {
+    "build": "child",
+    "head": "block"
+   },
+   "face": {
+    "style": "classic",
+    "freckles": true,
+    "browColor": "#2a1b12"
+   },
+   "hair": {
+    "style": "curly",
+    "color": "#2f1d13"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e6a531",
+     "style": "hoodie",
+     "sleeves": "long",
+     "accent": "#fff4d6"
+    },
+    "bottom": {
+     "color": "#2c3e66",
+     "style": "shorts"
+    },
+    "socks": "#ffffff",
+    "shoes": {
+     "color": "#d8403a"
+    }
+   },
+   "motion": {
+    "energy": 1.15,
+    "posture": -0.1
+   },
+   "voice": "VOICE_THEO"
+  },
+  {
+   "id": "CHAR_002",
+   "name": "Ruth",
+   "role": "retired neighbour, sharp-eyed, secretly kind",
+   "skin": "#eebb86",
+   "body": {
+    "build": "average",
+    "head": "round"
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#6d6a68",
+    "lashes": true
+   },
+   "hair": {
+    "style": "bob",
+    "color": "#c9c4bd"
+   },
+   "outfit": {
+    "top": {
+     "color": "#2f8f8a",
+     "style": "cardigan",
+     "sleeves": "long",
+     "inner": "#f6f1e7"
+    },
+    "bottom": {
+     "color": "#7a4b8c",
+     "style": "skirt"
+    },
+    "shoes": {
+     "color": "#6b4a32"
+    }
+   },
+   "accessories": [
+    {
+     "type": "glasses",
+     "color": "#7a2f2f"
+    },
+    {
+     "type": "necklace"
+    }
+   ],
+   "motion": {
+    "energy": 0.8,
+    "posture": 0.3
+   },
+   "voice": "VOICE_RUTH"
+  },
+  {
+   "id": "CHAR_003",
+   "name": "Dev",
+   "role": "Theo's dad, gentle giant, terrible jokes",
+   "skin": "#b8794f",
+   "body": {
+    "build": "broad",
+    "head": "wide"
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#1e1510"
+   },
+   "hair": {
+    "style": "side_part",
+    "color": "#1e1510"
+   },
+   "facialHair": {
+    "style": "beard",
+    "color": "#1e1510"
+   },
+   "outfit": {
+    "top": {
+     "color": "#3e7d6e",
+     "pattern": "plaid",
+     "patternColor": "#1d4a42",
+     "style": "tee",
+     "sleeves": "short"
+    },
+    "bottom": {
+     "color": "#c9b48f",
+     "style": "shorts"
+    },
+    "socks": "#f2f2f2",
+    "shoes": {
+     "color": "#8c8c8c"
+    }
+   },
+   "accessories": [
+    {
+     "type": "glasses",
+     "color": "#1b1b1b"
+    },
+    {
+     "type": "watch"
+    }
+   ],
+   "motion": {
+    "energy": 0.95,
+    "posture": 0.0
+   },
+   "voice": "VOICE_DEV"
+  },
+  {
+   "id": "CHAR_004",
+   "name": "Maya",
+   "role": "Theo's best friend, fearless planner",
+   "skin": "#8d5a3b",
+   "body": {
+    "build": "child",
+    "head": "round"
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#1a110c",
+    "lashes": true
+   },
+   "hair": {
+    "style": "afro",
+    "color": "#1a110c"
+   },
+   "outfit": {
+    "top": {
+     "color": "#f4f1ea",
+     "pattern": "stripes",
+     "patternColor": "#e0533d",
+     "style": "tee",
+     "sleeves": "short"
+    },
+    "bottom": {
+     "color": "#3b6fb6",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#f5f5f5"
+    }
+   },
+   "accessories": [
+    {
+     "type": "headband",
+     "color": "#f2c230"
+    }
+   ],
+   "motion": {
+    "energy": 1.2,
+    "posture": -0.2
+   },
+   "voice": "VOICE_MAYA"
+  },
+  {
+   "id": "CHAR_005",
+   "name": "Mayor Bramble",
+   "role": "the town mayor who makes the strange rules",
+   "skin": "#f0be7a",
+   "body": {
+    "build": "round",
+    "head": "tall"
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#8a8580"
+   },
+   "hair": {
+    "style": "receding",
+    "color": "#9a948d"
+   },
+   "facialHair": {
+    "style": "mustache",
+    "color": "#9a948d"
+   },
+   "outfit": {
+    "top": {
+     "color": "#2d3550",
+     "style": "collar",
+     "sleeves": "long",
+     "inner": "#f3f0e8"
+    },
+    "bottom": {
+     "color": "#2d3550",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#1c1c1c"
+    }
+   },
+   "motion": {
+    "energy": 0.9,
+    "posture": -0.3
+   },
+   "voice": "VOICE_MAYOR"
+  },
+  {
+   "id": "CHAR_006",
+   "name": "Pip",
+   "role": "Theo's little sister, says the quiet part loud",
+   "skin": "#e8b27a",
+   "body": {
+    "build": "child",
+    "head": "round",
+    "height": 0.86
+   },
+   "face": {
+    "style": "classic",
+    "freckles": true,
+    "browColor": "#2a1b12",
+    "lashes": true
+   },
+   "hair": {
+    "style": "bun",
+    "color": "#3a2416"
+   },
+   "outfit": {
+    "top": {
+     "color": "#f29bb8",
+     "style": "dress",
+     "sleeves": "short",
+     "accent": "#ffffff"
+    },
+    "bottom": {
+     "color": "#f29bb8",
+     "style": "skirt"
+    },
+    "socks": "#ffffff",
+    "shoes": {
+     "color": "#f2c230"
+    }
+   },
+   "accessories": [
+    {
+     "type": "bow",
+     "color": "#e0533d"
+    }
+   ],
+   "motion": {
+    "energy": 1.25
+   },
+   "voice": "VOICE_PIP"
+  },
+  {
+   "id": "CHAR_007",
+   "name": "Jax",
+   "role": "the neighbourhood show-off",
+   "skin": "#e6b07c",
+   "body": {
+    "build": "slim",
+    "head": "block"
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#d9a441"
+   },
+   "hair": {
+    "style": "spiky",
+    "color": "#e8b84a"
+   },
+   "outfit": {
+    "top": {
+     "color": "#6a4bc4",
+     "style": "zip",
+     "sleeves": "long",
+     "accent": "#1f1f2b"
+    },
+    "bottom": {
+     "color": "#1f1f2b",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#33d17a"
+    }
+   },
+   "accessories": [
+    {
+     "type": "cap",
+     "color": "#1f1f2b"
+    }
+   ],
+   "motion": {
+    "energy": 1.1,
+    "posture": -0.4
+   },
+   "voice": "VOICE_JAX"
+  }
+ ],
+ "performance": {
+  "CHAR_001": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -3.1500000000000004,
+      0,
+      0
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "happy",
+     "intensity": 0.6
+    }
+   ],
+   "noAutoListen": true
+  },
+  "CHAR_002": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -2.1,
+      0,
+      0
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "happy",
+     "intensity": 0.6
+    }
+   ],
+   "noAutoListen": true
+  },
+  "CHAR_003": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -1.05,
+      0,
+      0
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "happy",
+     "intensity": 0.6
+    }
+   ],
+   "noAutoListen": true
+  },
+  "CHAR_004": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      0.0,
+      0,
+      0
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "happy",
+     "intensity": 0.6
+    }
+   ],
+   "noAutoListen": true
+  },
+  "CHAR_005": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      1.05,
+      0,
+      0
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "happy",
+     "intensity": 0.6
+    }
+   ],
+   "noAutoListen": true
+  },
+  "CHAR_006": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      2.1,
+      0,
+      0
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "happy",
+     "intensity": 0.6
+    }
+   ],
+   "noAutoListen": true
+  },
+  "CHAR_007": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      3.1500000000000004,
+      0,
+      0
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "happy",
+     "intensity": 0.6
+    }
+   ],
+   "noAutoListen": true
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0,
+    "end": 2,
+    "kind": "static",
+    "from": [
+     0,
+     1.1,
+     8.2
+    ],
+    "lookAt": [
+     0,
+     0.95,
+     0
+    ],
+    "fov": 38,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   }
+  ]
+ }
+}

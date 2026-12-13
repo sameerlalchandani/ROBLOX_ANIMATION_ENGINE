@@ -1,0 +1,71 @@
+{
+ "id": "CROWD_TEST",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 3,
+ "world": {
+  "template": "suburb_street",
+  "seed": 7,
+  "lighting": "golden"
+ },
+ "characters": [],
+ "performance": {},
+ "crowds": [
+  {
+   "count": 18,
+   "seed": 4,
+   "layout": "rows",
+   "anchor": "street_center",
+   "offset": [
+    0,
+    0,
+    0.5
+   ],
+   "facing": 0,
+   "expr": "happy",
+   "actions": [
+    {
+     "start": 0.8,
+     "end": 2.6,
+     "clip": "celebrate"
+    }
+   ],
+   "stagger": 0.35
+  }
+ ],
+ "camera": {
+  "shots": [
+   {
+    "start": 0,
+    "end": 3,
+    "kind": "dolly",
+    "from": {
+     "anchor": "street_center",
+     "offset": [
+      0,
+      2.2,
+      9.5
+     ]
+    },
+    "to": {
+     "anchor": "street_center",
+     "offset": [
+      0,
+      2.0,
+      8.2
+     ]
+    },
+    "lookAt": {
+     "anchor": "street_center",
+     "offset": [
+      0,
+      1.0,
+      -1
+     ]
+    },
+    "fov": 38
+   }
+  ]
+ }
+}

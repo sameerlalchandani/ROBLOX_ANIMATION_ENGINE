@@ -1,0 +1,1139 @@
+{
+ "id": "BENCH_022_P",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "duration": 1.55,
+ "t0": 43.8,
+ "world": {
+  "template": "playground",
+  "lighting": "night",
+  "seed": 12,
+  "stars": {
+   "n": 9000,
+   "gain": 2.5
+  },
+  "sky": [
+   "#141a33",
+   "#1c2a4a",
+   "#2c4268"
+  ],
+  "slide": {
+   "angle": 37,
+   "width": 0.78,
+   "lipY": 0.16,
+   "length": 2.9,
+   "wallH": 0.22,
+   "wallT": 0.09,
+   "floorT": 0.06,
+   "lipR": 0.06,
+   "rough": 0.7,
+   "run": 0.35,
+   "bendStep": 0.2,
+   "bendN": 7
+  },
+  "slideAt": [
+   0,
+   0,
+   0.2
+  ],
+  "slideYaw": -26,
+  "lamps": [
+   [
+    -0.948,
+    0.0,
+    -5.423
+   ]
+  ],
+  "lampScale": 0.85,
+  "treeAt": [
+   -4.6,
+   0,
+   -19
+  ],
+  "treeScale": 0.75,
+  "lampLight": 9,
+  "lampReach": 14,
+  "grassColor": "#34444c",
+  "houseStart": -70,
+  "streetX": -2.3,
+  "pathOff": 1.2,
+  "roadOff": 0.6,
+  "roadW": 2.4,
+  "houseOff": 1.9,
+  "house": {
+   "wall": "#7d8494",
+   "siding": "#7d8494",
+   "widthRange": [
+    4.2,
+    5.0
+   ],
+   "depth": 5,
+   "floorHeight": 2.5
+  },
+  "houseTurn": 50,
+  "bed": [
+   6,
+   8
+  ],
+  "bedAt": [
+   0.6,
+   0,
+   -2.0
+  ],
+  "spots": [
+   {
+    "from": [
+     -2.0,
+     7.5,
+     -4.5
+    ],
+    "to": [
+     0.6,
+     0.3,
+     -0.8
+    ],
+    "intensity": 2.6,
+    "angle": 0.5,
+    "penumbra": 0.7,
+    "color": "#ffd6b0",
+    "shadow": true
+   },
+   {
+    "from": [
+     -2.2,
+     2.4,
+     3.4
+    ],
+    "to": [
+     0.0,
+     0.8,
+     0.3
+    ],
+    "intensity": 1.4,
+    "angle": 0.45,
+    "penumbra": 0.9,
+    "color": "#ffd2a8"
+   }
+  ],
+  "fills": [
+   {
+    "color": "#9fb0e0",
+    "intensity": 0.1,
+    "dir": [
+     0.3,
+     0.6,
+     1.0
+    ]
+   }
+  ],
+  "extras": [
+   {
+    "prop": "pillow",
+    "name": "kpillow",
+    "args": [
+     {
+      "w": 0.54,
+      "h": 0.15,
+      "d": 0.38,
+      "color": "#ece8e6",
+      "puffy": true
+     }
+    ],
+    "hold": {
+     "char": "KEVIN",
+     "bone": "handR",
+     "offset": [
+      0.324,
+      -0.07,
+      0.22
+     ],
+     "rot": [
+      52,
+      -177.7,
+      -178.4
+     ],
+     "twoHanded": true
+    }
+   }
+  ]
+ },
+ "grade": {
+  "saturation": -0.05,
+  "exposure": 1.2,
+  "contrast": 0.06
+ },
+ "characters": [
+  {
+   "id": "KEVIN",
+   "name": "Kevin",
+   "skin": "#e9b98f",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false,
+    "bigHead": 0.95
+   },
+   "face": {
+    "style": "dynamic",
+    "browColor": "#3a2214",
+    "eyeColor": "#1a1210",
+    "freckles": true,
+    "eyeSpacing": 0.24,
+    "eyeSize": 0.135,
+    "eyeY": 0.5,
+    "mouthY": 0.72,
+    "mouthWidth": 0.18,
+    "eyeAspect": 0.85,
+    "eyeOutline": "rgba(120,70,50,0.5)",
+    "nose": "none"
+   },
+   "hair": {
+    "style": "bowl",
+    "color": "#e4702a",
+    "fringeLen": 0.36,
+    "clumps": 5,
+    "ribs": 9,
+    "ribDepth": 0.2
+   },
+   "outfit": {
+    "top": {
+     "color": "#f2ece6",
+     "pattern": "stripes",
+     "patternColor": "#c8343a",
+     "density": 8,
+     "sleeves": "long",
+     "buttons": 5
+    },
+    "bottom": {
+     "color": "#f2ece6",
+     "pattern": "stripes",
+     "patternColor": "#c8343a",
+     "density": 8,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#a9c8ee",
+     "sole": "#a9c8ee"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.7,
+    "posture": 0
+   }
+  },
+  {
+   "id": "PUFFS",
+   "name": "shot 31 afro-puff girl",
+   "skin": "#6e4128",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#1a1210",
+    "lashes": true
+   },
+   "hair": {
+    "style": "puffs",
+    "color": "#16100e",
+    "puff": 0.21,
+    "tie": "#e8b830"
+   },
+   "outfit": {
+    "top": {
+     "color": "#9a86dc",
+     "pattern": "stars",
+     "patternColor": "#f6d860",
+     "density": 5,
+     "sleeves": "long",
+     "buttons": 4
+    },
+    "bottom": {
+     "color": "#9a86dc",
+     "pattern": "stars",
+     "patternColor": "#f6d860",
+     "density": 5,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#f4b6c8",
+     "sole": "#f4b6c8"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "GLASSES",
+   "name": "shot 31 glasses kid",
+   "skin": "#f0c8a0",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#b89048"
+   },
+   "hair": {
+    "style": "side_part",
+    "color": "#e8c878"
+   },
+   "outfit": {
+    "top": {
+     "color": "#3c8a4a",
+     "pattern": "dots",
+     "patternColor": "#e8e070",
+     "density": 6,
+     "sleeves": "long",
+     "buttons": 4
+    },
+    "bottom": {
+     "color": "#3c8a4a",
+     "pattern": "dots",
+     "patternColor": "#e8e070",
+     "density": 6,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#e8e8ec"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   },
+   "accessories": [
+    {
+     "type": "glasses",
+     "color": "#2a2a2a"
+    }
+   ]
+  },
+  {
+   "id": "KID",
+   "name": "Narrator kid",
+   "skin": "#e8b080",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3a2416"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#553626",
+    "sweep": 0.35,
+    "fringeLen": 0.5,
+    "fringeN": 5,
+    "fringeW": 0.6
+   },
+   "outfit": {
+    "top": {
+     "color": "#142a80",
+     "pattern": "stars",
+     "patternColor": "#f4f1ff",
+     "density": 5,
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#142a80",
+     "pattern": "stars",
+     "patternColor": "#f4f1ff",
+     "density": 5,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#a7abb4"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  }
+ ],
+ "performance": {
+  "KEVIN": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      0.079,
+      0,
+      0.038
+     ],
+     "facing": -5
+    }
+   ],
+   "scale": 1.2,
+   "still": true,
+   "actions": [
+    {
+     "clip": "sit_down",
+     "start": -1,
+     "end": 99,
+     "in": 0.001,
+     "params": {
+      "drop": 0.26,
+      "flex": 90,
+      "knee": 25,
+      "arms": 0
+     }
+    },
+    {
+     "clip": "carry_front",
+     "start": -1,
+     "end": 99,
+     "in": 0.001,
+     "params": {
+      "flex": -2,
+      "bend": 40,
+      "abduct": -8
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "smug"
+    },
+    {
+     "t": 0.717,
+     "expr": "smile"
+    }
+   ]
+  },
+  "PUFFS": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      0.925,
+      0.0,
+      -0.06
+     ],
+     "facing": -26
+    },
+    {
+     "t": 0.7,
+     "at": [
+      0.925,
+      0.0,
+      -0.06
+     ],
+     "facing": -26
+    },
+    {
+     "t": 0.71,
+     "at": [
+      3.4210000000000003,
+      0.0,
+      -2.984
+     ],
+     "facing": -26
+    }
+   ],
+   "scale": 1.2,
+   "still": true,
+   "actions": [
+    {
+     "clip": "sit_down",
+     "start": -1,
+     "end": 99,
+     "in": 0.001,
+     "params": {
+      "drop": 0.36,
+      "flex": 105,
+      "knee": 105
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "happy"
+    }
+   ]
+  },
+  "GLASSES": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      1.922,
+      0.0,
+      -0.906
+     ],
+     "facing": -30
+    }
+   ],
+   "scale": 1.2,
+   "still": true,
+   "face": [
+    {
+     "t": 0,
+     "expr": "smug"
+    }
+   ]
+  },
+  "KID": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      1.853,
+      2.343722929943937,
+      -3.599
+     ],
+     "facing": -26
+    }
+   ],
+   "scale": 1.22,
+   "still": true,
+   "actions": [
+    {
+     "clip": "sit_down",
+     "start": -1,
+     "end": 99,
+     "in": 0.001,
+     "params": {
+      "drop": 0.3,
+      "flex": 85,
+      "knee": 42,
+      "arms": -9
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "neutral"
+    }
+   ]
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0.0,
+    "end": 0.717,
+    "ref_shot": 31,
+    "kind": "dolly",
+    "from": [
+     -0.068,
+     1.222,
+     7.046
+    ],
+    "to": [
+     -0.018,
+     1.222,
+     6.696
+    ],
+    "lookAt": [
+     0.6231,
+     1.4317,
+     1.0892
+    ],
+    "lookAtTo": [
+     0.682,
+     1.426,
+     0.74
+    ],
+    "ease": "linear",
+    "fov": 39.528,
+    "handheld": 0,
+    "dodge": false,
+    "moon": {
+     "dir": [
+      0.1037,
+      0.1762,
+      -0.9789
+     ],
+     "size": 2.71,
+     "glow": 1.2
+    },
+    "dof": {
+     "enabled": true,
+     "focus": [
+      0.4,
+      1.0,
+      0.3
+     ],
+     "fstop": 2.8,
+     "bokeh": 0.6
+    },
+    "curves": {
+     "r": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0039,
+       0.0353
+      ],
+      [
+       0.0785,
+       0.098
+      ],
+      [
+       0.0904,
+       0.1216
+      ],
+      [
+       0.1101,
+       0.1686
+      ],
+      [
+       0.1259,
+       0.2196
+      ],
+      [
+       0.2515,
+       0.3098
+      ],
+      [
+       0.4477,
+       0.4431
+      ],
+      [
+       0.6634,
+       0.5451
+      ],
+      [
+       0.891,
+       0.9137
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "g": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0118,
+       0.0275
+      ],
+      [
+       0.1177,
+       0.102
+      ],
+      [
+       0.1688,
+       0.149
+      ],
+      [
+       0.1925,
+       0.1804
+      ],
+      [
+       0.22,
+       0.2196
+      ],
+      [
+       0.2476,
+       0.2667
+      ],
+      [
+       0.3379,
+       0.3176
+      ],
+      [
+       0.436,
+       0.3961
+      ],
+      [
+       0.8047,
+       0.8471
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "b": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0196,
+       0.0471
+      ],
+      [
+       0.0942,
+       0.1176
+      ],
+      [
+       0.1767,
+       0.1843
+      ],
+      [
+       0.2827,
+       0.2667
+      ],
+      [
+       0.3612,
+       0.302
+      ],
+      [
+       0.3927,
+       0.349
+      ],
+      [
+       0.4359,
+       0.4196
+      ],
+      [
+       0.4948,
+       0.498
+      ],
+      [
+       0.84,
+       0.8392
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   {
+    "start": 0.717,
+    "end": 1.4001,
+    "ref_shot": 32,
+    "kind": "dolly",
+    "from": [
+     0.16,
+     0.82,
+     2.357
+    ],
+    "to": [
+     0.154,
+     0.82,
+     2.187
+    ],
+    "lookAt": [
+     0.0337,
+     0.8648,
+     0.0404
+    ],
+    "lookAtTo": [
+     0.079,
+     0.84,
+     0.038
+    ],
+    "ease": "linear",
+    "fov": 40.434,
+    "handheld": 0,
+    "dodge": false,
+    "moon": {
+     "dir": [
+      0.1037,
+      0.1762,
+      -0.9789
+     ],
+     "size": 2.71,
+     "glow": 1.2
+    },
+    "dof": {
+     "enabled": true,
+     "focus": [
+      0.079,
+      1.08,
+      0.038
+     ],
+     "fstop": 2.0,
+     "bokeh": 1.6
+    },
+    "curves": {
+     "r": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0157,
+       0.051
+      ],
+      [
+       0.0942,
+       0.102
+      ],
+      [
+       0.2747,
+       0.2039
+      ],
+      [
+       0.4042,
+       0.4157
+      ],
+      [
+       0.62,
+       0.5255
+      ],
+      [
+       0.7378,
+       0.6118
+      ],
+      [
+       0.7928,
+       0.6863
+      ],
+      [
+       0.8321,
+       0.7451
+      ],
+      [
+       0.9106,
+       0.8549
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "g": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0275,
+       0.0157
+      ],
+      [
+       0.1726,
+       0.1216
+      ],
+      [
+       0.212,
+       0.1686
+      ],
+      [
+       0.3219,
+       0.2392
+      ],
+      [
+       0.4318,
+       0.302
+      ],
+      [
+       0.5848,
+       0.4157
+      ],
+      [
+       0.7182,
+       0.5412
+      ],
+      [
+       0.7811,
+       0.651
+      ],
+      [
+       0.8635,
+       0.7608
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "b": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0549,
+       0.0235
+      ],
+      [
+       0.1805,
+       0.1294
+      ],
+      [
+       0.3531,
+       0.2235
+      ],
+      [
+       0.4003,
+       0.2784
+      ],
+      [
+       0.5141,
+       0.3373
+      ],
+      [
+       0.577,
+       0.4314
+      ],
+      [
+       0.7457,
+       0.5569
+      ],
+      [
+       0.8007,
+       0.7059
+      ],
+      [
+       0.8832,
+       0.8
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   {
+    "start": 1.4001,
+    "end": 1.55,
+    "ref_shot": 32,
+    "kind": "dolly",
+    "from": [
+     0.154,
+     0.82,
+     2.187
+    ],
+    "to": [
+     0.154,
+     0.82,
+     2.137
+    ],
+    "lookAt": [
+     0.037,
+     0.863,
+     0.0402
+    ],
+    "lookAtTo": [
+     0.079,
+     0.84,
+     0.038
+    ],
+    "ease": "linear",
+    "fov": 40.434,
+    "handheld": 0,
+    "dodge": false,
+    "moon": {
+     "dir": [
+      0.1037,
+      0.1762,
+      -0.9789
+     ],
+     "size": 2.71,
+     "glow": 1.2
+    },
+    "dof": {
+     "enabled": true,
+     "focus": [
+      0.121,
+      1.08,
+      1.237
+     ],
+     "fstop": 1.2,
+     "bokeh": 4.0
+    },
+    "curves": {
+     "r": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0157,
+       0.051
+      ],
+      [
+       0.0942,
+       0.102
+      ],
+      [
+       0.2747,
+       0.2039
+      ],
+      [
+       0.4042,
+       0.4157
+      ],
+      [
+       0.62,
+       0.5255
+      ],
+      [
+       0.7378,
+       0.6118
+      ],
+      [
+       0.7928,
+       0.6863
+      ],
+      [
+       0.8321,
+       0.7451
+      ],
+      [
+       0.9106,
+       0.8549
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "g": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0275,
+       0.0157
+      ],
+      [
+       0.1726,
+       0.1216
+      ],
+      [
+       0.212,
+       0.1686
+      ],
+      [
+       0.3219,
+       0.2392
+      ],
+      [
+       0.4318,
+       0.302
+      ],
+      [
+       0.5848,
+       0.4157
+      ],
+      [
+       0.7182,
+       0.5412
+      ],
+      [
+       0.7811,
+       0.651
+      ],
+      [
+       0.8635,
+       0.7608
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "b": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0549,
+       0.0235
+      ],
+      [
+       0.1805,
+       0.1294
+      ],
+      [
+       0.3531,
+       0.2235
+      ],
+      [
+       0.4003,
+       0.2784
+      ],
+      [
+       0.5141,
+       0.3373
+      ],
+      [
+       0.577,
+       0.4314
+      ],
+      [
+       0.7457,
+       0.5569
+      ],
+      [
+       0.8007,
+       0.7059
+      ],
+      [
+       0.8832,
+       0.8
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "captions": [
+  {
+   "start": 0.117,
+   "end": 0.267,
+   "text": "have",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.267,
+   "end": 0.396,
+   "text": "a",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.396,
+   "end": 0.8,
+   "text": "theory",
+   "style": "single_pop"
+  },
+  {
+   "start": 0.8,
+   "end": 1.2,
+   "text": "kevin",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.2,
+   "end": 1.4,
+   "text": "thinks",
+   "style": "single_pop"
+  },
+  {
+   "start": 1.4,
+   "end": 1.55,
+   "text": "they",
+   "style": "single_pop"
+  }
+ ],
+ "overlays": []
+}

@@ -1,0 +1,442 @@
+[
+ {
+  "shot": 0,
+  "t": [
+   0.1,
+   2.909
+  ],
+  "intent": "establish",
+  "subjects": [
+   "KABIR"
+  ],
+  "block": false,
+  "clutter": 0.06,
+  "notes": [],
+  "samples": [
+   {
+    "t": 0.52,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.077,
+      "ang": 2,
+      "hidden": 0,
+      "nx": -0.007,
+      "ny": 0.384
+     },
+     {
+      "id": "MOM",
+      "frac": 0.007,
+      "ang": 44,
+      "hidden": 1,
+      "nx": -0.141,
+      "ny": 0.416
+     }
+    ]
+   },
+   {
+    "t": 1.5,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.077,
+      "ang": 0,
+      "hidden": 0,
+      "nx": 0.001,
+      "ny": 0.384
+     },
+     {
+      "id": "MOM",
+      "frac": 0.007,
+      "ang": 45,
+      "hidden": 1,
+      "nx": -0.139,
+      "ny": 0.417
+     }
+    ]
+   },
+   {
+    "t": 2.49,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.077,
+      "ang": 2,
+      "hidden": 0,
+      "nx": 0.005,
+      "ny": 0.383
+     },
+     {
+      "id": "MOM",
+      "frac": 0.007,
+      "ang": 46,
+      "hidden": 1,
+      "nx": -0.14,
+      "ny": 0.416
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 1,
+  "t": [
+   2.909,
+   4.973
+  ],
+  "intent": "",
+  "subjects": [
+   "KABIR"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 3.22,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.163,
+      "ang": 1,
+      "hidden": 0,
+      "nx": 0.039,
+      "ny": 0.324
+     },
+     {
+      "id": "MOM",
+      "frac": 0.013,
+      "ang": 46,
+      "hidden": 1,
+      "nx": 0.085,
+      "ny": 0.384
+     }
+    ]
+   },
+   {
+    "t": 3.94,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.174,
+      "ang": 7,
+      "hidden": 0,
+      "nx": -0.001,
+      "ny": 0.344
+     },
+     {
+      "id": "MOM",
+      "frac": 0.013,
+      "ang": 46,
+      "hidden": 1,
+      "nx": 0.084,
+      "ny": 0.387
+     }
+    ]
+   },
+   {
+    "t": 4.66,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.186,
+      "ang": 8,
+      "hidden": 0,
+      "nx": 0.003,
+      "ny": 0.368
+     },
+     {
+      "id": "MOM",
+      "frac": 0.013,
+      "ang": 45,
+      "hidden": 1,
+      "nx": 0.088,
+      "ny": 0.387
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 2,
+  "t": [
+   4.973,
+   7.573
+  ],
+  "intent": "",
+  "subjects": [
+   "MOM"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 6.74,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.102,
+      "ang": 12,
+      "hidden": 0,
+      "nx": -0.004,
+      "ny": 0.399
+     }
+    ]
+   },
+   {
+    "t": 7.11,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.102,
+      "ang": 12,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.399
+     }
+    ]
+   },
+   {
+    "t": 7.47,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.102,
+      "ang": 12,
+      "hidden": 0,
+      "nx": 0.008,
+      "ny": 0.399
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 3,
+  "t": [
+   7.573,
+   8.765
+  ],
+  "intent": "",
+  "subjects": [
+   "MOM"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 7.75,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.15,
+      "ang": 21,
+      "hidden": 0,
+      "nx": 0.021,
+      "ny": 0.321
+     }
+    ]
+   },
+   {
+    "t": 8.17,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.157,
+      "ang": 32,
+      "hidden": 0,
+      "nx": 0.002,
+      "ny": 0.32
+     }
+    ]
+   },
+   {
+    "t": 8.59,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.169,
+      "ang": 31,
+      "hidden": 0,
+      "nx": -0.004,
+      "ny": 0.357
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 4,
+  "t": [
+   8.765,
+   9.957
+  ],
+  "intent": "",
+  "subjects": [
+   "KABIR"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 8.94,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.259,
+      "ang": 26,
+      "hidden": 0,
+      "nx": -0.009,
+      "ny": 0.185
+     }
+    ]
+   },
+   {
+    "t": 9.36,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.261,
+      "ang": 28,
+      "hidden": 0,
+      "nx": 0.001,
+      "ny": 0.18
+     }
+    ]
+   },
+   {
+    "t": 9.78,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.255,
+      "ang": 25,
+      "hidden": 0,
+      "nx": -0.029,
+      "ny": 0.196
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 5,
+  "t": [
+   9.957,
+   11.861
+  ],
+  "intent": "",
+  "subjects": [
+   "KABIR"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 10.24,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.16,
+      "ang": 11,
+      "hidden": 0,
+      "nx": 0.007,
+      "ny": 0.333
+     }
+    ]
+   },
+   {
+    "t": 10.91,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.174,
+      "ang": 13,
+      "hidden": 0,
+      "nx": 0.002,
+      "ny": 0.344
+     }
+    ]
+   },
+   {
+    "t": 11.58,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.186,
+      "ang": 16,
+      "hidden": 0,
+      "nx": 0.022,
+      "ny": 0.372
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 6,
+  "t": [
+   11.861,
+   14.275
+  ],
+  "intent": "ots",
+  "subjects": [
+   "MOM"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 12.22,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.259,
+      "ang": 5,
+      "hidden": 0,
+      "nx": 0.023,
+      "ny": 0.191
+     }
+    ]
+   },
+   {
+    "t": 13.07,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.277,
+      "ang": 23,
+      "hidden": 0,
+      "nx": -0.004,
+      "ny": 0.195
+     }
+    ]
+   },
+   {
+    "t": 13.91,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.281,
+      "ang": 28,
+      "hidden": 0,
+      "nx": -0.044,
+      "ny": 0.201
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ }
+]

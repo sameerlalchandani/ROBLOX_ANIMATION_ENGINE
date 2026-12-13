@@ -1,0 +1,12 @@
+{
+ "scene": "VIDEO_002_S2i",
+ "frames": 150,
+ "every": 4,
+ "tol": 0.03,
+ "feetTol": 0.03,
+ "holdTol": 0.05,
+ "worldMeshes": 461,
+ "ground": 3,
+ "blocking": 0,
+ "groups": []
+}

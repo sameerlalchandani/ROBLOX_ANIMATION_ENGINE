@@ -1,0 +1,592 @@
+{
+ "id": "cast_test",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 12,
+ "world": {
+  "template": "studio",
+  "lighting": "interior"
+ },
+ "grade": {},
+ "characters": [
+  {
+   "id": "ARJUN",
+   "name": "Arjun, ~10 (mustard tee, brown shorts, sandals)",
+   "skin": "#c98a5a",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#1e1410"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#3b2a1f",
+    "sweep": 0.45,
+    "fringeLen": 0.55,
+    "fringeN": 6,
+    "fringeW": 0.6
+   },
+   "outfit": {
+    "top": {
+     "color": "#d8a630",
+     "sleeves": "short"
+    },
+    "bottom": {
+     "color": "#7a5232",
+     "style": "shorts"
+    },
+    "shoes": {
+     "color": "#6a4428"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "MEERA",
+   "name": "Meera, late 30s (indigo sari, woven border, low bun)",
+   "skin": "#b9805a",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.44,
+     "torsoD": 0.26,
+     "armW": 0.17,
+     "legW": 0.2,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#16100c"
+   },
+   "hair": {
+    "style": "bun",
+    "color": "#3a281d",
+    "part": "center",
+    "low": true,
+    "strands": true
+   },
+   "outfit": {
+    "top": {
+     "color": "#2a3a7a",
+     "style": "sari",
+     "accent": "#d8a632",
+     "inner": "#3a4a8c",
+     "pallu": "#2a3a7a",
+     "sleeves": "short"
+    },
+    "bottom": {
+     "color": "#2a3a7a",
+     "style": "sari",
+     "border": "#d8a632"
+    },
+    "shoes": {
+     "color": "#5a3a24"
+    }
+   },
+   "hands": "fingers",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  },
+  {
+   "id": "KID",
+   "name": "Narrator kid",
+   "skin": "#e8b080",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3a2416"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#553626",
+    "sweep": 0.35,
+    "fringeLen": 0.5,
+    "fringeN": 5,
+    "fringeW": 0.6
+   },
+   "outfit": {
+    "top": {
+     "color": "#142a80",
+     "pattern": "stars",
+     "patternColor": "#f4f1ff",
+     "density": 5,
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#142a80",
+     "pattern": "stars",
+     "patternColor": "#f4f1ff",
+     "density": 5,
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#a7abb4"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  }
+ ],
+ "performance": {
+  "ARJUN": {
+   "scale": 0.92,
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -1.4,
+      0,
+      0
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "surprised",
+     "intensity": 0.8
+    }
+   ],
+   "noAutoListen": true,
+   "actions": [
+    {
+     "clip": "point_up",
+     "start": 0,
+     "end": 12,
+     "params": {
+      "side": "R"
+     }
+    }
+   ]
+  },
+  "MEERA": {
+   "scale": 1.2,
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      0,
+      0,
+      -0.3
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "smile"
+    }
+   ],
+   "noAutoListen": true,
+   "actions": [
+    {
+     "clip": "cross_arms",
+     "start": 0,
+     "end": 12
+    }
+   ]
+  },
+  "KID": {
+   "scale": 0.92,
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      1.4,
+      0,
+      0
+     ],
+     "facing": -20
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "happy"
+    }
+   ],
+   "noAutoListen": true,
+   "actions": [
+    {
+     "clip": "wave",
+     "start": 0,
+     "end": 5.9,
+     "params": {
+      "side": "R"
+     }
+    },
+    {
+     "clip": "push_out",
+     "start": 6,
+     "end": 9,
+     "params": {
+      "flex": 88,
+      "bend": 4,
+      "abduct": 0
+     }
+    }
+   ]
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0,
+    "end": 1,
+    "kind": "static",
+    "from": {
+     "rel": "ARJUN.head",
+     "offset": [
+      0.0,
+      0.0,
+      1.1
+     ],
+     "frame": "world"
+    },
+    "lookAt": {
+     "rel": "ARJUN.head",
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "frame": "world"
+    },
+    "fov": 28,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 1,
+    "end": 2,
+    "kind": "static",
+    "from": {
+     "rel": "ARJUN.chest",
+     "offset": [
+      0.0,
+      0.0,
+      2.6
+     ],
+     "frame": "world"
+    },
+    "lookAt": {
+     "rel": "ARJUN.chest",
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "frame": "world"
+    },
+    "fov": 34,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 2,
+    "end": 3,
+    "kind": "static",
+    "from": {
+     "rel": "MEERA.head",
+     "offset": [
+      0.0,
+      0.0,
+      1.3
+     ],
+     "frame": "world"
+    },
+    "lookAt": {
+     "rel": "MEERA.head",
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "frame": "world"
+    },
+    "fov": 28,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 3,
+    "end": 4,
+    "kind": "static",
+    "from": {
+     "rel": "MEERA.chest",
+     "offset": [
+      0.6,
+      0.0,
+      1.6
+     ],
+     "frame": "world"
+    },
+    "lookAt": {
+     "rel": "MEERA.chest",
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "frame": "world"
+    },
+    "fov": 34,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    },
+    "hands": "claw"
+   },
+   {
+    "start": 4,
+    "end": 5,
+    "kind": "static",
+    "from": {
+     "rel": "ARJUN.handR",
+     "offset": [
+      0.25,
+      0.0,
+      0.55
+     ],
+     "frame": "world"
+    },
+    "lookAt": {
+     "rel": "ARJUN.handR",
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "frame": "world"
+    },
+    "fov": 30,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    },
+    "hands": "claw"
+   },
+   {
+    "start": 5,
+    "end": 6,
+    "kind": "static",
+    "from": {
+     "rel": "KID.chest",
+     "offset": [
+      -0.5,
+      0.0,
+      2.4
+     ],
+     "frame": "world"
+    },
+    "lookAt": {
+     "rel": "KID.chest",
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "frame": "world"
+    },
+    "fov": 34,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 6,
+    "end": 7,
+    "kind": "static",
+    "from": {
+     "rel": "KID.handR",
+     "offset": [
+      -0.85,
+      0.05,
+      0.12
+     ],
+     "frame": "world"
+    },
+    "lookAt": {
+     "rel": "KID.handR",
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "frame": "world"
+    },
+    "fov": 34,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    },
+    "hands": "claw"
+   },
+   {
+    "start": 7,
+    "end": 8,
+    "kind": "static",
+    "from": [
+     0,
+     1.3,
+     5.2
+    ],
+    "lookAt": [
+     0,
+     0.9,
+     0
+    ],
+    "fov": 34,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 8,
+    "end": 9,
+    "kind": "static",
+    "from": {
+     "rel": "ARJUN.head",
+     "offset": [
+      0.85,
+      0.15,
+      0.8
+     ],
+     "frame": "world"
+    },
+    "lookAt": {
+     "rel": "ARJUN.head",
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "frame": "world"
+    },
+    "fov": 30,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 9,
+    "end": 10,
+    "kind": "static",
+    "from": {
+     "rel": "ARJUN.head",
+     "offset": [
+      -0.3,
+      0.2,
+      -1.1
+     ],
+     "frame": "world"
+    },
+    "lookAt": {
+     "rel": "ARJUN.head",
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "frame": "world"
+    },
+    "fov": 30,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 10,
+    "end": 11,
+    "kind": "static",
+    "from": {
+     "rel": "MEERA.head",
+     "offset": [
+      -1.0,
+      0.1,
+      0.6
+     ],
+     "frame": "world"
+    },
+    "lookAt": {
+     "rel": "MEERA.head",
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "frame": "world"
+    },
+    "fov": 30,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   },
+   {
+    "start": 11,
+    "end": 12,
+    "kind": "static",
+    "from": {
+     "rel": "MEERA.head",
+     "offset": [
+      0.4,
+      0.25,
+      -1.2
+     ],
+     "frame": "world"
+    },
+    "lookAt": {
+     "rel": "MEERA.head",
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "frame": "world"
+    },
+    "fov": 30,
+    "handheld": 0,
+    "dof": {
+     "enabled": false
+    }
+   }
+  ]
+ }
+}

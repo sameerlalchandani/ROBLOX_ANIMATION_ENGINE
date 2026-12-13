@@ -1,0 +1,48 @@
+{
+  "id": "CHAR_002",
+  "name": "Ruth",
+  "role": "retired neighbour, sharp-eyed, secretly kind",
+  "skin": "#eebb86",
+  "body": {
+    "build": "average",
+    "head": "round"
+  },
+  "face": {
+    "style": "classic",
+    "browColor": "#6d6a68",
+    "lashes": true
+  },
+  "hair": {
+    "style": "bob",
+    "color": "#c9c4bd"
+  },
+  "outfit": {
+    "top": {
+      "color": "#2f8f8a",
+      "style": "cardigan",
+      "sleeves": "long",
+      "inner": "#f6f1e7"
+    },
+    "bottom": {
+      "color": "#7a4b8c",
+      "style": "skirt"
+    },
+    "shoes": {
+      "color": "#6b4a32"
+    }
+  },
+  "accessories": [
+    {
+      "type": "glasses",
+      "color": "#7a2f2f"
+    },
+    {
+      "type": "necklace"
+    }
+  ],
+  "motion": {
+    "energy": 0.8,
+    "posture": 0.3
+  },
+  "voice": "VOICE_RUTH"
+}

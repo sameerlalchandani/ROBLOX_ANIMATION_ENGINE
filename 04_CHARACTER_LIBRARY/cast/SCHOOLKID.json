@@ -1,0 +1,51 @@
+{
+ "id": "SCHOOLKID",
+ "name": "schoolkid with backpack, ~10",
+ "skin": "#9a6a44",
+ "body": {
+  "build": "classic_child",
+  "head": "block",
+  "neck": false
+ },
+ "face": {
+  "style": "classic",
+  "browColor": "#1a1210"
+ },
+ "hair": {
+  "style": "crop",
+  "color": "#1a1210"
+ },
+ "outfit": {
+  "top": {
+   "color": "#f4f4f2",
+   "style": "collar",
+   "inner": "#2a4a8a",
+   "sleeves": "short"
+  },
+  "bottom": {
+   "color": "#2a3a5a",
+   "style": "shorts"
+  },
+  "shoes": {
+   "color": "#1a1a1a"
+  }
+ },
+ "facialHair": null,
+ "accessories": [
+  {
+   "type": "backpack",
+   "color": "#c8402a"
+  }
+ ],
+ "motion": {
+  "energy": 1.1,
+  "posture": 0.0
+ },
+ "stage": {
+  "scale": 0.92
+ },
+ "tags": [
+  "kid",
+  "school"
+ ]
+}

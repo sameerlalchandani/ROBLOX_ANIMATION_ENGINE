@@ -1,0 +1,362 @@
+[
+ {
+  "shot": 0,
+  "t": [
+   0,
+   1.5
+  ],
+  "intent": "",
+  "subjects": [
+   "BOY"
+  ],
+  "block": false,
+  "clutter": 0.36,
+  "notes": [],
+  "samples": [
+   {
+    "t": 0.22,
+    "vis": [
+     {
+      "id": "BOY",
+      "frac": 0.032,
+      "ang": 21,
+      "hidden": 0,
+      "nx": -0.007,
+      "ny": 0.167
+     },
+     {
+      "id": "MOM",
+      "frac": 0.041,
+      "ang": 61,
+      "hidden": 0,
+      "nx": -0.63,
+      "ny": 0.24
+     }
+    ]
+   },
+   {
+    "t": 0.75,
+    "vis": [
+     {
+      "id": "BOY",
+      "frac": 0.032,
+      "ang": 55,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.167
+     },
+     {
+      "id": "MOM",
+      "frac": 0.041,
+      "ang": 101,
+      "hidden": 1,
+      "nx": -0.622,
+      "ny": 0.24
+     }
+    ]
+   },
+   {
+    "t": 1.27,
+    "vis": [
+     {
+      "id": "BOY",
+      "frac": 0.032,
+      "ang": 57,
+      "hidden": 0,
+      "nx": 0.002,
+      "ny": 0.167
+     },
+     {
+      "id": "MOM",
+      "frac": 0.041,
+      "ang": 100,
+      "hidden": 1,
+      "nx": -0.624,
+      "ny": 0.24
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 1,
+  "t": [
+   1.5,
+   3
+  ],
+  "intent": "",
+  "subjects": [
+   "BOY"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 1.73,
+    "vis": [
+     {
+      "id": "BOY",
+      "frac": 0.162,
+      "ang": 18,
+      "hidden": 0,
+      "nx": -0.001,
+      "ny": 0.324
+     }
+    ]
+   },
+   {
+    "t": 2.25,
+    "vis": [
+     {
+      "id": "BOY",
+      "frac": 0.174,
+      "ang": 26,
+      "hidden": 0,
+      "nx": 0.001,
+      "ny": 0.345
+     }
+    ]
+   },
+   {
+    "t": 2.77,
+    "vis": [
+     {
+      "id": "BOY",
+      "frac": 0.187,
+      "ang": 17,
+      "hidden": 0,
+      "nx": -0.008,
+      "ny": 0.37
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 2,
+  "t": [
+   3,
+   4.5
+  ],
+  "intent": "",
+  "subjects": [
+   "MOM"
+  ],
+  "block": false,
+  "clutter": 0.01,
+  "notes": [],
+  "samples": [
+   {
+    "t": 3.23,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.263,
+      "ang": 3,
+      "hidden": 0,
+      "nx": 0.009,
+      "ny": 0.183
+     }
+    ]
+   },
+   {
+    "t": 3.75,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.28,
+      "ang": 1,
+      "hidden": 0,
+      "nx": -0.001,
+      "ny": 0.196
+     }
+    ]
+   },
+   {
+    "t": 4.28,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.299,
+      "ang": 1,
+      "hidden": 0,
+      "nx": 0.003,
+      "ny": 0.209
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 3,
+  "t": [
+   4.5,
+   6
+  ],
+  "intent": "ots",
+  "subjects": [
+   "BOY"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 4.72,
+    "vis": [
+     {
+      "id": "BOY",
+      "frac": 0.203,
+      "ang": 5,
+      "hidden": 0,
+      "nx": 0.002,
+      "ny": 0.142
+     }
+    ]
+   },
+   {
+    "t": 5.25,
+    "vis": [
+     {
+      "id": "BOY",
+      "frac": 0.209,
+      "ang": 5,
+      "hidden": 0,
+      "nx": 0.001,
+      "ny": 0.144
+     }
+    ]
+   },
+   {
+    "t": 5.78,
+    "vis": [
+     {
+      "id": "BOY",
+      "frac": 0.216,
+      "ang": 6,
+      "hidden": 0,
+      "nx": 0.008,
+      "ny": 0.148
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 4,
+  "t": [
+   6,
+   7.5
+  ],
+  "intent": "ots",
+  "subjects": [
+   "MOM"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 6.22,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.248,
+      "ang": 2,
+      "hidden": 0,
+      "nx": 0.001,
+      "ny": 0.174
+     }
+    ]
+   },
+   {
+    "t": 6.75,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.256,
+      "ang": 2,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.179
+     }
+    ]
+   },
+   {
+    "t": 7.28,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.264,
+      "ang": 2,
+      "hidden": 0,
+      "nx": 0.015,
+      "ny": 0.184
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 5,
+  "t": [
+   7.5,
+   9
+  ],
+  "intent": "",
+  "subjects": [
+   "BOY"
+  ],
+  "block": false,
+  "clutter": 0.01,
+  "notes": [],
+  "samples": [
+   {
+    "t": 7.72,
+    "vis": [
+     {
+      "id": "BOY",
+      "frac": 0.211,
+      "ang": 26,
+      "hidden": 0,
+      "nx": -0.011,
+      "ny": 0.15
+     }
+    ]
+   },
+   {
+    "t": 8.25,
+    "vis": [
+     {
+      "id": "BOY",
+      "frac": 0.211,
+      "ang": 26,
+      "hidden": 0,
+      "nx": 0.002,
+      "ny": 0.148
+     }
+    ]
+   },
+   {
+    "t": 8.78,
+    "vis": [
+     {
+      "id": "BOY",
+      "frac": 0.211,
+      "ang": 26,
+      "hidden": 0,
+      "nx": 0.006,
+      "ny": 0.151
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ }
+]

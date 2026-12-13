@@ -1,0 +1,61 @@
+{
+ "id": "GRANDMA",
+ "name": "grandma, 70s",
+ "skin": "#e0aa7a",
+ "body": {
+  "build": "classic_adult",
+  "head": "block",
+  "neck": false,
+  "dims": {
+   "torsoW": 0.44,
+   "torsoD": 0.26,
+   "armW": 0.17,
+   "legW": 0.2,
+   "legUp": 0.27,
+   "legLo": 0.25,
+   "armUp": 0.3,
+   "armLo": 0.26
+  }
+ },
+ "face": {
+  "style": "classic",
+  "browColor": "#c9c4bd"
+ },
+ "hair": {
+  "style": "bun",
+  "color": "#c9c4bd",
+  "low": true
+ },
+ "outfit": {
+  "top": {
+   "color": "#b05a6a",
+   "style": "cardigan",
+   "sleeves": "long"
+  },
+  "bottom": {
+   "color": "#5a4a6a",
+   "style": "skirt"
+  },
+  "shoes": {
+   "color": "#3a2a20"
+  }
+ },
+ "facialHair": null,
+ "accessories": [
+  {
+   "type": "glasses",
+   "color": "#6a4a2a"
+  }
+ ],
+ "motion": {
+  "energy": 0.7,
+  "posture": 0.25
+ },
+ "stage": {
+  "scale": 1.12
+ },
+ "tags": [
+  "adult",
+  "elder"
+ ]
+}

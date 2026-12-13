@@ -1,0 +1,1059 @@
+{
+ "id": "VIDEO_002_S3",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 8.0,
+ "world": {
+  "template": "village",
+  "lighting": "night",
+  "seed": 11,
+  "sunDir": [
+   0.1,
+   0.8,
+   -0.5
+  ],
+  "sunIntensity": 0.5,
+  "sunShadow": false,
+  "fills": [
+   {
+    "color": "#7088d6",
+    "intensity": 0.6,
+    "dir": [
+     -0.3,
+     0.5,
+     1.0
+    ]
+   }
+  ],
+  "sky": [
+   "#0b1124",
+   "#18223e",
+   "#334064"
+  ],
+  "stars": false,
+  "moon": false,
+  "fog": [
+   "#1e2742",
+   30,
+   140
+  ],
+  "hemi": [
+   "#4a5e96",
+   "#1e1c24",
+   0.7
+  ],
+  "rain": {
+   "count": 3200,
+   "area": [
+    22,
+    16,
+    22
+   ],
+   "speed": 18,
+   "length": 0.5,
+   "wind": 0.25,
+   "color": "#a8badf",
+   "opacity": 0.075
+  },
+  "flashes": [
+   {
+    "t": 1.6,
+    "dur": 0.3,
+    "rise": 0.2,
+    "gain": 2.6
+   },
+   {
+    "t": 4.4,
+    "dur": 0.35,
+    "rise": 0.2,
+    "gain": 2.8
+   },
+   {
+    "t": 6.7,
+    "dur": 0.25,
+    "gain": 2.0
+   }
+  ],
+  "cottages": [],
+  "glow": false,
+  "chickens": 0,
+  "river": {
+   "z": 13.3,
+   "width": 5,
+   "muddy": true,
+   "flow": 2.2
+  },
+  "hillColors": [
+   "#4a6a3a",
+   "#55764a",
+   "#405e34",
+   "#5a7a48"
+  ],
+  "farColor": "#4a5a52",
+  "laundry": false,
+  "square": false,
+  "bridge": false,
+  "wet": true,
+  "extras": [
+   {
+    "prop": "cloudDeck",
+    "name": "deck",
+    "args": [
+     {
+      "w": 220,
+      "h": 90,
+      "seed": 7,
+      "dark": "#141824",
+      "mid": "#262a3c",
+      "light": "#4a4a66",
+      "topShade": 0.5
+     }
+    ],
+    "at": [
+     0,
+     32,
+     -95
+    ]
+   },
+   {
+    "prop": "lightningBolt",
+    "args": [
+     3,
+     60,
+     0.5
+    ],
+    "at": [
+     -30,
+     70,
+     -120
+    ],
+    "when": [
+     -1,
+     -1
+    ]
+   },
+   {
+    "prop": "earthBank",
+    "args": [
+     {
+      "length": 34,
+      "height": 1.4,
+      "run": 2.2,
+      "top": 4,
+      "wet": true
+     }
+    ],
+    "at": [
+     57.0,
+     0,
+     6.0
+    ]
+   },
+   {
+    "prop": "banyanTree",
+    "args": [
+     61,
+     0.75,
+     {
+      "roots": true,
+      "rootArc": [
+       3.6,
+       5.9
+      ],
+      "aerial": 0,
+      "lean": [
+       1.6,
+       1.6
+      ],
+      "leaves": [
+       "#2f5a2a",
+       "#36622e",
+       "#2a5026"
+      ]
+     }
+    ],
+    "at": [
+     61.45,
+     0,
+     8.2
+    ]
+   },
+   {
+    "prop": "tallGrass",
+    "args": [
+     {
+      "area": [
+       30,
+       1.0
+      ],
+      "count": 220,
+      "wind": [
+       [
+        0,
+        0.8
+       ]
+      ],
+      "color": "#4a6a30",
+      "height": 0.8
+     }
+    ],
+    "at": [
+     57.0,
+     1.4,
+     2.4
+    ]
+   },
+   {
+    "prop": "puddle",
+    "args": [
+     5,
+     0.9
+    ],
+    "at": [
+     62.8,
+     0.01,
+     9.2
+    ]
+   },
+   {
+    "prop": "lightningBolt",
+    "args": [
+     3,
+     55,
+     0.5
+    ],
+    "at": [
+     64,
+     60,
+     -50
+    ],
+    "when": [
+     1.58,
+     1.85
+    ]
+   },
+   {
+    "prop": "lightningBolt",
+    "args": [
+     7,
+     55,
+     0.5
+    ],
+    "at": [
+     48,
+     62,
+     -45
+    ],
+    "when": [
+     4.380000000000001,
+     4.65
+    ]
+   },
+   {
+    "prop": "lightningBolt",
+    "args": [
+     9,
+     55,
+     0.5
+    ],
+    "at": [
+     75,
+     58,
+     -60
+    ],
+    "when": [
+     6.680000000000001,
+     6.95
+    ]
+   },
+   {
+    "prop": "slab",
+    "args": [
+     0.09,
+     0.025,
+     0.2,
+     "#6a4428"
+    ],
+    "at": [
+     59.3,
+     1.16,
+     6.4
+    ],
+    "rx": 32,
+    "when": [
+     1.85,
+     99
+    ],
+    "name": "sandal"
+   },
+   {
+    "prop": "dog",
+    "name": "bholu",
+    "args": [
+     {
+      "scale": 0.85,
+      "color": "#8a5a28",
+      "earColor": "#6a4018",
+      "muzzle": "#e8c898",
+      "collar": "#c0282a",
+      "paw": "FL",
+      "lid": 0.2,
+      "wet": true
+     }
+    ],
+    "at": [
+     53.4,
+     1.4,
+     4.2
+    ],
+    "path": [
+     {
+      "t": 0,
+      "at": [
+       53.4,
+       1.4,
+       4.2
+      ],
+      "facing": 85
+     },
+     {
+      "t": 1.5,
+      "at": [
+       56.9,
+       1.4,
+       4.7
+      ],
+      "facing": 80
+     },
+     {
+      "t": 2.2,
+      "at": [
+       58.3,
+       1.4,
+       5.4
+      ],
+      "facing": 50
+     },
+     {
+      "t": 2.4,
+      "at": [
+       58.6,
+       1.4,
+       5.95
+      ],
+      "facing": 35
+     },
+     {
+      "t": 2.6,
+      "at": [
+       58.95,
+       1.0,
+       6.65
+      ],
+      "facing": 30
+     },
+     {
+      "t": 3.0,
+      "at": [
+       59.6,
+       0.15,
+       7.9
+      ],
+      "facing": 25
+     },
+     {
+      "t": 3.5,
+      "at": [
+       60.15,
+       0,
+       8.6
+      ],
+      "facing": -165
+     },
+     {
+      "t": 8,
+      "at": [
+       60.15,
+       0,
+       8.6
+      ],
+      "facing": -165
+     }
+    ],
+    "stride": 0.6
+   }
+  ],
+  "anim": [
+   {
+    "name": "deck",
+    "keys": [
+     {
+      "t": 0,
+      "x": 0,
+      "ease": "linear"
+     },
+     {
+      "t": 8,
+      "x": 8,
+      "ease": "linear"
+     }
+    ]
+   },
+   {
+    "name": "dog_neck",
+    "keys": [
+     {
+      "t": 0,
+      "rx": 0
+     },
+     {
+      "t": 3.4,
+      "rx": -18
+     },
+     {
+      "t": 3.52,
+      "rx": 6
+     },
+     {
+      "t": 3.7199999999999998,
+      "rx": -18
+     },
+     {
+      "t": 3.84,
+      "rx": 6
+     },
+     {
+      "t": 4.04,
+      "rx": -18
+     },
+     {
+      "t": 4.16,
+      "rx": 6
+     },
+     {
+      "t": 4.359999999999999,
+      "rx": -18
+     },
+     {
+      "t": 4.4799999999999995,
+      "rx": 6
+     },
+     {
+      "t": 4.68,
+      "rx": -18
+     },
+     {
+      "t": 4.8,
+      "rx": 6
+     },
+     {
+      "t": 5.0,
+      "rx": -18
+     },
+     {
+      "t": 5.12,
+      "rx": 6
+     },
+     {
+      "t": 5.32,
+      "rx": -18
+     },
+     {
+      "t": 5.44,
+      "rx": 6
+     },
+     {
+      "t": 5.640000000000001,
+      "rx": -18
+     },
+     {
+      "t": 5.760000000000001,
+      "rx": 6
+     },
+     {
+      "t": 5.96,
+      "rx": -18
+     },
+     {
+      "t": 6.08,
+      "rx": 6
+     },
+     {
+      "t": 6.279999999999999,
+      "rx": -18
+     },
+     {
+      "t": 6.3999999999999995,
+      "rx": 6
+     },
+     {
+      "t": 6.6,
+      "rx": -18
+     },
+     {
+      "t": 6.72,
+      "rx": 6
+     },
+     {
+      "t": 6.92,
+      "rx": -18
+     },
+     {
+      "t": 7.04,
+      "rx": 6
+     },
+     {
+      "t": 7.24,
+      "rx": -18
+     },
+     {
+      "t": 7.36,
+      "rx": 6
+     },
+     {
+      "t": 7.5600000000000005,
+      "rx": -18
+     },
+     {
+      "t": 7.680000000000001,
+      "rx": 6
+     },
+     {
+      "t": 8,
+      "rx": 0
+     }
+    ]
+   }
+  ]
+ },
+ "grade": {
+  "env": 1.4,
+  "vignette": 0.38,
+  "exposure": 2.0,
+  "saturation": -0.12,
+  "curves": {
+   "r": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.1014
+    ],
+    [
+     0.2,
+     0.2116
+    ],
+    [
+     0.3,
+     0.3037
+    ],
+    [
+     0.4,
+     0.3798
+    ],
+    [
+     0.5,
+     0.4553
+    ],
+    [
+     0.6,
+     0.5396
+    ],
+    [
+     0.7,
+     0.6279
+    ],
+    [
+     0.8,
+     0.7191
+    ],
+    [
+     0.9,
+     0.8128
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "g": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.0973
+    ],
+    [
+     0.2,
+     0.2017
+    ],
+    [
+     0.3,
+     0.3031
+    ],
+    [
+     0.4,
+     0.3697
+    ],
+    [
+     0.5,
+     0.4361
+    ],
+    [
+     0.6,
+     0.5046
+    ],
+    [
+     0.7,
+     0.5815
+    ],
+    [
+     0.8,
+     0.6645
+    ],
+    [
+     0.9,
+     0.8128
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "b": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.1043
+    ],
+    [
+     0.2,
+     0.198
+    ],
+    [
+     0.3,
+     0.287
+    ],
+    [
+     0.4,
+     0.3699
+    ],
+    [
+     0.5,
+     0.4529
+    ],
+    [
+     0.6,
+     0.5227
+    ],
+    [
+     0.7,
+     0.5939
+    ],
+    [
+     0.8,
+     0.6794
+    ],
+    [
+     0.9,
+     0.8177
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ]
+  },
+  "contrast": 0.16,
+  "tint": [
+   0.96,
+   0.98,
+   1.05
+  ]
+ },
+ "characters": [
+  {
+   "id": "ARJUN",
+   "name": "Arjun soaked (S3-S4)",
+   "skin": "#b87d52",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#1e1410"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#271b14",
+    "sweep": 0.1,
+    "fringeLen": 0.75,
+    "fringeN": 7,
+    "fringeW": 0.7
+   },
+   "outfit": {
+    "top": {
+     "color": "#a8801e",
+     "sleeves": "short"
+    },
+    "bottom": {
+     "color": "#5a3a22",
+     "style": "shorts"
+    },
+    "shoes": {
+     "color": "#6a4428"
+    }
+   },
+   "hands": "box",
+   "motion": {
+    "energy": 0.9,
+    "posture": 0
+   }
+  }
+ ],
+ "performance": {
+  "ARJUN": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      54.8,
+      1.4,
+      4.4
+     ],
+     "facing": 85
+    },
+    {
+     "t": 1.5,
+     "at": [
+      58.3,
+      1.4,
+      5.3
+     ],
+     "facing": 75,
+     "gait": "run",
+     "ease": "linear"
+    },
+    {
+     "t": 1.85,
+     "at": [
+      59.1,
+      1.25,
+      6.3
+     ],
+     "facing": 55,
+     "gait": "slide"
+    },
+    {
+     "t": 2.6,
+     "at": [
+      60.3,
+      0.12,
+      8.0
+     ],
+     "facing": 35,
+     "gait": "slide",
+     "ease": "inQuad"
+    },
+    {
+     "t": 3.0,
+     "at": [
+      60.6,
+      0,
+      8.75
+     ],
+     "facing": 30,
+     "gait": "slide"
+    },
+    {
+     "t": 4.1,
+     "at": [
+      61.2,
+      0,
+      9.15
+     ],
+     "facing": -150,
+     "gait": "slide",
+     "ease": "inOutSine"
+    }
+   ],
+   "still": true,
+   "actions": [
+    {
+     "clip": "fall",
+     "start": 1.6,
+     "end": 3.2,
+     "in": 0.1,
+     "out": 0.3
+    },
+    {
+     "clip": "sit_down",
+     "start": 3.2,
+     "end": 8,
+     "in": 0.4,
+     "params": {
+      "flex": 120,
+      "knee": 125,
+      "drop": 0.42
+     }
+    },
+    {
+     "clip": "hold_object",
+     "start": 3.4,
+     "end": 8,
+     "in": 0.4,
+     "params": {
+      "side": "L",
+      "flex": 25,
+      "bend": 70
+     }
+    },
+    {
+     "clip": "hold_object",
+     "start": 3.4,
+     "end": 8,
+     "in": 0.4,
+     "params": {
+      "side": "R",
+      "flex": 25,
+      "bend": 70
+     }
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "scared"
+    },
+    {
+     "t": 1.6,
+     "expr": "shocked"
+    },
+    {
+     "t": 3.0,
+     "expr": "crying"
+    }
+   ],
+   "gaze": [
+    {
+     "t": 0,
+     "target": [
+      62,
+      1.2,
+      6
+     ]
+    },
+    {
+     "t": 3.6,
+     "target": [
+      59,
+      2.2,
+      5.5
+     ]
+    },
+    {
+     "t": 5.6,
+     "target": "bholu"
+    },
+    {
+     "t": 6.4,
+     "target": [
+      59,
+      2.2,
+      5.5
+     ]
+    }
+   ],
+   "scale": 0.92
+  }
+ },
+ "camera": {
+  "shots": [
+   {
+    "start": 0,
+    "end": 2.7,
+    "kind": "dolly",
+    "from": [
+     63.54,
+     2.45,
+     6.46
+    ],
+    "lookAt": {
+     "rel": "ARJUN.hips"
+    },
+    "fov": 50,
+    "ease": "linear",
+    "handheld": 0.8,
+    "dodge": false,
+    "dof": {
+     "enabled": false
+    },
+    "to": [
+     62.74,
+     2.35,
+     6.06
+    ],
+    "faceKey": {
+     "intensity": 9,
+     "color": "#c8d4ff"
+    },
+    "rim": 12
+   },
+   {
+    "start": 2.7,
+    "end": 3.3,
+    "kind": "dolly",
+    "from": [
+     62.3,
+     0.95,
+     11.4
+    ],
+    "lookAt": [
+     60.85,
+     0.45,
+     8.9
+    ],
+    "fov": 48,
+    "ease": "inOutSine",
+    "handheld": 0.7,
+    "dodge": false,
+    "dof": {
+     "enabled": false
+    },
+    "to": [
+     62.15,
+     0.9,
+     11.2
+    ],
+    "grade": {
+     "exposure": 2.4
+    },
+    "faceKey": {
+     "intensity": 7,
+     "color": "#c8d4ff"
+    },
+    "rim": 6,
+    "intent": "action"
+   },
+   {
+    "start": 3.3,
+    "end": 8.0,
+    "kind": "dolly",
+    "from": [
+     60.15,
+     1.38,
+     7.4
+    ],
+    "lookAt": [
+     61.27,
+     0.6,
+     9.27
+    ],
+    "fov": 54,
+    "ease": "inOutSine",
+    "handheld": 0.5,
+    "dodge": false,
+    "dof": {
+     "enabled": true,
+     "focus": [
+      61.2,
+      0.75,
+      9.2
+     ],
+     "range": 1.2,
+     "bokeh": 2.5
+    },
+    "to": [
+     60.45,
+     1.2,
+     7.9
+    ],
+    "faceKey": {
+     "intensity": 7,
+     "color": "#c8d4ff"
+    },
+    "rim": 12
+   }
+  ]
+ },
+ "qa": {
+  "allow": [
+   {
+    "kind": "feet",
+    "a": "ARJUN",
+    "t": [
+     1.6,
+     3.2
+    ],
+    "why": "he slips and tumbles down the muddy bank"
+   },
+   {
+    "kind": "prop",
+    "a": "bholu",
+    "b": "earthBank",
+    "t": [
+     2.2,
+     3.3
+    ],
+    "why": "the dog scrambles down the slope; its level body dips into the incline"
+   },
+   {
+    "kind": "penetration",
+    "a": "ARJUN",
+    "b": "earthBank",
+    "t": [
+     1.6,
+     3.1
+    ],
+    "why": "his body slides on the mud of the bank as he tumbles"
+   },
+   {
+    "kind": "penetration",
+    "a": "ARJUN",
+    "b": "banyanTree",
+    "t": [
+     2.8,
+     3.6
+    ],
+    "why": "he scrambles back against the roots"
+   },
+   {
+    "kind": "prop",
+    "a": "earthBank",
+    "b": "banyanTree",
+    "why": "the tree grows out of the foot of the bank"
+   },
+   {
+    "kind": "penetration",
+    "a": "ARJUN",
+    "b": "sandal",
+    "t": [
+     1.8,
+     2.4
+    ],
+    "why": "his foot leaves the sandal behind as he slips"
+   },
+   {
+    "kind": "penetration",
+    "a": "ARJUN",
+    "b": "banyanTree",
+    "part": "elbowR",
+    "t": [
+     3.6,
+     3.9
+    ],
+    "why": "one-frame 3 cm elbow brush on the trunk as he scrambles round to face the bank"
+   }
+  ]
+ }
+}

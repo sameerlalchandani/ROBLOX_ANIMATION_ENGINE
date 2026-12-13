@@ -1,0 +1,51 @@
+{
+ "scene": "BENCH_022_N",
+ "frames": 133,
+ "every": 4,
+ "tol": 0.03,
+ "feetTol": 0.03,
+ "holdTol": 0.05,
+ "worldMeshes": 2222,
+ "ground": 2,
+ "blocking": 0,
+ "groups": [
+  {
+   "kind": "penetration",
+   "a": "CAMPT",
+   "part": "ankleR",
+   "b": "sleepMat",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 1.2,
+   "t1": 2.2,
+   "frames": [
+    72,
+    76,
+    80,
+    84,
+    88,
+    92,
+    96,
+    100,
+    104,
+    108,
+    112,
+    116,
+    120,
+    124,
+    128,
+    132
+   ],
+   "maxDepth": 0.031,
+   "minDepth": 0.031,
+   "at": [
+    0.02,
+    0.2,
+    112.65
+   ],
+   "inView": false,
+   "blocking": false
+  }
+ ]
+}

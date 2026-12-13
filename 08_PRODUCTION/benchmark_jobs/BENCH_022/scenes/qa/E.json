@@ -1,0 +1,39 @@
+{
+ "scene": "BENCH_022_E",
+ "frames": 132,
+ "every": 4,
+ "tol": 0.03,
+ "feetTol": 0.03,
+ "holdTol": 0.05,
+ "worldMeshes": 523,
+ "ground": 3,
+ "blocking": 0,
+ "groups": [
+  {
+   "kind": "feet",
+   "a": "KEVIN",
+   "part": "sole",
+   "b": "mulch",
+   "severity": "error",
+   "note": "sunk into the floor",
+   "allowed": null,
+   "static": false,
+   "t0": 0.333,
+   "t1": 0.467,
+   "frames": [
+    20,
+    24,
+    28
+   ],
+   "maxDepth": -0.059,
+   "minDepth": -0.036,
+   "at": [
+    -0.07,
+    -0.05,
+    0.87
+   ],
+   "inView": false,
+   "blocking": false
+  }
+ ]
+}

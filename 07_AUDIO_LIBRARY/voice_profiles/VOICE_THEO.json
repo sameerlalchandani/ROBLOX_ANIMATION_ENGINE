@@ -1,0 +1,15 @@
+{
+  "voice_profile_id": "VOICE_THEO",
+  "provider": "elevenlabs",
+  "voice_id": null,
+  "model": "eleven_multilingual_v2",
+  "character_id": "CHAR_001",
+  "description": "10-year-old boy, bright, fast, cracks when nervous",
+  "stability": 0.35,
+  "similarity": 0.8,
+  "style": 0.5,
+  "speed": 1.05,
+  "sapi_voice": "Microsoft Zira Desktop",
+  "sapi_rate": 2,
+  "pitch": 1.12
+}

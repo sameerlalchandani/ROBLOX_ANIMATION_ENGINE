@@ -1,0 +1,63 @@
+{
+ "id": "DOCTOR",
+ "name": "doctor",
+ "skin": "#f0c8a0",
+ "body": {
+  "build": "classic_adult",
+  "head": "block",
+  "neck": false,
+  "dims": {
+   "torsoW": 0.44,
+   "torsoD": 0.26,
+   "armW": 0.17,
+   "legW": 0.2,
+   "legUp": 0.27,
+   "legLo": 0.25,
+   "armUp": 0.3,
+   "armLo": 0.26
+  }
+ },
+ "face": {
+  "style": "classic",
+  "browColor": "#3a2418",
+  "lashes": true
+ },
+ "hair": {
+  "style": "ponytail",
+  "color": "#3a2418"
+ },
+ "outfit": {
+  "top": {
+   "color": "#f6f6f4",
+   "style": "collar",
+   "inner": "#4aa0b8",
+   "sleeves": "long"
+  },
+  "bottom": {
+   "color": "#4aa0b8",
+   "style": "pants"
+  },
+  "shoes": {
+   "color": "#f2f2f2"
+  }
+ },
+ "facialHair": null,
+ "accessories": [
+  {
+   "type": "necklace",
+   "color": "#4a4a4a"
+  }
+ ],
+ "motion": {
+  "energy": 1.0,
+  "posture": 0.0
+ },
+ "stage": {
+  "scale": 1.2
+ },
+ "tags": [
+  "adult",
+  "town",
+  "uniform"
+ ]
+}

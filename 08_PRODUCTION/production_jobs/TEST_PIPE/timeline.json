@@ -1,0 +1,533 @@
+{
+ "id": "TEST_PIPE",
+ "total_duration": 12.841,
+ "fps": 30,
+ "scenes": [
+  {
+   "scene": "S1",
+   "file": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_PIPE\\scenes\\S1.json",
+   "start": 0.0,
+   "end": 12.841,
+   "duration": 12.841
+  }
+ ],
+ "beats": [
+  {
+   "id": "B01",
+   "scene": "S1",
+   "start": 0.15,
+   "speaker": "NARRATOR",
+   "text": "In this town, grandmas sell lemonade for one dollar.",
+   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_PIPE\\audio\\B01_NARRATOR.wav",
+   "audio_dur": 3.594,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.0,
+     "e": 0.2,
+     "stress": false
+    },
+    {
+     "w": "this",
+     "s": 0.2,
+     "e": 0.36,
+     "stress": false
+    },
+    {
+     "w": "town,",
+     "s": 0.36,
+     "e": 0.7,
+     "stress": false
+    },
+    {
+     "w": "grandmas",
+     "s": 1.24,
+     "e": 1.54,
+     "stress": true
+    },
+    {
+     "w": "sell",
+     "s": 1.54,
+     "e": 1.78,
+     "stress": false
+    },
+    {
+     "w": "lemonade",
+     "s": 1.78,
+     "e": 2.16,
+     "stress": true
+    },
+    {
+     "w": "for",
+     "s": 2.16,
+     "e": 2.34,
+     "stress": false
+    },
+    {
+     "w": "one",
+     "s": 2.34,
+     "e": 2.53,
+     "stress": false
+    },
+    {
+     "w": "dollar.",
+     "s": 2.53,
+     "e": 2.72,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "I"
+    },
+    {
+     "t": 0.1,
+     "v": "L"
+    },
+    {
+     "t": 0.2,
+     "v": "I"
+    },
+    {
+     "t": 0.31,
+     "v": "S"
+    },
+    {
+     "t": 0.445,
+     "v": "A"
+    },
+    {
+     "t": 0.53,
+     "v": "U"
+    },
+    {
+     "t": 0.615,
+     "v": "L"
+    },
+    {
+     "t": 0.72,
+     "v": "rest"
+    },
+    {
+     "t": 1.24,
+     "v": "O"
+    },
+    {
+     "t": 1.35,
+     "v": "A"
+    },
+    {
+     "t": 1.46,
+     "v": "A"
+    },
+    {
+     "t": 1.57,
+     "v": "E"
+    },
+    {
+     "t": 1.7,
+     "v": "L"
+    },
+    {
+     "t": 1.78,
+     "v": "E"
+    },
+    {
+     "t": 1.89,
+     "v": "M"
+    },
+    {
+     "t": 1.945,
+     "v": "O"
+    },
+    {
+     "t": 2.055,
+     "v": "A"
+    },
+    {
+     "t": 2.165,
+     "v": "E"
+    },
+    {
+     "t": 2.25,
+     "v": "O"
+    },
+    {
+     "t": 2.34,
+     "v": "O"
+    },
+    {
+     "t": 2.403,
+     "v": "L"
+    },
+    {
+     "t": 2.467,
+     "v": "E"
+    },
+    {
+     "t": 2.53,
+     "v": "L"
+    },
+    {
+     "t": 2.585,
+     "v": "O"
+    },
+    {
+     "t": 2.64,
+     "v": "A"
+    },
+    {
+     "t": 2.75,
+     "v": "O"
+    },
+    {
+     "t": 2.825,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 3.924,
+   "cuts": [
+    0.15,
+    1.35
+   ]
+  },
+  {
+   "id": "B02",
+   "scene": "S1",
+   "start": 3.924,
+   "speaker": "CHAR_002",
+   "text": "Theo! Want a cup, sweetheart?",
+   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_PIPE\\audio\\B02_CHAR_002.wav",
+   "audio_dur": 3.894,
+   "words": [
+    {
+     "w": "Theo!",
+     "s": 0.0,
+     "e": 0.48,
+     "stress": false
+    },
+    {
+     "w": "Want",
+     "s": 1.32,
+     "e": 1.58,
+     "stress": false
+    },
+    {
+     "w": "a",
+     "s": 1.58,
+     "e": 1.74,
+     "stress": false
+    },
+    {
+     "w": "cup,",
+     "s": 1.74,
+     "e": 2.0,
+     "stress": false
+    },
+    {
+     "w": "sweetheart?",
+     "s": 2.56,
+     "e": 3.04,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "L"
+    },
+    {
+     "t": 0.16,
+     "v": "E"
+    },
+    {
+     "t": 0.32,
+     "v": "O"
+    },
+    {
+     "t": 0.5,
+     "v": "rest"
+    },
+    {
+     "t": 1.32,
+     "v": "U"
+    },
+    {
+     "t": 1.407,
+     "v": "A"
+    },
+    {
+     "t": 1.493,
+     "v": "L"
+    },
+    {
+     "t": 1.58,
+     "v": "A"
+    },
+    {
+     "t": 1.74,
+     "v": "S"
+    },
+    {
+     "t": 1.827,
+     "v": "U"
+    },
+    {
+     "t": 1.913,
+     "v": "M"
+    },
+    {
+     "t": 2.02,
+     "v": "rest"
+    },
+    {
+     "t": 2.56,
+     "v": "S"
+    },
+    {
+     "t": 2.629,
+     "v": "U"
+    },
+    {
+     "t": 2.697,
+     "v": "I"
+    },
+    {
+     "t": 2.766,
+     "v": "L"
+    },
+    {
+     "t": 2.834,
+     "v": "I"
+    },
+    {
+     "t": 2.903,
+     "v": "O"
+    },
+    {
+     "t": 2.971,
+     "v": "L"
+    },
+    {
+     "t": 3.06,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": "happy",
+   "end": 7.998,
+   "cuts": [
+    3.924
+   ]
+  },
+  {
+   "id": "B03",
+   "scene": "S1",
+   "start": 7.998,
+   "speaker": "CHAR_001",
+   "text": "Grandma, it's ten dollars now.",
+   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_PIPE\\audio\\B03_CHAR_001.wav",
+   "audio_dur": 2.239,
+   "words": [
+    {
+     "w": "Grandma,",
+     "s": 0.0,
+     "e": 0.44,
+     "stress": true
+    },
+    {
+     "w": "it's",
+     "s": 0.7,
+     "e": 0.96,
+     "stress": false
+    },
+    {
+     "w": "ten",
+     "s": 0.96,
+     "e": 1.09,
+     "stress": false
+    },
+    {
+     "w": "dollars",
+     "s": 1.09,
+     "e": 1.22,
+     "stress": true
+    },
+    {
+     "w": "now.",
+     "s": 1.22,
+     "e": 1.58,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "E"
+    },
+    {
+     "t": 0.073,
+     "v": "O"
+    },
+    {
+     "t": 0.147,
+     "v": "A"
+    },
+    {
+     "t": 0.22,
+     "v": "L"
+    },
+    {
+     "t": 0.293,
+     "v": "M"
+    },
+    {
+     "t": 0.367,
+     "v": "A"
+    },
+    {
+     "t": 0.46,
+     "v": "rest"
+    },
+    {
+     "t": 0.7,
+     "v": "I"
+    },
+    {
+     "t": 0.787,
+     "v": "L"
+    },
+    {
+     "t": 0.873,
+     "v": "S"
+    },
+    {
+     "t": 0.96,
+     "v": "E"
+    },
+    {
+     "t": 1.07,
+     "v": "L"
+    },
+    {
+     "t": 1.145,
+     "v": "O"
+    },
+    {
+     "t": 1.255,
+     "v": "A"
+    },
+    {
+     "t": 1.31,
+     "v": "A"
+    },
+    {
+     "t": 1.46,
+     "v": "U"
+    },
+    {
+     "t": 1.6,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": "smug",
+   "end": 10.417,
+   "cuts": [
+    7.998
+   ]
+  },
+  {
+   "id": "B04",
+   "scene": "S1",
+   "start": 10.417,
+   "speaker": "NARRATOR",
+   "text": "She was not happy.",
+   "wav": "C:\\Users\\Sameer\\Desktop\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_PIPE\\audio\\B04_NARRATOR.wav",
+   "audio_dur": 1.644,
+   "words": [
+    {
+     "w": "She",
+     "s": 0.0,
+     "e": 0.24,
+     "stress": false
+    },
+    {
+     "w": "was",
+     "s": 0.24,
+     "e": 0.36,
+     "stress": false
+    },
+    {
+     "w": "not",
+     "s": 0.36,
+     "e": 0.58,
+     "stress": false
+    },
+    {
+     "w": "happy.",
+     "s": 0.58,
+     "e": 0.86,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "S"
+    },
+    {
+     "t": 0.12,
+     "v": "E"
+    },
+    {
+     "t": 0.24,
+     "v": "A"
+    },
+    {
+     "t": 0.35,
+     "v": "S"
+    },
+    {
+     "t": 0.433,
+     "v": "O"
+    },
+    {
+     "t": 0.507,
+     "v": "L"
+    },
+    {
+     "t": 0.58,
+     "v": "A"
+    },
+    {
+     "t": 0.673,
+     "v": "M"
+    },
+    {
+     "t": 0.767,
+     "v": "I"
+    },
+    {
+     "t": 0.88,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 12.241,
+   "cuts": [
+    10.417
+   ],
+   "fast_moves": [
+    [
+     10.417,
+     11.117
+    ]
+   ]
+  }
+ ]
+}

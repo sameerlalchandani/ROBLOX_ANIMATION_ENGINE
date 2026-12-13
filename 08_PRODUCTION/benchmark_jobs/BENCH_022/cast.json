@@ -1,0 +1,1528 @@
+{
+ "KID": {
+  "id": "KID",
+  "name": "Narrator kid",
+  "skin": "#e8b080",
+  "body": {
+   "build": "classic_child",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#3a2416"
+  },
+  "hair": {
+   "style": "messy",
+   "color": "#553626",
+   "sweep": 0.35,
+   "fringeLen": 0.5,
+   "fringeN": 5,
+   "fringeW": 0.6
+  },
+  "outfit": {
+   "top": {
+    "color": "#142a80",
+    "pattern": "stars",
+    "patternColor": "#f4f1ff",
+    "density": 5,
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#142a80",
+    "pattern": "stars",
+    "patternColor": "#f4f1ff",
+    "density": 5,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#a7abb4"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "MOM": {
+  "id": "MOM",
+  "name": "Mom",
+  "skin": "#f1c48f",
+  "body": {
+   "build": "slim",
+   "head": "block",
+   "neck": true
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#6b3d22"
+  },
+  "hair": {
+   "style": "long",
+   "color": "#7a4122",
+   "part": "center"
+  },
+  "outfit": {
+   "top": {
+    "color": "#e7b9c8",
+    "pattern": "knit",
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#9fa3aa",
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#f4f4f4"
+   }
+  },
+  "hands": "fingers",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "X1": {
+  "id": "X1",
+  "name": "pyjama extra",
+  "skin": "#7a4a2e",
+  "body": {
+   "build": "classic_adult",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#3a2416"
+  },
+  "hair": {
+   "style": "side_part",
+   "color": "#2a1a10"
+  },
+  "outfit": {
+   "top": {
+    "color": "#1f8c8c",
+    "patternColor": "#ffffff",
+    "density": 5,
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#1f8c8c",
+    "patternColor": "#ffffff",
+    "density": 5,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#a7abb4"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "X2": {
+  "id": "X2",
+  "name": "pyjama extra",
+  "skin": "#f1c49a",
+  "body": {
+   "build": "classic_adult",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#3a2416"
+  },
+  "hair": {
+   "style": "crop",
+   "color": "#c8902a"
+  },
+  "outfit": {
+   "top": {
+    "color": "#e07a2a",
+    "patternColor": "#ffffff",
+    "density": 5,
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#e07a2a",
+    "patternColor": "#ffffff",
+    "density": 5,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#a7abb4"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "X3": {
+  "id": "X3",
+  "name": "pyjama extra",
+  "skin": "#d9a072",
+  "body": {
+   "build": "classic_adult",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#3a2416"
+  },
+  "hair": {
+   "style": "messy",
+   "color": "#3a2418"
+  },
+  "outfit": {
+   "top": {
+    "color": "#e8c53a",
+    "pattern": "stars",
+    "patternColor": "#ffffff",
+    "density": 5,
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#e8c53a",
+    "pattern": "stars",
+    "patternColor": "#ffffff",
+    "density": 5,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#a7abb4"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "X4": {
+  "id": "X4",
+  "name": "pyjama extra",
+  "skin": "#f3c592",
+  "body": {
+   "build": "classic_adult",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#3a2416"
+  },
+  "hair": {
+   "style": "ponytail",
+   "color": "#5a3220"
+  },
+  "outfit": {
+   "top": {
+    "color": "#e48ab0",
+    "patternColor": "#ffffff",
+    "density": 5,
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#e48ab0",
+    "patternColor": "#ffffff",
+    "density": 5,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#a7abb4"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "X5": {
+  "id": "X5",
+  "name": "pyjama extra",
+  "skin": "#5a3a26",
+  "body": {
+   "build": "classic_adult",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#3a2416"
+  },
+  "hair": {
+   "style": "crop",
+   "color": "#1a1210"
+  },
+  "outfit": {
+   "top": {
+    "color": "#e6e4dc",
+    "patternColor": "#9aa3b0",
+    "density": 5,
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#e6e4dc",
+    "patternColor": "#9aa3b0",
+    "density": 5,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#a7abb4"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "X6": {
+  "id": "X6",
+  "name": "pyjama extra",
+  "skin": "#f1c49a",
+  "body": {
+   "build": "classic_adult",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#3a2416"
+  },
+  "hair": {
+   "style": "bob",
+   "color": "#8a5a30"
+  },
+  "outfit": {
+   "top": {
+    "color": "#6aaee0",
+    "pattern": "stars",
+    "patternColor": "#ffffff",
+    "density": 5,
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#6aaee0",
+    "pattern": "stars",
+    "patternColor": "#ffffff",
+    "density": 5,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#a7abb4"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "X7": {
+  "id": "X7",
+  "name": "pyjama extra",
+  "skin": "#e8b080",
+  "body": {
+   "build": "classic_adult",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#3a2416"
+  },
+  "hair": {
+   "style": "spiky",
+   "color": "#2a1a10"
+  },
+  "outfit": {
+   "top": {
+    "color": "#c04a4a",
+    "patternColor": "#ffffff",
+    "density": 5,
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#c04a4a",
+    "patternColor": "#ffffff",
+    "density": 5,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#a7abb4"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "BABY": {
+  "id": "BABY",
+  "name": "baby in a stroller",
+  "skin": "#f0cdb4",
+  "body": {
+   "build": "baby",
+   "head": "baby",
+   "neck": false,
+   "height": 0.5
+  },
+  "face": {
+   "style": "dynamic",
+   "browColor": "#f0cdb4",
+   "eyeColor": "#1a1210",
+   "eyeY": 0.45,
+   "eyeSpacing": 0.28,
+   "eyeSize": 0.15,
+   "eyeAspect": 0.78,
+   "mouthY": 0.69,
+   "mouthWidth": 0.12,
+   "eyeOutline": "rgba(140,90,70,0.45)"
+  },
+  "hair": {
+   "style": "curl",
+   "color": "#8a5530"
+  },
+  "outfit": {
+   "top": {
+    "color": "#b3daf6",
+    "sleeves": "long",
+    "style": "cloud",
+    "accent": "#ffffff"
+   },
+   "bottom": {
+    "color": "#b3daf6",
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#b3daf6"
+   }
+  },
+  "hands": "box",
+  "accessories": [
+   {
+    "type": "pacifier"
+   }
+  ],
+  "vehicle": {
+   "prop": "stroller",
+   "opts": {
+    "scale": 0.85,
+    "hoodScale": [
+     1.0,
+     2.4,
+     1.8
+    ],
+    "hoodTilt": 0.2
+   },
+   "sink": -0.02
+  },
+  "motion": {
+   "energy": 0.4,
+   "posture": 0
+  }
+ },
+ "KEVIN": {
+  "id": "KEVIN",
+  "name": "Kevin",
+  "skin": "#e9b98f",
+  "body": {
+   "build": "classic_child",
+   "head": "block",
+   "neck": false,
+   "bigHead": 0.95
+  },
+  "face": {
+   "style": "dynamic",
+   "browColor": "#3a2214",
+   "eyeColor": "#1a1210",
+   "freckles": true,
+   "eyeSpacing": 0.24,
+   "eyeSize": 0.135,
+   "eyeY": 0.5,
+   "mouthY": 0.72,
+   "mouthWidth": 0.18,
+   "eyeAspect": 0.85,
+   "eyeOutline": "rgba(120,70,50,0.5)",
+   "nose": "none"
+  },
+  "hair": {
+   "style": "bowl",
+   "color": "#e4702a",
+   "fringeLen": 0.36,
+   "clumps": 5,
+   "ribs": 9,
+   "ribDepth": 0.2
+  },
+  "outfit": {
+   "top": {
+    "color": "#f2ece6",
+    "pattern": "stripes",
+    "patternColor": "#c8343a",
+    "density": 8,
+    "sleeves": "long",
+    "buttons": 5
+   },
+   "bottom": {
+    "color": "#f2ece6",
+    "pattern": "stripes",
+    "patternColor": "#c8343a",
+    "density": 8,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#a9c8ee",
+    "sole": "#a9c8ee"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.7,
+   "posture": 0
+  }
+ },
+ "P1": {
+  "id": "P1",
+  "name": "shot 18 pyjama kid",
+  "skin": "#f0c09a",
+  "body": {
+   "build": "classic_child",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#3a2416"
+  },
+  "hair": {
+   "style": "messy",
+   "color": "#6a3d22"
+  },
+  "outfit": {
+   "top": {
+    "color": "#e2b52c",
+    "pattern": "dots",
+    "patternColor": "#fff4c8",
+    "density": 6,
+    "sleeves": "long",
+    "buttons": 4
+   },
+   "bottom": {
+    "color": "#e2b52c",
+    "pattern": "dots",
+    "patternColor": "#fff4c8",
+    "density": 6,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#a7abb4"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "P2": {
+  "id": "P2",
+  "name": "shot 18 pyjama kid",
+  "skin": "#6a4128",
+  "body": {
+   "build": "classic_child",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#3a2416"
+  },
+  "hair": {
+   "style": "crop",
+   "color": "#1a1210"
+  },
+  "outfit": {
+   "top": {
+    "color": "#2a9a9c",
+    "pattern": "vstripes",
+    "patternColor": "#cfeef0",
+    "density": 7,
+    "sleeves": "long",
+    "buttons": 4
+   },
+   "bottom": {
+    "color": "#2a9a9c",
+    "pattern": "vstripes",
+    "patternColor": "#cfeef0",
+    "density": 7,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#a7abb4"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "P3": {
+  "id": "P3",
+  "name": "shot 18 pyjama kid",
+  "skin": "#f3c8a6",
+  "body": {
+   "build": "classic_child",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#3a2416"
+  },
+  "hair": {
+   "style": "long",
+   "color": "#d2401e"
+  },
+  "outfit": {
+   "top": {
+    "color": "#ec8fbf",
+    "pattern": "dots",
+    "patternColor": "#ffe3f0",
+    "density": 6,
+    "sleeves": "long",
+    "buttons": 4
+   },
+   "bottom": {
+    "color": "#ec8fbf",
+    "pattern": "dots",
+    "patternColor": "#ffe3f0",
+    "density": 6,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#a7abb4"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "P4": {
+  "id": "P4",
+  "name": "shot 18 pyjama kid",
+  "skin": "#c98e66",
+  "body": {
+   "build": "classic_child",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#3a2416"
+  },
+  "hair": {
+   "style": "bun",
+   "color": "#1a1210"
+  },
+  "outfit": {
+   "top": {
+    "color": "#c9c6c4",
+    "pattern": "dots",
+    "patternColor": "#6e6a6a",
+    "density": 6,
+    "sleeves": "long",
+    "buttons": 4
+   },
+   "bottom": {
+    "color": "#c9c6c4",
+    "pattern": "dots",
+    "patternColor": "#6e6a6a",
+    "density": 6,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#a7abb4"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "P5": {
+  "id": "P5",
+  "name": "shot 18 pyjama kid",
+  "skin": "#5a3a26",
+  "body": {
+   "build": "classic_child",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#3a2416"
+  },
+  "hair": {
+   "style": "crop",
+   "color": "#1a1210"
+  },
+  "outfit": {
+   "top": {
+    "color": "#eeeeee",
+    "pattern": "dots",
+    "patternColor": "#9aa0aa",
+    "density": 6,
+    "sleeves": "long",
+    "buttons": 4
+   },
+   "bottom": {
+    "color": "#eeeeee",
+    "pattern": "dots",
+    "patternColor": "#9aa0aa",
+    "density": 6,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#a7abb4"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "P6": {
+  "id": "P6",
+  "name": "shot 18 pyjama kid",
+  "skin": "#f6cfa8",
+  "body": {
+   "build": "classic_child",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#b0803a"
+  },
+  "hair": {
+   "style": "messy",
+   "color": "#e8c070"
+  },
+  "outfit": {
+   "top": {
+    "color": "#e8772a",
+    "pattern": "dots",
+    "patternColor": "#ffe2c4",
+    "density": 6,
+    "sleeves": "long",
+    "buttons": 4
+   },
+   "bottom": {
+    "color": "#e8772a",
+    "pattern": "dots",
+    "patternColor": "#ffe2c4",
+    "density": 6,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#a7abb4"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "DAD": {
+  "id": "DAD",
+  "name": "Dad",
+  "skin": "#d6a176",
+  "body": {
+   "build": "broad",
+   "head": "block",
+   "neck": true,
+   "dims": {
+    "torsoW": 1.15,
+    "armW": 0.36,
+    "torsoD": 0.42,
+    "torsoH": 0.9
+   }
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#2a1c14"
+  },
+  "hair": {
+   "style": "messy",
+   "color": "#2a1c14"
+  },
+  "facialHair": {
+   "style": "beard",
+   "color": "#2a1c14"
+  },
+  "outfit": {
+   "top": {
+    "color": "#3a4a3e",
+    "pattern": "plaid",
+    "patternColor": "#161e1a",
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#3a4256",
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#2a2a2a"
+   }
+  },
+  "hands": "fingers",
+  "motion": {
+   "energy": 1.0,
+   "posture": 0
+  }
+ },
+ "CAMPT": {
+  "id": "CAMPT",
+  "name": "Camp teal kid",
+  "skin": "#5e3a26",
+  "body": {
+   "build": "classic_child",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#3a2416"
+  },
+  "hair": {
+   "style": "curl",
+   "color": "#141010"
+  },
+  "outfit": {
+   "top": {
+    "color": "#9fd8d4",
+    "pattern": "none",
+    "patternColor": "#9fd8d4",
+    "density": 7,
+    "sleeves": "long",
+    "buttons": 4
+   },
+   "bottom": {
+    "color": "#9fd8d4",
+    "pattern": "none",
+    "patternColor": "#9fd8d4",
+    "density": 7,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#a7abb4"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "PUFFS": {
+  "id": "PUFFS",
+  "name": "shot 31 afro-puff girl",
+  "skin": "#6e4128",
+  "body": {
+   "build": "classic_child",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#1a1210",
+   "lashes": true
+  },
+  "hair": {
+   "style": "puffs",
+   "color": "#16100e",
+   "puff": 0.21,
+   "tie": "#e8b830"
+  },
+  "outfit": {
+   "top": {
+    "color": "#9a86dc",
+    "pattern": "stars",
+    "patternColor": "#f6d860",
+    "density": 5,
+    "sleeves": "long",
+    "buttons": 4
+   },
+   "bottom": {
+    "color": "#9a86dc",
+    "pattern": "stars",
+    "patternColor": "#f6d860",
+    "density": 5,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#f4b6c8",
+    "sole": "#f4b6c8"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "GLASSES": {
+  "id": "GLASSES",
+  "name": "shot 31 glasses kid",
+  "skin": "#f0c8a0",
+  "body": {
+   "build": "classic_child",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#b89048"
+  },
+  "hair": {
+   "style": "side_part",
+   "color": "#e8c878"
+  },
+  "outfit": {
+   "top": {
+    "color": "#3c8a4a",
+    "pattern": "dots",
+    "patternColor": "#e8e070",
+    "density": 6,
+    "sleeves": "long",
+    "buttons": 4
+   },
+   "bottom": {
+    "color": "#3c8a4a",
+    "pattern": "dots",
+    "patternColor": "#e8e070",
+    "density": 6,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#e8e8ec"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  },
+  "accessories": [
+   {
+    "type": "glasses",
+    "color": "#2a2a2a"
+   }
+  ]
+ },
+ "DAD33": {
+  "id": "DAD33",
+  "name": "Dad (classic blocks, shot 33)",
+  "skin": "#d6a176",
+  "body": {
+   "build": "classic_adult",
+   "head": "block",
+   "neck": false,
+   "dims": {
+    "torsoW": 0.44,
+    "torsoD": 0.26,
+    "armW": 0.17,
+    "legW": 0.2,
+    "legUp": 0.27,
+    "legLo": 0.25,
+    "armUp": 0.3,
+    "armLo": 0.26
+   }
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#2a1c14"
+  },
+  "hair": {
+   "style": "messy",
+   "color": "#2a1c14"
+  },
+  "facialHair": {
+   "style": "beard",
+   "color": "#2a1c14"
+  },
+  "outfit": {
+   "top": {
+    "color": "#3a4a3e",
+    "pattern": "plaid",
+    "patternColor": "#161e1a",
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#a8a8ac",
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#6a4024"
+   }
+  },
+  "hands": "fingers",
+  "motion": {
+   "energy": 1.0,
+   "posture": 0
+  }
+ },
+ "MOM33": {
+  "id": "MOM33",
+  "name": "Mom (classic blocks, shot 33)",
+  "skin": "#f1c48f",
+  "body": {
+   "build": "classic_adult",
+   "head": "block",
+   "neck": false,
+   "dims": {
+    "torsoW": 0.44,
+    "torsoD": 0.26,
+    "armW": 0.17,
+    "legW": 0.2,
+    "legUp": 0.27,
+    "legLo": 0.25,
+    "armUp": 0.3,
+    "armLo": 0.26
+   }
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#6b3d22"
+  },
+  "hair": {
+   "style": "long",
+   "color": "#7a4122",
+   "part": "center"
+  },
+  "outfit": {
+   "top": {
+    "color": "#e7b9c8",
+    "pattern": "knit",
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#6a7486",
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#f4f4f4"
+   }
+  },
+  "hands": "fingers",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "ZOE": {
+  "id": "ZOE",
+  "name": "Zoe (shot 34: lavender moon pyjamas, bunny slippers)",
+  "skin": "#8c5a3a",
+  "body": {
+   "build": "classic_child",
+   "head": "block",
+   "neck": false,
+   "dims": {
+    "legUp": 0.36,
+    "legLo": 0.33,
+    "bigHead": 1.05
+   }
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#1a1210",
+   "lashes": true
+  },
+  "hair": {
+   "style": "puffs",
+   "color": "#16100e",
+   "puff": 0.21,
+   "tie": "#e8b830",
+   "puffX": 0.62,
+   "puffY": 0.55
+  },
+  "outfit": {
+   "top": {
+    "color": "#a892e4",
+    "pattern": "moons",
+    "patternColor": "#e8c050",
+    "density": 5,
+    "sleeves": "long",
+    "buttons": 4
+   },
+   "bottom": {
+    "color": "#a892e4",
+    "pattern": "moons",
+    "patternColor": "#e8c050",
+    "density": 5,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#f2b8cc",
+    "sole": "#f2b8cc",
+    "style": "bunny",
+    "inner": "#e8869e"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "SILDAD": {
+  "id": "SILDAD",
+  "name": "DAD33 silhouette behind the curtain (shot 35)",
+  "skin": "#2e2232",
+  "body": {
+   "build": "classic_adult",
+   "head": "block",
+   "neck": false,
+   "dims": {
+    "torsoW": 0.44,
+    "torsoD": 0.26,
+    "armW": 0.17,
+    "legW": 0.2,
+    "legUp": 0.27,
+    "legLo": 0.25,
+    "armUp": 0.3,
+    "armLo": 0.26
+   }
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#2e2232"
+  },
+  "hair": {
+   "style": "messy",
+   "color": "#2e2232"
+  },
+  "facialHair": {
+   "style": "beard",
+   "color": "#2a1c14"
+  },
+  "outfit": {
+   "top": {
+    "color": "#2e2232",
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#2e2232",
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#2e2232",
+    "sole": "#2e2232"
+   }
+  },
+  "hands": "fingers",
+  "motion": {
+   "energy": 1.0,
+   "posture": 0
+  }
+ },
+ "SILMOM": {
+  "id": "SILMOM",
+  "name": "MOM33 silhouette behind the curtain (shot 35)",
+  "skin": "#2e2232",
+  "body": {
+   "build": "classic_adult",
+   "head": "block",
+   "neck": false,
+   "dims": {
+    "torsoW": 0.44,
+    "torsoD": 0.26,
+    "armW": 0.17,
+    "legW": 0.2,
+    "legUp": 0.27,
+    "legLo": 0.25,
+    "armUp": 0.3,
+    "armLo": 0.26
+   }
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#2e2232"
+  },
+  "hair": {
+   "style": "long",
+   "color": "#2e2232",
+   "part": "center"
+  },
+  "outfit": {
+   "top": {
+    "color": "#2e2232",
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#2e2232",
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#2e2232",
+    "sole": "#2e2232"
+   }
+  },
+  "hands": "fingers",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "JACK36": {
+  "id": "JACK36",
+  "name": "Jack, shot 36 close-up (spiky blond, round wire glasses, gamepad pyjamas)",
+  "skin": "#f0c8a0",
+  "body": {
+   "build": "classic_child",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#2a2018",
+   "eyeSpacing": 0.17,
+   "eyeSize": 0.12,
+   "browThickness": 0.034
+  },
+  "hair": {
+   "style": "messy",
+   "color": "#dcb460",
+   "sweep": 0.35,
+   "tuft": "spike"
+  },
+  "outfit": {
+   "top": {
+    "color": "#357a40",
+    "pattern": "gamepads",
+    "patternColor": "#1f3d26",
+    "density": 4,
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#357a40",
+    "pattern": "gamepads",
+    "patternColor": "#1f3d26",
+    "density": 4,
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#e8e8ec"
+   }
+  },
+  "hands": "fingers",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  },
+  "accessories": [
+   {
+    "type": "glasses",
+    "color": "#151515",
+    "size": 0.185,
+    "spacing": 0.235,
+    "round": true,
+    "wire": 0.008
+   }
+  ]
+ },
+ "KIDDAY": {
+  "id": "KIDDAY",
+  "name": "Narrator kid, day clothes (shots 38-39: teal open jacket, white tee, navy jeans)",
+  "skin": "#e8b080",
+  "body": {
+   "build": "classic_child",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#3a2416"
+  },
+  "hair": {
+   "style": "messy",
+   "color": "#553626",
+   "sweep": 0.35,
+   "fringeLen": 0.5,
+   "fringeN": 5,
+   "fringeW": 0.6
+  },
+  "outfit": {
+   "top": {
+    "color": "#1a5a66",
+    "style": "cardigan",
+    "inner": "#f2f2ee",
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#26304c",
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#2a2a30"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "MOMDAY": {
+  "id": "MOMDAY",
+  "name": "Mom, daylight (shot 38: salmon-pink knit, chestnut hair)",
+  "skin": "#f1c48f",
+  "body": {
+   "build": "classic_adult",
+   "head": "block",
+   "neck": false,
+   "dims": {
+    "torsoW": 0.44,
+    "torsoD": 0.26,
+    "armW": 0.17,
+    "legW": 0.2,
+    "legUp": 0.27,
+    "legLo": 0.25,
+    "armUp": 0.3,
+    "armLo": 0.26
+   }
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#6b3d22"
+  },
+  "hair": {
+   "style": "long",
+   "color": "#8a4420",
+   "part": "center"
+  },
+  "outfit": {
+   "top": {
+    "color": "#dc9e98",
+    "pattern": "knit",
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#6a7486",
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#f4f4f4"
+   }
+  },
+  "hands": "fingers",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "DADDAY": {
+  "id": "DADDAY",
+  "name": "Dad, garden (shot 39: broader build, same plaid)",
+  "skin": "#d6a176",
+  "body": {
+   "build": "classic_adult",
+   "head": "block",
+   "neck": false,
+   "dims": {
+    "torsoW": 0.55,
+    "torsoD": 0.299,
+    "armW": 0.196,
+    "legW": 0.26,
+    "legUp": 0.27,
+    "legLo": 0.25,
+    "armUp": 0.3,
+    "armLo": 0.26
+   }
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#2a1c14"
+  },
+  "hair": {
+   "style": "messy",
+   "color": "#2a1c14"
+  },
+  "facialHair": {
+   "style": "beard",
+   "color": "#2a1c14"
+  },
+  "outfit": {
+   "top": {
+    "color": "#8a9884",
+    "pattern": "plaid",
+    "patternColor": "#46523f",
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#b4b2b2",
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#6a4024"
+   }
+  },
+  "hands": "fingers",
+  "motion": {
+   "energy": 1.0,
+   "posture": 0
+  }
+ },
+ "KIDYARD": {
+  "id": "KIDYARD",
+  "name": "Narrator kid, sunlit garden (shot 39: brighter teal jacket)",
+  "skin": "#e8b080",
+  "body": {
+   "build": "classic_child",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#3a2416"
+  },
+  "hair": {
+   "style": "messy",
+   "color": "#553626",
+   "sweep": 0.35,
+   "fringeLen": 0.5,
+   "fringeN": 5,
+   "fringeW": 0.6
+  },
+  "outfit": {
+   "top": {
+    "color": "#2c8a96",
+    "style": "cardigan",
+    "inner": "#f2f2ee",
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#26304c",
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#2a2a30"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ },
+ "NEIGHBOR": {
+  "id": "NEIGHBOR",
+  "name": "Neighbour (shot 40: bald, brown moustache, red polo, khakis, a white mug)",
+  "skin": "#d6a176",
+  "body": {
+   "build": "classic_adult",
+   "head": "block",
+   "neck": false,
+   "dims": {
+    "torsoW": 0.52,
+    "torsoD": 0.3,
+    "armW": 0.19,
+    "legW": 0.24,
+    "legUp": 0.27,
+    "legLo": 0.25,
+    "armUp": 0.3,
+    "armLo": 0.26
+   }
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#2a1c14"
+  },
+  "hair": {
+   "style": "bald"
+  },
+  "facialHair": {
+   "style": "handlebar",
+   "color": "#9a5a28",
+   "size": 1.1
+  },
+  "outfit": {
+   "top": {
+    "color": "#e4342c",
+    "style": "collar",
+    "sleeves": "short"
+   },
+   "bottom": {
+    "color": "#d8c49a",
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#6a4428"
+   }
+  },
+  "hands": "fingers",
+  "motion": {
+   "energy": 1.0,
+   "posture": 0
+  }
+ },
+ "KIDCU": {
+  "id": "KIDCU",
+  "name": "Narrator kid, garden close-up (shot 41: deeper teal in the shade of the adults)",
+  "skin": "#e8b080",
+  "body": {
+   "build": "classic_child",
+   "head": "block",
+   "neck": false
+  },
+  "face": {
+   "style": "classic",
+   "browColor": "#3a2416"
+  },
+  "hair": {
+   "style": "messy",
+   "color": "#553626",
+   "sweep": 0.35,
+   "fringeLen": 0.5,
+   "fringeN": 5,
+   "fringeW": 0.6
+  },
+  "outfit": {
+   "top": {
+    "color": "#1d6670",
+    "style": "cardigan",
+    "inner": "#dcdcd8",
+    "sleeves": "long"
+   },
+   "bottom": {
+    "color": "#26304c",
+    "style": "pants"
+   },
+   "shoes": {
+    "color": "#2a2a30"
+   }
+  },
+  "hands": "box",
+  "motion": {
+   "energy": 0.9,
+   "posture": 0
+  }
+ }
+}
