@@ -1,0 +1,18 @@
+{
+ "_doc": "Character bible defaults (15 Dec, spec 7): what each archetype is like and how it talks, so every story writes them the same way. A named character's own page (characters/<ID>.json) starts from these and can override any field. speech.max_words = the longest line this character should say; vocabulary 'kid' flags adult words, 'adult' flags kid slang; voice_id stays empty until Sameer picks voices.",
+ "BOY":        {"personality": ["curious", "honest to a fault", "quick to panic"], "speech": {"max_words": 9, "vocabulary": "kid", "contractions": true, "tics": ["Mom!", "But"]}, "signature": ["shock", "sad", "ask"]},
+ "GIRL":       {"personality": ["sharp", "brave", "a little bossy"], "speech": {"max_words": 9, "vocabulary": "kid", "contractions": true, "tics": []}, "signature": ["think", "argue", "celebrate"]},
+ "SCHOOLKID":  {"personality": ["eager", "nervous", "kind"], "speech": {"max_words": 9, "vocabulary": "kid", "contractions": true, "tics": []}, "signature": ["wave", "scared", "nod"]},
+ "TEEN_BOY":   {"personality": ["too cool", "secretly soft", "lazy"], "speech": {"max_words": 10, "vocabulary": "teen", "contractions": true, "tics": ["bro"]}, "signature": ["refuse", "phone", "laugh"]},
+ "TEEN_GIRL":  {"personality": ["witty", "loyal", "dramatic"], "speech": {"max_words": 10, "vocabulary": "teen", "contractions": true, "tics": []}, "signature": ["argue", "laugh", "phone"]},
+ "BULLY":      {"personality": ["loud", "insecure", "hungry for an audience"], "speech": {"max_words": 8, "vocabulary": "teen", "contractions": true, "tics": []}, "signature": ["argue", "laugh", "refuse"]},
+ "MOM":        {"personality": ["strict on the surface", "proud underneath", "always one step ahead"], "speech": {"max_words": 10, "vocabulary": "adult", "contractions": true, "tics": []}, "signature": ["scold", "comfort", "hug"]},
+ "DAD":        {"personality": ["easygoing", "bad jokes", "protective"], "speech": {"max_words": 10, "vocabulary": "adult", "contractions": true, "tics": []}, "signature": ["laugh", "talk", "high_five"]},
+ "GRANDMA":    {"personality": ["warm", "sees everything", "sly"], "speech": {"max_words": 10, "vocabulary": "adult", "contractions": true, "tics": ["beta"]}, "signature": ["comfort", "laugh", "give"]},
+ "GRANDPA":    {"personality": ["slow to speak", "stubborn", "funny without trying"], "speech": {"max_words": 9, "vocabulary": "adult", "contractions": true, "tics": []}, "signature": ["think", "nod", "refuse"]},
+ "TEACHER":    {"personality": ["firm", "fair", "tired of excuses"], "speech": {"max_words": 10, "vocabulary": "adult", "contractions": true, "tics": []}, "signature": ["ask", "scold", "say"]},
+ "SHOPKEEPER": {"personality": ["chatty", "suspicious of kids", "generous in the end"], "speech": {"max_words": 10, "vocabulary": "adult", "contractions": true, "tics": []}, "signature": ["talk", "refuse", "give"]},
+ "POLICE":     {"personality": ["calm", "by the book", "kind to kids"], "speech": {"max_words": 10, "vocabulary": "adult", "contractions": true, "tics": []}, "signature": ["ask", "talk", "nod"]},
+ "DOCTOR":     {"personality": ["gentle", "precise", "reassuring"], "speech": {"max_words": 10, "vocabulary": "adult", "contractions": true, "tics": []}, "signature": ["talk", "comfort", "nod"]},
+ "BIG_MAN":    {"personality": ["intimidating at first", "soft-hearted", "few words"], "speech": {"max_words": 7, "vocabulary": "adult", "contractions": true, "tics": []}, "signature": ["cross_arms", "nod", "laugh"]}
+}

@@ -1,0 +1,205 @@
+[
+ {
+  "start": 0.1,
+  "end": 0.85,
+  "text": "My lunchbox is",
+  "highlight": [
+   "lunchbox"
+  ],
+  "style": "dialogue",
+  "times": [
+   0.1,
+   0.3,
+   0.7
+  ]
+ },
+ {
+  "start": 0.85,
+  "end": 1.83,
+  "text": "gone",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   0.88
+  ]
+ },
+ {
+  "start": 1.83,
+  "end": 2.36,
+  "text": "Again!",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   1.86
+  ]
+ },
+ {
+  "start": 3.179,
+  "end": 3.809,
+  "text": "Did you check",
+  "highlight": [
+   "check"
+  ],
+  "style": "dialogue",
+  "times": [
+   3.179,
+   3.399,
+   3.599
+  ]
+ },
+ {
+  "start": 3.809,
+  "end": 4.599,
+  "text": "your bag?",
+  "highlight": [
+   "bag"
+  ],
+  "style": "dialogue",
+  "times": [
+   3.839,
+   4.079
+  ]
+ },
+ {
+  "start": 5.513,
+  "end": 6.783,
+  "text": "Twice",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   5.513
+  ]
+ },
+ {
+  "start": 6.783,
+  "end": 7.203,
+  "text": "Every day this",
+  "highlight": [
+   "every"
+  ],
+  "style": "dialogue",
+  "times": [
+   6.813,
+   6.913,
+   7.073
+  ]
+ },
+ {
+  "start": 7.203,
+  "end": 7.693,
+  "text": "week",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   7.233
+  ]
+ },
+ {
+  "start": 9.627,
+  "end": 10.137,
+  "text": "You sit right",
+  "highlight": [
+   "right"
+  ],
+  "style": "dialogue",
+  "times": [
+   9.627,
+   9.827,
+   9.967
+  ]
+ },
+ {
+  "start": 10.137,
+  "end": 10.907,
+  "text": "behind me",
+  "highlight": [
+   "behind"
+  ],
+  "style": "dialogue",
+  "times": [
+   10.167,
+   10.427
+  ]
+ },
+ {
+  "start": 11.601,
+  "end": 12.031,
+  "text": "Why would I",
+  "highlight": [
+   "why"
+  ],
+  "style": "dialogue",
+  "times": [
+   11.601,
+   11.801,
+   11.921
+  ]
+ },
+ {
+  "start": 12.031,
+  "end": 12.581,
+  "text": "want it?",
+  "highlight": [
+   "want"
+  ],
+  "style": "dialogue",
+  "times": [
+   12.061,
+   12.221
+  ]
+ },
+ {
+  "start": 13.27,
+  "end": 14.0,
+  "text": "But Arjun kept",
+  "highlight": [
+   "arjun"
+  ],
+  "style": "story_pop",
+  "times": [
+   13.27,
+   13.53,
+   13.83
+  ]
+ },
+ {
+  "start": 14.0,
+  "end": 15.05,
+  "text": "checking his bag",
+  "highlight": [
+   "checking"
+  ],
+  "style": "story_pop",
+  "times": [
+   14.03,
+   14.35,
+   14.57
+  ]
+ },
+ {
+  "start": 15.879,
+  "end": 17.469,
+  "text": "Her lunchbox",
+  "highlight": [
+   "lunchbox"
+  ],
+  "style": "story_pop",
+  "times": [
+   15.879,
+   16.079
+  ]
+ },
+ {
+  "start": 17.469,
+  "end": 18.139,
+  "text": "Right there!",
+  "highlight": [
+   "right"
+  ],
+  "style": "story_pop",
+  "times": [
+   17.499,
+   17.659
+  ]
+ }
+]

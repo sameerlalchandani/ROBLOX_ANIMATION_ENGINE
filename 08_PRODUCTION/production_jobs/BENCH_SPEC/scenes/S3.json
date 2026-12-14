@@ -1,0 +1,1079 @@
+{
+ "id": "BENCH_SPEC_S3",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 11.609,
+ "world": {
+  "template": "city_street",
+  "lighting": "day",
+  "seed": 7,
+  "traffic": {
+   "z": -4.3,
+   "lane_gap": -2.4,
+   "x": [
+    -40,
+    40
+   ],
+   "every": 5,
+   "speed": 7,
+   "_doc": "15 Dec: toy cars both ways along the road behind the pavement (compiler)"
+  },
+  "wind": {
+   "dir": 70,
+   "strength": 1
+  },
+  "extras": [
+   {
+    "prop": "toyCar",
+    "args": [
+     {
+      "seed": 3
+     }
+    ],
+    "name": "car_0",
+    "stride": 0.55,
+    "path": [
+     {
+      "t": -2.599,
+      "at": [
+       -40,
+       0,
+       -4.3
+      ],
+      "facing": 90
+     },
+     {
+      "t": 8.83,
+      "at": [
+       40,
+       0,
+       -4.3
+      ],
+      "facing": 90
+     }
+    ]
+   },
+   {
+    "prop": "toyCar",
+    "args": [
+     {
+      "seed": 4
+     }
+    ],
+    "name": "car_1",
+    "stride": 0.55,
+    "path": [
+     {
+      "t": 1.721,
+      "at": [
+       40,
+       0,
+       -6.699999999999999
+      ],
+      "facing": -90
+     },
+     {
+      "t": 13.15,
+      "at": [
+       -40,
+       0,
+       -6.699999999999999
+      ],
+      "facing": -90
+     }
+    ]
+   },
+   {
+    "prop": "toyCar",
+    "args": [
+     {
+      "seed": 5
+     }
+    ],
+    "name": "car_2",
+    "stride": 0.55,
+    "path": [
+     {
+      "t": 7.443,
+      "at": [
+       -40,
+       0,
+       -4.3
+      ],
+      "facing": 90
+     },
+     {
+      "t": 18.872,
+      "at": [
+       40,
+       0,
+       -4.3
+      ],
+      "facing": 90
+     }
+    ]
+   }
+  ]
+ },
+ "grade": {
+  "saturation": 0.04,
+  "contrast": 0.06,
+  "exposure": 1,
+  "vignette": 0.25,
+  "tint": [
+   1,
+   1,
+   0.99
+  ]
+ },
+ "characters": [
+  {
+   "id": "ARJUN",
+   "name": "boy, ~10",
+   "skin": "#c08654",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3b2a1f"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#3b2a1f",
+    "sweep": 0.45,
+    "fringeLen": 0.55,
+    "fringeN": 6,
+    "fringeW": 0.6
+   },
+   "outfit": {
+    "top": {
+     "color": "#e8b030",
+     "sleeves": "short"
+    },
+    "bottom": {
+     "color": "#3a5a8a",
+     "style": "shorts"
+    },
+    "shoes": {
+     "color": "#d8403a"
+    }
+   },
+   "facialHair": null,
+   "accessories": null,
+   "motion": {
+    "energy": 1.15,
+    "posture": 0
+   },
+   "stage": {
+    "scale": 0.92
+   },
+   "tags": [
+    "kid",
+    "hero"
+   ]
+  },
+  {
+   "id": "DAD",
+   "name": "dad, 30s",
+   "skin": "#c08654",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.55,
+     "torsoD": 0.299,
+     "armW": 0.196,
+     "legW": 0.26,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#2a1c14"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#2a1c14",
+    "volume": 0.8,
+    "fringeLen": 0.35,
+    "sweep": 0.25
+   },
+   "facialHair": {
+    "style": "beard",
+    "color": "#2a1c14"
+   },
+   "outfit": {
+    "top": {
+     "color": "#8a9884",
+     "pattern": "plaid",
+     "patternColor": "#46523f",
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#3a3e4a",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#3a2a20"
+    }
+   },
+   "accessories": null,
+   "motion": {
+    "energy": 1,
+    "posture": 0
+   },
+   "stage": {
+    "scale": 1.2
+   },
+   "tags": [
+    "adult",
+    "parent"
+   ]
+  }
+ ],
+ "performance": {
+  "ARJUN": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      -0.5,
+      0.16,
+      0.5
+     ],
+     "facing": 49.7
+    },
+    {
+     "t": 3.011,
+     "at": [
+      -0.5,
+      0.16,
+      0.5
+     ],
+     "facing": 49.7
+    },
+    {
+     "t": 5.83,
+     "at": [
+      -0.5,
+      0.16,
+      0.5
+     ],
+     "facing": 49.7
+    },
+    {
+     "t": 9.209,
+     "at": [
+      -0.5,
+      0.16,
+      0.5
+     ],
+     "facing": 14.9
+    }
+   ],
+   "face": [
+    {
+     "t": 3.011,
+     "expr": "confused",
+     "intensity": 1,
+     "dur": 0.22
+    },
+    {
+     "t": 9.209,
+     "expr": "excited",
+     "intensity": 1,
+     "dur": 0.22
+    }
+   ],
+   "actions": [
+    {
+     "start": 3.211,
+     "end": 5.83,
+     "clip": "open_palms",
+     "params": {},
+     "anticipate": false,
+     "weight": 1
+    },
+    {
+     "start": 9.359,
+     "end": 11.209,
+     "clip": "celebrate",
+     "params": {},
+     "anticipate": false,
+     "weight": 1
+    }
+   ],
+   "gaze": [
+    {
+     "t": 3.011,
+     "target": "DAD"
+    },
+    {
+     "t": 5.83,
+     "target": "DAD"
+    }
+   ],
+   "sit": [],
+   "baseExpression": "neutral",
+   "scale": [
+    {
+     "t": 0,
+     "s": 0.92,
+     "dur": 0
+    }
+   ]
+  },
+  "DAD": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      1,
+      0.16,
+      0.25
+     ],
+     "facing": -40.3
+    },
+    {
+     "t": 3.011,
+     "at": [
+      1,
+      0.16,
+      0.25
+     ],
+     "facing": -40.3
+    },
+    {
+     "t": 5.83,
+     "at": [
+      1,
+      0.16,
+      0.25
+     ],
+     "facing": -40.3
+    }
+   ],
+   "face": [
+    {
+     "t": 3.011,
+     "expr": "thinking",
+     "intensity": 1,
+     "dur": 0.22
+    },
+    {
+     "t": 5.83,
+     "expr": "smile",
+     "intensity": 1,
+     "dur": 0.22
+    }
+   ],
+   "actions": [],
+   "gaze": [
+    {
+     "t": 3.011,
+     "target": "ARJUN"
+    },
+    {
+     "t": 5.83,
+     "target": "ARJUN"
+    }
+   ],
+   "sit": [],
+   "baseExpression": "neutral",
+   "scale": [
+    {
+     "t": 0,
+     "s": 1.2,
+     "dur": 0
+    }
+   ]
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "ARJUN",
+   "addressee": "DAD",
+   "start": 3.011,
+   "end": 5.56,
+   "text": "Dad? What are you doing here?",
+   "words": [
+    {
+     "w": "Dad?",
+     "s": 3.011,
+     "e": 3.311,
+     "stress": true
+    },
+    {
+     "w": "What",
+     "s": 3.991,
+     "e": 4.171,
+     "stress": false
+    },
+    {
+     "w": "are",
+     "s": 4.171,
+     "e": 4.291,
+     "stress": false
+    },
+    {
+     "w": "you",
+     "s": 4.291,
+     "e": 4.431,
+     "stress": false
+    },
+    {
+     "w": "doing",
+     "s": 4.431,
+     "e": 4.631,
+     "stress": false
+    },
+    {
+     "w": "here?",
+     "s": 4.631,
+     "e": 4.891,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 3.011,
+     "v": "L"
+    },
+    {
+     "t": 3.111,
+     "v": "A"
+    },
+    {
+     "t": 3.211,
+     "v": "L"
+    },
+    {
+     "t": 3.331,
+     "v": "rest"
+    },
+    {
+     "t": 3.991,
+     "v": "U"
+    },
+    {
+     "t": 4.051,
+     "v": "A"
+    },
+    {
+     "t": 4.111,
+     "v": "L"
+    },
+    {
+     "t": 4.171,
+     "v": "A"
+    },
+    {
+     "t": 4.226,
+     "v": "O"
+    },
+    {
+     "t": 4.291,
+     "v": "A"
+    },
+    {
+     "t": 4.401,
+     "v": "U"
+    },
+    {
+     "t": 4.486,
+     "v": "O"
+    },
+    {
+     "t": 4.596,
+     "v": "E"
+    },
+    {
+     "t": 4.718,
+     "v": "O"
+    },
+    {
+     "t": 4.804,
+     "v": "E"
+    },
+    {
+     "t": 4.911,
+     "v": "rest"
+    }
+   ],
+   "gesture_intensity": 0.8,
+   "no_hands": false
+  },
+  {
+   "speaker": "DAD",
+   "addressee": "ARJUN",
+   "start": 5.83,
+   "end": 8.939,
+   "text": "I drew that map. For you.",
+   "words": [
+    {
+     "w": "I",
+     "s": 5.83,
+     "e": 6.05,
+     "stress": false
+    },
+    {
+     "w": "drew",
+     "s": 6.05,
+     "e": 6.23,
+     "stress": false
+    },
+    {
+     "w": "that",
+     "s": 6.23,
+     "e": 6.47,
+     "stress": false
+    },
+    {
+     "w": "map.",
+     "s": 6.47,
+     "e": 6.87,
+     "stress": false
+    },
+    {
+     "w": "For",
+     "s": 7.69,
+     "e": 7.89,
+     "stress": false
+    },
+    {
+     "w": "you.",
+     "s": 7.89,
+     "e": 8.13,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 5.83,
+     "v": "I"
+    },
+    {
+     "t": 6.05,
+     "v": "L"
+    },
+    {
+     "t": 6.105,
+     "v": "O"
+    },
+    {
+     "t": 6.215,
+     "v": "U"
+    },
+    {
+     "t": 6.31,
+     "v": "A"
+    },
+    {
+     "t": 6.39,
+     "v": "L"
+    },
+    {
+     "t": 6.47,
+     "v": "M"
+    },
+    {
+     "t": 6.603,
+     "v": "A"
+    },
+    {
+     "t": 6.737,
+     "v": "M"
+    },
+    {
+     "t": 6.89,
+     "v": "rest"
+    },
+    {
+     "t": 7.69,
+     "v": "F"
+    },
+    {
+     "t": 7.79,
+     "v": "O"
+    },
+    {
+     "t": 7.89,
+     "v": "I"
+    },
+    {
+     "t": 7.97,
+     "v": "A"
+    },
+    {
+     "t": 8.05,
+     "v": "U"
+    },
+    {
+     "t": 8.15,
+     "v": "rest"
+    }
+   ],
+   "gesture_intensity": 0.8,
+   "no_hands": false
+  },
+  {
+   "speaker": "ARJUN",
+   "addressee": null,
+   "start": 9.209,
+   "end": 10.608,
+   "text": "Best dad ever!",
+   "words": [
+    {
+     "w": "Best",
+     "s": 9.209,
+     "e": 9.449,
+     "stress": false
+    },
+    {
+     "w": "dad",
+     "s": 9.449,
+     "e": 9.689,
+     "stress": false
+    },
+    {
+     "w": "ever!",
+     "s": 9.689,
+     "e": 9.949,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 9.209,
+     "v": "M"
+    },
+    {
+     "t": 9.269,
+     "v": "E"
+    },
+    {
+     "t": 9.329,
+     "v": "S"
+    },
+    {
+     "t": 9.389,
+     "v": "L"
+    },
+    {
+     "t": 9.449,
+     "v": "L"
+    },
+    {
+     "t": 9.529,
+     "v": "A"
+    },
+    {
+     "t": 9.609,
+     "v": "L"
+    },
+    {
+     "t": 9.689,
+     "v": "E"
+    },
+    {
+     "t": 9.754,
+     "v": "F"
+    },
+    {
+     "t": 9.819,
+     "v": "E"
+    },
+    {
+     "t": 9.884,
+     "v": "O"
+    },
+    {
+     "t": 9.969,
+     "v": "rest"
+    }
+   ],
+   "gesture_intensity": 0.8,
+   "no_hands": false
+  }
+ ],
+ "camera": {
+  "shots": [
+   {
+    "start": 0,
+    "end": 3.011,
+    "ease": "inOutSine",
+    "handheld": 0.15,
+    "dof": {
+     "enabled": false
+    },
+    "dodge": false,
+    "kind": "orbit",
+    "center": [
+     -0.5,
+     1.298,
+     0.5
+    ],
+    "lookAt": [
+     -0.5,
+     0.557,
+     0.5
+    ],
+    "radius": 9.556,
+    "height": 0.04,
+    "angleFrom": 34.7,
+    "angleTo": 64.7,
+    "fov": 44,
+    "faceKey": {
+     "char": "ARJUN",
+     "intensity": 2.5,
+     "color": "#fff1e0"
+    },
+    "auto": {
+     "subject": "ARJUN",
+     "size": "wide",
+     "move": "arc",
+     "resolved": "wide",
+     "read": 0.88
+    }
+   },
+   {
+    "start": 3.011,
+    "end": 5.83,
+    "ease": "inOutSine",
+    "handheld": 0.15,
+    "dof": {
+     "enabled": false
+    },
+    "dodge": false,
+    "kind": "dolly",
+    "from": [
+     1.472,
+     1.336,
+     0.907
+    ],
+    "to": [
+     1.192,
+     1.316,
+     0.85
+    ],
+    "lookAt": [
+     -0.526,
+     1.196,
+     0.498
+    ],
+    "lookAtTo": [
+     -0.526,
+     1.196,
+     0.498
+    ],
+    "fov": 30,
+    "faceKey": {
+     "char": "ARJUN",
+     "intensity": 2.5,
+     "color": "#fff1e0"
+    },
+    "auto": {
+     "subject": "ARJUN",
+     "size": "close",
+     "move": "push",
+     "resolved": "close",
+     "read": 0.8
+    }
+   },
+   {
+    "start": 5.83,
+    "end": 9.209,
+    "ease": "inOutSine",
+    "handheld": 0.15,
+    "dof": {
+     "enabled": false
+    },
+    "dodge": false,
+    "kind": "dolly",
+    "from": [
+     -2.119,
+     1.639,
+     1.875
+    ],
+    "to": [
+     -1.383,
+     1.639,
+     2.833
+    ],
+    "lookAt": [
+     0.987,
+     1.261,
+     0.252
+    ],
+    "lookAtTo": [
+     0.987,
+     1.261,
+     0.252
+    ],
+    "fov": 34,
+    "faceKey": {
+     "char": "DAD",
+     "intensity": 2.5,
+     "color": "#fff1e0"
+    },
+    "auto": {
+     "subject": "DAD",
+     "size": "medium",
+     "move": "truck",
+     "resolved": "medium",
+     "read": 0.66
+    }
+   },
+   {
+    "start": 9.209,
+    "end": 11.209,
+    "ease": "inOutSine",
+    "handheld": 0.15,
+    "dof": {
+     "enabled": false
+    },
+    "dodge": false,
+    "kind": "orbit",
+    "center": [
+     -0.543,
+     1.344,
+     0.475
+    ],
+    "lookAt": [
+     -0.543,
+     0.776,
+     0.475
+    ],
+    "radius": 4.126,
+    "height": -0.906,
+    "angleFrom": 76.2,
+    "angleTo": 436.2,
+    "intent": "spin",
+    "fov": 38,
+    "faceKey": {
+     "char": "ARJUN",
+     "intensity": 2.5,
+     "color": "#fff1e0"
+    },
+    "auto": {
+     "subject": "ARJUN",
+     "size": "full",
+     "angle": "low",
+     "move": "spin",
+     "resolved": "full",
+     "read": 0.5
+    }
+   }
+  ]
+ },
+ "captions": [
+  {
+   "start": 0,
+   "end": 1.13,
+   "text": "After school",
+   "highlight": [
+    "school"
+   ],
+   "style": "story_pop",
+   "times": [
+    0,
+    0.34
+   ]
+  },
+  {
+   "start": 1.13,
+   "end": 1.65,
+   "text": "he found the",
+   "highlight": [
+    "found"
+   ],
+   "style": "story_pop",
+   "times": [
+    1.16,
+    1.3,
+    1.54
+   ]
+  },
+  {
+   "start": 1.65,
+   "end": 2.18,
+   "text": "spot",
+   "highlight": [],
+   "style": "story_pop",
+   "times": [
+    1.68
+   ]
+  },
+  {
+   "start": 3.011,
+   "end": 3.961,
+   "text": "Dad?",
+   "highlight": [],
+   "style": "dialogue",
+   "times": [
+    3.011
+   ]
+  },
+  {
+   "start": 3.961,
+   "end": 4.401,
+   "text": "What are you",
+   "highlight": [
+    "what"
+   ],
+   "style": "dialogue",
+   "times": [
+    3.991,
+    4.171,
+    4.291
+   ]
+  },
+  {
+   "start": 4.401,
+   "end": 5.111,
+   "text": "doing here?",
+   "highlight": [
+    "doing"
+   ],
+   "style": "dialogue",
+   "times": [
+    4.431,
+    4.631
+   ]
+  },
+  {
+   "start": 5.83,
+   "end": 6.44,
+   "text": "I drew that",
+   "highlight": [
+    "drew"
+   ],
+   "style": "dialogue",
+   "times": [
+    5.83,
+    6.05,
+    6.23
+   ]
+  },
+  {
+   "start": 6.44,
+   "end": 7.66,
+   "text": "map",
+   "highlight": [],
+   "style": "dialogue",
+   "times": [
+    6.47
+   ]
+  },
+  {
+   "start": 7.66,
+   "end": 8.35,
+   "text": "For you",
+   "highlight": [],
+   "style": "dialogue",
+   "times": [
+    7.69,
+    7.89
+   ]
+  },
+  {
+   "start": 9.209,
+   "end": 10.169,
+   "text": "Best dad ever!",
+   "highlight": [
+    "best"
+   ],
+   "style": "dialogue",
+   "times": [
+    9.209,
+    9.449,
+    9.689
+   ]
+  }
+ ],
+ "overlays": [],
+ "crowds": [],
+ "qa": {},
+ "mood": "day",
+ "motion": {
+  "idle": {
+   "headPitch": 0,
+   "headYaw": 0,
+   "headRoll": 0,
+   "sway": 0,
+   "breath": 0.6,
+   "armBreath": 0
+  },
+  "speak": {
+   "headSway": 0,
+   "beatPitch": 0,
+   "gestures": "pose",
+   "snapIn": 0.16,
+   "release": 0.25
+  },
+  "listen": {
+   "nods": 0,
+   "roll": 0
+  },
+  "gaze": {
+   "lock": true,
+   "turnTime": 0.18,
+   "eyeJitter": 0
+  },
+  "walk": {
+   "profile": "constant",
+   "accel": 0.15,
+   "fixedAmp": true,
+   "legSwing": 32,
+   "knee": 6,
+   "kneeBase": 2,
+   "armSwing": 30,
+   "elbow": 4,
+   "elbowSwing": 0,
+   "chestYaw": 0,
+   "chestPitch": 0,
+   "hipYaw": 0,
+   "hipRoll": 0,
+   "bob": 0.012,
+   "headYaw": 0,
+   "arrivalTurn": 0.15,
+   "clipHoldsArms": true
+  },
+  "clips": {
+   "in": 0.16,
+   "out": 0.22,
+   "inEase": "outBack",
+   "params": {
+    "nod": {
+     "shape": "dip",
+     "amount": 9
+    },
+    "shake_head": {
+     "shape": "once",
+     "amount": 18
+    },
+    "laugh": {
+     "shape": "hold"
+    },
+    "point_up": {
+     "bob": 0
+    },
+    "hands_clasped": {
+     "sway": 0
+    },
+    "angry_fists": {
+     "shake": 0
+    }
+   }
+  },
+  "style": "roblox"
+ }
+}

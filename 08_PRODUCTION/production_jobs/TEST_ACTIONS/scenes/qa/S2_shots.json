@@ -1,0 +1,242 @@
+[
+ {
+  "shot": 0,
+  "t": [
+   0,
+   2.2
+  ],
+  "intent": "establish",
+  "subjects": [
+   "KABIR"
+  ],
+  "block": false,
+  "clutter": 0.27,
+  "notes": [],
+  "samples": [
+   {
+    "t": 0.33,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.037,
+      "ang": 13,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.192
+     },
+     {
+      "id": "MOM",
+      "frac": 0.048,
+      "ang": 68,
+      "hidden": 0,
+      "nx": 0.678,
+      "ny": 0.276
+     }
+    ]
+   },
+   {
+    "t": 1.1,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.037,
+      "ang": 0,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.192
+     },
+     {
+      "id": "MOM",
+      "frac": 0.049,
+      "ang": 82,
+      "hidden": 0,
+      "nx": 0.6,
+      "ny": 0.279
+     }
+    ]
+   },
+   {
+    "t": 1.87,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.037,
+      "ang": 13,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.192
+     },
+     {
+      "id": "MOM",
+      "frac": 0.051,
+      "ang": 97,
+      "hidden": 0.8,
+      "nx": 0.483,
+      "ny": 0.281
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 1,
+  "t": [
+   2.2,
+   4.2
+  ],
+  "intent": "reveal",
+  "subjects": [
+   "KABIR"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 3.56,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.103,
+      "ang": 37,
+      "hidden": 0,
+      "nx": -0.003,
+      "ny": 0.402
+     },
+     {
+      "id": "MOM",
+      "frac": 0.129,
+      "ang": 37,
+      "hidden": 0,
+      "nx": -0.94,
+      "ny": 0.628
+     }
+    ]
+   },
+   {
+    "t": 3.84,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.103,
+      "ang": 37,
+      "hidden": 0,
+      "nx": -0.004,
+      "ny": 0.402
+     },
+     {
+      "id": "MOM",
+      "frac": 0.129,
+      "ang": 37,
+      "hidden": 0,
+      "nx": -0.94,
+      "ny": 0.628
+     }
+    ]
+   },
+   {
+    "t": 4.12,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.102,
+      "ang": 18,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.399
+     },
+     {
+      "id": "MOM",
+      "frac": 0.129,
+      "ang": 37,
+      "hidden": 0,
+      "nx": -0.941,
+      "ny": 0.628
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 2,
+  "t": [
+   4.2,
+   6.184
+  ],
+  "intent": "",
+  "subjects": [
+   "MOM"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 4.5,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.166,
+      "ang": 89,
+      "hidden": 0.4,
+      "nx": 0.473,
+      "ny": -0.043
+     },
+     {
+      "id": "MOM",
+      "frac": 0.163,
+      "ang": 20,
+      "hidden": 0,
+      "nx": 0.004,
+      "ny": 0.321
+     }
+    ]
+   },
+   {
+    "t": 5.19,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.179,
+      "ang": 89,
+      "hidden": 0.4,
+      "nx": 0.518,
+      "ny": -0.047
+     },
+     {
+      "id": "MOM",
+      "frac": 0.174,
+      "ang": 17,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.343
+     }
+    ]
+   },
+   {
+    "t": 5.89,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.196,
+      "ang": 88,
+      "hidden": 0.4,
+      "nx": 0.559,
+      "ny": -0.051
+     },
+     {
+      "id": "MOM",
+      "frac": 0.187,
+      "ang": 17,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.369
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ }
+]

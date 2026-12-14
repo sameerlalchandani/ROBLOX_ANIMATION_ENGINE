@@ -1,0 +1,1125 @@
+{
+ "id": "TEST_ACTIONS",
+ "title": "Action states test",
+ "slug": "actions-test",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "motion_style": "roblox",
+ "enhancements": [
+  "ambient_world",
+  "auto_foley",
+  "background_life",
+  "camera_variety",
+  "motion_roblox",
+  "set_doors"
+ ],
+ "cast": [
+  "KABIR",
+  "MOM"
+ ],
+ "voices": {
+  "KABIR": "VOICE_THEO",
+  "MOM": "VOICE_RUTH",
+  "NARRATOR": "VOICE_NARRATOR_THEO"
+ },
+ "scenes": {
+  "S1": {
+   "world": {
+    "template": "den",
+    "lighting": "night",
+    "backZ": -1.5,
+    "width": 5.2,
+    "depth": 7.0,
+    "height": 2.7,
+    "wall": "#4a5a86",
+    "floor": "#6a4a34",
+    "ceiling": "#343e5e",
+    "hemi": [
+     "#8a96c8",
+     "#2a2430",
+     1.4
+    ],
+    "sunIntensity": 0.0,
+    "sunShadow": false,
+    "lamp": {
+     "at": [
+      -0.45,
+      0.85,
+      -1.0
+     ],
+     "color": "#ffb878",
+     "intensity": 3.6,
+     "distance": 4.5
+    },
+    "fills": [
+     {
+      "color": "#b8c8ff",
+      "intensity": 1.6,
+      "dir": [
+       0.1,
+       0.4,
+       1.0
+      ]
+     }
+    ],
+    "extras": [
+     {
+      "prop": "bed",
+      "args": [
+       {
+        "duvet": "#3a5aa8"
+       }
+      ],
+      "at": [
+       -1.35,
+       0,
+       -0.45
+      ]
+     },
+     {
+      "prop": "nightstand",
+      "args": [
+       {
+        "on": true
+       }
+      ],
+      "at": [
+       -0.45,
+       0,
+       -1.25
+      ]
+     },
+     {
+      "prop": "wallWindow",
+      "args": [
+       {
+        "w": 1.2,
+        "h": 1.1,
+        "night": true,
+        "curtain": "#c8a040"
+       }
+      ],
+      "at": [
+       0.4,
+       1.65,
+       -1.46
+      ]
+     },
+     {
+      "prop": "studyDesk",
+      "args": [
+       {
+        "seed": 3
+       }
+      ],
+      "at": [
+       0.45,
+       0,
+       -1.18
+      ]
+     },
+     {
+      "prop": "wardrobe",
+      "args": [
+       {}
+      ],
+      "at": [
+       1.85,
+       0,
+       -1.2
+      ]
+     },
+     {
+      "prop": "poster",
+      "args": [
+       {
+        "seed": 2
+       }
+      ],
+      "at": [
+       -1.35,
+       1.65,
+       -1.48
+      ]
+     },
+     {
+      "prop": "rugRect",
+      "args": [
+       {
+        "w": 2.2,
+        "d": 1.5,
+        "color": "#c86a3a",
+        "inner": "#e8a860"
+       }
+      ],
+      "at": [
+       0.1,
+       0,
+       0.7
+      ]
+     },
+     {
+      "prop": "ceilingFan",
+      "args": [
+       {}
+      ],
+      "at": [
+       0.3,
+       2.7,
+       0
+      ]
+     },
+     {
+      "prop": "roomDoor",
+      "name": "door",
+      "args": [
+       {
+        "color": "#8a6448"
+       }
+      ],
+      "at": [
+       2.54,
+       0,
+       0.6
+      ],
+      "ry": -90
+     },
+     {
+      "prop": "wallSwitch",
+      "args": [
+       {}
+      ],
+      "at": [
+       2.595,
+       1.1,
+       1.25
+      ],
+      "ry": -90
+     }
+    ],
+    "roomLight": {
+     "at": [
+      1.3,
+      2.68,
+      1.4
+     ],
+     "color": "#ffe2b8",
+     "intensity": 4.5,
+     "distance": 9,
+     "on": false
+    }
+   },
+   "grade": {
+    "tint": [
+     1.0,
+     0.99,
+     1.03
+    ],
+    "exposure": 1.15,
+    "saturation": -0.15,
+    "vignette": 0.35
+   },
+   "mood": "cozy",
+   "set": "bedroom_night",
+   "props": [
+    {
+     "prop": "notebook",
+     "name": "homework",
+     "args": [
+      {
+       "color": "#d84a3a"
+      }
+     ],
+     "rx": -90,
+     "ry": 12,
+     "at": [
+      0.15,
+      0.35
+     ],
+     "hide_at": "S1_02",
+     "hide_off": 0.7850000000000001,
+     "show_at": "S1_06",
+     "show_off": 0.7850000000000001
+    }
+   ]
+  },
+  "S2": {
+   "world": {
+    "template": "city_street",
+    "lighting": "day",
+    "seed": 7,
+    "traffic": {
+     "z": -4.3,
+     "lane_gap": -2.4,
+     "x": [
+      -40,
+      40
+     ],
+     "every": 5.0,
+     "speed": 7.0,
+     "_doc": "15 Dec: toy cars both ways along the road behind the pavement (compiler)"
+    },
+    "wind": {
+     "dir": 70,
+     "strength": 1.0
+    }
+   },
+   "grade": {
+    "saturation": 0.04,
+    "contrast": 0.06,
+    "exposure": 1.0,
+    "vignette": 0.25,
+    "tint": [
+     1.0,
+     1.0,
+     0.99
+    ]
+   },
+   "mood": "day",
+   "set": "city_street_day"
+  },
+  "S3": {
+   "world": {
+    "template": "den",
+    "lighting": "day",
+    "backZ": -1.5,
+    "width": 5.2,
+    "depth": 7.0,
+    "height": 2.7,
+    "wall": "#a9cbe6",
+    "floor": "#c89a6a",
+    "ceiling": "#f2f0ea",
+    "hemi": [
+     "#fff4e6",
+     "#d8b890",
+     1.3
+    ],
+    "sunIntensity": 0.0,
+    "sunShadow": false,
+    "fills": [
+     {
+      "color": "#ffeedc",
+      "intensity": 1.4,
+      "dir": [
+       0.2,
+       0.5,
+       1.0
+      ]
+     },
+     {
+      "color": "#dfeaff",
+      "intensity": 0.6,
+      "dir": [
+       -0.5,
+       0.6,
+       -0.4
+      ]
+     }
+    ],
+    "extras": [
+     {
+      "prop": "bed",
+      "args": [
+       {
+        "duvet": "#4a78c8"
+       }
+      ],
+      "at": [
+       -1.35,
+       0,
+       -0.45
+      ]
+     },
+     {
+      "prop": "nightstand",
+      "args": [
+       {
+        "on": false
+       }
+      ],
+      "at": [
+       -0.45,
+       0,
+       -1.25
+      ]
+     },
+     {
+      "prop": "wallWindow",
+      "args": [
+       {
+        "w": 1.2,
+        "h": 1.1,
+        "curtain": "#e8c040"
+       }
+      ],
+      "at": [
+       0.4,
+       1.65,
+       -1.46
+      ]
+     },
+     {
+      "prop": "studyDesk",
+      "args": [
+       {
+        "seed": 3
+       }
+      ],
+      "at": [
+       0.45,
+       0,
+       -1.18
+      ]
+     },
+     {
+      "prop": "wardrobe",
+      "args": [
+       {}
+      ],
+      "at": [
+       1.85,
+       0,
+       -1.2
+      ]
+     },
+     {
+      "prop": "poster",
+      "args": [
+       {
+        "seed": 2
+       }
+      ],
+      "at": [
+       -1.35,
+       1.65,
+       -1.48
+      ]
+     },
+     {
+      "prop": "rugRect",
+      "args": [
+       {
+        "w": 2.2,
+        "d": 1.5,
+        "color": "#e8803a",
+        "inner": "#f4c070"
+       }
+      ],
+      "at": [
+       0.1,
+       0,
+       0.7
+      ]
+     },
+     {
+      "prop": "ceilingFan",
+      "args": [
+       {}
+      ],
+      "at": [
+       0.3,
+       2.7,
+       0
+      ]
+     },
+     {
+      "prop": "roomDoor",
+      "name": "door",
+      "args": [
+       {
+        "color": "#b8865a"
+       }
+      ],
+      "at": [
+       2.54,
+       0,
+       0.6
+      ],
+      "ry": -90
+     },
+     {
+      "prop": "wallSwitch",
+      "args": [
+       {}
+      ],
+      "at": [
+       2.595,
+       1.1,
+       1.25
+      ],
+      "ry": -90
+     }
+    ]
+   },
+   "grade": {
+    "saturation": 0.05,
+    "contrast": 0.06,
+    "exposure": 1.05,
+    "vignette": 0.25,
+    "tint": [
+     1.03,
+     1.0,
+     0.95
+    ]
+   },
+   "mood": "day",
+   "set": "bedroom_day"
+  }
+ },
+ "beats": [
+  {
+   "id": "S1_01",
+   "scene": "S1",
+   "performance": {
+    "KABIR": {
+     "at": [
+      -0.75,
+      0.02,
+      1
+     ],
+     "facing": 0,
+     "scale": 0.92
+    },
+    "MOM": {
+     "at": [
+      0,
+      0,
+      -40
+     ],
+     "facing": -41.2,
+     "scale": 1.2
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "wide",
+      "move": "arc"
+     }
+    }
+   ],
+   "narration": "Kabir, up late again.",
+   "min_dur": 2.2
+  },
+  {
+   "id": "S1_02",
+   "scene": "S1",
+   "performance": {
+    "KABIR": {
+     "gaze": "homework",
+     "actions": [
+      {
+       "clip": "pick_up",
+       "at": 0.2,
+       "dur": 1.3,
+       "params": {
+        "low": true
+       }
+      }
+     ],
+     "at": [
+      -0.25,
+      0.02,
+      0.75
+     ],
+     "appear": true,
+     "facing": 135.0,
+     "items": [
+      {
+       "prop": "notebook",
+       "args": [
+        {
+         "color": "#d84a3a"
+        }
+       ],
+       "bone": "handR",
+       "rot": [
+        90,
+        0,
+        0
+       ],
+       "from": 0.7850000000000001
+      }
+     ],
+     "turns": [
+      {
+       "facing": 0,
+       "at": 1.29,
+       "turn": 0.3
+      }
+     ]
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "prop": "homework",
+      "size": "insert"
+     }
+    },
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "medium",
+      "move": "truck"
+     },
+     "at": 1.54
+    }
+   ],
+   "dur": 1.9
+  },
+  {
+   "id": "S1_03",
+   "scene": "S1",
+   "performance": {
+    "MOM": {
+     "expr": "happy",
+     "appear": true,
+     "at": [
+      2.25,
+      0,
+      0.6
+     ],
+     "walk_to": {
+      "at": [
+       0.75,
+       0.02,
+       1
+      ],
+      "dur": 1.26,
+      "gait": "walk",
+      "facing": -50.0
+     },
+     "actions": [
+      {
+       "clip": "flick_switch",
+       "at": 0.1,
+       "dur": 0.6,
+       "params": {
+        "side": "L"
+       }
+      }
+     ]
+    }
+   },
+   "light": {
+    "on": true,
+    "at": 0.4
+   },
+   "doors": [
+    {
+     "name": "door",
+     "open": 1,
+     "at": -0.02,
+     "dur": 0.01
+    }
+   ],
+   "shots": [
+    {
+     "auto": {
+      "subject": "MOM",
+      "size": "full",
+      "judge": "end"
+     }
+    }
+   ],
+   "dur": 2.6
+  },
+  {
+   "id": "S1_04",
+   "scene": "S1",
+   "performance": {
+    "KABIR": {
+     "gaze": "MOM",
+     "facing": 38.0,
+     "turn": 0.3,
+     "turn_at": 0.15
+    },
+    "MOM": {
+     "facing": -50.0
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "medium",
+      "judge": "end"
+     }
+    }
+   ],
+   "dur": 1.2
+  },
+  {
+   "id": "S1_05",
+   "scene": "S1",
+   "performance": {
+    "MOM": {
+     "gaze": "KABIR",
+     "actions": [
+      {
+       "clip": "hands_on_hips",
+       "at": 0.1,
+       "dur": 1.2
+      },
+      {
+       "clip": "point",
+       "at": 1.3
+      }
+     ],
+     "expr": "angry",
+     "facing": -50.0
+    },
+    "KABIR": {
+     "gaze": "MOM",
+     "expr": "sad",
+     "actions": [
+      {
+       "clip": "sad_slump",
+       "at": 0.4,
+       "weight": 0.45
+      }
+     ],
+     "facing": 38.0
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "MOM",
+      "size": "medium",
+      "angle": "low",
+      "move": "push"
+     }
+    },
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "close"
+     }
+    }
+   ],
+   "line": {
+    "speaker": "MOM",
+    "text": "Bed. Now."
+   },
+   "min_dur": 1.6,
+   "addressee": "KABIR"
+  },
+  {
+   "id": "S1_06",
+   "scene": "S1",
+   "performance": {
+    "KABIR": {
+     "gaze": "homework",
+     "actions": [
+      {
+       "clip": "put_down",
+       "at": 0.2,
+       "dur": 1.3,
+       "params": {
+        "low": true
+       }
+      }
+     ],
+     "facing": 135.0,
+     "release": [
+      {
+       "prop": "notebook",
+       "at": 0.7850000000000001
+      }
+     ],
+     "turns": [
+      {
+       "facing": 38.0,
+       "at": 1.29,
+       "turn": 0.3
+      }
+     ]
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "full",
+      "judge": "end"
+     }
+    }
+   ],
+   "dur": 1.9
+  },
+  {
+   "id": "S1_07",
+   "scene": "S1",
+   "performance": {
+    "MOM": {
+     "walk_to": [
+      {
+       "at": [
+        2,
+        0,
+        0.75
+       ],
+       "dur": 1.06,
+       "gait": "walk",
+       "facing": -45.0
+      },
+      {
+       "at": [
+        2.25,
+        0,
+        0.6
+       ],
+       "dur": 0.7,
+       "delay": 1.81,
+       "gait": "walk",
+       "exit": true
+      }
+     ],
+     "actions": [
+      {
+       "clip": "flick_switch",
+       "at": 1.11,
+       "dur": 0.6,
+       "params": {
+        "side": "L"
+       }
+      }
+     ]
+    }
+   },
+   "light": {
+    "on": false,
+    "at": 1.41
+   },
+   "doors": [
+    {
+     "name": "door",
+     "open": 0,
+     "at": 2.86,
+     "dur": 0.5,
+     "ease": "inCubic"
+    }
+   ],
+   "shots": [
+    {
+     "auto": {
+      "subject": "MOM",
+      "size": "full",
+      "judge": "end"
+     }
+    }
+   ],
+   "dur": 2.81
+  },
+  {
+   "id": "S2_01",
+   "scene": "S2",
+   "performance": {
+    "KABIR": {
+     "at": [
+      -0.5,
+      0.16,
+      0.5
+     ],
+     "facing": 49.7,
+     "scale": 0.92
+    },
+    "MOM": {
+     "at": [
+      1,
+      0.16,
+      0.25
+     ],
+     "facing": -40.3,
+     "scale": 1.2
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "wide",
+      "move": "arc"
+     }
+    }
+   ],
+   "narration": "Next morning.",
+   "min_dur": 2.2
+  },
+  {
+   "id": "S2_02",
+   "scene": "S2",
+   "performance": {
+    "KABIR": {
+     "expr": "surprised",
+     "actions": [
+      {
+       "clip": "halt",
+       "at": 0.91,
+       "dur": 0.6
+      }
+     ],
+     "walk_to": {
+      "at": [
+       1.15,
+       0.16,
+       0.95
+      ],
+      "dur": 0.96,
+      "gait": "walk",
+      "facing": -50.0
+     }
+    },
+    "MOM": {}
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "full",
+      "judge": "end"
+     }
+    }
+   ],
+   "dur": 2.0
+  },
+  {
+   "id": "S2_03",
+   "scene": "S2",
+   "performance": {
+    "MOM": {
+     "gaze": "KABIR",
+     "facing": 6.0
+    },
+    "KABIR": {
+     "gaze": "MOM",
+     "facing": -50.0
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "MOM",
+      "size": "medium",
+      "move": "push"
+     }
+    }
+   ],
+   "line": {
+    "speaker": "MOM",
+    "text": "Wait for the light."
+   },
+   "min_dur": 1.6,
+   "addressee": "KABIR"
+  },
+  {
+   "id": "S3_01",
+   "scene": "S3",
+   "performance": {
+    "KABIR": {
+     "actions": [
+      {
+       "clip": "open_door",
+       "at": 0.2,
+       "dur": 1.3
+      }
+     ],
+     "at": [
+      2,
+      0,
+      0.75
+     ],
+     "facing": 105.5,
+     "scale": 0.92
+    },
+    "MOM": {
+     "at": [
+      -0.25,
+      0.02,
+      0.5
+     ],
+     "facing": 41.8,
+     "scale": 1.2
+    }
+   },
+   "doors": [
+    {
+     "name": "door",
+     "open": 1,
+     "at": 0.655,
+     "dur": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "full"
+     }
+    }
+   ],
+   "dur": 1.9
+  },
+  {
+   "id": "S3_02",
+   "scene": "S3",
+   "performance": {
+    "KABIR": {
+     "actions": [
+      {
+       "clip": "close_door",
+       "at": 0.2,
+       "dur": 1.0
+      }
+     ],
+     "facing": 105.5
+    }
+   },
+   "doors": [
+    {
+     "name": "door",
+     "open": 0,
+     "at": 0.45,
+     "dur": 0.45,
+     "ease": "inCubic"
+    }
+   ],
+   "shots": [
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "full",
+      "move": "truck"
+     }
+    }
+   ],
+   "dur": 1.5
+  },
+  {
+   "id": "S3_03",
+   "scene": "S3",
+   "performance": {
+    "KABIR": {
+     "gaze": "MOM",
+     "facing": -48.2,
+     "turn": 0.3,
+     "turn_at": 0.15
+    },
+    "MOM": {
+     "facing": 41.8
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "medium",
+      "judge": "end"
+     }
+    }
+   ],
+   "dur": 1.2
+  },
+  {
+   "id": "S3_04",
+   "scene": "S3",
+   "performance": {
+    "MOM": {
+     "gaze": "KABIR",
+     "facing": 41.8
+    },
+    "KABIR": {
+     "gaze": "MOM",
+     "facing": -48.2
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "MOM",
+      "size": "medium",
+      "move": "push"
+     }
+    }
+   ],
+   "line": {
+    "speaker": "MOM",
+    "text": "Go on, then."
+   },
+   "min_dur": 1.6,
+   "addressee": "KABIR"
+  },
+  {
+   "id": "S3_05",
+   "scene": "S3",
+   "performance": {
+    "KABIR": {
+     "at": [
+      2,
+      0,
+      0.75
+     ],
+     "appear": true,
+     "facing": -48.2,
+     "walk_to": [
+      {
+       "at": [
+        2.25,
+        0,
+        0.6
+       ],
+       "dur": 0.7,
+       "delay": 1.1,
+       "gait": "walk",
+       "exit": true
+      }
+     ],
+     "actions": [
+      {
+       "clip": "open_door",
+       "at": 0.05,
+       "dur": 1.3
+      }
+     ]
+    }
+   },
+   "doors": [
+    {
+     "name": "door",
+     "open": 1,
+     "at": 0.51,
+     "dur": 0.6
+    },
+    {
+     "name": "door",
+     "open": 0,
+     "at": 2.15,
+     "dur": 0.5,
+     "ease": "inCubic"
+    }
+   ],
+   "shots": [
+    {
+     "auto": {
+      "subject": "KABIR",
+      "size": "full",
+      "judge": "end"
+     }
+    }
+   ],
+   "dur": 2.1
+  }
+ ],
+ "lead_in": 0.1,
+ "tail": 0.4,
+ "sound": {},
+ "metadata": {
+  "description": "Action states test"
+ },
+ "story_file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\library_tests\\actions_test.story.json",
+ "story": {}
+}

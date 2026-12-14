@@ -1,0 +1,145 @@
+{
+ "id": "BENCH_SPEC",
+ "title": "Grandpa's Map (spec benchmark)",
+ "slug": "spec-benchmark",
+ "_note": "Acceptance story for rae.regress spec: exercises the lamp event, living window, classroom crowd, insert, arc/truck, 360 spin, interior to exterior. Not for posting.",
+ "logline": "A boy finds a treasure map he thinks Grandpa drew; at the spot, Dad admits he drew it to get him outside.",
+ "hook_question": "Who drew the treasure map?",
+ "thumbnail_text": "A REAL TREASURE MAP?",
+ "twist": {
+  "mechanism": "identity reinterpretation",
+  "assumption": "Grandpa drew the map long ago.",
+  "truth": "Dad drew it last week so his son would go outside and play."
+ },
+ "metadata": {
+  "hashtags": [
+   "roblox",
+   "robloxanimation",
+   "robloxstory",
+   "dad",
+   "treasure"
+  ]
+ },
+ "cast": {
+  "ARJUN": {
+   "arch": "BOY"
+  },
+  "DAD": {
+   "arch": "DAD"
+  }
+ },
+ "scenes": [
+  {
+   "id": "S1",
+   "set": "bedroom_night",
+   "place": {
+    "ARJUN": "desk",
+    "DAD": "door"
+   },
+   "props": [
+    {
+     "prop": "note",
+     "name": "map",
+     "on": [
+      0.55,
+      -1.12
+     ],
+     "rx": -90,
+     "ry": 15
+    }
+   ],
+   "beats": [
+    {
+     "tag": "hook",
+     "moment": "say",
+     "who": [
+      "DAD",
+      "ARJUN"
+     ],
+     "line": "Why is your light still on?",
+     "light": "on",
+     "light_at": 0.1
+    },
+    {
+     "tag": "clue",
+     "moment": "insert",
+     "who": [
+      "ARJUN"
+     ],
+     "prop": "map",
+     "narration": "A map, in Grandpa's handwriting."
+    },
+    {
+     "tag": "complication",
+     "moment": "scared",
+     "who": [
+      "ARJUN",
+      "DAD"
+     ],
+     "line": "It says the treasure is real!"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "set": "classroom_day",
+   "place": {
+    "ARJUN": "seat_front_mid"
+   },
+   "beats": [
+    {
+     "tag": "complication",
+     "moment": "think",
+     "who": [
+      "ARJUN"
+     ],
+     "narration": "At school, he couldn't stop thinking about it."
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "set": "city_street_day",
+   "place": {
+    "ARJUN": "left",
+    "DAD": "right"
+   },
+   "beats": [
+    {
+     "moment": "establish",
+     "who": [
+      "ARJUN"
+     ],
+     "narration": "After school, he found the spot."
+    },
+    {
+     "tag": "complication",
+     "moment": "ask",
+     "who": [
+      "ARJUN",
+      "DAD"
+     ],
+     "line": "Dad? What are you doing here?"
+    },
+    {
+     "tag": "reveal",
+     "moment": "say",
+     "who": [
+      "DAD",
+      "ARJUN"
+     ],
+     "line": "I drew that map. For you.",
+     "expr": "smile"
+    },
+    {
+     "tag": "payoff",
+     "moment": "celebrate",
+     "who": [
+      "ARJUN"
+     ],
+     "line": "Best dad ever!"
+    }
+   ]
+  }
+ ]
+}

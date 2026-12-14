@@ -1,0 +1,26 @@
+{
+ "id": "MOM",
+ "name": "Mom",
+ "arch": "MOM",
+ "personality": [
+  "strict on the surface",
+  "proud underneath",
+  "always one step ahead"
+ ],
+ "speech": {
+  "max_words": 10,
+  "vocabulary": "adult",
+  "contractions": true,
+  "tics": []
+ },
+ "voice": {
+  "profile": "VOICE_RUTH",
+  "voice_id": null
+ },
+ "costumes": {
+  "default": {}
+ },
+ "appearances": [
+  "STORY_T1"
+ ]
+}

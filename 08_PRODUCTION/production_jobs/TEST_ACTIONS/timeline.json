@@ -1,0 +1,511 @@
+{
+ "id": "TEST_ACTIONS",
+ "total_duration": 31.311,
+ "fps": 30,
+ "scenes": [
+  {
+   "scene": "S1",
+   "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_ACTIONS\\scenes\\S1.json",
+   "start": 0.0,
+   "end": 15.648,
+   "duration": 15.648
+  },
+  {
+   "scene": "S2",
+   "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_ACTIONS\\scenes\\S2.json",
+   "start": 15.648,
+   "end": 21.832,
+   "duration": 6.184
+  },
+  {
+   "scene": "S3",
+   "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_ACTIONS\\scenes\\S3.json",
+   "start": 21.832,
+   "end": 31.311,
+   "duration": 9.479
+  }
+ ],
+ "beats": [
+  {
+   "id": "S1_01",
+   "scene": "S1",
+   "start": 0.1,
+   "speaker": "NARRATOR",
+   "text": "Kabir, up late again.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_ACTIONS\\audio\\S1_01_NARRATOR.wav",
+   "audio_dur": 2.249,
+   "words": [
+    {
+     "w": "Kabir,",
+     "s": 0.0,
+     "e": 0.48,
+     "stress": false
+    },
+    {
+     "w": "up",
+     "s": 0.8,
+     "e": 0.98,
+     "stress": false
+    },
+    {
+     "w": "late",
+     "s": 0.98,
+     "e": 1.14,
+     "stress": false
+    },
+    {
+     "w": "again.",
+     "s": 1.14,
+     "e": 1.44,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "E"
+    },
+    {
+     "t": 0.096,
+     "v": "A"
+    },
+    {
+     "t": 0.192,
+     "v": "M"
+    },
+    {
+     "t": 0.288,
+     "v": "I"
+    },
+    {
+     "t": 0.384,
+     "v": "O"
+    },
+    {
+     "t": 0.5,
+     "v": "rest"
+    },
+    {
+     "t": 0.8,
+     "v": "U"
+    },
+    {
+     "t": 0.89,
+     "v": "M"
+    },
+    {
+     "t": 0.98,
+     "v": "A"
+    },
+    {
+     "t": 1.09,
+     "v": "A"
+    },
+    {
+     "t": 1.24,
+     "v": "E"
+    },
+    {
+     "t": 1.34,
+     "v": "L"
+    },
+    {
+     "t": 1.46,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 2.619,
+   "cuts": [
+    0.1
+   ]
+  },
+  {
+   "id": "S1_02",
+   "scene": "S1",
+   "start": 2.619,
+   "end": 4.519,
+   "cuts": [
+    2.619,
+    4.159
+   ]
+  },
+  {
+   "id": "S1_03",
+   "scene": "S1",
+   "start": 4.519,
+   "end": 7.119,
+   "cuts": [
+    4.519
+   ]
+  },
+  {
+   "id": "S1_04",
+   "scene": "S1",
+   "start": 7.119,
+   "end": 8.319,
+   "cuts": [
+    7.119
+   ]
+  },
+  {
+   "id": "S1_05",
+   "scene": "S1",
+   "start": 8.319,
+   "speaker": "MOM",
+   "text": "Bed. Now.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_ACTIONS\\audio\\S1_05_MOM.wav",
+   "audio_dur": 2.349,
+   "words": [
+    {
+     "w": "Bed.",
+     "s": 0.0,
+     "e": 0.42,
+     "stress": false
+    },
+    {
+     "w": "Now.",
+     "s": 0.88,
+     "e": 1.58,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "M"
+    },
+    {
+     "t": 0.14,
+     "v": "E"
+    },
+    {
+     "t": 0.28,
+     "v": "L"
+    },
+    {
+     "t": 0.44,
+     "v": "rest"
+    },
+    {
+     "t": 0.88,
+     "v": "L"
+    },
+    {
+     "t": 1.113,
+     "v": "A"
+    },
+    {
+     "t": 1.347,
+     "v": "U"
+    },
+    {
+     "t": 1.6,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 10.938,
+   "cuts": [
+    8.319,
+    9.629
+   ]
+  },
+  {
+   "id": "S1_06",
+   "scene": "S1",
+   "start": 10.938,
+   "end": 12.838,
+   "cuts": [
+    10.938
+   ]
+  },
+  {
+   "id": "S1_07",
+   "scene": "S1",
+   "start": 12.838,
+   "end": 15.648,
+   "cuts": [
+    12.838
+   ]
+  },
+  {
+   "id": "S2_01",
+   "scene": "S2",
+   "start": 15.648,
+   "speaker": "NARRATOR",
+   "text": "Next morning.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_ACTIONS\\audio\\S2_01_NARRATOR.wav",
+   "audio_dur": 1.444,
+   "words": [
+    {
+     "w": "Next",
+     "s": 0.0,
+     "e": 0.32,
+     "stress": false
+    },
+    {
+     "w": "morning.",
+     "s": 0.32,
+     "e": 0.7,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "L"
+    },
+    {
+     "t": 0.08,
+     "v": "E"
+    },
+    {
+     "t": 0.16,
+     "v": "S"
+    },
+    {
+     "t": 0.24,
+     "v": "L"
+    },
+    {
+     "t": 0.32,
+     "v": "M"
+    },
+    {
+     "t": 0.396,
+     "v": "O"
+    },
+    {
+     "t": 0.472,
+     "v": "L"
+    },
+    {
+     "t": 0.548,
+     "v": "I"
+    },
+    {
+     "t": 0.624,
+     "v": "E"
+    },
+    {
+     "t": 0.72,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 17.848,
+   "cuts": [
+    15.648
+   ]
+  },
+  {
+   "id": "S2_02",
+   "scene": "S2",
+   "start": 17.848,
+   "end": 19.848,
+   "cuts": [
+    17.848
+   ]
+  },
+  {
+   "id": "S2_03",
+   "scene": "S2",
+   "start": 19.848,
+   "speaker": "MOM",
+   "text": "Wait for the light.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_ACTIONS\\audio\\S2_03_MOM.wav",
+   "audio_dur": 1.714,
+   "words": [
+    {
+     "w": "Wait",
+     "s": 0.0,
+     "e": 0.28,
+     "stress": false
+    },
+    {
+     "w": "for",
+     "s": 0.28,
+     "e": 0.48,
+     "stress": false
+    },
+    {
+     "w": "the",
+     "s": 0.48,
+     "e": 0.58,
+     "stress": false
+    },
+    {
+     "w": "light.",
+     "s": 0.58,
+     "e": 0.88,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "U"
+    },
+    {
+     "t": 0.093,
+     "v": "E"
+    },
+    {
+     "t": 0.187,
+     "v": "L"
+    },
+    {
+     "t": 0.28,
+     "v": "F"
+    },
+    {
+     "t": 0.38,
+     "v": "O"
+    },
+    {
+     "t": 0.48,
+     "v": "L"
+    },
+    {
+     "t": 0.535,
+     "v": "E"
+    },
+    {
+     "t": 0.655,
+     "v": "A"
+    },
+    {
+     "t": 0.73,
+     "v": "I"
+    },
+    {
+     "t": 0.805,
+     "v": "L"
+    },
+    {
+     "t": 0.9,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 21.832,
+   "cuts": [
+    19.848
+   ]
+  },
+  {
+   "id": "S3_01",
+   "scene": "S3",
+   "start": 21.832,
+   "end": 23.732,
+   "cuts": [
+    21.832
+   ]
+  },
+  {
+   "id": "S3_02",
+   "scene": "S3",
+   "start": 23.732,
+   "end": 25.232,
+   "cuts": [
+    23.732
+   ]
+  },
+  {
+   "id": "S3_03",
+   "scene": "S3",
+   "start": 25.232,
+   "end": 26.432,
+   "cuts": [
+    25.232
+   ]
+  },
+  {
+   "id": "S3_04",
+   "scene": "S3",
+   "start": 26.432,
+   "speaker": "MOM",
+   "text": "Go on, then.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_ACTIONS\\audio\\S3_04_MOM.wav",
+   "audio_dur": 2.109,
+   "words": [
+    {
+     "w": "Go",
+     "s": 0.0,
+     "e": 0.26,
+     "stress": false
+    },
+    {
+     "w": "on,",
+     "s": 0.26,
+     "e": 0.56,
+     "stress": false
+    },
+    {
+     "w": "then.",
+     "s": 0.94,
+     "e": 1.24,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "E"
+    },
+    {
+     "t": 0.13,
+     "v": "O"
+    },
+    {
+     "t": 0.26,
+     "v": "O"
+    },
+    {
+     "t": 0.41,
+     "v": "L"
+    },
+    {
+     "t": 0.58,
+     "v": "rest"
+    },
+    {
+     "t": 0.94,
+     "v": "L"
+    },
+    {
+     "t": 1.04,
+     "v": "E"
+    },
+    {
+     "t": 1.14,
+     "v": "L"
+    },
+    {
+     "t": 1.26,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 28.811,
+   "cuts": [
+    26.432
+   ]
+  },
+  {
+   "id": "S3_05",
+   "scene": "S3",
+   "start": 28.811,
+   "end": 30.911,
+   "cuts": [
+    28.811
+   ]
+  }
+ ]
+}

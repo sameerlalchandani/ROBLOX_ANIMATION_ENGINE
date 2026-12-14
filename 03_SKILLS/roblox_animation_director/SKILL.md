@@ -18,11 +18,13 @@ Turn script intent into believable, readable acting on blocky characters. Faces 
 - Notes in `10_QUALITY_CONTROL/improvement_logs/VIDEO_###.md` for anything the engine cannot do.
 
 ## What the engine already does (do not hand-key)
-- Idle breathing, weight shift and micro head motion.
+Motion comes from a **motion style** in the library (`05_WORLD_LIBRARY/motion/motion_styles.json`). Stories default to `roblox`, the REF_022 look: pose to pose, held dead still between poses. Set `"motion_style"` on the story, a scene, or a character's `motion.style` only to opt out (`natural` = the old soft human sway).
+- **Idle:** breathing only. The head is locked to the body; no sway, no weight shift.
 - Auto blinks.
-- Talking: mouth visemes from the voice alignment, head bobs and beat gestures on stressed words. Set `emphasis` on the beat to choose those words.
-- Listeners: nods and attention toward the addressee (`addressee` on the beat).
-- Walk and run cycles with ease in and out, plus a turn into the new facing after arriving or when re-oriented in place.
+- **Talking:** mouth visemes from the voice alignment, plus ONE held hand pose per line. It snaps in (0.16 s, small overshoot) just before the line's first stressed word, holds to the end of the line, and releases. The shape follows the punctuation: "?" open palms, "!" a firm forward hand, "." one forearm. Lines under 0.9 s, or with an arm clip, keep the hands down. No head bobs.
+- **Listeners:** turn to the speaker (0.18 s) and hold their reaction face. No automatic nods. Gaze aims at where the other person stands, so one character's motion is never copied onto another.
+- **Walk and run:** one steady pace (1.4 m/s walk) with a 0.15 s start and stop, stiff legs, straight arms, no torso twist. Walks under 1.0 m become a cut onto the mark. An arm clip playing during a walk (hands clasped) holds the arms while the legs walk. 0.15 s arrival turn.
+- **Clips** snap in over 0.16 s with an overshoot and hold. `nod` is one dip, `shake_head` one left-right, `laugh` a held pose with a small shoulder shake.
 
 ## What you decide per beat
 1. **Blocking.** Where each character stands (`anchor` + `offset`) and whom they face (`face_target` or `facing`). Two people talking face each other at 1.0–1.8 m. Groups form an arc toward the speaker.
@@ -35,9 +37,11 @@ Turn script intent into believable, readable acting on blocky characters. Faces 
 - Contrast drives comedy. The speaker is calm and serious while the listener's face falls, or the other way round.
 - Never keep a character in `neutral` through an emotional line. Choose something.
 - Big clips (`jump`, `fall`, `celebrate`, `shocked`) are rare peaks: two or three per video.
-- Do not stack gestures. If the line has an action clip, set `no_hands: true` so automatic talk gestures do not fight it.
+- Do not stack gestures. An arm clip on the line already suppresses the talk pose; set `no_hands: true` for a line that should stay still.
+- Stillness is the style. Do not add `nod`, `look_around` or idle clips for "life"; life comes from the camera move and the face swap.
+- The motion gate (`render/motioncheck.mjs`, run by `make`) blocks head wobble, head drift, arm pumping, uneven walk pace and shuffles. A block there means remove motion, not add it.
 - Kids move more than adults. Raise `motion.energy` on the character config.
-- Walks are short (1–3 m). The camera cuts on the start of a walk and on the arrival.
+- Walks are 1–3 m at a steady pace. The camera cuts on the start of a walk and on the arrival.
 
 ## Workflow
 1. For each beat, write a one-line acting note: who does what, and what the face is doing.
@@ -68,3 +72,16 @@ Turn script intent into believable, readable acting on blocky characters. Faces 
 - `12_AUTOMATION/engine/src/animation/AnimationDirector.js` and `characters/FaceRig.js`.
 - The PRODUCTION_SPEC clip and expression lists.
 - Bible §Animation.
+
+## Action states (15 Dec, spec 9)
+
+New engine clips:
+- `halt`: the settle at the end of a hurried walk.
+- `pick_up` / `put_down`: bend, reach, and the hand closes or opens at 45% of the clip. `low` is for the floor.
+- `open_door`: reach for the handle, pull it round, let go. The door turns from 35% to 80% of the clip.
+
+Turns are path keys with their own `turn` time, about 0.3 s for a Roblox turn. Several can sit inside one beat (`turns: [{facing, at, turn}]`): face the prop, then turn back to the room.
+
+A walk leg tagged `exit` (the steps into a doorway) is exempt from the motion gate's short-walk rule. Any other walk under 1 m still blocks: reposition with a cut-jump instead (`appear`: held until the cut, then on the mark, no slide).
+
+Doors are working props (`roomDoor`, named in the set). Their swing is keyed in `world.tracks["<name>.open"]` (0 = shut, 1 = 95 degrees open, into the room).

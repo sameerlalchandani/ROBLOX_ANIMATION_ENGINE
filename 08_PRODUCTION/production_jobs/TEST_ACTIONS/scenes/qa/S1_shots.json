@@ -1,0 +1,549 @@
+[
+ {
+  "shot": 0,
+  "t": [
+   0.1,
+   2.619
+  ],
+  "intent": "establish",
+  "subjects": [
+   "KABIR"
+  ],
+  "block": false,
+  "clutter": 0.06,
+  "notes": [],
+  "samples": [
+   {
+    "t": 0.48,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.077,
+      "ang": 13,
+      "hidden": 0,
+      "nx": 0.001,
+      "ny": 0.383
+     },
+     {
+      "id": "MOM",
+      "frac": 0.008,
+      "ang": 39,
+      "hidden": 1,
+      "nx": -0.687,
+      "ny": 0.416
+     }
+    ]
+   },
+   {
+    "t": 1.36,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.077,
+      "ang": 0,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.383
+     },
+     {
+      "id": "MOM",
+      "frac": 0.007,
+      "ang": 40,
+      "hidden": 1,
+      "nx": 0.058,
+      "ny": 0.416
+     }
+    ]
+   },
+   {
+    "t": 2.24,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.077,
+      "ang": 13,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.383
+     },
+     {
+      "id": "MOM",
+      "frac": 0.008,
+      "ang": 41,
+      "hidden": 1,
+      "nx": 0.807,
+      "ny": 0.416
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 1,
+  "t": [
+   2.619,
+   4.159
+  ],
+  "intent": "insert",
+  "subjects": [],
+  "block": false,
+  "clutter": 1,
+  "notes": [],
+  "samples": [
+   {
+    "t": 2.85,
+    "vis": []
+   },
+   {
+    "t": 3.39,
+    "vis": []
+   },
+   {
+    "t": 3.93,
+    "vis": []
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 2,
+  "t": [
+   4.159,
+   4.519
+  ],
+  "intent": "",
+  "subjects": [
+   "KABIR"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 4.21,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.16,
+      "ang": 20,
+      "hidden": 0,
+      "nx": -0.001,
+      "ny": 0.316
+     }
+    ]
+   },
+   {
+    "t": 4.34,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.162,
+      "ang": 18,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.32
+     }
+    ]
+   },
+   {
+    "t": 4.46,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.16,
+      "ang": 20,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.316
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 3,
+  "t": [
+   4.519,
+   7.119
+  ],
+  "intent": "",
+  "subjects": [
+   "MOM"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 6.29,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.092,
+      "ang": 78,
+      "hidden": 0,
+      "nx": -1.037,
+      "ny": 0.195
+     },
+     {
+      "id": "MOM",
+      "frac": 0.102,
+      "ang": 12,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.399
+     }
+    ]
+   },
+   {
+    "t": 6.65,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.092,
+      "ang": 78,
+      "hidden": 0,
+      "nx": -1.036,
+      "ny": 0.195
+     },
+     {
+      "id": "MOM",
+      "frac": 0.102,
+      "ang": 12,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.399
+     }
+    ]
+   },
+   {
+    "t": 7.01,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.092,
+      "ang": 78,
+      "hidden": 0,
+      "nx": -1.036,
+      "ny": 0.195
+     },
+     {
+      "id": "MOM",
+      "frac": 0.102,
+      "ang": 12,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.399
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 4,
+  "t": [
+   7.119,
+   8.319
+  ],
+  "intent": "reveal",
+  "subjects": [
+   "KABIR"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 7.94,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.162,
+      "ang": 27,
+      "hidden": 0,
+      "nx": 0.001,
+      "ny": 0.319
+     }
+    ]
+   },
+   {
+    "t": 8.1,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.161,
+      "ang": 27,
+      "hidden": 0,
+      "nx": 0.001,
+      "ny": 0.319
+     }
+    ]
+   },
+   {
+    "t": 8.27,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.161,
+      "ang": 27,
+      "hidden": 0,
+      "nx": 0.001,
+      "ny": 0.318
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 5,
+  "t": [
+   8.319,
+   9.629
+  ],
+  "intent": "establish",
+  "subjects": [
+   "MOM"
+  ],
+  "block": false,
+  "clutter": 0.42,
+  "notes": [],
+  "samples": [
+   {
+    "t": 8.52,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.135,
+      "ang": 138,
+      "hidden": 1,
+      "nx": -0.709,
+      "ny": 0.606
+     },
+     {
+      "id": "MOM",
+      "frac": 0.104,
+      "ang": 21,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.515
+     }
+    ]
+   },
+   {
+    "t": 8.97,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.145,
+      "ang": 132,
+      "hidden": 1,
+      "nx": -0.635,
+      "ny": 0.633
+     },
+     {
+      "id": "MOM",
+      "frac": 0.111,
+      "ang": 22,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.549
+     }
+    ]
+   },
+   {
+    "t": 9.43,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.16,
+      "ang": 131,
+      "hidden": 1,
+      "nx": -0.704,
+      "ny": 0.704
+     },
+     {
+      "id": "MOM",
+      "frac": 0.119,
+      "ang": 22,
+      "hidden": 0,
+      "nx": 0.002,
+      "ny": 0.589
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 6,
+  "t": [
+   9.629,
+   10.938
+  ],
+  "intent": "",
+  "subjects": [
+   "KABIR"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 9.83,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.26,
+      "ang": 27,
+      "hidden": 0,
+      "nx": -0.002,
+      "ny": 0.181
+     }
+    ]
+   },
+   {
+    "t": 10.28,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.26,
+      "ang": 27,
+      "hidden": 0,
+      "nx": -0.001,
+      "ny": 0.182
+     }
+    ]
+   },
+   {
+    "t": 10.74,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.26,
+      "ang": 27,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.183
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 7,
+  "t": [
+   10.938,
+   12.838
+  ],
+  "intent": "establish",
+  "subjects": [
+   "KABIR"
+  ],
+  "block": false,
+  "clutter": 0.27,
+  "notes": [],
+  "samples": [
+   {
+    "t": 12.23,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.122,
+      "ang": 33,
+      "hidden": 0,
+      "nx": 0.083,
+      "ny": 0.516
+     }
+    ]
+   },
+   {
+    "t": 12.5,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.12,
+      "ang": 31,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.531
+     }
+    ]
+   },
+   {
+    "t": 12.76,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.12,
+      "ang": 31,
+      "hidden": 0,
+      "nx": -0.002,
+      "ny": 0.531
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 8,
+  "t": [
+   12.838,
+   15.648
+  ],
+  "intent": "establish",
+  "subjects": [
+   "KABIR"
+  ],
+  "block": false,
+  "clutter": 0.29,
+  "notes": [],
+  "samples": [
+   {
+    "t": 14.75,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.12,
+      "ang": 31,
+      "hidden": 0,
+      "nx": 0.002,
+      "ny": 0.53
+     }
+    ]
+   },
+   {
+    "t": 15.14,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.12,
+      "ang": 31,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.53
+     }
+    ]
+   },
+   {
+    "t": 15.54,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.12,
+      "ang": 31,
+      "hidden": 0,
+      "nx": -0.003,
+      "ny": 0.53
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ }
+]

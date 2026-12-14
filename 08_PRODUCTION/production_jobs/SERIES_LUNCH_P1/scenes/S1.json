@@ -1,0 +1,1790 @@
+{
+ "id": "SERIES_LUNCH_P1_S1",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 19.343,
+ "world": {
+  "template": "den",
+  "lighting": "day",
+  "backZ": -3.0,
+  "width": 8.0,
+  "depth": 10.0,
+  "height": 3.0,
+  "wall": "#f0dca8",
+  "floor": "#b88a5a",
+  "ceiling": "#ddd6c4",
+  "hemi": [
+   "#fff6ea",
+   "#d8c098",
+   1.4
+  ],
+  "sunIntensity": 0.0,
+  "sunShadow": false,
+  "fills": [
+   {
+    "color": "#fff0dc",
+    "intensity": 1.4,
+    "dir": [
+     0.1,
+     0.5,
+     1.0
+    ]
+   },
+   {
+    "color": "#e0ecff",
+    "intensity": 0.7,
+    "dir": [
+     0.9,
+     0.5,
+     0.2
+    ]
+   }
+  ],
+  "extras": [
+   {
+    "prop": "chalkboard",
+    "args": [
+     {
+      "w": 3.4
+     }
+    ],
+    "at": [
+     0,
+     1.55,
+     -2.96
+    ]
+   },
+   {
+    "prop": "wallClock",
+    "args": [
+     {}
+    ],
+    "at": [
+     2.6,
+     2.45,
+     -2.96
+    ]
+   },
+   {
+    "prop": "teacherDesk",
+    "args": [
+     {}
+    ],
+    "at": [
+     -2.2,
+     0,
+     -1.6
+    ],
+    "ry": 15
+   },
+   {
+    "prop": "cubbyShelf",
+    "args": [
+     {
+      "nx": 4,
+      "ny": 2
+     }
+    ],
+    "at": [
+     2.7,
+     0,
+     -2.75
+    ]
+   },
+   {
+    "prop": "wallWindow",
+    "args": [
+     {
+      "w": 1.6,
+      "h": 1.3
+     }
+    ],
+    "at": [
+     -3.96,
+     1.7,
+     0.0
+    ],
+    "ry": 90
+   },
+   {
+    "prop": "wallWindow",
+    "args": [
+     {
+      "w": 1.6,
+      "h": 1.3
+     }
+    ],
+    "at": [
+     -3.96,
+     1.7,
+     2.6
+    ],
+    "ry": 90
+   },
+   {
+    "prop": "poster",
+    "args": [
+     {
+      "seed": 4,
+      "w": 0.7,
+      "h": 0.9
+     }
+    ],
+    "at": [
+     3.96,
+     1.6,
+     -0.5
+    ],
+    "ry": -90
+   },
+   {
+    "prop": "schoolDesk",
+    "args": [
+     {
+      "book": "#d84a3a"
+     }
+    ],
+    "at": [
+     -1.3,
+     0,
+     0.2
+    ]
+   },
+   {
+    "prop": "schoolDesk",
+    "args": [
+     {
+      "chairColor": "#3a9a5a",
+      "frame": "#3a9a5a"
+     }
+    ],
+    "at": [
+     0.0,
+     0,
+     0.2
+    ]
+   },
+   {
+    "prop": "schoolDesk",
+    "args": [
+     {
+      "book": "#e8c040"
+     }
+    ],
+    "at": [
+     1.3,
+     0,
+     0.2
+    ]
+   },
+   {
+    "prop": "schoolDesk",
+    "args": [
+     {
+      "chairColor": "#e8803a",
+      "frame": "#e8803a"
+     }
+    ],
+    "at": [
+     -1.3,
+     0,
+     1.7
+    ]
+   },
+   {
+    "prop": "schoolDesk",
+    "args": [
+     {
+      "book": "#3a78c8"
+     }
+    ],
+    "at": [
+     0.0,
+     0,
+     1.7
+    ]
+   },
+   {
+    "prop": "schoolDesk",
+    "args": [
+     {
+      "chairColor": "#3a9a5a",
+      "frame": "#3a9a5a"
+     }
+    ],
+    "at": [
+     1.3,
+     0,
+     1.7
+    ]
+   },
+   {
+    "prop": "ceilingFan",
+    "args": [
+     {}
+    ],
+    "at": [
+     -1.6,
+     3.0,
+     -0.5
+    ]
+   },
+   {
+    "prop": "ceilingFan",
+    "args": [
+     {}
+    ],
+    "at": [
+     1.6,
+     3.0,
+     -0.5
+    ]
+   },
+   {
+    "prop": "lunchbox",
+    "name": "lunchbox",
+    "at": [
+     -1.6,
+     0,
+     -0.35
+    ],
+    "drop": true,
+    "rest": true
+   }
+  ]
+ },
+ "grade": {
+  "saturation": 0.05,
+  "contrast": 0.06,
+  "exposure": 0.95,
+  "vignette": 0.25,
+  "tint": [
+   1.03,
+   1.0,
+   0.96
+  ]
+ },
+ "characters": [
+  {
+   "id": "RIYA",
+   "name": "girl, ~10",
+   "skin": "#e0aa7a",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#4a2c1c",
+    "lashes": true
+   },
+   "hair": {
+    "style": "ponytail",
+    "color": "#4a2c1c"
+   },
+   "outfit": {
+    "top": {
+     "color": "#e05a8a",
+     "sleeves": "short"
+    },
+    "bottom": {
+     "color": "#f2ead8",
+     "style": "skirt"
+    },
+    "shoes": {
+     "color": "#f2f2f2"
+    }
+   },
+   "facialHair": null,
+   "accessories": null,
+   "motion": {
+    "energy": 1.15,
+    "posture": 0.0
+   },
+   "stage": {
+    "scale": 0.92
+   },
+   "tags": [
+    "kid",
+    "hero"
+   ]
+  },
+  {
+   "id": "ARJUN",
+   "name": "boy, ~10",
+   "skin": "#c08654",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3b2a1f"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#3b2a1f",
+    "sweep": 0.45,
+    "fringeLen": 0.55,
+    "fringeN": 6,
+    "fringeW": 0.6
+   },
+   "outfit": {
+    "top": {
+     "color": "#3a9a5a",
+     "sleeves": "short"
+    },
+    "bottom": {
+     "color": "#3a5a8a",
+     "style": "shorts"
+    },
+    "shoes": {
+     "color": "#d8403a"
+    }
+   },
+   "facialHair": null,
+   "accessories": null,
+   "motion": {
+    "energy": 1.15,
+    "posture": 0.0
+   },
+   "stage": {
+    "scale": 0.92
+   },
+   "tags": [
+    "kid",
+    "hero"
+   ]
+  },
+  {
+   "id": "MRS_ROY",
+   "name": "teacher, 40s",
+   "skin": "#c08654",
+   "body": {
+    "build": "classic_adult",
+    "head": "block",
+    "neck": false,
+    "dims": {
+     "torsoW": 0.44,
+     "torsoD": 0.26,
+     "armW": 0.17,
+     "legW": 0.2,
+     "legUp": 0.27,
+     "legLo": 0.25,
+     "armUp": 0.3,
+     "armLo": 0.26
+    }
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#2a1c14",
+    "lashes": true
+   },
+   "hair": {
+    "style": "bob",
+    "color": "#2a1c14"
+   },
+   "outfit": {
+    "top": {
+     "color": "#f2ead8",
+     "style": "collar",
+     "inner": "#c8402a",
+     "sleeves": "long"
+    },
+    "bottom": {
+     "color": "#3a4a6a",
+     "style": "skirt"
+    },
+    "shoes": {
+     "color": "#3a2a20"
+    }
+   },
+   "facialHair": null,
+   "accessories": [
+    {
+     "type": "glasses",
+     "color": "#8a2a2a"
+    }
+   ],
+   "motion": {
+    "energy": 1.0,
+    "posture": 0.0
+   },
+   "stage": {
+    "scale": 1.2
+   },
+   "tags": [
+    "adult",
+    "school"
+   ]
+  }
+ ],
+ "performance": {
+  "RIYA": {
+   "path": [
+    {
+     "t": 0.1,
+     "at": [
+      -0.5,
+      0,
+      -1
+     ],
+     "facing": -18.4
+    },
+    {
+     "t": 3.179,
+     "at": [
+      -0.5,
+      0,
+      -1
+     ],
+     "facing": 50.0
+    },
+    {
+     "t": 5.513,
+     "at": [
+      -0.5,
+      0,
+      -1
+     ],
+     "facing": 50.0
+    },
+    {
+     "t": 8.577,
+     "at": [
+      -0.5,
+      0,
+      -1
+     ],
+     "facing": -18.4,
+     "turn": 0.3
+    },
+    {
+     "t": 9.627,
+     "at": [
+      -0.5,
+      0,
+      -1
+     ],
+     "turn": 0.3,
+     "facing": -18.4
+    },
+    {
+     "t": 11.601,
+     "at": [
+      -0.5,
+      0,
+      -1
+     ],
+     "turn": 0.3,
+     "facing": -18.4
+    }
+   ],
+   "face": [
+    {
+     "t": 0.1,
+     "expr": "shocked",
+     "intensity": 1.0,
+     "dur": 0.22
+    },
+    {
+     "t": 3.179,
+     "expr": "thinking",
+     "intensity": 1.0,
+     "dur": 0.22
+    },
+    {
+     "t": 5.513,
+     "expr": "sad",
+     "intensity": 1.0,
+     "dur": 0.22
+    },
+    {
+     "t": 9.627,
+     "expr": "angry",
+     "intensity": 1.0,
+     "dur": 0.22
+    },
+    {
+     "t": 9.967,
+     "expr": "furious",
+     "intensity": 1.0,
+     "dur": 0.22
+    }
+   ],
+   "actions": [
+    {
+     "start": 0.2,
+     "end": 3.179,
+     "clip": "shocked",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    },
+    {
+     "start": 5.713,
+     "end": 8.427,
+     "clip": "sad_slump",
+     "params": {},
+     "anticipate": false,
+     "weight": 0.5
+    },
+    {
+     "start": 9.827,
+     "end": 11.601,
+     "clip": "angry_fists",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    }
+   ],
+   "gaze": [
+    {
+     "t": 3.179,
+     "target": "MRS_ROY"
+    },
+    {
+     "t": 8.427,
+     "target": "ARJUN"
+    },
+    {
+     "t": 9.627,
+     "target": "ARJUN"
+    },
+    {
+     "t": 15.879,
+     "target": "lunchbox"
+    }
+   ],
+   "sit": [],
+   "baseExpression": "neutral",
+   "scale": [
+    {
+     "t": 0.1,
+     "s": 0.92,
+     "dur": 0
+    }
+   ]
+  },
+  "ARJUN": {
+   "path": [
+    {
+     "t": 0.1,
+     "at": [
+      -2,
+      0,
+      1
+     ],
+     "facing": 50.0
+    },
+    {
+     "t": 8.427,
+     "at": [
+      -2,
+      0,
+      1
+     ],
+     "facing": 50.0
+    },
+    {
+     "t": 9.627,
+     "at": [
+      -2,
+      0,
+      1
+     ],
+     "facing": 50.0
+    },
+    {
+     "t": 11.601,
+     "at": [
+      -2,
+      0,
+      1
+     ],
+     "facing": 50.0
+    },
+    {
+     "t": 13.27,
+     "at": [
+      -2,
+      0,
+      1
+     ],
+     "facing": 15.0
+    }
+   ],
+   "face": [
+    {
+     "t": 9.627,
+     "expr": "grumpy",
+     "intensity": 1.0,
+     "dur": 0.22
+    },
+    {
+     "t": 11.601,
+     "expr": "grumpy",
+     "intensity": 1.0,
+     "dur": 0.22
+    },
+    {
+     "t": 13.27,
+     "expr": "suspicious",
+     "intensity": 1.0,
+     "dur": 0.22
+    }
+   ],
+   "actions": [
+    {
+     "start": 9.927,
+     "end": 11.601,
+     "clip": "cross_arms",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    },
+    {
+     "start": 11.801,
+     "end": 13.27,
+     "clip": "shake_head",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    },
+    {
+     "start": 12.501,
+     "end": 13.27,
+     "clip": "cross_arms",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    },
+    {
+     "start": 13.37,
+     "end": 15.879,
+     "clip": "look_around",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    }
+   ],
+   "gaze": [
+    {
+     "t": 9.627,
+     "target": "RIYA"
+    },
+    {
+     "t": 11.601,
+     "target": "RIYA"
+    }
+   ],
+   "sit": [],
+   "baseExpression": "neutral",
+   "scale": [
+    {
+     "t": 0.1,
+     "s": 0.92,
+     "dur": 0
+    }
+   ]
+  },
+  "MRS_ROY": {
+   "path": [
+    {
+     "t": 0.1,
+     "at": [
+      0.75,
+      0,
+      -2.25
+     ],
+     "facing": -22.5
+    },
+    {
+     "t": 3.179,
+     "at": [
+      0.75,
+      0,
+      -2.25
+     ],
+     "facing": -22.5
+    },
+    {
+     "t": 5.513,
+     "at": [
+      0.75,
+      0,
+      -2.25
+     ],
+     "facing": -22.5
+    }
+   ],
+   "face": [
+    {
+     "t": 3.179,
+     "expr": "confused",
+     "intensity": 1.0,
+     "dur": 0.22
+    }
+   ],
+   "actions": [
+    {
+     "start": 3.379,
+     "end": 5.513,
+     "clip": "open_palms",
+     "params": {},
+     "anticipate": false,
+     "weight": 1.0
+    }
+   ],
+   "gaze": [
+    {
+     "t": 3.179,
+     "target": "RIYA"
+    }
+   ],
+   "sit": [],
+   "baseExpression": "neutral",
+   "scale": [
+    {
+     "t": 0.1,
+     "s": 1.2,
+     "dur": 0
+    }
+   ]
+  }
+ },
+ "dialogue": [
+  {
+   "speaker": "RIYA",
+   "addressee": null,
+   "start": 0.1,
+   "end": 2.909,
+   "text": "My lunchbox is gone. Again!",
+   "words": [
+    {
+     "w": "My",
+     "s": 0.1,
+     "e": 0.3,
+     "stress": false
+    },
+    {
+     "w": "lunchbox",
+     "s": 0.3,
+     "e": 0.7,
+     "stress": true
+    },
+    {
+     "w": "is",
+     "s": 0.7,
+     "e": 0.88,
+     "stress": false
+    },
+    {
+     "w": "gone.",
+     "s": 0.88,
+     "e": 1.14,
+     "stress": false
+    },
+    {
+     "w": "Again!",
+     "s": 1.86,
+     "e": 2.14,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.1,
+     "v": "M"
+    },
+    {
+     "t": 0.2,
+     "v": "I"
+    },
+    {
+     "t": 0.3,
+     "v": "L"
+    },
+    {
+     "t": 0.357,
+     "v": "U"
+    },
+    {
+     "t": 0.414,
+     "v": "L"
+    },
+    {
+     "t": 0.471,
+     "v": "S"
+    },
+    {
+     "t": 0.529,
+     "v": "M"
+    },
+    {
+     "t": 0.586,
+     "v": "O"
+    },
+    {
+     "t": 0.643,
+     "v": "S"
+    },
+    {
+     "t": 0.7,
+     "v": "I"
+    },
+    {
+     "t": 0.79,
+     "v": "S"
+    },
+    {
+     "t": 0.88,
+     "v": "E"
+    },
+    {
+     "t": 0.945,
+     "v": "O"
+    },
+    {
+     "t": 1.01,
+     "v": "L"
+    },
+    {
+     "t": 1.075,
+     "v": "E"
+    },
+    {
+     "t": 1.16,
+     "v": "rest"
+    },
+    {
+     "t": 1.86,
+     "v": "A"
+    },
+    {
+     "t": 1.953,
+     "v": "E"
+    },
+    {
+     "t": 2.047,
+     "v": "L"
+    },
+    {
+     "t": 2.16,
+     "v": "rest"
+    }
+   ],
+   "gesture_intensity": 0.8,
+   "no_hands": false
+  },
+  {
+   "speaker": "MRS_ROY",
+   "addressee": "RIYA",
+   "start": 3.179,
+   "end": 5.243,
+   "text": "Did you check your bag?",
+   "words": [
+    {
+     "w": "Did",
+     "s": 3.179,
+     "e": 3.399,
+     "stress": false
+    },
+    {
+     "w": "you",
+     "s": 3.399,
+     "e": 3.599,
+     "stress": false
+    },
+    {
+     "w": "check",
+     "s": 3.599,
+     "e": 3.839,
+     "stress": false
+    },
+    {
+     "w": "your",
+     "s": 3.839,
+     "e": 4.079,
+     "stress": false
+    },
+    {
+     "w": "bag?",
+     "s": 4.079,
+     "e": 4.379,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 3.179,
+     "v": "L"
+    },
+    {
+     "t": 3.252,
+     "v": "I"
+    },
+    {
+     "t": 3.326,
+     "v": "L"
+    },
+    {
+     "t": 3.399,
+     "v": "I"
+    },
+    {
+     "t": 3.466,
+     "v": "A"
+    },
+    {
+     "t": 3.532,
+     "v": "U"
+    },
+    {
+     "t": 3.599,
+     "v": "S"
+    },
+    {
+     "t": 3.719,
+     "v": "E"
+    },
+    {
+     "t": 3.839,
+     "v": "I"
+    },
+    {
+     "t": 3.899,
+     "v": "A"
+    },
+    {
+     "t": 3.959,
+     "v": "U"
+    },
+    {
+     "t": 4.019,
+     "v": "O"
+    },
+    {
+     "t": 4.079,
+     "v": "M"
+    },
+    {
+     "t": 4.179,
+     "v": "A"
+    },
+    {
+     "t": 4.279,
+     "v": "E"
+    },
+    {
+     "t": 4.399,
+     "v": "rest"
+    }
+   ],
+   "gesture_intensity": 0.8,
+   "no_hands": false
+  },
+  {
+   "speaker": "RIYA",
+   "addressee": "MRS_ROY",
+   "start": 5.513,
+   "end": 8.157,
+   "text": "Twice. Every day this week.",
+   "words": [
+    {
+     "w": "Twice.",
+     "s": 5.513,
+     "e": 5.933,
+     "stress": false
+    },
+    {
+     "w": "Every",
+     "s": 6.813,
+     "e": 6.913,
+     "stress": false
+    },
+    {
+     "w": "day",
+     "s": 6.913,
+     "e": 7.073,
+     "stress": false
+    },
+    {
+     "w": "this",
+     "s": 7.073,
+     "e": 7.233,
+     "stress": false
+    },
+    {
+     "w": "week.",
+     "s": 7.233,
+     "e": 7.473,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 5.513,
+     "v": "L"
+    },
+    {
+     "t": 5.597,
+     "v": "U"
+    },
+    {
+     "t": 5.681,
+     "v": "I"
+    },
+    {
+     "t": 5.765,
+     "v": "S"
+    },
+    {
+     "t": 5.849,
+     "v": "E"
+    },
+    {
+     "t": 5.953,
+     "v": "rest"
+    },
+    {
+     "t": 6.813,
+     "v": "E"
+    },
+    {
+     "t": 6.923,
+     "v": "E"
+    },
+    {
+     "t": 6.978,
+     "v": "O"
+    },
+    {
+     "t": 7.073,
+     "v": "I"
+    },
+    {
+     "t": 7.183,
+     "v": "U"
+    },
+    {
+     "t": 7.313,
+     "v": "I"
+    },
+    {
+     "t": 7.393,
+     "v": "E"
+    },
+    {
+     "t": 7.493,
+     "v": "rest"
+    }
+   ],
+   "gesture_intensity": 0.8,
+   "no_hands": false
+  },
+  {
+   "speaker": "RIYA",
+   "addressee": "ARJUN",
+   "start": 9.627,
+   "end": 11.331,
+   "text": "You sit right behind me.",
+   "words": [
+    {
+     "w": "You",
+     "s": 9.627,
+     "e": 9.827,
+     "stress": false
+    },
+    {
+     "w": "sit",
+     "s": 9.827,
+     "e": 9.967,
+     "stress": false
+    },
+    {
+     "w": "right",
+     "s": 9.967,
+     "e": 10.167,
+     "stress": false
+    },
+    {
+     "w": "behind",
+     "s": 10.167,
+     "e": 10.427,
+     "stress": true
+    },
+    {
+     "w": "me.",
+     "s": 10.427,
+     "e": 10.687,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 9.627,
+     "v": "I"
+    },
+    {
+     "t": 9.694,
+     "v": "A"
+    },
+    {
+     "t": 9.76,
+     "v": "U"
+    },
+    {
+     "t": 9.827,
+     "v": "I"
+    },
+    {
+     "t": 9.937,
+     "v": "O"
+    },
+    {
+     "t": 10.022,
+     "v": "A"
+    },
+    {
+     "t": 10.132,
+     "v": "L"
+    },
+    {
+     "t": 10.232,
+     "v": "E"
+    },
+    {
+     "t": 10.297,
+     "v": "I"
+    },
+    {
+     "t": 10.362,
+     "v": "L"
+    },
+    {
+     "t": 10.427,
+     "v": "M"
+    },
+    {
+     "t": 10.557,
+     "v": "E"
+    },
+    {
+     "t": 10.707,
+     "v": "rest"
+    }
+   ],
+   "gesture_intensity": 0.8,
+   "no_hands": false
+  },
+  {
+   "speaker": "ARJUN",
+   "addressee": "RIYA",
+   "start": 11.601,
+   "end": 13.0,
+   "text": "Why would I want it?",
+   "words": [
+    {
+     "w": "Why",
+     "s": 11.601,
+     "e": 11.801,
+     "stress": false
+    },
+    {
+     "w": "would",
+     "s": 11.801,
+     "e": 11.921,
+     "stress": false
+    },
+    {
+     "w": "I",
+     "s": 11.921,
+     "e": 12.061,
+     "stress": false
+    },
+    {
+     "w": "want",
+     "s": 12.061,
+     "e": 12.221,
+     "stress": false
+    },
+    {
+     "w": "it?",
+     "s": 12.221,
+     "e": 12.361,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 11.601,
+     "v": "U"
+    },
+    {
+     "t": 11.701,
+     "v": "I"
+    },
+    {
+     "t": 11.801,
+     "v": "A"
+    },
+    {
+     "t": 11.911,
+     "v": "U"
+    },
+    {
+     "t": 12.061,
+     "v": "A"
+    },
+    {
+     "t": 12.171,
+     "v": "I"
+    },
+    {
+     "t": 12.291,
+     "v": "L"
+    },
+    {
+     "t": 12.381,
+     "v": "rest"
+    }
+   ],
+   "gesture_intensity": 0.8,
+   "no_hands": false
+  }
+ ],
+ "camera": {
+  "shots": [
+   {
+    "auto": {
+     "subject": "RIYA",
+     "size": "medium",
+     "move": "push"
+    },
+    "start": 0.1,
+    "end": 3.179
+   },
+   {
+    "auto": {
+     "subject": "MRS_ROY",
+     "size": "close",
+     "move": "truck"
+    },
+    "start": 3.179,
+    "end": 5.513
+   },
+   {
+    "auto": {
+     "subject": "RIYA",
+     "size": "medium",
+     "move": "push"
+    },
+    "start": 5.513,
+    "end": 8.427
+   },
+   {
+    "auto": {
+     "subject": "RIYA",
+     "size": "medium",
+     "judge": "end"
+    },
+    "start": 8.427,
+    "end": 9.627
+   },
+   {
+    "auto": {
+     "subject": "RIYA",
+     "size": "ots",
+     "with": "ARJUN"
+    },
+    "start": 9.627,
+    "end": 11.601
+   },
+   {
+    "auto": {
+     "subject": "ARJUN",
+     "size": "medium",
+     "move": "push"
+    },
+    "start": 11.601,
+    "end": 13.27
+   },
+   {
+    "auto": {
+     "subject": "ARJUN",
+     "size": "medium",
+     "move": "reveal"
+    },
+    "start": 13.27,
+    "end": 15.879
+   },
+   {
+    "auto": {
+     "prop": "lunchbox",
+     "size": "insert"
+    },
+    "start": 15.879,
+    "end": 18.943
+   }
+  ]
+ },
+ "captions": [
+  {
+   "start": 0.1,
+   "end": 0.85,
+   "text": "My lunchbox is",
+   "highlight": [
+    "lunchbox"
+   ],
+   "style": "dialogue",
+   "times": [
+    0.1,
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "start": 0.85,
+   "end": 1.83,
+   "text": "gone",
+   "highlight": [],
+   "style": "dialogue",
+   "times": [
+    0.88
+   ]
+  },
+  {
+   "start": 1.83,
+   "end": 2.36,
+   "text": "Again!",
+   "highlight": [],
+   "style": "dialogue",
+   "times": [
+    1.86
+   ]
+  },
+  {
+   "start": 3.179,
+   "end": 3.809,
+   "text": "Did you check",
+   "highlight": [
+    "check"
+   ],
+   "style": "dialogue",
+   "times": [
+    3.179,
+    3.399,
+    3.599
+   ]
+  },
+  {
+   "start": 3.809,
+   "end": 4.599,
+   "text": "your bag?",
+   "highlight": [
+    "bag"
+   ],
+   "style": "dialogue",
+   "times": [
+    3.839,
+    4.079
+   ]
+  },
+  {
+   "start": 5.513,
+   "end": 6.783,
+   "text": "Twice",
+   "highlight": [],
+   "style": "dialogue",
+   "times": [
+    5.513
+   ]
+  },
+  {
+   "start": 6.783,
+   "end": 7.203,
+   "text": "Every day this",
+   "highlight": [
+    "every"
+   ],
+   "style": "dialogue",
+   "times": [
+    6.813,
+    6.913,
+    7.073
+   ]
+  },
+  {
+   "start": 7.203,
+   "end": 7.693,
+   "text": "week",
+   "highlight": [],
+   "style": "dialogue",
+   "times": [
+    7.233
+   ]
+  },
+  {
+   "start": 9.627,
+   "end": 10.137,
+   "text": "You sit right",
+   "highlight": [
+    "right"
+   ],
+   "style": "dialogue",
+   "times": [
+    9.627,
+    9.827,
+    9.967
+   ]
+  },
+  {
+   "start": 10.137,
+   "end": 10.907,
+   "text": "behind me",
+   "highlight": [
+    "behind"
+   ],
+   "style": "dialogue",
+   "times": [
+    10.167,
+    10.427
+   ]
+  },
+  {
+   "start": 11.601,
+   "end": 12.031,
+   "text": "Why would I",
+   "highlight": [
+    "why"
+   ],
+   "style": "dialogue",
+   "times": [
+    11.601,
+    11.801,
+    11.921
+   ]
+  },
+  {
+   "start": 12.031,
+   "end": 12.581,
+   "text": "want it?",
+   "highlight": [
+    "want"
+   ],
+   "style": "dialogue",
+   "times": [
+    12.061,
+    12.221
+   ]
+  },
+  {
+   "start": 13.27,
+   "end": 14.0,
+   "text": "But Arjun kept",
+   "highlight": [
+    "arjun"
+   ],
+   "style": "story_pop",
+   "times": [
+    13.27,
+    13.53,
+    13.83
+   ]
+  },
+  {
+   "start": 14.0,
+   "end": 15.05,
+   "text": "checking his bag",
+   "highlight": [
+    "checking"
+   ],
+   "style": "story_pop",
+   "times": [
+    14.03,
+    14.35,
+    14.57
+   ]
+  },
+  {
+   "start": 15.879,
+   "end": 17.469,
+   "text": "Her lunchbox",
+   "highlight": [
+    "lunchbox"
+   ],
+   "style": "story_pop",
+   "times": [
+    15.879,
+    16.079
+   ]
+  },
+  {
+   "start": 17.469,
+   "end": 18.139,
+   "text": "Right there!",
+   "highlight": [
+    "right"
+   ],
+   "style": "story_pop",
+   "times": [
+    17.499,
+    17.659
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "label",
+   "text": "PART 1",
+   "x": 0.5,
+   "y": 0.12,
+   "size": 0.045,
+   "at": 0.1,
+   "dur": 1.6,
+   "start": 0.2,
+   "end": 1.8
+  },
+  {
+   "type": "label",
+   "text": "PART 2 NEXT",
+   "x": 0.5,
+   "y": 0.86,
+   "size": 0.05,
+   "at": 0.4,
+   "bg": "rgba(216,74,58,0.95)",
+   "start": 16.279,
+   "end": 19.343
+  }
+ ],
+ "crowds": [
+  {
+   "count": 2,
+   "seed": 3,
+   "points": [
+    [
+     2.75,
+     0,
+     -2
+    ],
+    [
+     2.25,
+     0,
+     -1
+    ]
+   ],
+   "facings": [
+    -22.6,
+    59.5
+   ],
+   "kidRatio": 1,
+   "actions": [
+    {
+     "clip": "gesture_talk",
+     "start": 0.4,
+     "end": 2.0
+    },
+    {
+     "clip": "nod",
+     "start": 3.0,
+     "end": 4.6
+    },
+    {
+     "clip": "laugh",
+     "start": 5.6,
+     "end": 7.2
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 8.2,
+     "end": 9.8
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 10.8,
+     "end": 12.4
+    },
+    {
+     "clip": "nod",
+     "start": 13.4,
+     "end": 15.0
+    },
+    {
+     "clip": "laugh",
+     "start": 16.0,
+     "end": 17.6
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 18.6,
+     "end": 20.2
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 21.2,
+     "end": 22.8
+    },
+    {
+     "clip": "nod",
+     "start": 23.8,
+     "end": 25.4
+    },
+    {
+     "clip": "laugh",
+     "start": 26.4,
+     "end": 28.0
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 29.0,
+     "end": 30.6
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 31.6,
+     "end": 33.2
+    },
+    {
+     "clip": "nod",
+     "start": 34.2,
+     "end": 35.8
+    },
+    {
+     "clip": "laugh",
+     "start": 36.8,
+     "end": 38.4
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 39.4,
+     "end": 41.0
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 42.0,
+     "end": 43.6
+    },
+    {
+     "clip": "nod",
+     "start": 44.6,
+     "end": 46.2
+    },
+    {
+     "clip": "laugh",
+     "start": 47.2,
+     "end": 48.8
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 49.8,
+     "end": 51.4
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 52.4,
+     "end": 54.0
+    },
+    {
+     "clip": "nod",
+     "start": 55.0,
+     "end": 56.6
+    },
+    {
+     "clip": "laugh",
+     "start": 57.6,
+     "end": 59.2
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 60.2,
+     "end": 61.8
+    }
+   ],
+   "stagger": 0.8,
+   "actionShare": 1.0,
+   "kidHeight": [
+    0.9,
+    0.98
+   ]
+  }
+ ],
+ "qa": {},
+ "mood": "day",
+ "motion": {
+  "idle": {
+   "headPitch": 0,
+   "headYaw": 0,
+   "headRoll": 0,
+   "sway": 0,
+   "breath": 0.6,
+   "armBreath": 0
+  },
+  "speak": {
+   "headSway": 0,
+   "beatPitch": 0,
+   "gestures": "pose",
+   "snapIn": 0.16,
+   "release": 0.25
+  },
+  "listen": {
+   "nods": 0,
+   "roll": 0
+  },
+  "gaze": {
+   "lock": true,
+   "turnTime": 0.18,
+   "eyeJitter": 0
+  },
+  "walk": {
+   "profile": "constant",
+   "accel": 0.15,
+   "fixedAmp": true,
+   "legSwing": 32,
+   "knee": 6,
+   "kneeBase": 2,
+   "armSwing": 30,
+   "elbow": 4,
+   "elbowSwing": 0,
+   "chestYaw": 0,
+   "chestPitch": 0,
+   "hipYaw": 0,
+   "hipRoll": 0,
+   "bob": 0.012,
+   "headYaw": 0,
+   "arrivalTurn": 0.15,
+   "clipHoldsArms": true
+  },
+  "clips": {
+   "in": 0.16,
+   "out": 0.22,
+   "inEase": "outBack",
+   "params": {
+    "nod": {
+     "shape": "dip",
+     "amount": 9
+    },
+    "shake_head": {
+     "shape": "once",
+     "amount": 18
+    },
+    "laugh": {
+     "shape": "hold"
+    },
+    "point_up": {
+     "bob": 0
+    },
+    "hands_clasped": {
+     "sway": 0
+    },
+    "angry_fists": {
+     "shake": 0
+    }
+   }
+  },
+  "style": "roblox"
+ }
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "beat": "S1_01",
+  "speaker": "NARRATOR",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P2\\audio\\S1_01_NARRATOR.wav",
+  "start": 0.1,
+  "duration": 2.434,
+  "engine": "sapi_placeholder",
+  "text": "Her lunchbox was in Arjun's bag."
+ },
+ {
+  "beat": "S1_02",
+  "speaker": "RIYA",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P2\\audio\\S1_02_RIYA.wav",
+  "start": 2.804,
+  "duration": 2.359,
+  "engine": "sapi_placeholder",
+  "text": "You thief! Give it back!"
+ },
+ {
+  "beat": "S1_03",
+  "speaker": "ARJUN",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P2\\audio\\S1_03_ARJUN.wav",
+  "start": 5.433,
+  "duration": 1.609,
+  "engine": "sapi_placeholder",
+  "text": "It's not what you think."
+ },
+ {
+  "beat": "S1_04",
+  "speaker": "RIYA",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P2\\audio\\S1_04_RIYA.wav",
+  "start": 7.312,
+  "duration": 2.569,
+  "engine": "sapi_placeholder",
+  "text": "Then what is it? Explain."
+ },
+ {
+  "beat": "S1_05",
+  "speaker": "ARJUN",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P2\\audio\\S1_05_ARJUN.wav",
+  "start": 10.151,
+  "duration": 1.289,
+  "engine": "sapi_placeholder",
+  "text": "Just open it."
+ },
+ {
+  "beat": "S1_06",
+  "speaker": "RIYA",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P2\\audio\\S1_06_RIYA.wav",
+  "start": 11.751,
+  "duration": 2.579,
+  "engine": "sapi_placeholder",
+  "text": "It's full? You made me lunch?"
+ },
+ {
+  "beat": "S1_07",
+  "speaker": "ARJUN",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P2\\audio\\S1_07_ARJUN.wav",
+  "start": 14.6,
+  "duration": 2.489,
+  "engine": "sapi_placeholder",
+  "text": "You never eat. I noticed."
+ },
+ {
+  "beat": "S1_09",
+  "speaker": "RIYA",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P2\\audio\\S1_09_RIYA.wav",
+  "start": 19.559,
+  "duration": 1.654,
+  "engine": "sapi_placeholder",
+  "text": "Your cooking is terrible!"
+ }
+]

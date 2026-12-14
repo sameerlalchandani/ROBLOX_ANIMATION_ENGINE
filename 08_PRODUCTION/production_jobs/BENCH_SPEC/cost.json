@@ -1,0 +1,21 @@
+{
+ "profile": "preview",
+ "stages_s": {
+  "compile": 4.7,
+  "S1_cameras": 59.4,
+  "S1_gate": 121.2,
+  "S1_motion": 51.5,
+  "S2_cameras": 38.6,
+  "S2_gate": 83.8,
+  "S2_motion": 36.6,
+  "S3_cameras": 50.9,
+  "S3_gate": 132.1,
+  "S3_motion": 48.7
+ },
+ "reused_scenes": [],
+ "voice": {
+  "elevenlabs_chars": 0,
+  "placeholder_lines": 8
+ },
+ "total_min": 10.5
+}

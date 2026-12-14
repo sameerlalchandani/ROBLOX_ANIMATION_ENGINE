@@ -1,0 +1,68 @@
+{
+ "sfx": [
+  {
+   "name": "door_open",
+   "t": 12.371,
+   "gain": 0.5
+  },
+  {
+   "name": "footstep",
+   "t": 12.511,
+   "gain": 0.16,
+   "seed": 0
+  },
+  {
+   "name": "click",
+   "t": 12.731,
+   "gain": 0.55
+  },
+  {
+   "name": "footstep",
+   "t": 13.011,
+   "gain": 0.16,
+   "seed": 1
+  },
+  {
+   "name": "click",
+   "t": 22.373,
+   "gain": 0.55
+  },
+  {
+   "name": "footstep",
+   "t": 22.953,
+   "gain": 0.16,
+   "seed": 2
+  },
+  {
+   "name": "footstep",
+   "t": 23.453,
+   "gain": 0.16,
+   "seed": 3
+  },
+  {
+   "name": "door_close",
+   "t": 24.263,
+   "gain": 0.55
+  }
+ ],
+ "ambience": [
+  {
+   "start": 0.0,
+   "end": 7.783,
+   "kind": "classroom",
+   "gain": 1.0
+  },
+  {
+   "start": 7.783,
+   "end": 28.276,
+   "kind": "night",
+   "gain": 1.0
+  },
+  {
+   "start": 28.276,
+   "end": 48.13,
+   "kind": "classroom",
+   "gain": 1.0
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+[
+ {
+  "beat": "S1_01",
+  "speaker": "NARRATOR",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_ACTIONS\\audio\\S1_01_NARRATOR.wav",
+  "start": 0.1,
+  "duration": 2.249,
+  "engine": "sapi_placeholder",
+  "text": "Kabir, up late again."
+ },
+ {
+  "beat": "S1_05",
+  "speaker": "MOM",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_ACTIONS\\audio\\S1_05_MOM.wav",
+  "start": 8.319,
+  "duration": 2.349,
+  "engine": "sapi_placeholder",
+  "text": "Bed. Now."
+ },
+ {
+  "beat": "S2_01",
+  "speaker": "NARRATOR",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_ACTIONS\\audio\\S2_01_NARRATOR.wav",
+  "start": 15.648,
+  "duration": 1.444,
+  "engine": "sapi_placeholder",
+  "text": "Next morning."
+ },
+ {
+  "beat": "S2_03",
+  "speaker": "MOM",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_ACTIONS\\audio\\S2_03_MOM.wav",
+  "start": 19.848,
+  "duration": 1.714,
+  "engine": "sapi_placeholder",
+  "text": "Wait for the light."
+ },
+ {
+  "beat": "S3_04",
+  "speaker": "MOM",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_ACTIONS\\audio\\S3_04_MOM.wav",
+  "start": 26.432,
+  "duration": 2.109,
+  "engine": "sapi_placeholder",
+  "text": "Go on, then."
+ }
+]

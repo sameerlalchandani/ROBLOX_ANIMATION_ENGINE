@@ -1,0 +1,18 @@
+{
+ "_doc": "Motion styles (15 Dec 2026, MOTION_GAP_REPORT.md). Each style overrides the engine's built-in MOTION_NATURAL values (AnimationDirector.js) group by group. rae.compiler injects production 'motion_style' (default 'roblox') as spec.motion; a character can override with cast motion.style or per-scene motion. Angles in degrees, times in seconds, bob in metres.",
+ "natural": {
+  "_doc": "The engine's built-in values: soft human sway, eased walks, stroke gestures. Kept for comparison and non-Roblox looks."
+ },
+ "roblox": {
+  "_doc": "REF_022 look: pose to pose, holds dead still between poses, head locked to the body, steady stiff walk.",
+  "idle":   {"headPitch": 0, "headYaw": 0, "headRoll": 0, "sway": 0, "breath": 0.6, "armBreath": 0},
+  "speak":  {"headSway": 0, "beatPitch": 0, "gestures": "pose", "snapIn": 0.16, "release": 0.25},
+  "listen": {"nods": 0, "roll": 0},
+  "gaze":   {"lock": true, "turnTime": 0.18, "eyeJitter": 0},
+  "walk":   {"profile": "constant", "accel": 0.15, "fixedAmp": true, "legSwing": 32, "knee": 6, "kneeBase": 2, "armSwing": 30, "elbow": 4, "elbowSwing": 0,
+             "chestYaw": 0, "chestPitch": 0, "hipYaw": 0, "hipRoll": 0, "bob": 0.012, "headYaw": 0, "arrivalTurn": 0.15, "clipHoldsArms": true},
+  "clips":  {"in": 0.16, "out": 0.22, "inEase": "outBack",
+             "params": {"nod": {"shape": "dip", "amount": 9}, "shake_head": {"shape": "once", "amount": 18}, "laugh": {"shape": "hold"},
+                        "point_up": {"bob": 0}, "hands_clasped": {"sway": 0}, "angry_fists": {"shake": 0}}}
+ }
+}

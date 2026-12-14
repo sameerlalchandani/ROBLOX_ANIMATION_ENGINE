@@ -1,0 +1,106 @@
+[
+ {
+  "start": 0.1,
+  "end": 0.87,
+  "text": "Kabir",
+  "highlight": [],
+  "style": "story_pop",
+  "times": [
+   0.1
+  ]
+ },
+ {
+  "start": 0.87,
+  "end": 1.76,
+  "text": "up late again",
+  "highlight": [
+   "again"
+  ],
+  "style": "story_pop",
+  "times": [
+   0.9,
+   1.08,
+   1.24
+  ]
+ },
+ {
+  "start": 8.319,
+  "end": 9.169,
+  "text": "Bed",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   8.319
+  ]
+ },
+ {
+  "start": 9.169,
+  "end": 10.119,
+  "text": "Now",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   9.199
+  ]
+ },
+ {
+  "start": 15.648,
+  "end": 16.568,
+  "text": "Next morning",
+  "highlight": [
+   "morning"
+  ],
+  "style": "story_pop",
+  "times": [
+   15.648,
+   15.968
+  ]
+ },
+ {
+  "start": 19.848,
+  "end": 20.398,
+  "text": "Wait for the",
+  "highlight": [
+   "wait"
+  ],
+  "style": "dialogue",
+  "times": [
+   19.848,
+   20.128,
+   20.328
+  ]
+ },
+ {
+  "start": 20.398,
+  "end": 20.948,
+  "text": "light",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   20.428
+  ]
+ },
+ {
+  "start": 26.432,
+  "end": 27.342,
+  "text": "Go on",
+  "highlight": [
+   "go"
+  ],
+  "style": "dialogue",
+  "times": [
+   26.432,
+   26.692
+  ]
+ },
+ {
+  "start": 27.342,
+  "end": 27.892,
+  "text": "then",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   27.372
+  ]
+ }
+]

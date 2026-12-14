@@ -1,0 +1,249 @@
+[
+ {
+  "start": 0.1,
+  "end": 0.69,
+  "text": "Why is your",
+  "highlight": [
+   "why"
+  ],
+  "style": "dialogue",
+  "times": [
+   0.1,
+   0.4,
+   0.56
+  ]
+ },
+ {
+  "start": 0.69,
+  "end": 1.72,
+  "text": "light still on?",
+  "highlight": [
+   "light"
+  ],
+  "style": "dialogue",
+  "times": [
+   0.72,
+   0.94,
+   1.2
+  ]
+ },
+ {
+  "start": 2.609,
+  "end": 3.419,
+  "text": "A map",
+  "highlight": [
+   "map"
+  ],
+  "style": "story_pop",
+  "times": [
+   2.609,
+   2.789
+  ]
+ },
+ {
+  "start": 3.419,
+  "end": 4.749,
+  "text": "in Grandpa's handwriting",
+  "highlight": [
+   "handwriting"
+  ],
+  "style": "story_pop",
+  "times": [
+   3.449,
+   3.589,
+   4.109
+  ]
+ },
+ {
+  "start": 5.708,
+  "end": 6.178,
+  "text": "It says the",
+  "highlight": [
+   "says"
+  ],
+  "style": "dialogue",
+  "times": [
+   5.708,
+   5.888,
+   6.048
+  ]
+ },
+ {
+  "start": 6.178,
+  "end": 7.068,
+  "text": "treasure is real!",
+  "highlight": [
+   "treasure"
+  ],
+  "style": "dialogue",
+  "times": [
+   6.208,
+   6.428,
+   6.608
+  ]
+ },
+ {
+  "start": 7.817,
+  "end": 8.767,
+  "text": "At school",
+  "highlight": [
+   "school"
+  ],
+  "style": "story_pop",
+  "times": [
+   7.817,
+   8.037
+  ]
+ },
+ {
+  "start": 8.767,
+  "end": 9.407,
+  "text": "he couldn't stop",
+  "highlight": [
+   "couldn't"
+  ],
+  "style": "story_pop",
+  "times": [
+   8.797,
+   8.937,
+   9.257
+  ]
+ },
+ {
+  "start": 9.407,
+  "end": 10.437,
+  "text": "thinking about it",
+  "highlight": [
+   "thinking"
+  ],
+  "style": "story_pop",
+  "times": [
+   9.437,
+   9.737,
+   9.997
+  ]
+ },
+ {
+  "start": 11.206,
+  "end": 12.336,
+  "text": "After school",
+  "highlight": [
+   "school"
+  ],
+  "style": "story_pop",
+  "times": [
+   11.206,
+   11.546
+  ]
+ },
+ {
+  "start": 12.336,
+  "end": 12.856,
+  "text": "he found the",
+  "highlight": [
+   "found"
+  ],
+  "style": "story_pop",
+  "times": [
+   12.366,
+   12.506,
+   12.746
+  ]
+ },
+ {
+  "start": 12.856,
+  "end": 13.386,
+  "text": "spot",
+  "highlight": [],
+  "style": "story_pop",
+  "times": [
+   12.886
+  ]
+ },
+ {
+  "start": 14.217,
+  "end": 15.167,
+  "text": "Dad?",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   14.217
+  ]
+ },
+ {
+  "start": 15.167,
+  "end": 15.607,
+  "text": "What are you",
+  "highlight": [
+   "what"
+  ],
+  "style": "dialogue",
+  "times": [
+   15.197,
+   15.377,
+   15.497
+  ]
+ },
+ {
+  "start": 15.607,
+  "end": 16.317,
+  "text": "doing here?",
+  "highlight": [
+   "doing"
+  ],
+  "style": "dialogue",
+  "times": [
+   15.637,
+   15.837
+  ]
+ },
+ {
+  "start": 17.036,
+  "end": 17.646,
+  "text": "I drew that",
+  "highlight": [
+   "drew"
+  ],
+  "style": "dialogue",
+  "times": [
+   17.036,
+   17.256,
+   17.436
+  ]
+ },
+ {
+  "start": 17.646,
+  "end": 18.866,
+  "text": "map",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   17.676
+  ]
+ },
+ {
+  "start": 18.866,
+  "end": 19.556,
+  "text": "For you",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   18.896,
+   19.096
+  ]
+ },
+ {
+  "start": 20.415,
+  "end": 21.375,
+  "text": "Best dad ever!",
+  "highlight": [
+   "best"
+  ],
+  "style": "dialogue",
+  "times": [
+   20.415,
+   20.655,
+   20.895
+  ]
+ }
+]

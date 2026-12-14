@@ -1,56 +1,17 @@
-[     0s] built job STORY_T1
-[     4s] compiled: 2 scenes, 29.465 s
-ok    shot 0 [0.1-2.909] wide on KABIR read 0.98  (1s)
-ok    shot 1 [2.909-4.973] medium on KABIR read 0.93  (1s)
-ok    shot 2 [4.973-7.573] full on MOM read 0.84  (1s)
-ok    shot 3 [7.573-8.765] medium on MOM read 0.63  (1s)
-ok    shot 4 [8.765-9.957] close on KABIR read 0.65  (1s)
-ok    shot 5 [9.957-11.861] medium on KABIR read 0.82  (2s)
-WIDER shot 6 [11.861-14.275] two->ots on MOM read 0.75  (2s)
-{"scene":"STORY_T1_S1","auto":7,"problems":1,"out":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\S1.json"}
-THREE.Texture: Unable to serialize Texture.
-THREE.Texture: Unable to serialize Texture.
-THREE.Texture: Unable to serialize Texture.
-THREE.Texture: Unable to serialize Texture.
-THREE.Texture: Unable to serialize Texture.
-THREE.Texture: Unable to serialize Texture.
-THREE.Texture: Unable to serialize Texture.
-THREE.Texture: Unable to serialize Texture.
-ok    shot 0 [0.1-2.909] KABIR 
-ok    shot 1 [2.909-4.973] KABIR 
-ok    shot 2 [4.973-7.573] MOM 
-ok    shot 3 [7.573-8.765] MOM 
-ok    shot 4 [8.765-9.957] KABIR 
-ok    shot 5 [9.957-11.861] KABIR 
-ok    shot 6 [11.861-14.275] MOM 
-  look shot 0: open luma 72.1 sat 124 warm 11.1 clipped 0.018 crushed 0.006 luma 73.1 faces {"KABIR":175.5}
-  look shot 1: open luma 118.7 sat 121.4 warm 35.4 clipped 0.025 crushed 0.004 luma 117.7 faces {"KABIR":176.3} BLOCK too bright for "cozy": luma 117.7 (band 60-100)
-  look shot 2: open luma 51.6 sat 152 warm 1.5 clipped 0 crushed 0.043 luma 52.2 faces {"MOM":169.4}
-  look shot 3: open luma 36.5 sat 186.8 warm -22.3 clipped 0.005 crushed 0.216 luma 35.5 faces {"MOM":161.5} BLOCK too dark for "cozy": luma 35.5 (band 60-100); oversaturated for "cozy": 186.8 (band 100-160); wrong temperature for "cozy": warmth -22.3 (band 0-45)
-  look shot 4: open luma 88.4 sat 142.3 warm 41.1 clipped 0 crushed 0.021 luma 87.1 faces {"KABIR":138.5}
-  look shot 5: open luma 70.1 sat 146.8 warm 22.1 clipped 0 crushed 0.01 luma 69 faces {"KABIR":151.2}
-  look shot 6: open luma 50.3 sat 193.2 warm -20.1 clipped 0.004 crushed 0.028 luma 46.5 faces {"MOM":153.7} BLOCK too dark for "cozy": luma 46.5 (band 60-100); oversaturated for "cozy": 193.2 (band 100-160); wrong temperature for "cozy": warmth -20.1 (band 0-45)
-{"scene":"STORY_T1_S1","shots":7,"blocking":3,"report":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\qa\\S1_shots.md"}
-THREE.Texture: Unable to serialize Texture.
-THREE.Texture: Unable to serialize Texture.
-THREE.Texture: Unable to serialize Texture.
-THREE.Texture: Unable to serialize Texture.
-THREE.Texture: Unable to serialize Texture.
-THREE.Texture: Unable to serialize Texture.
-THREE.Texture: Unable to serialize Texture.
-THREE.Texture: Unable to serialize Texture.
-<string>:6: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-<string>:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-<string>:12: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-[   140s] S1: cameras 41.5s (1 widened/failed), gate 95.2s (0 blocking)
-ok    shot 0 [0-2.459] wide on KABIR read 0.99  (1s)
-ok    shot 1 [2.459-5.553] close on MRS_ROY read 0.84  (1s)
-ok    shot 2 [5.553-7.567] medium on KABIR read 0.95  (2s)
-ok    shot 3 [7.567-10.167] full on MOM read 1 (reveal (subject turns))  (2s)
-WIDER shot 4 [10.167-11.317] two->medium on MOM read 0.73  (2s)
-ok    shot 5 [11.317-12.596] medium on KABIR read 0.85  (2s)
-WIDER shot 6 [12.596-14.79] full->wide on KABIR read 0.48  (3s)
-{"scene":"STORY_T1_S2","auto":7,"problems":2,"out":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\S2.json"}
+[     0s] built job STORY_T1 (profile preview)
+[     4s] compiled: 3 scenes, 48.13 s
+[     4s] S1: unchanged since last run, cameras + gate reused
+ok    shot 0 [0-2.639] wide on KABIR read 0.88  (1s)
+ok    shot 1 [2.639-4.608] insert on homework  (1s)
+ok    shot 2 [4.608-7.208] full on MOM read 0.84  (1s)
+ok    shot 3 [7.208-8.517] medium on MOM read 0.73  (1s)
+ok    shot 4 [8.517-9.827] close on KABIR read 0.8  (1s)
+ok    shot 5 [9.827-11.766] close on KABIR read 0.66  (1s)
+ok    shot 6 [11.766-14.3] medium on MOM read 0.88  (1s)
+WIDER shot 7 [14.3-16.05] full->medium on KABIR read 0.67  (2s)
+ok    shot 8 [16.05-18.639] insert on homework  (2s)
+ok    shot 9 [18.639-20.493] medium on KABIR read 0.82  (2s)
+{"scene":"STORY_T1_S2","auto":10,"problems":1,"out":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\S2.json"}
 THREE.Texture: Unable to serialize Texture.
 THREE.Texture: Unable to serialize Texture.
 THREE.Texture: Unable to serialize Texture.
@@ -66,21 +27,32 @@ THREE.Texture: Unable to serialize Texture.
 THREE.Texture: Unable to serialize Texture.
 THREE.Texture: Unable to serialize Texture.
 THREE.Texture: Unable to serialize Texture.
-ok    shot 0 [0-2.459] KABIR 
-ok    shot 1 [2.459-5.553] MRS_ROY 
-ok    shot 2 [5.553-7.567] KABIR 
-ok    shot 3 [7.567-10.167] MOM 
-ok    shot 4 [10.167-11.317] MOM 
-ok    shot 5 [11.317-12.596] KABIR 
-ok    shot 6 [12.596-14.79] KABIR 
-  look shot 0: open luma 169 sat 95.1 warm 35.3 clipped 0.001 crushed 0 luma 168.9 faces {"KABIR":176.8}
-  look shot 1: open luma 154.7 sat 82.9 warm 20.1 clipped 0.039 crushed 0 luma 154.2 faces {"MRS_ROY":182.7}
-  look shot 2: open luma 163.1 sat 112.2 warm 79.4 clipped 0 crushed 0.001 luma 163.2 faces {"KABIR":167.6} BLOCK wrong temperature for "day": warmth 79.4 (band -30-60)
-  look shot 3: open luma 173.2 sat 94.2 warm 30.1 clipped 0 crushed 0 luma 168.8 faces {"MOM":192.9}
-  look shot 4: open luma 157.2 sat 98.8 warm 10.7 clipped 0.005 crushed 0 luma 155.2 faces {"MOM":161.2}
-  look shot 5: open luma 148 sat 127.5 warm 39.5 clipped 0 crushed 0 luma 147.5 faces {"KABIR":192.2}
-  look shot 6: open luma 173.1 sat 87.1 warm 48.3 clipped 0 crushed 0 luma 173.5 faces {"KABIR":179.1}
-{"scene":"STORY_T1_S2","shots":7,"blocking":1,"report":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\qa\\S2_shots.md"}
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+ok    shot 0 [0-2.639] KABIR 
+ok    shot 1 [2.639-4.608]  
+ok    shot 2 [4.608-7.208] MOM 
+ok    shot 3 [7.208-8.517] MOM 
+ok    shot 4 [8.517-9.827] KABIR 
+ok    shot 5 [9.827-11.766] KABIR 
+ok    shot 6 [11.766-14.3] MOM 
+ok    shot 7 [14.3-16.05] KABIR 
+ok    shot 8 [16.05-18.639]  
+ok    shot 9 [18.639-20.493] KABIR 
+  look scene: luma 96.2 sat 132 warm 24.2
+  look shot 0: open luma 94.8 sat 125.8 warm 24.2 clipped 0.011 crushed 0.004 luma 91.4 faces {"KABIR":176.1}
+  look shot 1: open luma 116.9 sat 96.9 warm 20.3 clipped 0.004 crushed 0 luma 117.8 faces {}
+  look shot 2: open luma 55.6 sat 126.1 warm 17.4 clipped 0 crushed 0.05 luma 85.8 faces {"MOM":184.8}
+  look shot 3: open luma 49.5 sat 150.4 warm -16.5 clipped 0 crushed 0.125 luma 50.6 faces {"MOM":172.5}
+  look shot 4: open luma 128 sat 128.4 warm 49.1 clipped 0.001 crushed 0.013 luma 128.1 faces {"KABIR":174.3}
+  look shot 5: open luma 133.7 sat 117.2 warm 64.7 clipped 0.026 crushed 0.011 luma 149 faces {"KABIR":192.8}
+  look shot 6: open luma 65.6 sat 142.6 warm -2.6 clipped 0.005 crushed 0.056 luma 62.3 faces {"MOM":162}
+  look shot 7: open luma 122.5 sat 130.5 warm 26.6 clipped 0.009 crushed 0.012 luma 102.3 faces {"KABIR":166.7}
+  look shot 8: open luma 116.4 sat 81.2 warm 0.5 clipped 0.004 crushed 0 luma 117.1 faces {}
+  look shot 9: open luma 99.3 sat 135.2 warm 31.1 clipped 0.008 crushed 0.014 luma 100.4 faces {"KABIR":167}
+{"scene":"STORY_T1_S2","shots":10,"blocking":0,"report":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\qa\\S2_shots.md"}
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
 THREE.Texture: Unable to serialize Texture.
 THREE.Texture: Unable to serialize Texture.
 THREE.Texture: Unable to serialize Texture.
@@ -99,23 +71,47 @@ THREE.Texture: Unable to serialize Texture.
 <string>:6: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
 <string>:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
 <string>:12: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
-[   306s] S2: cameras 50.9s (2 widened/failed), gate 115.0s (0 blocking)
-render S1 (14.275s)
-   {'frames': 428, 'seconds': 66.3, 'perFrame': 0.155, 'mode': 'raster', 'W': 540, 'H': 960, 'wall_s': 109.3}
-render S2 (15.19s)
-   {'frames': 456, 'seconds': 62, 'perFrame': 0.136, 'mode': 'raster', 'W': 540, 'H': 960, 'wall_s': 114.9}
-assembled C:\Users\Sameer\Downloads\ROBLOX_ANIMATION_ENGINE\09_RENDERING\intermediate_renders\STORY_T1\preview.mp4 {'integrated_lufs': -14.3, 'true_peak_dbfs': -1.4, 'lra': 4.5}
+motion KABIR: free 10.5s  wobble 0.10/s  drift 0%  arm pump 0.00/s  walks -
+motion MOM: free 9.8s  wobble 0.10/s  drift 0%  arm pump 0.20/s  walks 15.29m@4.6s pace±0%, 0.29m@15.07s pace±0%, 0m@16.03s pace±0%
+motion gate: 0 blocking
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+[   181s] S2: cameras 40.4s (1 widened/failed), gate 96.3s (0 blocking), motion 40.7s (0 blocking)
+[   181s] S3: unchanged since last run, cameras + gate reused
+render S1: unchanged, reused
+render S2 (20.493s)
+   {'frames': 615, 'seconds': 78.5, 'perFrame': 0.128, 'mode': 'raster', 'W': 540, 'H': 960, 'wall_s': 121.2}
+render S3: unchanged, reused
+assembled C:\Users\Sameer\Downloads\ROBLOX_ANIMATION_ENGINE\09_RENDERING\intermediate_renders\STORY_T1\preview.mp4 {'integrated_lufs': -14.6, 'true_peak_dbfs': -0.9, 'lra': 3.5}
 {
  "final": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\09_RENDERING\\intermediate_renders\\STORY_T1\\preview.mp4",
  "qc": {
   "blocking": 0,
-  "issues": 0,
-  "motion_rel_to_reference": 0.37,
-  "shot_median_s": 2.24,
+  "issues": 1,
+  "motion_rel_to_reference": 0.4,
+  "shot_median_s": 2.33,
   "ref_shot_median_s": 1.57,
-  "lufs": -14.3,
-  "lipsync_corr": 0.556
+  "lufs": -14.6,
+  "lipsync_corr": 0.426
  }
 }
-[   631s] rendered preview
-[   631s] done
+[   361s] rendered preview
+[   420s] publish kit: C:\Users\Sameer\Downloads\ROBLOX_ANIMATION_ENGINE\09_RENDERING\intermediate_renders\STORY_T1\publish
+[   420s] cost: 7.0 min, 2 scene(s) reused, ElevenLabs chars 0, placeholder voice lines 15
+[   420s] bible: KABIR, MOM, MRS_ROY
+[   420s] done

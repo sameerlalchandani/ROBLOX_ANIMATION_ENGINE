@@ -1,0 +1,29 @@
+{
+ "id": "KABIR",
+ "name": "Kabir",
+ "arch": "BOY",
+ "personality": [
+  "curious",
+  "honest to a fault",
+  "quick to panic"
+ ],
+ "speech": {
+  "max_words": 9,
+  "vocabulary": "kid",
+  "contractions": true,
+  "tics": [
+   "Mom!",
+   "But"
+  ]
+ },
+ "voice": {
+  "profile": "VOICE_THEO",
+  "voice_id": null
+ },
+ "costumes": {
+  "default": {}
+ },
+ "appearances": [
+  "STORY_T1"
+ ]
+}

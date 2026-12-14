@@ -3,52 +3,76 @@
   "shot": 0,
   "t": [
    0,
-   2.459
+   2.639
   ],
   "intent": "establish",
   "subjects": [
    "KABIR"
   ],
   "block": false,
-  "clutter": 0.29,
+  "clutter": 0.06,
   "notes": [],
   "samples": [
    {
-    "t": 0.37,
+    "t": 0.4,
     "vis": [
      {
       "id": "KABIR",
-      "frac": 0.054,
-      "ang": 2,
+      "frac": 0.077,
+      "ang": 13,
       "hidden": 0,
-      "nx": -0.005,
-      "ny": 0.274
+      "nx": 0.001,
+      "ny": 0.383
+     },
+     {
+      "id": "MOM",
+      "frac": 0.008,
+      "ang": 48,
+      "hidden": 1,
+      "nx": -0.746,
+      "ny": 0.416
      }
     ]
    },
    {
-    "t": 1.23,
+    "t": 1.32,
     "vis": [
      {
       "id": "KABIR",
-      "frac": 0.054,
+      "frac": 0.077,
       "ang": 0,
       "hidden": 0,
       "nx": 0,
-      "ny": 0.274
+      "ny": 0.383
+     },
+     {
+      "id": "MOM",
+      "frac": 0.008,
+      "ang": 49,
+      "hidden": 1,
+      "nx": 0,
+      "ny": 0.416
      }
     ]
    },
    {
-    "t": 2.09,
+    "t": 2.24,
     "vis": [
      {
       "id": "KABIR",
-      "frac": 0.054,
-      "ang": 1,
+      "frac": 0.077,
+      "ang": 13,
       "hidden": 0,
-      "nx": 0.005,
-      "ny": 0.274
+      "nx": 0,
+      "ny": 0.383
+     },
+     {
+      "id": "MOM",
+      "frac": 0.008,
+      "ang": 50,
+      "hidden": 1,
+      "nx": 0.745,
+      "ny": 0.416
      }
     ]
    }
@@ -58,55 +82,26 @@
  {
   "shot": 1,
   "t": [
-   2.459,
-   5.553
+   2.639,
+   4.608
   ],
-  "intent": "",
-  "subjects": [
-   "MRS_ROY"
-  ],
+  "intent": "insert",
+  "subjects": [],
   "block": false,
-  "clutter": 0,
+  "clutter": 1,
   "notes": [],
   "samples": [
    {
-    "t": 2.92,
-    "vis": [
-     {
-      "id": "MRS_ROY",
-      "frac": 0.262,
-      "ang": 7,
-      "hidden": 0,
-      "nx": -0.012,
-      "ny": 0.183
-     }
-    ]
+    "t": 2.93,
+    "vis": []
    },
    {
-    "t": 4.01,
-    "vis": [
-     {
-      "id": "MRS_ROY",
-      "frac": 0.28,
-      "ang": 13,
-      "hidden": 0,
-      "nx": -0.002,
-      "ny": 0.195
-     }
-    ]
+    "t": 3.62,
+    "vis": []
    },
    {
-    "t": 5.09,
-    "vis": [
-     {
-      "id": "MRS_ROY",
-      "frac": 0.299,
-      "ang": 15,
-      "hidden": 0,
-      "nx": 0.058,
-      "ny": 0.21
-     }
-    ]
+    "t": 4.31,
+    "vis": []
    }
   ],
   "suggest": null
@@ -114,53 +109,53 @@
  {
   "shot": 2,
   "t": [
-   5.553,
-   7.567
+   4.608,
+   7.208
   ],
   "intent": "",
   "subjects": [
-   "KABIR"
+   "MOM"
   ],
   "block": false,
   "clutter": 0,
   "notes": [],
   "samples": [
    {
-    "t": 5.86,
+    "t": 6.38,
     "vis": [
      {
-      "id": "KABIR",
-      "frac": 0.153,
-      "ang": 8,
-      "hidden": 0,
-      "nx": 0.049,
-      "ny": 0.285
-     }
-    ]
-   },
-   {
-    "t": 6.56,
-    "vis": [
-     {
-      "id": "KABIR",
-      "frac": 0.14,
-      "ang": 1,
+      "id": "MOM",
+      "frac": 0.102,
+      "ang": 12,
       "hidden": 0,
       "nx": 0,
-      "ny": 0.267
+      "ny": 0.399
      }
     ]
    },
    {
-    "t": 7.26,
+    "t": 6.74,
     "vis": [
      {
-      "id": "KABIR",
-      "frac": 0.131,
-      "ang": 1,
+      "id": "MOM",
+      "frac": 0.102,
+      "ang": 12,
       "hidden": 0,
-      "nx": -0.004,
-      "ny": 0.25
+      "nx": 0,
+      "ny": 0.399
+     }
+    ]
+   },
+   {
+    "t": 7.1,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.102,
+      "ang": 12,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.399
      }
     ]
    }
@@ -170,10 +165,10 @@
  {
   "shot": 3,
   "t": [
-   7.567,
-   10.167
+   7.208,
+   8.517
   ],
-  "intent": "reveal",
+  "intent": "",
   "subjects": [
    "MOM"
   ],
@@ -182,41 +177,41 @@
   "notes": [],
   "samples": [
    {
-    "t": 9.34,
+    "t": 7.4,
     "vis": [
      {
       "id": "MOM",
-      "frac": 0.102,
-      "ang": 16,
+      "frac": 0.148,
+      "ang": 20,
       "hidden": 0,
-      "nx": 0.006,
-      "ny": 0.4
+      "nx": 0.003,
+      "ny": 0.303
      }
     ]
    },
    {
-    "t": 9.7,
+    "t": 7.86,
     "vis": [
      {
       "id": "MOM",
-      "frac": 0.102,
-      "ang": 0,
+      "frac": 0.157,
+      "ang": 21,
       "hidden": 0,
-      "nx": 0.002,
-      "ny": 0.399
+      "nx": 0.001,
+      "ny": 0.322
      }
     ]
    },
    {
-    "t": 10.06,
+    "t": 8.32,
     "vis": [
      {
       "id": "MOM",
-      "frac": 0.102,
-      "ang": 0,
+      "frac": 0.168,
+      "ang": 21,
       "hidden": 0,
-      "nx": -0.001,
-      "ny": 0.399
+      "nx": 0,
+      "ny": 0.343
      }
     ]
    }
@@ -226,53 +221,53 @@
  {
   "shot": 4,
   "t": [
-   10.167,
-   11.317
+   8.517,
+   9.827
   ],
   "intent": "",
   "subjects": [
-   "MOM"
+   "KABIR"
   ],
   "block": false,
   "clutter": 0,
   "notes": [],
   "samples": [
    {
-    "t": 10.34,
+    "t": 8.71,
     "vis": [
      {
-      "id": "MOM",
-      "frac": 0.161,
-      "ang": 5,
+      "id": "KABIR",
+      "frac": 0.26,
+      "ang": 15,
       "hidden": 0,
-      "nx": -0.009,
-      "ny": 0.318
+      "nx": 0.002,
+      "ny": 0.18
      }
     ]
    },
    {
-    "t": 10.74,
+    "t": 9.17,
     "vis": [
      {
-      "id": "MOM",
-      "frac": 0.161,
-      "ang": 25,
-      "hidden": 0.2,
+      "id": "KABIR",
+      "frac": 0.26,
+      "ang": 15,
+      "hidden": 0,
       "nx": 0,
-      "ny": 0.319
+      "ny": 0.18
      }
     ]
    },
    {
-    "t": 11.14,
+    "t": 9.63,
     "vis": [
      {
-      "id": "MOM",
-      "frac": 0.164,
-      "ang": 21,
+      "id": "KABIR",
+      "frac": 0.261,
+      "ang": 15,
       "hidden": 0,
-      "nx": 0.031,
-      "ny": 0.315
+      "nx": -0.002,
+      "ny": 0.18
      }
     ]
    }
@@ -282,77 +277,53 @@
  {
   "shot": 5,
   "t": [
-   11.317,
-   12.596
+   9.827,
+   11.766
   ],
   "intent": "",
   "subjects": [
    "KABIR"
   ],
   "block": false,
-  "clutter": 0.12,
+  "clutter": 0,
   "notes": [],
   "samples": [
    {
-    "t": 11.51,
+    "t": 10.12,
     "vis": [
      {
       "id": "KABIR",
-      "frac": 0.161,
-      "ang": 12,
+      "frac": 0.26,
+      "ang": 17,
       "hidden": 0,
-      "nx": -0.014,
-      "ny": 0.318
-     },
-     {
-      "id": "MRS_ROY",
-      "frac": 0.127,
-      "ang": 11,
-      "hidden": 0,
-      "nx": -1.026,
-      "ny": 0.559
+      "nx": 0.01,
+      "ny": 0.179
      }
     ]
    },
    {
-    "t": 11.96,
+    "t": 10.8,
     "vis": [
      {
       "id": "KABIR",
-      "frac": 0.161,
-      "ang": 11,
+      "frac": 0.261,
+      "ang": 26,
       "hidden": 0,
-      "nx": 0.001,
-      "ny": 0.319
-     },
-     {
-      "id": "MRS_ROY",
-      "frac": 0.127,
-      "ang": 12,
-      "hidden": 0,
-      "nx": -1.024,
-      "ny": 0.558
+      "nx": 0,
+      "ny": 0.18
      }
     ]
    },
    {
-    "t": 12.4,
+    "t": 11.48,
     "vis": [
      {
       "id": "KABIR",
-      "frac": 0.161,
-      "ang": 12,
+      "frac": 0.257,
+      "ang": 34,
       "hidden": 0,
-      "nx": -0.012,
-      "ny": 0.319
-     },
-     {
-      "id": "MRS_ROY",
-      "frac": 0.127,
-      "ang": 11,
-      "hidden": 0,
-      "nx": -1.043,
-      "ny": 0.56
+      "nx": -0.001,
+      "ny": 0.178
      }
     ]
    }
@@ -362,77 +333,192 @@
  {
   "shot": 6,
   "t": [
-   12.596,
-   14.79
+   11.766,
+   14.3
   ],
-  "intent": "establish",
+  "intent": "",
+  "subjects": [
+   "MOM"
+  ],
+  "block": false,
+  "clutter": 0.08,
+  "notes": [],
+  "samples": [
+   {
+    "t": 12.15,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.162,
+      "ang": 7,
+      "hidden": 0,
+      "nx": -0.006,
+      "ny": 0.324
+     }
+    ]
+   },
+   {
+    "t": 13.03,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.174,
+      "ang": 9,
+      "hidden": 0,
+      "nx": 0.001,
+      "ny": 0.344
+     }
+    ]
+   },
+   {
+    "t": 13.92,
+    "vis": [
+     {
+      "id": "MOM",
+      "frac": 0.187,
+      "ang": 9,
+      "hidden": 0,
+      "nx": -0.002,
+      "ny": 0.368
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 7,
+  "t": [
+   14.3,
+   16.05
+  ],
+  "intent": "",
   "subjects": [
    "KABIR"
   ],
   "block": false,
-  "clutter": 0.27,
+  "clutter": 0,
   "notes": [],
   "samples": [
    {
-    "t": 12.93,
+    "t": 15.49,
     "vis": [
      {
       "id": "KABIR",
-      "frac": 0.078,
-      "ang": 39,
+      "frac": 0.161,
+      "ang": 24,
       "hidden": 0,
-      "nx": -0.012,
-      "ny": 0.437
-     },
+      "nx": 0.001,
+      "ny": 0.319
+     }
+    ]
+   },
+   {
+    "t": 15.74,
+    "vis": [
      {
-      "id": "MRS_ROY",
-      "frac": 0.062,
+      "id": "KABIR",
+      "frac": 0.161,
+      "ang": 25,
+      "hidden": 0,
+      "nx": 0.001,
+      "ny": 0.319
+     }
+    ]
+   },
+   {
+    "t": 15.98,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.162,
+      "ang": 25,
+      "hidden": 0,
+      "nx": 0,
+      "ny": 0.319
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 8,
+  "t": [
+   16.05,
+   18.639
+  ],
+  "intent": "insert",
+  "subjects": [],
+  "block": false,
+  "clutter": 1,
+  "notes": [],
+  "samples": [
+   {
+    "t": 16.44,
+    "vis": []
+   },
+   {
+    "t": 17.34,
+    "vis": []
+   },
+   {
+    "t": 18.25,
+    "vis": []
+   }
+  ],
+  "suggest": null
+ },
+ {
+  "shot": 9,
+  "t": [
+   18.639,
+   20.493
+  ],
+  "intent": "",
+  "subjects": [
+   "KABIR"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 18.92,
+    "vis": [
+     {
+      "id": "KABIR",
+      "frac": 0.162,
       "ang": 14,
-      "hidden": 1,
-      "nx": 0.085,
-      "ny": 0.315
+      "hidden": 0,
+      "nx": 0.006,
+      "ny": 0.322
      }
     ]
    },
    {
-    "t": 13.69,
+    "t": 19.57,
     "vis": [
      {
       "id": "KABIR",
-      "frac": 0.078,
-      "ang": 39,
+      "frac": 0.174,
+      "ang": 14,
       "hidden": 0,
-      "nx": -0.004,
-      "ny": 0.38
-     },
-     {
-      "id": "MRS_ROY",
-      "frac": 0.062,
-      "ang": 13,
-      "hidden": 1,
-      "nx": 0.081,
-      "ny": 0.313
+      "nx": 0.001,
+      "ny": 0.344
      }
     ]
    },
    {
-    "t": 14.46,
+    "t": 20.21,
     "vis": [
      {
       "id": "KABIR",
-      "frac": 0.078,
-      "ang": 40,
-      "hidden": 0,
-      "nx": 0.007,
-      "ny": 0.398
-     },
-     {
-      "id": "MRS_ROY",
-      "frac": 0.061,
+      "frac": 0.188,
       "ang": 13,
-      "hidden": 1,
-      "nx": 0.083,
-      "ny": 0.312
+      "hidden": 0,
+      "nx": -0.013,
+      "ny": 0.371
      }
     ]
    }

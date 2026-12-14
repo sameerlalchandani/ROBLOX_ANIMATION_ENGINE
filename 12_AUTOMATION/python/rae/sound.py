@@ -66,6 +66,29 @@ def sfx(name: str, seed: int = 0) -> np.ndarray:
         f = np.where(t < 1.0, 233 * 2 ** (-np.floor(t / 0.33) / 12), 196 * (1 + 0.02 * np.sin(2 * np.pi * 6 * t)))
         ph = 2 * np.pi * np.cumsum(f) / SR
         return (np.sin(ph) + 0.4 * np.sin(2 * ph) + 0.2 * np.sin(3 * ph)) * _env(n, 0.02, 0.9) * 0.25
+    # 15 Dec (auto foley): cause-and-effect sounds
+    if name == "click":  # light switch rocker: a tight plastic tick with a little body
+        n = int(0.06 * SR); t = np.arange(n) / SR
+        return (0.7 * _lp(rng.standard_normal(n), 4000) + 0.5 * np.sin(2 * np.pi * 2100 * t)) * _env(n, 0.0005, 0.008) * 0.9
+    if name == "rustle":  # paper / cloth handled: band-limited noise in two soft swells
+        n = int(0.35 * SR); t = np.arange(n) / SR
+        y = _lp(rng.standard_normal(n), 3200) - _lp(rng.standard_normal(n), 700)
+        return y * (np.sin(np.pi * np.clip(t / 0.18, 0, 1)) * 0.6 + np.sin(np.pi * np.clip((t - 0.12) / 0.23, 0, 1)) * 0.4) * 0.6
+    if name in ("door_open", "door_close"):  # latch click + a short wooden creak (open) or a soft thud (close)
+        n = int(0.7 * SR); t = np.arange(n) / SR; out = np.zeros(n)
+        lat = int(0.04 * SR); out[:lat] += sfx("click", seed)[:lat] * 0.9
+        if name == "door_open":
+            f = 180 + 60 * np.sin(2 * np.pi * 1.6 * t) + 40 * rng.standard_normal(n).cumsum() / np.sqrt(np.arange(1, n + 1))
+            creak = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.25 + 0.75 * np.sin(2 * np.pi * np.cumsum(f) / SR)
+            out += _lp(creak, 1800) * np.sin(np.pi * np.clip((t - 0.05) / 0.55, 0, 1)) ** 2 * 0.28
+        else:
+            s = int(0.02 * SR); m = n - s; tt = np.arange(m) / SR
+            out[s:] += (np.sin(2 * np.pi * (90 + 70 * np.exp(-tt * 25)) * tt) + 0.4 * _lp(rng.standard_normal(m), 600)) * _env(m, 0.002, 0.09) * 0.8
+        return out
+    if name == "car_pass":  # a toy car going by behind: a noise swell with a falling engine tone (doppler)
+        n = int(1.3 * SR); t = np.arange(n) / SR; sw = np.exp(-((t - 0.6) / 0.28) ** 2)
+        f = 110 * np.where(t < 0.6, 1.06, 0.94) * (1 + 0.02 * np.sin(2 * np.pi * 30 * t))
+        return (_lp(rng.standard_normal(n), 900) * 0.7 + 0.35 * np.sin(2 * np.pi * np.cumsum(f) / SR)) * sw * 0.8
     if name == "cash":
         return np.concatenate([sfx("ding", seed) [: int(0.3 * SR)] * 0.8, sfx("pop", seed + 1)])
     raise ValueError(f"unknown sfx {name}")
@@ -118,6 +141,20 @@ def ambience(duration: float, kind: str = "suburb_day", seed: int = 5) -> np.nda
             s = rng.integers(0, max(1, n - SR)); ln = int(0.18 * SR); t = np.arange(ln) / SR
             f = rng.uniform(2500, 4200) * (1 + 0.15 * np.sin(2 * np.pi * rng.uniform(15, 30) * t))
             base[s:s + ln] += np.sin(2 * np.pi * np.cumsum(f) / SR) * _env(ln, 0.01, 0.06) * 0.03
+    if kind == "room":  # quiet room tone: the noise floor only, a little warmer
+        base = _lp(rng.standard_normal(n), 180) * 0.035
+    if kind == "classroom":  # distant murmur: voice-band noise that swells and dips like a hall of quiet talk
+        mur = _lp(rng.standard_normal(n), 900) - _lp(rng.standard_normal(n), 250)
+        t = np.arange(n) / SR; mod = 0.6 + 0.4 * np.sin(2 * np.pi * 0.23 * t + 1.0) * np.sin(2 * np.pi * 0.07 * t)
+        base = base * 0.6 + mur * mod * 0.03
+    if kind == "street":  # low traffic rumble and the odd far horn
+        base = _lp(rng.standard_normal(n), 220) * 0.07
+        for _ in range(int(duration / 9)):
+            s = rng.integers(0, max(1, n - SR)); ln = int(0.35 * SR); t = np.arange(ln) / SR
+            base[s:s + ln] += (np.sin(2 * np.pi * 415 * t) + np.sin(2 * np.pi * 523 * t)) * _env(ln, 0.02, 0.15) * 0.008
+    if kind == "beach":  # waves: slow swells of broadband wash
+        t = np.arange(n) / SR; wash = _lp(rng.standard_normal(n), 1400)
+        base = base + wash * (0.5 + 0.5 * np.sin(2 * np.pi * t / 6.5 - 1.2)) ** 3 * 0.09
     if kind == "night":
         for _ in range(int(duration * 3)):  # crickets
             s = rng.integers(0, max(1, n - SR)); ln = int(0.05 * SR); t = np.arange(ln) / SR

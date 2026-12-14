@@ -331,7 +331,39 @@ export const PLACE_TEMPLATES = {
 export function notebook(o = {}) {
   const g = new THREE.Group(); g.name = "notebook"; const W = o.w ?? 0.17, H = o.h ?? 0.23;
   g.add(M(rb(W, H, 0.018, 0.004), paint(o.color || "#d84a3a", 0.5)));
-  g.add(at(M(rb(W - 0.012, H - 0.012, 0.02, 0.003), paint("#f6f4ee", 0.8)), 0.004, 0, 0));
+  g.add(at(M(rb(W - 0.008, H - 0.014, 0.012, 0.002), paint("#f6f4ee", 0.8)), 0.006, 0, 0));  // pages: thinner than the cover, peeking out on the open edge only
   g.add(at(M(rb(W * 0.6, 0.04, 0.003, 0.002), paint("#f6f4ee", 0.6)), 0, H * 0.22, 0.011));
   g.userData.grip = [0, H * 0.4, 0]; return g;  // gripped at one end: the book reaches out past the fist, away from arm and head
+}
+
+// Toy car (15 Dec, ambient traffic): rounded body, cabin with windows, four wheels. Faces +Z. Driven by an extra's
+// keyed path (WorldBuilder movers); userData.pose(phase) spins the wheels with the distance travelled.
+export function toyCar(o = {}) {
+  const g = new THREE.Group(); g.name = "toyCar"; const r = rng(o.seed ?? 1);
+  const col = o.color || r.pick(["#d84a3a", "#3a78c8", "#e8c040", "#3a9a5a", "#f4f1ea", "#2e3442"]), L = 3.4, Wd = 1.6;
+  g.add(at(M(rb(Wd, 0.55, L, 0.16), paint(col, 0.35)), 0, 0.55, 0));
+  g.add(at(M(rb(Wd - 0.12, 0.5, L * 0.5, 0.14), paint(col, 0.35)), 0, 1.05, -0.15));
+  const glass = mat("#9fc8e8", "glass", { roughness: 0.1 });
+  for (const sx of [-1, 1]) g.add(at(M(rb(0.02, 0.32, L * 0.42, 0.01), glass), sx * (Wd / 2 - 0.055), 1.08, -0.15));
+  for (const sz of [-1, 1]) g.add(at(M(rb(Wd - 0.24, 0.32, 0.02, 0.01), glass), 0, 1.08, -0.15 + sz * (L * 0.25 - 0.005)));
+  for (const sx of [-1, 1]) g.add(at(M(new THREE.CircleGeometry(0.1, 14), emissive("#fff4d0", 0.8)), sx * 0.52, 0.62, L / 2 + 0.005));
+  const wheels = [];
+  for (const sx of [-1, 1]) for (const sz of [-1, 1]) {
+    const w = new THREE.Group(); w.position.set(sx * (Wd / 2 - 0.05), 0.3, sz * L * 0.32); g.add(w); wheels.push(w);
+    w.add(M(new THREE.CylinderGeometry(0.3, 0.3, 0.22, 18).rotateZ(Math.PI / 2), paint("#22242a", 0.8)));
+    w.add(at(M(new THREE.CylinderGeometry(0.14, 0.14, 0.24, 12).rotateZ(Math.PI / 2), paint("#c8ccd4", 0.4)), 0, 0, 0));
+  }
+  g.userData.pose = (phase) => { for (const w of wheels) w.rotation.x = phase * (o.stride ?? 0.55) / (Math.PI * 2) / 0.3;  /* distance / wheel radius */ };
+  g.userData.length = L; return g;
+}
+
+// Lunchbox (15 Dec, series example): a rounded two-tone box with a clasp and a carry handle. Sits on a desk or the floor;
+// held by the handle (userData.grip) when given or picked up.
+export function lunchbox(o = {}) {
+  const g = new THREE.Group(); g.name = "lunchbox"; const W = o.w ?? 0.24, H = o.h ?? 0.13, D = o.d ?? 0.17;
+  g.add(at(M(rb(W, H * 0.62, D, 0.03), paint(o.color || "#3a78c8", 0.4)), 0, H * 0.31, 0));
+  g.add(at(M(rb(W + 0.01, H * 0.38, D + 0.01, 0.03), paint(o.lid || "#e8c040", 0.4)), 0, H * 0.81, 0));
+  g.add(at(M(rb(0.04, 0.035, 0.012, 0.006), paint("#f4f1ea", 0.4)), 0, H * 0.62, D / 2 + 0.006));
+  const hd = M(new THREE.TorusGeometry(0.045, 0.009, 8, 16, Math.PI), paint("#2e3442", 0.5)); hd.position.set(0, H, 0); g.add(hd);
+  g.userData.grip = [0, H + 0.04, 0]; g.userData.height = H + 0.05; return g;
 }

@@ -1,0 +1,169 @@
+{
+ "id": "STORY_REPORT_CARD",
+ "title": "The Hidden Report Card",
+ "slug": "report-card",
+ "logline": "A girl hides her report card and Mom assumes she failed; it is a top score she was saving as a birthday present for Mom.",
+ "hook_question": "What is she hiding from Mom?",
+ "thumbnail_text": "SHE HID IT",
+ "twist": {
+  "mechanism": "motive reversal",
+  "assumption": "She failed and is hiding it.",
+  "truth": "She came first and wanted to give it to Mom on her birthday."
+ },
+ "metadata": {
+  "hashtags": [
+   "roblox",
+   "robloxanimation",
+   "robloxstory",
+   "school",
+   "family"
+  ]
+ },
+ "cast": {
+  "ACCUSER": {
+   "arch": "MOM"
+  },
+  "SUSPECT": {
+   "arch": "GIRL"
+  },
+  "HOLDER": {
+   "arch": "TEACHER"
+  }
+ },
+ "scenes": [
+  {
+   "id": "S1",
+   "set": "bedroom_day",
+   "beats": [
+    {
+     "tag": "hook",
+     "moment": "ask",
+     "who": [
+      "ACCUSER",
+      "SUSPECT"
+     ],
+     "line": "TODO"
+    },
+    {
+     "tag": "complication",
+     "moment": "scared",
+     "who": [
+      "SUSPECT"
+     ],
+     "narration": "TODO"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "set": "classroom_day",
+   "props": [
+    {
+     "prop": "notebook",
+     "name": "clue",
+     "on": [
+      0.5,
+      -1.1
+     ],
+     "hide_at": 5
+    }
+   ],
+   "beats": [
+    {
+     "moment": "establish",
+     "who": [
+      "SUSPECT"
+     ],
+     "narration": "TODO"
+    },
+    {
+     "tag": "clue",
+     "moment": "insert",
+     "who": [
+      "SUSPECT"
+     ],
+     "prop": "clue",
+     "narration": "TODO"
+    },
+    {
+     "tag": "clue",
+     "moment": "say",
+     "who": [
+      "HOLDER",
+      "SUSPECT"
+     ],
+     "line": "TODO",
+     "look_at": "clue",
+     "look_at_time": 0.5
+    },
+    {
+     "tag": "complication",
+     "moment": "shock",
+     "who": [
+      "SUSPECT"
+     ],
+     "line": "TODO"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "set": "bedroom_day",
+   "beats": [
+    {
+     "tag": "complication",
+     "moment": "scold",
+     "who": [
+      "ACCUSER",
+      "SUSPECT"
+     ],
+     "line": "TODO"
+    },
+    {
+     "moment": "enter",
+     "who": [
+      "HOLDER"
+     ],
+     "to": "center"
+    },
+    {
+     "tag": "misdirect",
+     "moment": "say",
+     "who": [
+      "HOLDER",
+      "ACCUSER"
+     ],
+     "line": "TODO"
+    },
+    {
+     "tag": "reveal",
+     "moment": "say",
+     "who": [
+      "ACCUSER",
+      "HOLDER"
+     ],
+     "line": "TODO",
+     "expr": "surprised"
+    },
+    {
+     "tag": "payoff",
+     "moment": "laugh",
+     "who": [
+      "HOLDER",
+      "ACCUSER"
+     ],
+     "line": "TODO"
+    },
+    {
+     "tag": "sting",
+     "moment": "shock",
+     "who": [
+      "SUSPECT"
+     ],
+     "line": "TODO"
+    }
+   ]
+  }
+ ],
+ "_note": "Outline from rae.ideas. Write every TODO line, rename the cast, place people with scene 'place' if needed, then: python -m rae.storycraft <this file>"
+}

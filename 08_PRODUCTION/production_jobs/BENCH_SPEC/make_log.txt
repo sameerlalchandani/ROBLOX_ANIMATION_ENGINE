@@ -1,0 +1,300 @@
+[     0s] built job BENCH_SPEC (profile preview)
+[     5s] compiled: 3 scenes, 22.815 s
+ok    shot 0 [0.1-2.609] medium on DAD read 0.77  (1s)
+ok    shot 1 [2.609-5.708] insert on map  (1s)
+WIDER shot 2 [5.708-7.817] medium->wide on ARJUN read 0.7  (1s)
+{"scene":"BENCH_SPEC_S1","auto":3,"problems":1,"out":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\scenes\\S1.json"}
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+ok    shot 0 [0.1-2.609] DAD 
+ok    shot 1 [2.609-5.708]  
+ok    shot 2 [5.708-7.817] ARJUN 
+  look scene: luma 113.3 sat 110.5 warm 49.4
+  look shot 0: open luma 54.9 sat 91.1 warm 27.3 clipped 0.007 crushed 0.052 luma 95.7 faces {"DAD":139.9}
+  look shot 1: open luma 158.8 sat 58.1 warm 13.4 clipped 0.021 crushed 0 luma 161.2 faces {}
+  look shot 2: open luma 133.8 sat 129.9 warm 71.4 clipped 0.009 crushed 0.001 luma 130.8 faces {"ARJUN":113.4}
+{"scene":"BENCH_SPEC_S1","shots":3,"blocking":0,"report":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\scenes\\qa\\S1_shots.md"}
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+<string>:6: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+<string>:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+<string>:12: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+motion DAD: free 4.8s  wobble 0.00/s  drift 0%  arm pump 0.00/s  walks -
+motion ARJUN: free 3.9s  wobble 0.00/s  drift 0%  arm pump 0.00/s  walks -
+motion gate: 0 blocking
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+[   237s] S1: cameras 59.4s (1 widened/failed), gate 121.2s (0 blocking), motion 51.5s (0 blocking)
+ok    shot 0 [0-3.389] medium on ARJUN read 0.88  (1s)
+{"scene":"BENCH_SPEC_S2","auto":1,"problems":0,"out":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\scenes\\S2.json"}
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+ok    shot 0 [0-3.389] ARJUN 
+  look scene: luma 134.4 sat 133.7 warm 29.6
+  look shot 0: open luma 133.8 sat 133.7 warm 29.6 clipped 0.006 crushed 0 luma 134.4 faces {"ARJUN":183.1}
+{"scene":"BENCH_SPEC_S2","shots":1,"blocking":0,"report":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\scenes\\qa\\S2_shots.md"}
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+<string>:6: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+<string>:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+<string>:12: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+motion ARJUN: free 0.0s  wobble 0.00/s  drift 0%  arm pump 0.00/s  walks -
+motion CROWD_6_0: free 0.2s  wobble 0.00/s  drift 0%  arm pump 0.00/s  walks -
+motion CROWD_6_1: free 0.4s  wobble 0.00/s  drift 0%  arm pump 0.00/s  walks -
+motion gate: 0 blocking
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+[   396s] S2: cameras 38.6s (0 widened/failed), gate 83.8s (0 blocking), motion 36.6s (0 blocking)
+ok    shot 0 [0-3.011] wide on ARJUN read 0.88  (2s)
+ok    shot 1 [3.011-5.83] close on ARJUN read 0.8  (2s)
+ok    shot 2 [5.83-9.209] medium on DAD read 0.66  (3s)
+ok    shot 3 [9.209-11.209] full on ARJUN read 0.5  (3s)
+{"scene":"BENCH_SPEC_S3","auto":4,"problems":0,"out":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\scenes\\S3.json"}
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+ok    shot 0 [0-3.011] ARJUN 
+ok    shot 1 [3.011-5.83] ARJUN 
+ok    shot 2 [5.83-9.209] DAD 
+BLOCK shot 3 [9.209-11.209] ARJUN frame 39% blocked at 9.41s (wall, trunk or bystander in front of the subject); close on people but no readable face (back of head, turned away or hidden); ARJUN face hidden at 9.51s; ARJUN face hidden at 10.21s
+  look scene: luma 142.4 sat 78.4 warm 8.6
+  look shot 0: open luma 136.2 sat 69.8 warm -13 clipped 0.007 crushed 0.001 luma 149.2 faces {"ARJUN":142.8}
+  look shot 1: open luma 118.4 sat 126.1 warm 52.2 clipped 0.004 crushed 0.006 luma 119.2 faces {"ARJUN":148.5}
+  look shot 2: open luma 128.4 sat 58.7 warm 1 clipped 0 crushed 0.002 luma 139.3 faces {"DAD":145}
+  look shot 3: open luma 112.1 sat 59.2 warm -5.9 clipped 0 crushed 0.003 luma 161.9 faces {} BLOCK frame 39% blocked at 9.41s (wall, trunk or bystander in front of the subject); close on people but no readable face (back of head, turned away or hidden); ARJUN face hidden at 9.51s; ARJUN face hidden at 10.21s
+{"scene":"BENCH_SPEC_S3","shots":4,"blocking":1,"report":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\scenes\\qa\\S3_shots.md"}
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+<string>:6: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+<string>:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+<string>:12: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+motion ARJUN: free 4.8s  wobble 0.42/s  drift 0%  arm pump 0.00/s  walks -
+motion DAD: free 7.7s  wobble 0.00/s  drift 0%  arm pump 0.00/s  walks -
+motion gate: 0 blocking
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+[   628s] S3: cameras 50.9s (0 widened/failed), gate 132.1s (2 blocking), motion 48.7s (0 blocking)
+[   628s] cost: 10.5 min, 0 scene(s) reused, ElevenLabs chars 0, placeholder voice lines 8
+[   628s] bible: ARJUN, DAD
+[   628s] done

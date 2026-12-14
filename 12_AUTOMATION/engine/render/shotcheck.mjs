@@ -60,25 +60,27 @@ try {
     const notes = [];
     let block = false;
     var clut = 0;
-    for (const u of s.auto?.judge === "end" ? [0.68, 0.82, 0.96] : [0.1, 0.5, 0.92]) {  // an arrival is judged where it lands; else start, middle and end: a follow move can end behind a trunk, a runner can pass the lens
+    const moving = s.kind === "orbit" || (s.to && JSON.stringify(s.to) !== JSON.stringify(s.from));
+    for (const u of [...(moving && s.auto?.judge === "end" ? [0.03] : []), ...(s.auto?.judge === "end" ? [0.68, 0.82, 0.96] : [0.1, 0.5, 0.92])]) {  // a moving camera is also checked where it starts; an arrival is judged where it lands; else start, middle and end: a follow move can end behind a trunk, a runner can pass the lens
       const tm = s.start + (s.end - s.start) * u; e.stepTo(tm); cam.updateMatrixWorld(); const P = cam.position.clone(), dir = new THREE.Vector3(0, 0, -1).transformDirection(cam.matrixWorld);
       const sd = subj.length ? Math.min(...subj.map((c) => { const h = new THREE.Vector3(0, c.dims.hh / 2, 0).applyMatrix4(c.joints.head.matrixWorld); return h.distanceTo(P); })) : 6;
       // over the shoulder: the listener is meant to be in front; wide shots may have props in the foreground
       const rm = e.world.room; if (rm && !(P.x > rm.x0 && P.x < rm.x1 && P.z > rm.z0 && P.z < rm.z1 && P.y < rm.h)) { block = true; notes.push(`camera outside the room at ${tm.toFixed(2)}s (films the walls from behind)`); }
       const clIds = intent === "ots" ? e.characters.map((c) => c.id) : subj.map((c) => c.id), loose = s.auto?.resolved === "wide" || intent === "establish";
       const cl = clutter(P, P.clone().add(dir), Math.max(sd, 1.2), clIds); clut = Math.max(clut, +cl.toFixed(2));
-      const lim = loose ? 0.42 : u === 0.5 ? 0.2 : 0.3;
-      if (cl > lim && intent !== "foreground") { block = true; notes.push(`foreground clutter ${Math.round(cl * 100)}% of frame at ${tm.toFixed(2)}s (set pieces or bystanders between lens and subject)`); }
-      if (subj.length && intent !== "foreground") { const cv = coverage(P, P.clone().add(dir), sd, clIds); if (process.env.SC_DEBUG) console.log("dbg", si, tm.toFixed(2), "clutter", cl.toFixed(2), "cover", cv.toFixed(2), "sd", sd.toFixed(2)); if (cv > (loose ? 0.42 : 0.33)) { block = true; notes.push(`frame ${Math.round(cv * 100)}% blocked at ${tm.toFixed(2)}s (wall, trunk or bystander in front of the subject)`); } }
+      const lim = loose || intent === "spin" ? 0.42 : u === 0.5 ? 0.2 : 0.3;
+      if (intent === "reveal_fg" && u === 0.1) continue;  // a foreground reveal starts behind a set piece on purpose (14 Dec)
+      if (cl > lim && !["foreground", "insert"].includes(intent)) { block = true; notes.push(`foreground clutter ${Math.round(cl * 100)}% of frame at ${tm.toFixed(2)}s (set pieces or bystanders between lens and subject)`); }
+      if (subj.length && !["foreground", "insert"].includes(intent)) { const cv = coverage(P, P.clone().add(dir), sd, clIds); if (process.env.SC_DEBUG) console.log("dbg", si, tm.toFixed(2), "clutter", cl.toFixed(2), "cover", cv.toFixed(2), "sd", sd.toFixed(2)); if (cv > (loose ? 0.42 : 0.33)) { block = true; notes.push(`frame ${Math.round(cv * 100)}% blocked at ${tm.toFixed(2)}s (wall, trunk or bystander in front of the subject)`); } }
       if (sd < 1.0 && !["foreground", "insert"].includes(intent)) { block = true; notes.push(`a subject is ${sd.toFixed(2)} m from the lens at ${tm.toFixed(2)}s (crowds or passes the camera)`); }
       // a subject's back filling the frame (a runner passing the lens)
       for (const c of subj) { const head = c.joints.head; const hc = new THREE.Vector3(0, c.dims.hh / 2, 0).applyMatrix4(head.matrixWorld);
         const fw = new THREE.Vector3(0, 0, 1).transformDirection(head.matrixWorld), tc = P.clone().sub(hc).normalize(), ang = THREE.MathUtils.radToDeg(Math.acos(THREE.MathUtils.clamp(fw.dot(tc), -1, 1)));
         const k = c.root.scale.x || 1, t2 = hc.clone().add(new THREE.Vector3(0, c.dims.hh * k / 2, 0)).project(cam), b2 = hc.clone().add(new THREE.Vector3(0, -c.dims.hh * k / 2, 0)).project(cam);
         const fr = Math.abs(t2.y - b2.y) / 2, nd = hc.clone().project(cam);
-        if (fr > 0.12 && ang > 100 && nd.z < 1 && Math.abs(nd.x) < 1.1 && !["back", "ots"].includes(intent)) { block = true; notes.push(`${c.id}'s back fills the frame at ${tm.toFixed(2)}s (runner passing the lens: end the shot sooner or stop them short)`); } } }
+        if (fr > 0.12 && ang > 100 && nd.z < 1 && Math.abs(nd.x) < 1.1 && !["back", "ots", "spin"].includes(intent)) { block = true; notes.push(`${c.id}'s back fills the frame at ${tm.toFixed(2)}s (runner passing the lens: end the shot sooner or stop them short)`); } } }
     if (ids.size && !["back", "ots", "insert", "establish"].includes(intent)) {
-      if (good < (["action", "reveal"].includes(intent) ? 1 : 2)) { block = true; notes.push(maxFrac > 0.06 ? "close on people but no readable face (back of head, turned away or hidden)" : "people in frame but no readable face"); }
+      if (good < (["action", "reveal", "reveal_fg"].includes(intent) ? 1 : 2)) { block = true; notes.push(maxFrac > 0.06 ? "close on people but no readable face (back of head, turned away or hidden)" : "people in frame but no readable face"); }
     }
     for (const sm of samples) for (const v of sm.vis) if (ids.has(v.id) && v.frac > 0.06 && v.hidden >= 0.6) notes.push(`${v.id} face hidden at ${sm.t}s`);
     if (ids.size && maxFrac < 0.012 && intent !== "establish") notes.push("subjects tiny in frame");
@@ -139,13 +141,14 @@ try {
       if (m[0] > 0.06) { r.block = true; r.notes.push(`blown out: ${Math.round(m[0] * 100)}% of pixels clipped`); }
       if (m[2] > 175) { r.block = true; r.notes.push(`washed out: mean luma ${m[2]}`); }
       r.look.sat = m[4]; r.look.warmth = m[5];
-      if (band) {  // the scene's mood (moods.json): REF_022-measured band, widened 15%
-        const [l0, l1] = band.luma, [s0, s1] = band.sat, [w0, w1] = band.warmth;
-        if (m[2] < l0 * 0.85 && r.intent !== "silhouette") { r.block = true; r.notes.push(`too dark for "${spec.mood}": luma ${m[2]} (band ${l0}-${l1})`); }
-        if (m[2] > l1 * 1.15) { r.block = true; r.notes.push(`too bright for "${spec.mood}": luma ${m[2]} (band ${l0}-${l1})`); }
-        if (m[4] > s1 * 1.15) { r.block = true; r.notes.push(`oversaturated for "${spec.mood}": ${m[4]} (band ${s0}-${s1})`); }
-        if (m[4] < s0 * 0.85) { r.block = true; r.notes.push(`colour too flat for "${spec.mood}": saturation ${m[4]} (band ${s0}-${s1})`); }
-        if (m[5] < w0 - 15 || m[5] > w1 + 15) { r.block = true; r.notes.push(`wrong temperature for "${spec.mood}": warmth ${m[5]} (band ${w0}-${w1})`); }
+      if (band) {  // per shot only the hard limits (14 Dec): one shot's mean is ruled by what fills it (a yellow shirt in a
+        // close-up, a navy wall behind a two-shot), so the mood band itself is judged on the scene average below
+        const [l0, l1] = band.luma, [s0, s1] = band.sat;
+        if (m[2] < l0 * 0.45 && r.intent !== "silhouette") { r.block = true; r.notes.push(`a dark void for "${spec.mood}": luma ${m[2]} (band ${l0}-${l1}); light that side of the set`); }
+        const fmax = Math.max(0, ...Object.values(m[3] || {}));
+        if (m[2] > l1 * 1.4 && !fl.length && r.intent !== "insert") { r.block = true; r.notes.push(`far too bright for "${spec.mood}": luma ${m[2]} (band ${l0}-${l1})`); }  // with a face in frame, a bright costume is not bright light: the face decides
+        if (fmax > 232) { r.block = true; r.notes.push(`face burnt out: luma ${fmax}; lower the key on this side`); }
+        if (m[4] > s1 * 1.35) { r.block = true; r.notes.push(`oversaturated for "${spec.mood}": ${m[4]} (band ${s0}-${s1})`); }
       } else {
         if (m[2] < 45 && r.intent !== "silhouette") { r.block = true; r.notes.push(`too dark: mean luma ${m[2]} (REF_022 nights sit at 60-76)`); }
         if (m[4] > 175) { r.block = true; r.notes.push(`oversaturated: mean saturation ${m[4]} (REF_022 sits at 110-150)`); }
@@ -155,9 +158,24 @@ try {
     rows.forEach((r, i) => { const m0 = meas[String(idx0[i]).padStart(5, "0")]; if (!m0 || !r.look) return; r.look.openLuma = m0[2];
       if (m0[2] < 22 && r.intent !== "silhouette") { r.block = true; r.notes.push(`opens on black: luma ${m0[2]} in the first ${Math.min(0.4, (r.t[1] - r.t[0]) * 0.15).toFixed(2)} s`); }
       if (m0[0] > 0.06) { r.block = true; r.notes.push(`opening blown out: ${Math.round(m0[0] * 100)}%`); } });
+    // scene level (14 Dec): the average of every shot sits in the mood band (widened 15%, warmth ±15), and no cut jumps
+    // more than 2.6x in brightness unless a light was switched between the two shots (a motivated change)
+    const lk = rows.filter((r) => r.look && r.intent !== "insert");  // an insert is the prop filling the frame (a white page), not the room light
+    if (band && lk.length) {
+      const av = (k) => +(lk.reduce((a, r) => a + r.look[k], 0) / lk.length).toFixed(1);
+      const L = av("luma"), S = av("sat"), Wm = av("warmth"), [l0, l1] = band.luma, [s0, s1] = band.sat, [w0, w1] = band.warmth, nt = [];
+      if (L < l0 * 0.85 || L > l1 * 1.15) nt.push(`scene luma ${L} outside "${spec.mood}" ${l0}-${l1}`);
+      if (S < s0 * 0.85 || S > s1 * 1.15) nt.push(`scene saturation ${S} outside ${s0}-${s1}`);
+      if (Wm < w0 - 15 || Wm > w1 + 15) nt.push(`scene warmth ${Wm} outside ${w0}-${w1}`);
+      const cues = (spec.world?.roomLightCues || []).map((c) => c[0]);
+      for (let i = 1; i < lk.length; i++) { const a = lk[i - 1], b = lk[i], hi = Math.max(a.look.luma, b.look.luma), lo = Math.max(1, Math.min(a.look.luma, b.look.luma));
+        if (hi / lo > 2.6 && !cues.some((t) => t > (a.t[0] + a.t[1]) / 2 && t < (b.t[0] + b.t[1]) / 2)) nt.push(`cut ${a.shot}->${b.shot} jumps ${a.look.luma}->${b.look.luma} luma: fill the darker side`); }
+      console.log(`  look scene: luma ${L} sat ${S} warm ${Wm}${nt.length ? " BLOCK " + nt.join("; ") : ""}`);
+      if (nt.length) rows.sceneBlock = true;
+    }
     for (const r of rows) if (r.look) console.log(`  look shot ${r.shot}: open luma ${r.look.openLuma} sat ${r.look.sat} warm ${r.look.warmth} clipped ${r.look.clipped} crushed ${r.look.crushed} luma ${r.look.luma} faces ${JSON.stringify(r.look.faces)}${r.block ? " BLOCK " + r.notes.join("; ") : ""}`);
   }
-  const nb = rows.filter((r) => r.block).length;
+  const nb = rows.filter((r) => r.block).length + (rows.sceneBlock ? 1 : 0);
   console.log(JSON.stringify({ scene: spec.id, shots: rows.length, blocking: nb, report: out + ".md" }));
   process.exit(nb ? 1 : 0);
 } catch (err) { console.error(err); process.exit(2); }

@@ -1,0 +1,141 @@
+{
+ "hook_question": "Who keeps taking Riya's lunchbox?",
+ "logline": "Riya's lunchbox vanishes again, and the boy behind her keeps glancing at his bag.",
+ "thumbnail_text": "WHO TOOK IT?",
+ "scenes": [
+  {
+   "id": "S1",
+   "set": "classroom_day",
+   "place": {
+    "RIYA": "aisle",
+    "ARJUN": "seat_back_left",
+    "MRS_ROY": "board"
+   },
+   "props": [
+    {
+     "prop": "lunchbox",
+     "name": "lunchbox",
+     "on": [
+      -1.6,
+      -0.35
+     ]
+    }
+   ],
+   "beats": [
+    {
+     "tag": "hook",
+     "moment": "shock",
+     "who": [
+      "RIYA"
+     ],
+     "line": "My lunchbox is gone. Again!",
+     "overlays": [
+      {
+       "type": "label",
+       "text": "PART 1",
+       "x": 0.5,
+       "y": 0.12,
+       "size": 0.045,
+       "at": 0.1,
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "moment": "ask",
+     "who": [
+      "MRS_ROY",
+      "RIYA"
+     ],
+     "line": "Did you check your bag?"
+    },
+    {
+     "tag": "complication",
+     "moment": "sad",
+     "who": [
+      "RIYA",
+      "MRS_ROY"
+     ],
+     "line": "Twice. Every day this week."
+    },
+    {
+     "moment": "turn",
+     "who": [
+      "RIYA",
+      "ARJUN"
+     ]
+    },
+    {
+     "tag": "misdirect",
+     "moment": "argue",
+     "who": [
+      "RIYA",
+      "ARJUN"
+     ],
+     "line": "You sit right behind me."
+    },
+    {
+     "moment": "refuse",
+     "who": [
+      "ARJUN",
+      "RIYA"
+     ],
+     "line": "Why would I want it?"
+    },
+    {
+     "tag": "clue",
+     "moment": "look",
+     "who": [
+      "ARJUN"
+     ],
+     "narration": "But Arjun kept checking his bag."
+    },
+    {
+     "tag": "cliffhanger",
+     "moment": "insert",
+     "who": [
+      "RIYA"
+     ],
+     "prop": "lunchbox",
+     "narration": "Her lunchbox. Right there!",
+     "overlays": [
+      {
+       "type": "label",
+       "text": "PART 2 NEXT",
+       "x": 0.5,
+       "y": 0.86,
+       "size": 0.05,
+       "at": 0.4,
+       "bg": "rgba(216,74,58,0.95)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "id": "SERIES_LUNCH_P1",
+ "title": "The Lunchbox Thief (Part 1/2)",
+ "slug": "lunchbox-thief-part-1",
+ "series": {
+  "id": "SERIES_LUNCH",
+  "part": 1,
+  "of": 2
+ },
+ "cast": {
+  "RIYA": {
+   "arch": "GIRL"
+  },
+  "ARJUN": {
+   "arch": "BOY",
+   "top": "#3a9a5a"
+  },
+  "MRS_ROY": {
+   "arch": "TEACHER"
+  }
+ },
+ "twist": {
+  "mechanism": "misunderstood sacrifice",
+  "assumption": "Arjun is stealing Riya's lunch.",
+  "truth": "Arjun takes her empty lunchbox every morning and fills it, because he noticed she never has food."
+ }
+}

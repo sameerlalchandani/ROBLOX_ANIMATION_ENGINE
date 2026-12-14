@@ -1,0 +1,430 @@
+[
+ {
+  "id": "hospital_night",
+  "theme": [
+   "school",
+   "family"
+  ],
+  "title": "The Sleepy Student",
+  "logline": "A boy falls asleep in a test and the teacher calls him lazy; he spent the night at the hospital holding his grandpa's hand.",
+  "hook_question": "Why did he sleep through the test?",
+  "thumbnail": "SLEEPING IN CLASS?",
+  "twist": [
+   "misunderstood sacrifice",
+   "He stayed up gaming.",
+   "He stayed at the hospital all night so Grandpa would not be alone."
+  ],
+  "roles": {
+   "accuser": "TEACHER",
+   "suspect": "BOY",
+   "holder": "GRANDPA"
+  },
+  "sets": [
+   "classroom_day",
+   "hospital_day",
+   "classroom_day"
+  ],
+  "prop": "notebook",
+  "payoff": "tears",
+  "score": 8.0,
+  "why": [
+   "question hook",
+   "clue prop: notebook",
+   "payoff: tears",
+   "two places (present + flashback)"
+  ],
+  "blocked": []
+ },
+ {
+  "id": "police_run",
+  "theme": [
+   "street"
+  ],
+  "title": "Running Boy",
+  "logline": "A police officer chases a boy running from a shop with a bag; he was running to return the extra change the shopkeeper gave him by mistake.",
+  "hook_question": "Why is he running from the shop?",
+  "thumbnail": "STOP RIGHT THERE!",
+  "twist": [
+   "truthful misdirection",
+   "He stole from the shop.",
+   "He was rushing back the money the shopkeeper overpaid him."
+  ],
+  "roles": {
+   "accuser": "POLICE",
+   "suspect": "BOY",
+   "holder": "SHOPKEEPER"
+  },
+  "sets": [
+   "city_street_day",
+   "shop_day",
+   "city_street_day"
+  ],
+  "prop": "groceryBag",
+  "payoff": "pride",
+  "score": 8.0,
+  "why": [
+   "question hook",
+   "clue prop: groceryBag",
+   "payoff: pride",
+   "two places (present + flashback)"
+  ],
+  "blocked": []
+ },
+ {
+  "id": "grandma_night",
+  "theme": [
+   "family"
+  ],
+  "title": "Grandma's Secret",
+  "logline": "Grandma sneaks out every evening and the family fears the worst; she has been going to class to learn to read her grandson's letters.",
+  "hook_question": "Where does Grandma go every night?",
+  "thumbnail": "GRANDMA LEFT AGAIN",
+  "twist": [
+   "identity reinterpretation",
+   "Grandma is ill and hiding it.",
+   "Grandma is learning to read so she can read his letters herself."
+  ],
+  "roles": {
+   "accuser": "MOM",
+   "suspect": "GRANDMA",
+   "holder": "TEACHER"
+  },
+  "sets": [
+   "bedroom_day",
+   "classroom_day",
+   "bedroom_day"
+  ],
+  "prop": "note",
+  "payoff": "tears",
+  "score": 8.0,
+  "why": [
+   "question hook",
+   "clue prop: note",
+   "payoff: tears",
+   "two places (present + flashback)"
+  ],
+  "blocked": []
+ },
+ {
+  "id": "doctor_mask",
+  "theme": [
+   "family"
+  ],
+  "title": "The Doctor's Visit",
+  "logline": "A boy refuses to visit his sick mom at the hospital and everyone calls him heartless; he was saving his pocket money in the shop to buy her favourite fruit.",
+  "hook_question": "Why won't he visit his mom?",
+  "thumbnail": "HE REFUSED",
+  "twist": [
+   "misunderstood sacrifice",
+   "He does not care about his mom.",
+   "He worked at the shop all week to bring her the fruit she loves."
+  ],
+  "roles": {
+   "accuser": "DOCTOR",
+   "suspect": "BOY",
+   "holder": "SHOPKEEPER"
+  },
+  "sets": [
+   "hospital_day",
+   "shop_day",
+   "hospital_day"
+  ],
+  "prop": "groceryBag",
+  "payoff": "tears",
+  "score": 8.0,
+  "why": [
+   "question hook",
+   "clue prop: groceryBag",
+   "payoff: tears",
+   "two places (present + flashback)"
+  ],
+  "blocked": []
+ },
+ {
+  "id": "late_dad",
+  "theme": [
+   "family"
+  ],
+  "title": "Dad Is Late Again",
+  "logline": "Dad misses bedtime every night and his son thinks he does not care; he has been working late to buy the gamepad the boy wanted.",
+  "hook_question": "Why is Dad never home?",
+  "thumbnail": "WHERE IS DAD?",
+  "twist": [
+   "misunderstood sacrifice",
+   "Dad cares more about work.",
+   "Dad took extra shifts to buy the present his son asked for."
+  ],
+  "roles": {
+   "accuser": "BOY",
+   "suspect": "DAD",
+   "holder": "MOM"
+  },
+  "sets": [
+   "bedroom_night",
+   "office_day",
+   "bedroom_night"
+  ],
+  "prop": "gamepad",
+  "payoff": "hug",
+  "score": 7.0,
+  "why": [
+   "question hook",
+   "clue prop: gamepad",
+   "payoff: hug",
+   "two places (present + flashback)"
+  ],
+  "blocked": []
+ },
+ {
+  "id": "bully_lunch",
+  "theme": [
+   "school",
+   "friendship"
+  ],
+  "title": "The Lunch Thief",
+  "logline": "A bully takes a kid's lunch every day; the kid follows him and sees he gives it to his little sister because there is no food at home.",
+  "hook_question": "Why does he steal the same lunch every day?",
+  "thumbnail": "HE TOOK IT AGAIN",
+  "twist": [
+   "identity reinterpretation",
+   "He is just mean.",
+   "He feeds his little sister with it; the bully is the hungry one."
+  ],
+  "roles": {
+   "accuser": "BOY",
+   "suspect": "BULLY",
+   "holder": "SCHOOLKID"
+  },
+  "sets": [
+   "classroom_day",
+   "city_street_day",
+   "classroom_day"
+  ],
+  "prop": "groceryBag",
+  "payoff": "friendship",
+  "score": 7.0,
+  "why": [
+   "question hook",
+   "clue prop: groceryBag",
+   "payoff: friendship",
+   "two places (present + flashback)"
+  ],
+  "blocked": []
+ },
+ {
+  "id": "forest_map",
+  "theme": [
+   "outdoor",
+   "family"
+  ],
+  "title": "Grandpa's Map",
+  "logline": "Two kids get lost following a strange map in the forest; it was drawn by their grandpa as a boy, and it leads them to the tent where he waits.",
+  "hook_question": "Who drew the map?",
+  "thumbnail": "LOST IN THE FOREST",
+  "twist": [
+   "mystery opens mystery",
+   "A stranger is luring them.",
+   "Grandpa drew it fifty years ago and planned the whole trip."
+  ],
+  "roles": {
+   "accuser": "GIRL",
+   "suspect": "BOY",
+   "holder": "GRANDPA"
+  },
+  "sets": [
+   "forest_day",
+   "bedroom_day",
+   "forest_day"
+  ],
+  "prop": "note",
+  "payoff": "hug",
+  "score": 7.0,
+  "why": [
+   "question hook",
+   "clue prop: note",
+   "payoff: hug",
+   "two places (present + flashback)"
+  ],
+  "blocked": []
+ },
+ {
+  "id": "office_cake",
+  "theme": [
+   "family",
+   "work"
+  ],
+  "title": "Mom's Bad Day",
+  "logline": "Mom's boss yells at her for leaving early every Friday; the boss later learns she leaves to pick up the boss's own lost son from school.",
+  "hook_question": "Why does she leave early every Friday?",
+  "thumbnail": "YOU'RE FIRED?",
+  "twist": [
+   "protective antagonist",
+   "She is lazy.",
+   "She has been picking up the boss's son, who waits alone every Friday."
+  ],
+  "roles": {
+   "accuser": "BIG_MAN",
+   "suspect": "MOM",
+   "holder": "SCHOOLKID"
+  },
+  "sets": [
+   "office_day",
+   "classroom_day",
+   "office_day"
+  ],
+  "prop": "note",
+  "payoff": "justice",
+  "score": 7.0,
+  "why": [
+   "question hook",
+   "clue prop: note",
+   "payoff: justice",
+   "two places (present + flashback)"
+  ],
+  "blocked": []
+ },
+ {
+  "id": "report_card",
+  "theme": [
+   "school",
+   "family"
+  ],
+  "title": "The Hidden Report Card",
+  "logline": "A girl hides her report card and Mom assumes she failed; it is a top score she was saving as a birthday present for Mom.",
+  "hook_question": "What is she hiding from Mom?",
+  "thumbnail": "SHE HID IT",
+  "twist": [
+   "motive reversal",
+   "She failed and is hiding it.",
+   "She came first and wanted to give it to Mom on her birthday."
+  ],
+  "roles": {
+   "accuser": "MOM",
+   "suspect": "GIRL",
+   "holder": "TEACHER"
+  },
+  "sets": [
+   "bedroom_day",
+   "classroom_day",
+   "bedroom_day"
+  ],
+  "prop": "notebook",
+  "payoff": "pride",
+  "score": 6.5,
+  "why": [
+   "question hook",
+   "clue prop: notebook",
+   "payoff: pride",
+   "two places (present + flashback)",
+   "same twist as The Lost Homework"
+  ],
+  "blocked": []
+ },
+ {
+  "id": "copied_test",
+  "theme": [
+   "school"
+  ],
+  "title": "Who Copied?",
+  "logline": "The teacher catches two identical tests and blames the quiet girl; the names were swapped and she was the one copied.",
+  "hook_question": "Who really copied the test?",
+  "thumbnail": "CAUGHT CHEATING?",
+  "twist": [
+   "changed detail",
+   "The quiet girl copied.",
+   "Her name was written on his paper: she wrote the original."
+  ],
+  "roles": {
+   "accuser": "TEACHER",
+   "suspect": "GIRL",
+   "holder": "SCHOOLKID"
+  },
+  "sets": [
+   "classroom_day",
+   "classroom_day",
+   "classroom_day"
+  ],
+  "prop": "notebook",
+  "payoff": "justice",
+  "score": 6.0,
+  "why": [
+   "question hook",
+   "clue prop: notebook",
+   "payoff: justice"
+  ],
+  "blocked": []
+ },
+ {
+  "id": "sandcastle",
+  "theme": [
+   "friendship",
+   "outdoor"
+  ],
+  "title": "The Sandcastle Wrecker",
+  "logline": "Someone keeps knocking down a girl's sandcastle and she blames her brother; he was moving it away from the tide that was about to wash it away.",
+  "hook_question": "Who keeps wrecking her sandcastle?",
+  "thumbnail": "WHO DID THIS?",
+  "twist": [
+   "cause-effect reversal",
+   "Her brother wrecks it to annoy her.",
+   "He was saving it from the tide, one tower at a time."
+  ],
+  "roles": {
+   "accuser": "GIRL",
+   "suspect": "BOY",
+   "holder": "DAD"
+  },
+  "sets": [
+   "beach_day",
+   "beach_day",
+   "beach_day"
+  ],
+  "prop": "sandcastle",
+  "payoff": "hug",
+  "score": 6.0,
+  "why": [
+   "question hook",
+   "clue prop: sandcastle",
+   "payoff: hug"
+  ],
+  "blocked": []
+ },
+ {
+  "id": "lost_homework",
+  "theme": [
+   "school",
+   "family"
+  ],
+  "title": "The Lost Homework",
+  "logline": "A boy's finished homework vanishes overnight; his mom walks into class holding it, because she took it to show off his essay about her.",
+  "hook_question": "Where did his homework go?",
+  "thumbnail": "WHO TOOK IT?",
+  "twist": [
+   "motive reversal",
+   "He lost it, or someone took it to get him in trouble.",
+   "Mom took it because his essay was about her and she was too proud not to show it."
+  ],
+  "roles": {
+   "accuser": "TEACHER",
+   "suspect": "BOY",
+   "holder": "MOM"
+  },
+  "sets": [
+   "classroom_day",
+   "bedroom_night",
+   "classroom_day"
+  ],
+  "prop": "notebook",
+  "payoff": "pride",
+  "score": -3.0,
+  "why": [
+   "question hook",
+   "clue prop: notebook",
+   "payoff: pride",
+   "two places (present + flashback)",
+   "already written",
+   "same sets as The Lost Homework"
+  ],
+  "blocked": []
+ }
+]

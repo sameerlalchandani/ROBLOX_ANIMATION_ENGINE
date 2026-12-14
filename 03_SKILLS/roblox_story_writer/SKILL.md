@@ -95,3 +95,46 @@ curious → amused → worried → shocked → triumphant
 - Bible §Story and §Audio.
 - `01_REFERENCE_LIBRARY/transcripts` (for the originality check only).
 - PRODUCTION_SPEC naming.
+
+## Character bible, dialogue, clarity, series (15 Dec)
+
+**Character bible** (`04_CHARACTER_LIBRARY/bible/`):
+- Every character who has been in a made story has a page: personality, speech (max words a line, vocabulary, tics), voice profile, costume versions and appearances.
+- Reuse the same cast id (KABIR, MOM) to bring a character back. Their look comes from the bible, and `"costume": "<version>"` picks a version.
+- Recolouring a known character without a costume version gives a note.
+- Write lines in the speaker's voice: within their max words, kid vocabulary for kids, no slang for adults.
+- Voice ids stay empty: Sameer picks voices.
+
+**Dialogue reviewer** (`python -m rae.dialogue <story>`). These block:
+- a line over 16 words
+- a repeated line
+- a line before the reveal that says the twist
+- narration that repeats a line
+
+These are notes:
+- a feeling stated outright ("I'm so sad")
+- exposition ("as you know")
+- a line over the speaker's max
+- out-of-character words
+- saying the listener's name in most lines
+- three talking beats with no action
+- an unanswered question
+
+**Clarity check** (`python -m rae.clarity <story>`). These block:
+- a speaker who already left
+- a missing prop
+- a put-down by the wrong person
+- a reveal with nothing to land on
+
+These are notes:
+- a return from a flashback with no cue (open the return scene on narration such as "Back in class..." or an establish)
+- a twist object never planted
+- a line too fast for captions
+- a wide reveal
+
+**Series** (`08_PRODUCTION/series/<name>.series.json` plus one story file per part). See `lunchbox_thief`.
+- Shared `cast` and `twist` go in the series file. Every part but the last ends on a beat tagged `cliffhanger`.
+- The cliffhanger must be earned: a clue, complication or misdirect earlier in that part involves the same person or prop. It must open a question: a line with ? or !, a shock, an insert or an arrival.
+- Parts 2 and later may open on one `recap` narration of 10 words or fewer, then the `hook`.
+- The series twist is revealed once, in the last part. Each part still runs 18-62 s.
+- The next part should pick up the cliffhanger's question in its recap or hook.

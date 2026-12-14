@@ -29,3 +29,7 @@ __pycache__/
 *.log
 # rendered test frames (rebuildable)
 frame_*.png
+# regression: the baseline is kept, each run's frames are not
+10_QUALITY_CONTROL/regression/current/
+# crops of reference reels used in the motion gap report (other people's work)
+13_DOCUMENTATION/motion_evidence/

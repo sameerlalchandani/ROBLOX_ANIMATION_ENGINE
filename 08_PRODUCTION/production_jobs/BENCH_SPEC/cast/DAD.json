@@ -1,0 +1,62 @@
+{
+ "id": "DAD",
+ "name": "dad, 30s",
+ "skin": "#c08654",
+ "body": {
+  "build": "classic_adult",
+  "head": "block",
+  "neck": false,
+  "dims": {
+   "torsoW": 0.55,
+   "torsoD": 0.299,
+   "armW": 0.196,
+   "legW": 0.26,
+   "legUp": 0.27,
+   "legLo": 0.25,
+   "armUp": 0.3,
+   "armLo": 0.26
+  }
+ },
+ "face": {
+  "style": "classic",
+  "browColor": "#2a1c14"
+ },
+ "hair": {
+  "style": "messy",
+  "color": "#2a1c14",
+  "volume": 0.8,
+  "fringeLen": 0.35,
+  "sweep": 0.25
+ },
+ "facialHair": {
+  "style": "beard",
+  "color": "#2a1c14"
+ },
+ "outfit": {
+  "top": {
+   "color": "#8a9884",
+   "pattern": "plaid",
+   "patternColor": "#46523f",
+   "sleeves": "long"
+  },
+  "bottom": {
+   "color": "#3a3e4a",
+   "style": "pants"
+  },
+  "shoes": {
+   "color": "#3a2a20"
+  }
+ },
+ "accessories": null,
+ "motion": {
+  "energy": 1.0,
+  "posture": 0.0
+ },
+ "stage": {
+  "scale": 1.2
+ },
+ "tags": [
+  "adult",
+  "parent"
+ ]
+}

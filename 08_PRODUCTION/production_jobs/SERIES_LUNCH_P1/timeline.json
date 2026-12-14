@@ -1,0 +1,800 @@
+{
+ "id": "SERIES_LUNCH_P1",
+ "total_duration": 19.343,
+ "fps": 30,
+ "scenes": [
+  {
+   "scene": "S1",
+   "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P1\\scenes\\S1.json",
+   "start": 0.0,
+   "end": 19.343,
+   "duration": 19.343
+  }
+ ],
+ "beats": [
+  {
+   "id": "S1_01",
+   "scene": "S1",
+   "start": 0.1,
+   "speaker": "RIYA",
+   "text": "My lunchbox is gone. Again!",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P1\\audio\\S1_01_RIYA.wav",
+   "audio_dur": 2.809,
+   "words": [
+    {
+     "w": "My",
+     "s": 0.0,
+     "e": 0.2,
+     "stress": false
+    },
+    {
+     "w": "lunchbox",
+     "s": 0.2,
+     "e": 0.6,
+     "stress": true
+    },
+    {
+     "w": "is",
+     "s": 0.6,
+     "e": 0.78,
+     "stress": false
+    },
+    {
+     "w": "gone.",
+     "s": 0.78,
+     "e": 1.04,
+     "stress": false
+    },
+    {
+     "w": "Again!",
+     "s": 1.76,
+     "e": 2.04,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "M"
+    },
+    {
+     "t": 0.1,
+     "v": "I"
+    },
+    {
+     "t": 0.2,
+     "v": "L"
+    },
+    {
+     "t": 0.257,
+     "v": "U"
+    },
+    {
+     "t": 0.314,
+     "v": "L"
+    },
+    {
+     "t": 0.371,
+     "v": "S"
+    },
+    {
+     "t": 0.429,
+     "v": "M"
+    },
+    {
+     "t": 0.486,
+     "v": "O"
+    },
+    {
+     "t": 0.543,
+     "v": "S"
+    },
+    {
+     "t": 0.6,
+     "v": "I"
+    },
+    {
+     "t": 0.69,
+     "v": "S"
+    },
+    {
+     "t": 0.78,
+     "v": "E"
+    },
+    {
+     "t": 0.845,
+     "v": "O"
+    },
+    {
+     "t": 0.91,
+     "v": "L"
+    },
+    {
+     "t": 0.975,
+     "v": "E"
+    },
+    {
+     "t": 1.06,
+     "v": "rest"
+    },
+    {
+     "t": 1.76,
+     "v": "A"
+    },
+    {
+     "t": 1.853,
+     "v": "E"
+    },
+    {
+     "t": 1.947,
+     "v": "L"
+    },
+    {
+     "t": 2.06,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 3.179,
+   "cuts": [
+    0.1
+   ]
+  },
+  {
+   "id": "S1_02",
+   "scene": "S1",
+   "start": 3.179,
+   "speaker": "MRS_ROY",
+   "text": "Did you check your bag?",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P1\\audio\\S1_02_MRS_ROY.wav",
+   "audio_dur": 2.064,
+   "words": [
+    {
+     "w": "Did",
+     "s": 0.0,
+     "e": 0.22,
+     "stress": false
+    },
+    {
+     "w": "you",
+     "s": 0.22,
+     "e": 0.42,
+     "stress": false
+    },
+    {
+     "w": "check",
+     "s": 0.42,
+     "e": 0.66,
+     "stress": false
+    },
+    {
+     "w": "your",
+     "s": 0.66,
+     "e": 0.9,
+     "stress": false
+    },
+    {
+     "w": "bag?",
+     "s": 0.9,
+     "e": 1.2,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "L"
+    },
+    {
+     "t": 0.073,
+     "v": "I"
+    },
+    {
+     "t": 0.147,
+     "v": "L"
+    },
+    {
+     "t": 0.22,
+     "v": "I"
+    },
+    {
+     "t": 0.287,
+     "v": "A"
+    },
+    {
+     "t": 0.353,
+     "v": "U"
+    },
+    {
+     "t": 0.42,
+     "v": "S"
+    },
+    {
+     "t": 0.54,
+     "v": "E"
+    },
+    {
+     "t": 0.66,
+     "v": "I"
+    },
+    {
+     "t": 0.72,
+     "v": "A"
+    },
+    {
+     "t": 0.78,
+     "v": "U"
+    },
+    {
+     "t": 0.84,
+     "v": "O"
+    },
+    {
+     "t": 0.9,
+     "v": "M"
+    },
+    {
+     "t": 1.0,
+     "v": "A"
+    },
+    {
+     "t": 1.1,
+     "v": "E"
+    },
+    {
+     "t": 1.22,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 5.513,
+   "cuts": [
+    3.179
+   ]
+  },
+  {
+   "id": "S1_03",
+   "scene": "S1",
+   "start": 5.513,
+   "speaker": "RIYA",
+   "text": "Twice. Every day this week.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P1\\audio\\S1_03_RIYA.wav",
+   "audio_dur": 2.644,
+   "words": [
+    {
+     "w": "Twice.",
+     "s": 0.0,
+     "e": 0.42,
+     "stress": false
+    },
+    {
+     "w": "Every",
+     "s": 1.3,
+     "e": 1.4,
+     "stress": false
+    },
+    {
+     "w": "day",
+     "s": 1.4,
+     "e": 1.56,
+     "stress": false
+    },
+    {
+     "w": "this",
+     "s": 1.56,
+     "e": 1.72,
+     "stress": false
+    },
+    {
+     "w": "week.",
+     "s": 1.72,
+     "e": 1.96,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "L"
+    },
+    {
+     "t": 0.084,
+     "v": "U"
+    },
+    {
+     "t": 0.168,
+     "v": "I"
+    },
+    {
+     "t": 0.252,
+     "v": "S"
+    },
+    {
+     "t": 0.336,
+     "v": "E"
+    },
+    {
+     "t": 0.44,
+     "v": "rest"
+    },
+    {
+     "t": 1.3,
+     "v": "E"
+    },
+    {
+     "t": 1.41,
+     "v": "E"
+    },
+    {
+     "t": 1.465,
+     "v": "O"
+    },
+    {
+     "t": 1.56,
+     "v": "I"
+    },
+    {
+     "t": 1.67,
+     "v": "U"
+    },
+    {
+     "t": 1.8,
+     "v": "I"
+    },
+    {
+     "t": 1.88,
+     "v": "E"
+    },
+    {
+     "t": 1.98,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 8.427,
+   "cuts": [
+    5.513
+   ]
+  },
+  {
+   "id": "S1_04",
+   "scene": "S1",
+   "start": 8.427,
+   "end": 9.627,
+   "cuts": [
+    8.427
+   ]
+  },
+  {
+   "id": "S1_05",
+   "scene": "S1",
+   "start": 9.627,
+   "speaker": "RIYA",
+   "text": "You sit right behind me.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P1\\audio\\S1_05_RIYA.wav",
+   "audio_dur": 1.704,
+   "words": [
+    {
+     "w": "You",
+     "s": 0.0,
+     "e": 0.2,
+     "stress": false
+    },
+    {
+     "w": "sit",
+     "s": 0.2,
+     "e": 0.34,
+     "stress": false
+    },
+    {
+     "w": "right",
+     "s": 0.34,
+     "e": 0.54,
+     "stress": false
+    },
+    {
+     "w": "behind",
+     "s": 0.54,
+     "e": 0.8,
+     "stress": true
+    },
+    {
+     "w": "me.",
+     "s": 0.8,
+     "e": 1.06,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "I"
+    },
+    {
+     "t": 0.067,
+     "v": "A"
+    },
+    {
+     "t": 0.133,
+     "v": "U"
+    },
+    {
+     "t": 0.2,
+     "v": "I"
+    },
+    {
+     "t": 0.31,
+     "v": "O"
+    },
+    {
+     "t": 0.395,
+     "v": "A"
+    },
+    {
+     "t": 0.505,
+     "v": "L"
+    },
+    {
+     "t": 0.605,
+     "v": "E"
+    },
+    {
+     "t": 0.67,
+     "v": "I"
+    },
+    {
+     "t": 0.735,
+     "v": "L"
+    },
+    {
+     "t": 0.8,
+     "v": "M"
+    },
+    {
+     "t": 0.93,
+     "v": "E"
+    },
+    {
+     "t": 1.08,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 11.601,
+   "cuts": [
+    9.627
+   ]
+  },
+  {
+   "id": "S1_06",
+   "scene": "S1",
+   "start": 11.601,
+   "speaker": "ARJUN",
+   "text": "Why would I want it?",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P1\\audio\\S1_06_ARJUN.wav",
+   "audio_dur": 1.399,
+   "words": [
+    {
+     "w": "Why",
+     "s": 0.0,
+     "e": 0.2,
+     "stress": false
+    },
+    {
+     "w": "would",
+     "s": 0.2,
+     "e": 0.32,
+     "stress": false
+    },
+    {
+     "w": "I",
+     "s": 0.32,
+     "e": 0.46,
+     "stress": false
+    },
+    {
+     "w": "want",
+     "s": 0.46,
+     "e": 0.62,
+     "stress": false
+    },
+    {
+     "w": "it?",
+     "s": 0.62,
+     "e": 0.76,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "U"
+    },
+    {
+     "t": 0.1,
+     "v": "I"
+    },
+    {
+     "t": 0.2,
+     "v": "A"
+    },
+    {
+     "t": 0.31,
+     "v": "U"
+    },
+    {
+     "t": 0.46,
+     "v": "A"
+    },
+    {
+     "t": 0.57,
+     "v": "I"
+    },
+    {
+     "t": 0.69,
+     "v": "L"
+    },
+    {
+     "t": 0.78,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 13.27,
+   "cuts": [
+    11.601
+   ]
+  },
+  {
+   "id": "S1_07",
+   "scene": "S1",
+   "start": 13.27,
+   "speaker": "NARRATOR",
+   "text": "But Arjun kept checking his bag.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P1\\audio\\S1_07_NARRATOR.wav",
+   "audio_dur": 2.339,
+   "words": [
+    {
+     "w": "But",
+     "s": 0.0,
+     "e": 0.26,
+     "stress": false
+    },
+    {
+     "w": "Arjun",
+     "s": 0.26,
+     "e": 0.56,
+     "stress": false
+    },
+    {
+     "w": "kept",
+     "s": 0.56,
+     "e": 0.76,
+     "stress": false
+    },
+    {
+     "w": "checking",
+     "s": 0.76,
+     "e": 1.08,
+     "stress": true
+    },
+    {
+     "w": "his",
+     "s": 1.08,
+     "e": 1.3,
+     "stress": false
+    },
+    {
+     "w": "bag.",
+     "s": 1.3,
+     "e": 1.56,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "M"
+    },
+    {
+     "t": 0.087,
+     "v": "U"
+    },
+    {
+     "t": 0.173,
+     "v": "L"
+    },
+    {
+     "t": 0.26,
+     "v": "A"
+    },
+    {
+     "t": 0.32,
+     "v": "O"
+    },
+    {
+     "t": 0.38,
+     "v": "S"
+    },
+    {
+     "t": 0.44,
+     "v": "U"
+    },
+    {
+     "t": 0.5,
+     "v": "L"
+    },
+    {
+     "t": 0.56,
+     "v": "E"
+    },
+    {
+     "t": 0.627,
+     "v": "M"
+    },
+    {
+     "t": 0.693,
+     "v": "L"
+    },
+    {
+     "t": 0.76,
+     "v": "S"
+    },
+    {
+     "t": 0.84,
+     "v": "E"
+    },
+    {
+     "t": 0.92,
+     "v": "I"
+    },
+    {
+     "t": 1.0,
+     "v": "E"
+    },
+    {
+     "t": 1.08,
+     "v": "I"
+    },
+    {
+     "t": 1.19,
+     "v": "S"
+    },
+    {
+     "t": 1.3,
+     "v": "M"
+    },
+    {
+     "t": 1.387,
+     "v": "A"
+    },
+    {
+     "t": 1.473,
+     "v": "E"
+    },
+    {
+     "t": 1.58,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 15.879,
+   "cuts": [
+    13.27
+   ]
+  },
+  {
+   "id": "S1_08",
+   "scene": "S1",
+   "start": 15.879,
+   "speaker": "NARRATOR",
+   "text": "Her lunchbox. Right there!",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P1\\audio\\S1_08_NARRATOR.wav",
+   "audio_dur": 2.794,
+   "words": [
+    {
+     "w": "Her",
+     "s": 0.0,
+     "e": 0.2,
+     "stress": false
+    },
+    {
+     "w": "lunchbox.",
+     "s": 0.2,
+     "e": 0.8,
+     "stress": true
+    },
+    {
+     "w": "Right",
+     "s": 1.62,
+     "e": 1.78,
+     "stress": false
+    },
+    {
+     "w": "there!",
+     "s": 1.78,
+     "e": 2.04,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "E"
+    },
+    {
+     "t": 0.1,
+     "v": "O"
+    },
+    {
+     "t": 0.2,
+     "v": "L"
+    },
+    {
+     "t": 0.286,
+     "v": "U"
+    },
+    {
+     "t": 0.371,
+     "v": "L"
+    },
+    {
+     "t": 0.457,
+     "v": "S"
+    },
+    {
+     "t": 0.543,
+     "v": "M"
+    },
+    {
+     "t": 0.629,
+     "v": "O"
+    },
+    {
+     "t": 0.714,
+     "v": "S"
+    },
+    {
+     "t": 0.82,
+     "v": "rest"
+    },
+    {
+     "t": 1.62,
+     "v": "A"
+    },
+    {
+     "t": 1.73,
+     "v": "I"
+    },
+    {
+     "t": 1.845,
+     "v": "E"
+    },
+    {
+     "t": 1.91,
+     "v": "O"
+    },
+    {
+     "t": 1.975,
+     "v": "E"
+    },
+    {
+     "t": 2.06,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 18.943,
+   "cuts": [
+    15.879
+   ]
+  }
+ ]
+}

@@ -86,3 +86,81 @@ For any new story, write a story file and let the library do the rest. Do not ha
 3. `python -m rae.story make <story file>`: builds the job, compiles voices and captions, finds every camera (autoframe), runs the shot gate, renders the preview. Read `<job>/gate_notes.json`; fix by changing the story (staging, moment, size), never by hand-editing scenes.
 4. Placeholder voices are free (local). ElevenLabs only after Sameer approves (voice_id in a profile).
 A set or moment that fails twice in real stories gets fixed in the library, logged in TRAINING_LOG.
+
+## Story craft, living sets, camera moves, publishing kit (14 Dec)
+
+**Write the story to pass the craft gate** (`python -m rae.storycraft <story>`; `rae.story make` runs it first and refuses a flat story):
+- Header: `logline`, `hook_question` (also the cover question), `thumbnail_text` (2-4 words), `twist {mechanism, assumption, truth}`; mechanisms are listed in `rae/storycraft.py`.
+- Beat 1 is tagged `hook`: open on the conflict or the question, spoken, under 3 s. Never open on an establishing shot.
+- Plant at least one `clue` before the `reveal`, something the viewer sees but reads wrongly (an `insert` on a prop, a `look_at` glance, a line). The truth must recolour it.
+- At least one `complication` between hook and reveal: stakes rise or the easy answer fails.
+- The reveal lands after 40% of the runtime; follow it with a `payoff` or `sting`.
+- Narration is at most 40% of beats; 18-62 s total; no empty clickbait.
+- A good shape for 30-45 s: open on the accusation in the present, flash back to plant the clue, come back to the present, then complication, reveal and sting.
+
+**Props and clues:** scene `props: [{prop, name, on: [x, z] | mark, rx, ry, show_at, hide_at}]` are dropped onto whatever furniture is under them. `hide_at`/`show_at` is a beat number in the scene: the object vanishes or appears on that cut. Use the `insert` moment (`prop: name`) for a close-up on it (or on the empty spot); use `look_at: name` on any beat for a glance at it.
+
+**Camera moves:** moments now carry varied moves:
+- establish: arc
+- think: truck
+- look: reveal past foreground furniture
+- celebrate: 360 spin
+- emotional beats: push
+
+Each move is checked along its whole path (walls, people, clutter); if the set can't fit it, it falls back spin → arc → truck → static before the shot size widens. Two cuts in a row never repeat a move.
+
+**Living sets:**
+- Windows show drifting clouds and passing birds, curtains sway.
+- Clocks tick, and ceiling fans turn.
+- Sets with `life` (classroom, office, shop, hospital) add background extras in a back corner who chat or idle, placed on free floor at least 1.8 m from the cast. Turn them off per scene with `"life": false`.
+
+**Publishing kit** (made automatically after the preview, never posted): in `09_RENDERING/intermediate_renders/<ID>/publish/`:
+- a full-resolution cover of the most charged face before the reveal, with the headline inside the area every crop keeps
+- the 3:4 and 1:1 crops, plus a crop check sheet
+- YouTube Shorts and Instagram Reels titles and captions that tease the question, never the twist
+
+Crop sizes and hashtag counts are working assumptions, marked in the file.
+
+## Hands, light events, cloth, ideas, release gate (14 Dec, second pass)
+
+**Talking hands.** Hands rest by default. While someone speaks, the engine picks up to three stressed words, at least 1 s apart and counted back from the end of the line, and lands one short stroke on each: rise, hold, back to rest. The line's punctuation sets the shape: "?" opens both palms, "!" is a firm beat, anything else is one forearm forward. Lines under 0.9 s, and lines where an arm clip is already playing (point, give, hands on hips), get no strokes; the head does the beats. Never add `gesture_talk` to a speaker as an action. That clip is for background chatter, and even there it now strokes about once every 1.7 s with a rest in between.
+
+**Light events.** A set with `roomLight` (bedroom_night has one) can be switched from a story beat with `"light": "on"` or `"off"`, plus `"light_at": seconds`. The beat's first person flicks a wall switch to the side and the room light follows 0.3 s later. Use it to motivate a brightness change, e.g. a parent walks in and turns the light on, then leaves (`"moment": "leave", "to": "door"`) and turns it off. A character who leaves is gone from the next cut.
+
+**Brightness gate.** Each shot gets only hard limits: a dark void, a burnt-out face, or far too bright with no face in frame. The mood band is judged on the scene average. A cut that jumps more than 2.6x in brightness is blocked unless a light was switched between the two shots. Fix a dark side of the set with light, never by loosening the band.
+
+**Cloth.** Plain shirts, pants and sleeves carry printed soft folds (Roblox template style, within ±7%). `"flat": true` on an outfit part turns them off.
+
+**Ideas.** `python -m rae.ideas` ranks premises the engine can shoot today (sets, cast, props and twist all checked). `python -m rae.ideas skeleton <id>` writes a tagged outline; storycraft blocks every TODO line until it is written.
+
+**Make.** `python -m rae.story make <story> [--profile preview|production|ultra] [--fresh]`. Unchanged scenes reuse their cameras, gates and renders, so a re-run after a crash resumes where it stopped. Each job writes cost.json: time per stage, reused scenes, and paid voice characters.
+
+**Release gate.** Before shipping an engine change, run `python -m rae.regress check`, which compares the reference suite with the baseline and writes 10_QUALITY_CONTROL/regression/REPORT.md. Also run `python -m rae.regress spec`, which asserts each spec feature on the benchmark story. After accepting intended changes, run `python -m rae.regress baseline` again.
+
+## Actions, doors, sound, series, story gates, audit, plain switch (15 Dec)
+
+**New moments** (all in `rae/moments.py`; the story builder does the staging):
+- `turn` (`to`: a person, prop or mark; optional `facing`): a quick turn on the spot.
+- `stop` (`to` + `halt` 0-1, default 0.65): walks toward the mark, stops short and settles.
+- `pick_up` / `put_down` (`prop`: a scene prop's name, `low: true` for the floor): the actor steps up to it (cut-jump under 1 m, else a walk), faces it, bends, and the scene prop vanishes or reappears the frame the hand closes or opens. Carrying between beats is tracked. The shots are an insert on the prop, then a medium once they turn back to the room. Never film the reach from the front: the back is to the lens.
+- `open_door` / `close_door`: the set's door swings. `enter` / `leave` with `"door": true`: in through the open door on the cut, or out through it (switch by the door first when the beat has `light`, then open the door if it is shut, then two steps into the doorway).
+- Only bedroom_day and bedroom_night have a door so far (right wall, `door` mark in front of it). Other sets raise an error if a beat asks for one.
+
+**Sound is automatic** (`rae/foley.py`, `<job>/sound_plan.json`):
+- switch clicks, door creaks and latches, rustles on pick-up and put-down, light footsteps on walks, a whoosh for each passing car
+- a set bed: night crickets, room tone, classroom murmur, street rumble, waves, birds
+- The story's own `"sound"` entries are added on top; `"sound": {"auto_foley": false}` turns it off.
+
+**Sets:** city_street_day sends toy cars along the road both ways. Forest, beach and street have one wind (`world.wind {dir, strength}`), so every tree, palm and umbrella leans the same way.
+
+**Gates before render:** the craft gate now also runs the dialogue reviewer (`rae.dialogue`) and the clarity check (`rae.clarity`). Read their notes. A note doesn't block, but it is usually right.
+
+**Library test vs story:** `--library-test` runs a test file without the craft gate. Library tests live in `08_PRODUCTION/library_tests/` and are never posted.
+
+**Readability sheet:** after a render, `python -m rae.clarity --sheet <JOB>` writes `<job>/clarity_sheet.jpg`, one frame per beat with its line. It is the fast eye review.
+
+**Series:** `python -m rae.series check|make 08_PRODUCTION/series/<name>.series.json`. See the story writer skill for the rules. Parts get "PART n" and "PART n+1 NEXT" labels automatically.
+
+**Audit:** run `python -m rae.audit` after any library change. It rewrites `13_DOCUMENTATION/LIBRARY_AUDIT.md`, and a FAIL means something in the library is broken.
+
+**Plain switch:** `--plain` or `"enhancements": false` turns off every enhancement listed in `rae/enhancements.py`: Roblox motion, camera variety, background life, wind and traffic, set doors, auto foley. Use it to check whether an enhancement caused a problem. New enhancements must be registered there with a check at their site.

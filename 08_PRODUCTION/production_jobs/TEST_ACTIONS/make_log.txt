@@ -1,0 +1,169 @@
+[     0s] built job TEST_ACTIONS (profile preview)
+[     2s] compiled: 3 scenes, 31.311 s
+ok    shot 0 [0.1-2.619] wide on KABIR read 0.88  (1s)
+ok    shot 1 [2.619-4.159] insert on homework  (1s)
+ok    shot 2 [4.159-4.519] medium on KABIR read 0.74  (1s)
+ok    shot 3 [4.519-7.119] full on MOM read 0.84  (1s)
+ok    shot 4 [7.119-8.319] medium on KABIR read 0.65 (reveal (subject turns))  (1s)
+WIDER shot 5 [8.319-9.629] medium->wide on MOM read 0.72  (2s)
+ok    shot 6 [9.629-10.938] close on KABIR read 0.64  (2s)
+WIDER shot 7 [10.938-12.838] full->wide on KABIR read 0.58  (2s)
+WIDER shot 8 [12.838-15.648] full->wide on KABIR read 0.59  (3s)
+{"scene":"TEST_ACTIONS_S1","auto":9,"problems":3,"out":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_ACTIONS\\scenes\\S1.json"}
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+ok    shot 0 [0.1-2.619] KABIR 
+ok    shot 1 [2.619-4.159]  
+ok    shot 2 [4.159-4.519] KABIR 
+ok    shot 3 [4.519-7.119] MOM 
+ok    shot 4 [7.119-8.319] KABIR 
+ok    shot 5 [8.319-9.629] MOM 
+ok    shot 6 [9.629-10.938] KABIR 
+ok    shot 7 [10.938-12.838] KABIR 
+ok    shot 8 [12.838-15.648] KABIR 
+  look scene: luma 91 sat 135.4 warm 30.2
+  look shot 0: open luma 69.9 sat 126.6 warm 6.3 clipped 0.012 crushed 0.008 luma 68.9 faces {"KABIR":173.1}
+  look shot 1: open luma 159.4 sat 132 warm 104.3 clipped 0 crushed 0 luma 153.5 faces {}
+  look shot 2: open luma 73.1 sat 139.2 warm 19.3 clipped 0.004 crushed 0.007 luma 83.5 faces {"KABIR":108.2}
+  look shot 3: open luma 61.7 sat 137.2 warm 25.8 clipped 0 crushed 0.07 luma 80.2 faces {"MOM":145.7}
+  look shot 4: open luma 110 sat 125.1 warm 32.7 clipped 0.007 crushed 0.007 luma 114.1 faces {"KABIR":190.9}
+  look shot 5: open luma 75.4 sat 136.7 warm 27 clipped 0.001 crushed 0.081 luma 79.4 faces {"MOM":173.1}
+  look shot 6: open luma 118.2 sat 129.1 warm 48.8 clipped 0 crushed 0.014 luma 118.4 faces {"KABIR":178.3}
+  look shot 7: open luma 98 sat 145.6 warm 33.4 clipped 0.001 crushed 0.011 luma 87.3 faces {"KABIR":41.7}
+  look shot 8: open luma 95.9 sat 143.9 warm 48.2 clipped 0.001 crushed 0.003 luma 95.9 faces {"KABIR":117.7}
+{"scene":"TEST_ACTIONS_S1","shots":9,"blocking":0,"report":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_ACTIONS\\scenes\\qa\\S1_shots.md"}
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+<string>:6: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+<string>:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+<string>:12: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+motion KABIR: free 7.6s  wobble 0.13/s  drift 0%  arm pump 0.00/s  walks 0m@2.6s pace±0%
+motion MOM: free 6.2s  wobble 0.16/s  drift 0%  arm pump 0.00/s  walks 40.74m@4.5s pace±0%, 1.27m@12.87s pace±0%, 0.29m@14.67s pace±0%
+motion gate: 0 blocking
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+[   212s] S1: cameras 48.5s (3 widened/failed), gate 118.1s (0 blocking), motion 43.9s (0 blocking)
+[   212s] S2: unchanged since last run, cameras + gate reused
+WIDER shot 0 [0-1.9] full->medium on MOM read 0.99  (1s)
+WIDER shot 1 [1.9-3.4] full->medium on MOM read 0.84  (2s)
+ok    shot 2 [3.4-4.6] medium on KABIR read 0.83 (reveal (subject turns))  (2s)
+WIDER shot 3 [4.6-6.979] medium->wide on MOM read 0.82  (2s)
+WIDER shot 4 [6.979-9.079] full->wide on MOM read 0.83  (2s)
+{"scene":"TEST_ACTIONS_S3","auto":5,"problems":4,"out":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_ACTIONS\\scenes\\S3.json"}
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+ok    shot 0 [0-1.9] MOM 
+ok    shot 1 [1.9-3.4] MOM 
+ok    shot 2 [3.4-4.6] KABIR 
+ok    shot 3 [4.6-6.979] MOM 
+ok    shot 4 [6.979-9.079] MOM 
+  look scene: luma 156 sat 106.2 warm 16.6
+  look shot 0: open luma 149.4 sat 102.5 warm -12.2 clipped 0 crushed 0 luma 149.4 faces {"MOM":197.4}
+  look shot 1: open luma 150.8 sat 103.1 warm -6.1 clipped 0 crushed 0 luma 152.7 faces {"MOM":197.4}
+  look shot 2: open luma 148.9 sat 119.2 warm 65.2 clipped 0 crushed 0.001 luma 150.2 faces {"KABIR":170.8}
+  look shot 3: open luma 170.8 sat 96.5 warm 21.9 clipped 0 crushed 0 luma 169.1 faces {"MOM":187.9}
+  look shot 4: open luma 158.5 sat 109.5 warm 14 clipped 0 crushed 0 luma 158.6 faces {"MOM":189.6}
+{"scene":"TEST_ACTIONS_S3","shots":5,"blocking":0,"report":"C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\TEST_ACTIONS\\scenes\\qa\\S3_shots.md"}
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+<string>:6: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+<string>:7: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+<string>:12: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+motion KABIR: free 1.9s  wobble 0.00/s  drift 0%  arm pump 0.00/s  walks 0.29m@8.1s pace±0%
+motion MOM: free 6.8s  wobble 0.44/s  drift 2%  arm pump 0.30/s  walks -
+motion gate: 0 blocking
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+THREE.Texture: Unable to serialize Texture.
+[   406s] S3: cameras 45.9s (4 widened/failed), gate 106.2s (0 blocking), motion 41.7s (0 blocking)
+[   406s] cost: 6.8 min, 1 scene(s) reused, ElevenLabs chars 0, placeholder voice lines 5
+[   406s] done

@@ -3,284 +3,259 @@
  "fps": 30,
  "width": 1080,
  "height": 1920,
- "duration": 15.19,
+ "duration": 20.493,
  "world": {
   "template": "den",
-  "lighting": "day",
-  "backZ": -3,
-  "width": 8,
-  "depth": 10,
-  "height": 3,
-  "wall": "#f0dca8",
-  "floor": "#b88a5a",
-  "ceiling": "#f6f4ee",
+  "lighting": "night",
+  "backZ": -1.5,
+  "width": 5.2,
+  "depth": 7,
+  "height": 2.7,
+  "wall": "#4a5a86",
+  "floor": "#6a4a34",
+  "ceiling": "#343e5e",
   "hemi": [
-   "#fff6ea",
-   "#d8c098",
+   "#8a96c8",
+   "#2a2430",
    1.4
   ],
   "sunIntensity": 0,
   "sunShadow": false,
+  "lamp": {
+   "at": [
+    -0.45,
+    0.85,
+    -1
+   ],
+   "color": "#ffb878",
+   "intensity": 3.6,
+   "distance": 4.5
+  },
   "fills": [
    {
-    "color": "#fff0dc",
-    "intensity": 1.4,
+    "color": "#b8c8ff",
+    "intensity": 1.6,
     "dir": [
      0.1,
-     0.5,
+     0.4,
      1
-    ]
-   },
-   {
-    "color": "#e0ecff",
-    "intensity": 0.7,
-    "dir": [
-     0.9,
-     0.5,
-     0.2
     ]
    }
   ],
   "extras": [
    {
-    "prop": "chalkboard",
+    "prop": "bed",
     "args": [
      {
-      "w": 3.4
+      "duvet": "#3a5aa8"
      }
     ],
     "at": [
+     -1.35,
      0,
-     1.55,
-     -2.96
+     -0.45
     ]
    },
    {
-    "prop": "wallClock",
-    "args": [
-     {}
-    ],
-    "at": [
-     2.6,
-     2.45,
-     -2.96
-    ]
-   },
-   {
-    "prop": "teacherDesk",
-    "args": [
-     {}
-    ],
-    "at": [
-     -2.2,
-     0,
-     -1.6
-    ],
-    "ry": 15
-   },
-   {
-    "prop": "cubbyShelf",
+    "prop": "nightstand",
     "args": [
      {
-      "nx": 4,
-      "ny": 2
+      "on": true
      }
     ],
     "at": [
-     2.7,
+     -0.45,
      0,
-     -2.75
+     -1.25
     ]
    },
    {
     "prop": "wallWindow",
     "args": [
      {
-      "w": 1.6,
-      "h": 1.3
+      "w": 1.2,
+      "h": 1.1,
+      "night": true,
+      "curtain": "#c8a040"
      }
     ],
     "at": [
-     -3.96,
-     1.7,
-     0
-    ],
-    "ry": 90
+     0.4,
+     1.65,
+     -1.46
+    ]
    },
    {
-    "prop": "wallWindow",
+    "prop": "studyDesk",
     "args": [
      {
-      "w": 1.6,
-      "h": 1.3
+      "seed": 3
      }
     ],
     "at": [
-     -3.96,
-     1.7,
-     2.6
+     0.45,
+     0,
+     -1.18
+    ]
+   },
+   {
+    "prop": "wardrobe",
+    "args": [
+     {}
     ],
-    "ry": 90
+    "at": [
+     1.85,
+     0,
+     -1.2
+    ]
    },
    {
     "prop": "poster",
     "args": [
      {
-      "seed": 4,
-      "w": 0.7,
-      "h": 0.9
+      "seed": 2
      }
     ],
     "at": [
-     3.96,
-     1.6,
-     -0.5
+     -1.35,
+     1.65,
+     -1.48
+    ]
+   },
+   {
+    "prop": "rugRect",
+    "args": [
+     {
+      "w": 2.2,
+      "d": 1.5,
+      "color": "#c86a3a",
+      "inner": "#e8a860"
+     }
+    ],
+    "at": [
+     0.1,
+     0,
+     0.7
+    ]
+   },
+   {
+    "prop": "ceilingFan",
+    "args": [
+     {}
+    ],
+    "at": [
+     0.3,
+     2.7,
+     0
+    ]
+   },
+   {
+    "prop": "roomDoor",
+    "name": "door",
+    "args": [
+     {
+      "color": "#8a6448"
+     }
+    ],
+    "at": [
+     2.54,
+     0,
+     0.6
     ],
     "ry": -90
    },
    {
-    "prop": "schoolDesk",
+    "prop": "wallSwitch",
     "args": [
-     {
-      "book": "#d84a3a"
-     }
+     {}
     ],
     "at": [
-     -1.3,
-     0,
-     0.2
-    ]
-   },
-   {
-    "prop": "schoolDesk",
-    "args": [
-     {
-      "chairColor": "#3a9a5a",
-      "frame": "#3a9a5a"
-     }
+     2.595,
+     1.1,
+     1.25
     ],
-    "at": [
-     0,
-     0,
-     0.2
-    ]
-   },
-   {
-    "prop": "schoolDesk",
-    "args": [
-     {
-      "book": "#e8c040"
-     }
-    ],
-    "at": [
-     1.3,
-     0,
-     0.2
-    ]
-   },
-   {
-    "prop": "schoolDesk",
-    "args": [
-     {
-      "chairColor": "#e8803a",
-      "frame": "#e8803a"
-     }
-    ],
-    "at": [
-     -1.3,
-     0,
-     1.7
-    ]
-   },
-   {
-    "prop": "schoolDesk",
-    "args": [
-     {
-      "book": "#3a78c8"
-     }
-    ],
-    "at": [
-     0,
-     0,
-     1.7
-    ]
-   },
-   {
-    "prop": "schoolDesk",
-    "args": [
-     {
-      "chairColor": "#3a9a5a",
-      "frame": "#3a9a5a"
-     }
-    ],
-    "at": [
-     1.3,
-     0,
-     1.7
-    ]
+    "ry": -90
    },
    {
     "prop": "notebook",
     "args": [
-     {}
+     {
+      "color": "#d84a3a"
+     }
     ],
-    "name": "notebook_MOM_13",
-    "hold": {
-     "char": "MOM",
-     "bone": "handR",
-     "offset": [
-      0,
-      0,
-      0
-     ],
-     "rot": [
-      0,
-      0,
-      0
-     ]
-    },
-    "when": [
-     10.167,
-     11.267
-    ]
-   },
-   {
-    "prop": "notebook",
-    "args": [
-     {}
+    "name": "homework",
+    "rx": -90,
+    "ry": 12,
+    "at": [
+     0.55,
+     0,
+     -1.12
     ],
-    "name": "notebook_KABIR_14",
-    "hold": {
-     "char": "KABIR",
-     "bone": "handL",
-     "offset": [
-      0,
-      0,
-      0
-     ],
-     "rot": [
-      0,
-      0,
-      0
-     ]
-    },
+    "drop": true,
+    "rest": true,
     "when": [
-     11.267,
-     9999
+     -1,
+     16.04
     ]
    }
-  ]
+  ],
+  "roomLight": {
+   "at": [
+    1.3,
+    2.68,
+    1.4
+   ],
+   "color": "#ffe2b8",
+   "intensity": 4.5,
+   "distance": 9,
+   "on": false
+  },
+  "roomLightCues": [
+   [
+    5.008,
+    true
+   ],
+   [
+    14.65,
+    false
+   ]
+  ],
+  "tracks": {
+   "door.open": [
+    [
+     0,
+     0
+    ],
+    [
+     4.588,
+     0
+    ],
+    [
+     4.598,
+     1,
+     "outCubic"
+    ],
+    [
+     16.1,
+     1
+    ],
+    [
+     16.6,
+     0,
+     "inCubic"
+    ]
+   ]
+  }
  },
  "grade": {
-  "saturation": 0.05,
-  "contrast": 0.06,
-  "exposure": 1.05,
-  "vignette": 0.25,
   "tint": [
-   1.03,
    1,
-   0.96
-  ]
+   0.99,
+   1.03
+  ],
+  "exposure": 1.15,
+  "saturation": -0.15,
+  "vignette": 0.35
  },
  "characters": [
   {
@@ -386,68 +361,6 @@
     "adult",
     "parent"
    ]
-  },
-  {
-   "id": "MRS_ROY",
-   "name": "teacher, 40s",
-   "skin": "#c08654",
-   "body": {
-    "build": "classic_adult",
-    "head": "block",
-    "neck": false,
-    "dims": {
-     "torsoW": 0.44,
-     "torsoD": 0.26,
-     "armW": 0.17,
-     "legW": 0.2,
-     "legUp": 0.27,
-     "legLo": 0.25,
-     "armUp": 0.3,
-     "armLo": 0.26
-    }
-   },
-   "face": {
-    "style": "classic",
-    "browColor": "#2a1c14",
-    "lashes": true
-   },
-   "hair": {
-    "style": "bob",
-    "color": "#2a1c14"
-   },
-   "outfit": {
-    "top": {
-     "color": "#f2ead8",
-     "style": "collar",
-     "inner": "#c8402a",
-     "sleeves": "long"
-    },
-    "bottom": {
-     "color": "#3a4a6a",
-     "style": "skirt"
-    },
-    "shoes": {
-     "color": "#3a2a20"
-    }
-   },
-   "facialHair": null,
-   "accessories": [
-    {
-     "type": "glasses",
-     "color": "#8a2a2a"
-    }
-   ],
-   "motion": {
-    "energy": 1,
-    "posture": 0
-   },
-   "stage": {
-    "scale": 1.2
-   },
-   "tags": [
-    "adult",
-    "school"
-   ]
   }
  ],
  "performance": {
@@ -456,94 +369,90 @@
     {
      "t": 0,
      "at": [
-      1,
       0,
-      -1
+      0.02,
+      0.25
      ],
-     "facing": -50
+     "facing": 0
     },
     {
-     "t": 2.459,
+     "t": 7.208,
      "at": [
-      1,
       0,
-      -1
+      0.02,
+      0.25
      ],
-     "facing": -50
+     "facing": 29.5
     },
     {
-     "t": 5.553,
+     "t": 9.827,
      "at": [
-      1,
       0,
-      -1
+      0.02,
+      0.25
      ],
-     "facing": -15
+     "facing": 29.5
     },
     {
-     "t": 10.167,
+     "t": 11.766,
      "at": [
-      1,
       0,
-      -1
+      0.02,
+      0.25
      ],
-     "facing": 16
+     "facing": 29.5
     },
     {
-     "t": 12.596,
+     "t": 18.639,
      "at": [
-      1,
       0,
-      -1
+      0.02,
+      0.25
      ],
-     "facing": -15
+     "facing": 11.4
     }
    ],
    "face": [
     {
-     "t": 2.459,
-     "expr": "thinking",
+     "t": 7.208,
+     "expr": "sad",
      "intensity": 1,
      "dur": 0.22
     },
     {
-     "t": 5.553,
-     "expr": "scared",
+     "t": 9.827,
+     "expr": "smile",
      "intensity": 1,
      "dur": 0.22
     },
     {
-     "t": 10.467,
-     "expr": "surprised",
-     "intensity": 1,
-     "dur": 0.22
-    },
-    {
-     "t": 11.167,
-     "expr": "joy",
-     "intensity": 1,
-     "dur": 0.22
-    },
-    {
-     "t": 12.596,
-     "expr": "excited",
+     "t": 18.639,
+     "expr": "shocked",
      "intensity": 1,
      "dur": 0.22
     }
    ],
    "actions": [
     {
-     "start": 5.703,
-     "end": 7.567,
-     "clip": "hands_up",
+     "start": 7.608,
+     "end": 9.827,
+     "clip": "sad_slump",
+     "params": {},
+     "anticipate": false,
+     "weight": 0.45
+    },
+    {
+     "start": 10.027,
+     "end": 11.766,
+     "clip": "nod",
      "params": {},
      "anticipate": false,
      "weight": 1
     },
     {
-     "start": 12.746,
-     "end": 14.79,
-     "clip": "celebrate",
+     "start": 18.739,
+     "end": 20.493,
+     "clip": "shocked",
      "params": {},
      "anticipate": false,
      "weight": 1
@@ -551,14 +460,24 @@
    ],
    "gaze": [
     {
-     "t": 2.459,
-     "target": "MRS_ROY",
-     "dur": 0.35
+     "t": 2.639,
+     "target": "homework"
     },
     {
-     "t": 10.167,
-     "target": "MOM",
-     "dur": 0.35
+     "t": 7.208,
+     "target": "MOM"
+    },
+    {
+     "t": 9.827,
+     "target": "MOM"
+    },
+    {
+     "t": 11.766,
+     "target": "MOM"
+    },
+    {
+     "t": 16.05,
+     "target": "homework"
     }
    ],
    "sit": [],
@@ -580,139 +499,185 @@
       0,
       -40
      ],
-     "facing": -34.1
+     "facing": -49.4
     },
     {
-     "t": 7.547,
+     "t": 4.588,
      "at": [
       0,
       0,
       -40
      ],
-     "facing": -34.1
+     "facing": -49.4
     },
     {
-     "t": 7.567,
+     "t": 4.608,
      "at": [
-      3.5,
+      2.25,
       0,
-      -2
+      0.6
      ]
     },
     {
-     "t": 7.567,
+     "t": 4.608,
      "at": [
-      3.5,
+      2.25,
       0,
-      -2
+      0.6
      ]
     },
     {
-     "t": 9.127,
+     "t": 5.528,
      "gait": "walk",
-     "ease": "inOutSine",
      "at": [
-      2.25,
+      1.25,
       0,
       1
      ],
      "facing": -50
     },
     {
-     "t": 10.167,
+     "t": 7.208,
      "at": [
-      2.25,
+      1.25,
       0,
       1
      ],
      "facing": -50
+    },
+    {
+     "t": 9.827,
+     "at": [
+      1.25,
+      0,
+      1
+     ],
+     "facing": -50
+    },
+    {
+     "t": 11.766,
+     "at": [
+      1.25,
+      0,
+      1
+     ],
+     "facing": -50
+    },
+    {
+     "t": 14.28,
+     "at": [
+      1.25,
+      0,
+      1
+     ],
+     "facing": -50
+    },
+    {
+     "t": 14.3,
+     "at": [
+      2,
+      0,
+      0.75
+     ],
+     "facing": -50
+    },
+    {
+     "t": 15.05,
+     "at": [
+      2,
+      0,
+      0.75
+     ],
+     "facing": -50
+    },
+    {
+     "t": 15.75,
+     "gait": "walk",
+     "exit": true,
+     "at": [
+      2.25,
+      0,
+      0.6
+     ]
+    },
+    {
+     "t": 16.03,
+     "exit": true,
+     "at": [
+      2.25,
+      0,
+      0.6
+     ]
+    },
+    {
+     "t": 16.05,
+     "at": [
+      0,
+      0,
+      -40
+     ]
     }
    ],
    "face": [
     {
-     "t": 7.567,
+     "t": 4.608,
      "expr": "happy",
      "intensity": 1,
      "dur": 0.22
     },
     {
-     "t": 10.167,
-     "expr": "smile",
+     "t": 7.208,
+     "expr": "angry",
      "intensity": 1,
      "dur": 0.22
     }
    ],
    "actions": [
     {
-     "start": 10.367,
-     "end": 12.596,
-     "clip": "give",
-     "params": {},
+     "start": 4.708,
+     "end": 5.308,
+     "clip": "flick_switch",
+     "params": {
+      "side": "L"
+     },
      "anticipate": false,
      "weight": 1
-    }
-   ],
-   "gaze": [
-    {
-     "t": 10.167,
-     "target": "KABIR",
-     "dur": 0.35
-    }
-   ],
-   "sit": [],
-   "baseExpression": "neutral",
-   "scale": [
-    {
-     "t": 0,
-     "s": 1.2,
-     "dur": 0
-    }
-   ]
-  },
-  "MRS_ROY": {
-   "path": [
-    {
-     "t": 0,
-     "at": [
-      -0.25,
-      0,
-      -2.25
-     ],
-     "facing": 22.5
     },
     {
-     "t": 2.459,
-     "at": [
-      -0.25,
-      0,
-      -2.25
-     ],
-     "facing": 22.5
-    }
-   ],
-   "face": [
-    {
-     "t": 2.459,
-     "expr": "confused",
-     "intensity": 1,
-     "dur": 0.22
-    }
-   ],
-   "actions": [
-    {
-     "start": 2.659,
-     "end": 5.553,
-     "clip": "open_palms",
+     "start": 7.308,
+     "end": 8.508,
+     "clip": "hands_on_hips",
      "params": {},
+     "anticipate": false,
+     "weight": 1
+    },
+    {
+     "start": 8.508,
+     "end": 9.827,
+     "clip": "point",
+     "params": {},
+     "anticipate": false,
+     "weight": 1
+    },
+    {
+     "start": 14.35,
+     "end": 14.95,
+     "clip": "flick_switch",
+     "params": {
+      "side": "L"
+     },
      "anticipate": false,
      "weight": 1
     }
    ],
    "gaze": [
     {
-     "t": 2.459,
-     "target": "KABIR",
-     "dur": 0.35
+     "t": 7.208,
+     "target": "KABIR"
+    },
+    {
+     "t": 12.266,
+     "target": "homework"
     }
    ],
    "sit": [],
@@ -728,118 +693,109 @@
  },
  "dialogue": [
   {
-   "speaker": "MRS_ROY",
+   "speaker": "MOM",
    "addressee": "KABIR",
-   "start": 2.459,
-   "end": 5.283,
-   "text": "Where is your homework, Kabir?",
+   "start": 7.208,
+   "end": 9.557,
+   "text": "Bed. Now.",
    "words": [
     {
-     "w": "Where",
-     "s": 2.459,
-     "e": 2.719,
+     "w": "Bed.",
+     "s": 7.208,
+     "e": 7.628,
      "stress": false
     },
     {
-     "w": "is",
-     "s": 2.719,
-     "e": 2.879,
-     "stress": false
-    },
-    {
-     "w": "your",
-     "s": 2.879,
-     "e": 3.059,
-     "stress": false
-    },
-    {
-     "w": "homework,",
-     "s": 3.059,
-     "e": 3.539,
-     "stress": true
-    },
-    {
-     "w": "Kabir?",
-     "s": 4.179,
-     "e": 4.439,
+     "w": "Now.",
+     "s": 8.088,
+     "e": 8.788,
      "stress": false
     }
    ],
    "visemes": [
     {
-     "t": 2.459,
-     "v": "U"
-    },
-    {
-     "t": 2.524,
-     "v": "E"
-    },
-    {
-     "t": 2.589,
-     "v": "O"
-    },
-    {
-     "t": 2.654,
-     "v": "E"
-    },
-    {
-     "t": 2.719,
-     "v": "I"
-    },
-    {
-     "t": 2.799,
-     "v": "S"
-    },
-    {
-     "t": 2.879,
-     "v": "A"
-    },
-    {
-     "t": 2.989,
-     "v": "O"
-    },
-    {
-     "t": 3.059,
-     "v": "O"
-    },
-    {
-     "t": 3.139,
+     "t": 7.208,
      "v": "M"
     },
     {
-     "t": 3.219,
+     "t": 7.348,
      "v": "E"
     },
     {
-     "t": 3.299,
-     "v": "U"
+     "t": 7.488,
+     "v": "L"
     },
     {
-     "t": 3.379,
-     "v": "O"
-    },
-    {
-     "t": 3.459,
-     "v": "E"
-    },
-    {
-     "t": 3.559,
+     "t": 7.648,
      "v": "rest"
     },
     {
-     "t": 4.179,
+     "t": 8.088,
+     "v": "L"
+    },
+    {
+     "t": 8.321,
      "v": "A"
     },
     {
-     "t": 4.289,
-     "v": "I"
+     "t": 8.555,
+     "v": "U"
     },
     {
-     "t": 4.399,
+     "t": 8.808,
+     "v": "rest"
+    }
+   ],
+   "gesture_intensity": 0.8,
+   "no_hands": false
+  },
+  {
+   "speaker": "KABIR",
+   "addressee": "MOM",
+   "start": 9.827,
+   "end": 11.496,
+   "text": "Okay, Mom.",
+   "words": [
+    {
+     "w": "Okay,",
+     "s": 9.827,
+     "e": 10.207,
+     "stress": false
+    },
+    {
+     "w": "Mom.",
+     "s": 10.487,
+     "e": 10.767,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 9.827,
      "v": "O"
     },
     {
-     "t": 4.474,
+     "t": 10.017,
+     "v": "E"
+    },
+    {
+     "t": 10.227,
+     "v": "rest"
+    },
+    {
+     "t": 10.487,
+     "v": "M"
+    },
+    {
+     "t": 10.58,
+     "v": "O"
+    },
+    {
+     "t": 10.674,
+     "v": "M"
+    },
+    {
+     "t": 10.787,
      "v": "rest"
     }
    ],
@@ -849,118 +805,147 @@
   {
    "speaker": "MOM",
    "addressee": "KABIR",
-   "start": 10.167,
-   "end": 12.326,
-   "text": "You left this on the table!",
+   "start": 11.766,
+   "end": 14.03,
+   "text": "Goodnight, Kabir.",
    "words": [
     {
-     "w": "You",
-     "s": 10.167,
-     "e": 10.387,
-     "stress": false
+     "w": "Goodnight,",
+     "s": 11.766,
+     "e": 12.446,
+     "stress": true
     },
     {
-     "w": "left",
-     "s": 10.387,
-     "e": 10.607,
-     "stress": false
-    },
-    {
-     "w": "this",
-     "s": 10.607,
-     "e": 10.827,
-     "stress": false
-    },
-    {
-     "w": "on",
-     "s": 10.827,
-     "e": 11.007,
-     "stress": false
-    },
-    {
-     "w": "the",
-     "s": 11.007,
-     "e": 11.147,
-     "stress": false
-    },
-    {
-     "w": "table!",
-     "s": 11.147,
-     "e": 11.447,
+     "w": "Kabir.",
+     "s": 12.906,
+     "e": 13.206,
      "stress": false
     }
    ],
    "visemes": [
     {
-     "t": 10.167,
-     "v": "I"
+     "t": 11.766,
+     "v": "E"
     },
     {
-     "t": 10.24,
-     "v": "A"
-    },
-    {
-     "t": 10.314,
+     "t": 11.879,
      "v": "U"
     },
     {
-     "t": 10.387,
+     "t": 11.993,
      "v": "L"
     },
     {
-     "t": 10.442,
-     "v": "E"
-    },
-    {
-     "t": 10.552,
-     "v": "L"
-    },
-    {
-     "t": 10.68,
-     "v": "I"
-    },
-    {
-     "t": 10.754,
-     "v": "S"
-    },
-    {
-     "t": 10.827,
-     "v": "O"
-    },
-    {
-     "t": 10.917,
-     "v": "L"
-    },
-    {
-     "t": 11.007,
-     "v": "L"
-    },
-    {
-     "t": 11.077,
-     "v": "E"
-    },
-    {
-     "t": 11.147,
-     "v": "L"
-    },
-    {
-     "t": 11.207,
+     "t": 12.106,
      "v": "A"
     },
     {
-     "t": 11.267,
-     "v": "M"
+     "t": 12.219,
+     "v": "I"
     },
     {
-     "t": 11.327,
+     "t": 12.333,
      "v": "L"
     },
     {
-     "t": 11.387,
+     "t": 12.466,
+     "v": "rest"
+    },
+    {
+     "t": 12.906,
      "v": "E"
     },
     {
-     "t": 11.467,
+     "t": 12.966,
+     "v": "A"
+    },
+    {
+     "t": 13.026,
+     "v": "M"
+    },
+    {
+     "t": 13.086,
+     "v": "I"
+    },
+    {
+     "t": 13.146,
+     "v": "O"
+    },
+    {
+     "t": 13.226,
+     "v": "rest"
+    }
+   ],
+   "gesture_intensity": 0.8,
+   "no_hands": false
+  },
+  {
+   "speaker": "KABIR",
+   "addressee": null,
+   "start": 18.639,
+   "end": 20.223,
+   "text": "Who took my homework?!",
+   "words": [
+    {
+     "w": "Who",
+     "s": 18.639,
+     "e": 18.819,
+     "stress": false
+    },
+    {
+     "w": "took",
+     "s": 18.819,
+     "e": 18.979,
+     "stress": false
+    },
+    {
+     "w": "my",
+     "s": 18.979,
+     "e": 19.179,
+     "stress": false
+    },
+    {
+     "w": "homework?!",
+     "s": 19.179,
+     "e": 19.479,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 18.639,
+     "v": "U"
+    },
+    {
+     "t": 18.729,
+     "v": "O"
+    },
+    {
+     "t": 18.819,
+     "v": "U"
+    },
+    {
+     "t": 18.929,
+     "v": "E"
+    },
+    {
+     "t": 19.079,
+     "v": "I"
+    },
+    {
+     "t": 19.179,
+     "v": "O"
+    },
+    {
+     "t": 19.289,
+     "v": "E"
+    },
+    {
+     "t": 19.399,
+     "v": "O"
+    },
+    {
+     "t": 19.529,
      "v": "rest"
     }
    ],
@@ -972,129 +957,95 @@
   "shots": [
    {
     "start": 0,
-    "end": 2.459,
+    "end": 2.639,
     "ease": "inOutSine",
     "handheld": 0.15,
     "dof": {
      "enabled": false
     },
     "dodge": false,
-    "kind": "static",
-    "from": [
-     -3.058,
-     1.177,
-     2.049
+    "kind": "orbit",
+    "center": [
+     0,
+     1.158,
+     0.246
     ],
     "lookAt": [
-     1.011,
-     0.396,
-     -0.998
+     0,
+     0.417,
+     0.246
     ],
+    "radius": 3.631,
+    "height": 0.04,
+    "angleFrom": -15,
+    "angleTo": 15,
     "fov": 56,
     "faceKey": {
      "char": "KABIR",
-     "intensity": 2.5,
-     "color": "#fff1e0"
+     "intensity": 4,
+     "color": "#ffd9b0"
+    },
+    "rim": {
+     "char": "KABIR",
+     "intensity": 6,
+     "color": "#9fb8ff"
     },
     "auto": {
      "subject": "KABIR",
      "size": "wide",
+     "move": "arc",
      "resolved": "wide",
-     "read": 0.99
+     "read": 0.88
     }
    },
    {
-    "start": 2.459,
-    "end": 5.553,
+    "start": 2.639,
+    "end": 4.608,
     "ease": "inOutSine",
-    "handheld": 0.15,
-    "dof": {
-     "enabled": false
-    },
+    "handheld": 0.1,
     "dodge": false,
     "kind": "dolly",
     "from": [
-     0.984,
-     1.478,
-     -0.177
+     0.55,
+     1.432,
+     -0.341
     ],
     "to": [
-     0.809,
-     1.456,
-     -0.467
+     0.55,
+     1.353,
+     -0.434
     ],
     "lookAt": [
-     -0.268,
-     1.32,
-     -2.252
+     0.55,
+     0.778,
+     -1.12
     ],
     "lookAtTo": [
-     -0.268,
-     1.32,
-     -2.252
+     0.55,
+     0.778,
+     -1.12
     ],
     "fov": 30,
-    "faceKey": {
-     "char": "MRS_ROY",
-     "intensity": 2.5,
-     "color": "#fff1e0"
-    },
-    "auto": {
-     "subject": "MRS_ROY",
-     "size": "close",
-     "move": "push",
-     "resolved": "close",
-     "read": 0.84
-    }
-   },
-   {
-    "start": 5.553,
-    "end": 7.567,
-    "ease": "inOutSine",
-    "handheld": 0.15,
+    "intent": "insert",
     "dof": {
-     "enabled": false
-    },
-    "dodge": false,
-    "kind": "dolly",
-    "from": [
-     -1.218,
-     2.31,
-     -0.107
-    ],
-    "to": [
-     -1.592,
-     2.55,
-     0.053
-    ],
-    "lookAt": [
-     1.077,
-     0.834,
-     -1.093
-    ],
-    "lookAtTo": [
-     1.077,
-     0.834,
-     -1.093
-    ],
-    "fov": 34,
-    "faceKey": {
-     "char": "KABIR",
-     "intensity": 2.5,
-     "color": "#fff1e0"
+     "enabled": true,
+     "focus": [
+      0.55,
+      0.778,
+      -1.12
+     ],
+     "fstop": 2.8
     },
     "auto": {
-     "subject": "KABIR",
-     "size": "medium",
-     "angle": "high",
-     "move": "pull",
-     "resolved": "medium",
-     "read": 0.95
+     "prop": "homework",
+     "size": "insert",
+     "resolved": "insert",
+     "read": 1
     }
    },
    {
-    "start": 7.567,
-    "end": 10.167,
+    "start": 4.608,
+    "end": 7.208,
     "ease": "inOutSine",
     "handheld": 0.15,
     "dof": {
@@ -1103,67 +1054,87 @@
     "dodge": false,
     "kind": "static",
     "from": [
-     -1.306,
-     1.479,
-     4.373
+     -1.769,
+     1.48,
+     4.864
     ],
     "lookAt": [
-     2.247,
-     0.763,
-     0.993
+     1.25,
+     0.765,
+     1
     ],
     "fov": 38,
-    "intent": "reveal",
     "faceKey": {
      "char": "MOM",
-     "intensity": 2.5,
-     "color": "#fff1e0"
+     "intensity": 4,
+     "color": "#ffd9b0"
+    },
+    "rim": {
+     "char": "MOM",
+     "intensity": 6,
+     "color": "#9fb8ff"
     },
     "auto": {
      "subject": "MOM",
      "size": "full",
      "judge": "end",
      "resolved": "full",
-     "read": 1
+     "read": 0.84
     }
    },
    {
-    "start": 10.167,
-    "end": 11.317,
+    "start": 7.208,
+    "end": 8.517,
     "ease": "inOutSine",
     "handheld": 0.15,
     "dof": {
      "enabled": false
     },
     "dodge": false,
-    "kind": "static",
+    "kind": "dolly",
     "from": [
-     -1.131,
-     1.48,
-     1.736
+     -2.146,
+     0.35,
+     1.159
+    ],
+    "to": [
+     -1.664,
+     0.455,
+     1.132
     ],
     "lookAt": [
-     2.242,
-     1.102,
-     1.001
+     1.301,
+     1.099,
+     0.971
+    ],
+    "lookAtTo": [
+     1.301,
+     1.099,
+     0.971
     ],
     "fov": 34,
     "faceKey": {
      "char": "MOM",
-     "intensity": 2.5,
-     "color": "#fff1e0"
+     "intensity": 4,
+     "color": "#ffd9b0"
+    },
+    "rim": {
+     "char": "MOM",
+     "intensity": 6,
+     "color": "#9fb8ff"
     },
     "auto": {
      "subject": "MOM",
-     "size": "two",
-     "with": "KABIR",
+     "size": "medium",
+     "angle": "low",
+     "move": "push",
      "resolved": "medium",
      "read": 0.73
     }
    },
    {
-    "start": 11.317,
-    "end": 12.596,
+    "start": 8.517,
+    "end": 9.827,
     "ease": "inOutSine",
     "handheld": 0.15,
     "dof": {
@@ -1172,60 +1143,262 @@
     "dodge": false,
     "kind": "static",
     "from": [
-     1.927,
-     1.177,
-     1.736
+     1.424,
+     1.186,
+     1.8
     ],
     "lookAt": [
-     1.006,
-     0.853,
-     -1.019
+     0.039,
+     1.047,
+     0.303
+    ],
+    "fov": 30,
+    "faceKey": {
+     "char": "KABIR",
+     "intensity": 4,
+     "color": "#ffd9b0"
+    },
+    "rim": {
+     "char": "KABIR",
+     "intensity": 6,
+     "color": "#9fb8ff"
+    },
+    "auto": {
+     "subject": "KABIR",
+     "size": "close",
+     "resolved": "close",
+     "read": 0.8
+    }
+   },
+   {
+    "start": 9.827,
+    "end": 11.766,
+    "ease": "inOutSine",
+    "handheld": 0.15,
+    "dof": {
+     "enabled": false
+    },
+    "dodge": false,
+    "kind": "dolly",
+    "from": [
+     1.303,
+     1.197,
+     1.833
+    ],
+    "to": [
+     0.683,
+     1.197,
+     2.186
+    ],
+    "lookAt": [
+     -0.014,
+     1.058,
+     0.236
+    ],
+    "lookAtTo": [
+     -0.014,
+     1.058,
+     0.236
+    ],
+    "fov": 30,
+    "faceKey": {
+     "char": "KABIR",
+     "intensity": 4,
+     "color": "#ffd9b0"
+    },
+    "rim": {
+     "char": "KABIR",
+     "intensity": 6,
+     "color": "#9fb8ff"
+    },
+    "auto": {
+     "subject": "KABIR",
+     "size": "close",
+     "move": "truck",
+     "resolved": "close",
+     "read": 0.66
+    }
+   },
+   {
+    "start": 11.766,
+    "end": 14.3,
+    "ease": "inOutSine",
+    "handheld": 0.15,
+    "dof": {
+     "enabled": false
+    },
+    "dodge": false,
+    "kind": "dolly",
+    "from": [
+     -2.152,
+     1.478,
+     0.271
+    ],
+    "to": [
+     -1.679,
+     1.425,
+     0.373
+    ],
+    "lookAt": [
+     1.223,
+     1.1,
+     0.997
+    ],
+    "lookAtTo": [
+     1.223,
+     1.1,
+     0.997
+    ],
+    "fov": 34,
+    "faceKey": {
+     "char": "MOM",
+     "intensity": 4,
+     "color": "#ffd9b0"
+    },
+    "rim": {
+     "char": "MOM",
+     "intensity": 6,
+     "color": "#9fb8ff"
+    },
+    "auto": {
+     "subject": "MOM",
+     "size": "medium",
+     "move": "push",
+     "resolved": "medium",
+     "read": 0.88
+    }
+   },
+   {
+    "start": 14.3,
+    "end": 16.05,
+    "ease": "inOutSine",
+    "handheld": 0.15,
+    "dof": {
+     "enabled": false
+    },
+    "dodge": false,
+    "kind": "static",
+    "from": [
+     2.083,
+     1.198,
+     2.259
+    ],
+    "lookAt": [
+     -0.01,
+     0.874,
+     0.245
     ],
     "fov": 34,
     "faceKey": {
      "char": "KABIR",
-     "intensity": 2.5,
-     "color": "#fff1e0"
+     "intensity": 4,
+     "color": "#ffd9b0"
+    },
+    "rim": {
+     "char": "KABIR",
+     "intensity": 6,
+     "color": "#9fb8ff"
     },
     "auto": {
      "subject": "KABIR",
-     "size": "medium",
+     "size": "full",
+     "judge": "end",
      "resolved": "medium",
-     "read": 0.85
+     "read": 0.67
     }
    },
    {
-    "start": 12.596,
-    "end": 14.79,
+    "start": 16.05,
+    "end": 18.639,
+    "ease": "inOutSine",
+    "handheld": 0.1,
+    "dodge": false,
+    "kind": "dolly",
+    "from": [
+     0.55,
+     1.432,
+     -0.341
+    ],
+    "to": [
+     0.55,
+     1.353,
+     -0.434
+    ],
+    "lookAt": [
+     0.55,
+     0.778,
+     -1.12
+    ],
+    "lookAtTo": [
+     0.55,
+     0.778,
+     -1.12
+    ],
+    "fov": 30,
+    "intent": "insert",
+    "dof": {
+     "enabled": true,
+     "focus": [
+      0.55,
+      0.778,
+      -1.12
+     ],
+     "fstop": 2.8
+    },
+    "auto": {
+     "prop": "homework",
+     "size": "insert",
+     "resolved": "insert",
+     "read": 1
+    }
+   },
+   {
+    "start": 18.639,
+    "end": 20.493,
     "ease": "inOutSine",
     "handheld": 0.15,
     "dof": {
      "enabled": false
     },
     "dodge": false,
-    "kind": "static",
+    "kind": "dolly",
     "from": [
-     3.57,
-     0.35,
-     1.084
+     2.122,
+     1.189,
+     2.025
+    ],
+    "to": [
+     1.817,
+     1.144,
+     1.756
     ],
     "lookAt": [
-     0.996,
-     0.504,
-     -1.045
+     -0.061,
+     0.865,
+     0.108
     ],
-    "fov": 56,
+    "lookAtTo": [
+     -0.061,
+     0.865,
+     0.108
+    ],
+    "fov": 34,
     "faceKey": {
      "char": "KABIR",
-     "intensity": 2.5,
-     "color": "#fff1e0"
+     "intensity": 4,
+     "color": "#ffd9b0"
+    },
+    "rim": {
+     "char": "KABIR",
+     "intensity": 6,
+     "color": "#9fb8ff"
     },
     "auto": {
      "subject": "KABIR",
-     "size": "full",
-     "angle": "low",
-     "resolved": "wide",
-     "read": 0.48
+     "size": "medium",
+     "move": "push",
+     "resolved": "medium",
+     "read": 0.82
     }
    }
   ]
@@ -1233,139 +1406,244 @@
  "captions": [
   {
    "start": 0,
-   "end": 0.87,
-   "text": "Next day",
+   "end": 1.03,
+   "text": "Last night",
    "highlight": [
-    "next"
+    "night"
    ],
    "style": "story_pop",
    "times": [
     0,
-    0.32
+    0.3
    ]
   },
   {
-   "start": 0.87,
-   "end": 1.58,
-   "text": "at school",
+   "start": 1.03,
+   "end": 1.76,
+   "text": "at midnight",
    "highlight": [
-    "school"
+    "midnight"
    ],
    "style": "story_pop",
    "times": [
-    0.9,
-    1.08
+    1.06,
+    1.2
    ]
   },
   {
-   "start": 2.459,
-   "end": 3.029,
-   "text": "Where is your",
-   "highlight": [
-    "where"
-   ],
-   "style": "dialogue",
-   "times": [
-    2.459,
-    2.719,
-    2.879
-   ]
-  },
-  {
-   "start": 3.029,
-   "end": 4.149,
-   "text": "homework",
-   "highlight": [],
-   "style": "dialogue",
-   "times": [
-    3.059
-   ]
-  },
-  {
-   "start": 4.149,
-   "end": 4.659,
-   "text": "Kabir?",
-   "highlight": [],
-   "style": "dialogue",
-   "times": [
-    4.179
-   ]
-  },
-  {
-   "start": 5.553,
-   "end": 6.183,
-   "text": "His bag was",
-   "highlight": [
-    "bag"
-   ],
-   "style": "story_pop",
-   "times": [
-    5.553,
-    5.773,
-    6.013
-   ]
-  },
-  {
-   "start": 6.183,
-   "end": 6.733,
-   "text": "empty",
-   "highlight": [],
-   "style": "story_pop",
-   "times": [
-    6.213
-   ]
-  },
-  {
-   "start": 10.167,
-   "end": 10.797,
-   "text": "You left this",
+   "start": 2.639,
+   "end": 3.129,
+   "text": "He left it",
    "highlight": [
     "left"
    ],
-   "style": "dialogue",
+   "style": "story_pop",
    "times": [
-    10.167,
-    10.387,
-    10.607
+    2.639,
+    2.839,
+    3.019
    ]
   },
   {
-   "start": 10.797,
-   "end": 11.667,
-   "text": "on the table!",
+   "start": 3.129,
+   "end": 3.819,
+   "text": "right here",
    "highlight": [
-    "table"
+    "right"
+   ],
+   "style": "story_pop",
+   "times": [
+    3.159,
+    3.319
+   ]
+  },
+  {
+   "start": 7.208,
+   "end": 8.058,
+   "text": "Bed",
+   "highlight": [],
+   "style": "dialogue",
+   "times": [
+    7.208
+   ]
+  },
+  {
+   "start": 8.058,
+   "end": 9.008,
+   "text": "Now",
+   "highlight": [],
+   "style": "dialogue",
+   "times": [
+    8.088
+   ]
+  },
+  {
+   "start": 9.827,
+   "end": 10.457,
+   "text": "Okay",
+   "highlight": [],
+   "style": "dialogue",
+   "times": [
+    9.827
+   ]
+  },
+  {
+   "start": 10.457,
+   "end": 10.987,
+   "text": "Mom",
+   "highlight": [],
+   "style": "dialogue",
+   "times": [
+    10.487
+   ]
+  },
+  {
+   "start": 11.766,
+   "end": 12.876,
+   "text": "Goodnight",
+   "highlight": [],
+   "style": "dialogue",
+   "times": [
+    11.766
+   ]
+  },
+  {
+   "start": 12.876,
+   "end": 13.426,
+   "text": "Kabir",
+   "highlight": [],
+   "style": "dialogue",
+   "times": [
+    12.906
+   ]
+  },
+  {
+   "start": 16.05,
+   "end": 17.02,
+   "text": "By morning",
+   "highlight": [
+    "morning"
+   ],
+   "style": "story_pop",
+   "times": [
+    16.05,
+    16.29
+   ]
+  },
+  {
+   "start": 17.02,
+   "end": 17.79,
+   "text": "it was gone",
+   "highlight": [
+    "gone"
+   ],
+   "style": "story_pop",
+   "times": [
+    17.05,
+    17.15,
+    17.31
+   ]
+  },
+  {
+   "start": 18.639,
+   "end": 19.149,
+   "text": "Who took my",
+   "highlight": [
+    "took"
    ],
    "style": "dialogue",
    "times": [
-    10.827,
-    11.007,
-    11.147
+    18.639,
+    18.819,
+    18.979
    ]
   },
   {
-   "start": 12.596,
-   "end": 13.346,
-   "text": "Saved",
+   "start": 19.149,
+   "end": 19.699,
+   "text": "homework?!",
    "highlight": [],
-   "style": "story_pop",
+   "style": "dialogue",
    "times": [
-    12.596
-   ]
-  },
-  {
-   "start": 13.346,
-   "end": 13.916,
-   "text": "again",
-   "highlight": [],
-   "style": "story_pop",
-   "times": [
-    13.376
+    19.179
    ]
   }
  ],
  "overlays": [],
  "crowds": [],
  "qa": {},
- "mood": "day"
+ "mood": "cozy",
+ "motion": {
+  "idle": {
+   "headPitch": 0,
+   "headYaw": 0,
+   "headRoll": 0,
+   "sway": 0,
+   "breath": 0.6,
+   "armBreath": 0
+  },
+  "speak": {
+   "headSway": 0,
+   "beatPitch": 0,
+   "gestures": "pose",
+   "snapIn": 0.16,
+   "release": 0.25
+  },
+  "listen": {
+   "nods": 0,
+   "roll": 0
+  },
+  "gaze": {
+   "lock": true,
+   "turnTime": 0.18,
+   "eyeJitter": 0
+  },
+  "walk": {
+   "profile": "constant",
+   "accel": 0.15,
+   "fixedAmp": true,
+   "legSwing": 32,
+   "knee": 6,
+   "kneeBase": 2,
+   "armSwing": 30,
+   "elbow": 4,
+   "elbowSwing": 0,
+   "chestYaw": 0,
+   "chestPitch": 0,
+   "hipYaw": 0,
+   "hipRoll": 0,
+   "bob": 0.012,
+   "headYaw": 0,
+   "arrivalTurn": 0.15,
+   "clipHoldsArms": true
+  },
+  "clips": {
+   "in": 0.16,
+   "out": 0.22,
+   "inEase": "outBack",
+   "params": {
+    "nod": {
+     "shape": "dip",
+     "amount": 9
+    },
+    "shake_head": {
+     "shape": "once",
+     "amount": 18
+    },
+    "laugh": {
+     "shape": "hold"
+    },
+    "point_up": {
+     "bob": 0
+    },
+    "hands_clasped": {
+     "sway": 0
+    },
+    "angry_fists": {
+     "shake": 0
+    }
+   }
+  },
+  "style": "roblox"
+ }
 }

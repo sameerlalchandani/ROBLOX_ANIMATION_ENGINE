@@ -1,0 +1,65 @@
+[
+ {
+  "beat": "S1_01",
+  "speaker": "RIYA",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P1\\audio\\S1_01_RIYA.wav",
+  "start": 0.1,
+  "duration": 2.809,
+  "engine": "sapi_placeholder",
+  "text": "My lunchbox is gone. Again!"
+ },
+ {
+  "beat": "S1_02",
+  "speaker": "MRS_ROY",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P1\\audio\\S1_02_MRS_ROY.wav",
+  "start": 3.179,
+  "duration": 2.064,
+  "engine": "sapi_placeholder",
+  "text": "Did you check your bag?"
+ },
+ {
+  "beat": "S1_03",
+  "speaker": "RIYA",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P1\\audio\\S1_03_RIYA.wav",
+  "start": 5.513,
+  "duration": 2.644,
+  "engine": "sapi_placeholder",
+  "text": "Twice. Every day this week."
+ },
+ {
+  "beat": "S1_05",
+  "speaker": "RIYA",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P1\\audio\\S1_05_RIYA.wav",
+  "start": 9.627,
+  "duration": 1.704,
+  "engine": "sapi_placeholder",
+  "text": "You sit right behind me."
+ },
+ {
+  "beat": "S1_06",
+  "speaker": "ARJUN",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P1\\audio\\S1_06_ARJUN.wav",
+  "start": 11.601,
+  "duration": 1.399,
+  "engine": "sapi_placeholder",
+  "text": "Why would I want it?"
+ },
+ {
+  "beat": "S1_07",
+  "speaker": "NARRATOR",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P1\\audio\\S1_07_NARRATOR.wav",
+  "start": 13.27,
+  "duration": 2.339,
+  "engine": "sapi_placeholder",
+  "text": "But Arjun kept checking his bag."
+ },
+ {
+  "beat": "S1_08",
+  "speaker": "NARRATOR",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\SERIES_LUNCH_P1\\audio\\S1_08_NARRATOR.wav",
+  "start": 15.879,
+  "duration": 2.794,
+  "engine": "sapi_placeholder",
+  "text": "Her lunchbox. Right there!"
+ }
+]

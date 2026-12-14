@@ -49,6 +49,32 @@ export function emissive(color, intensity = 1.5, extra = {}) {
   return mat(color, "plastic", { emissive: new THREE.Color(color), emissiveIntensity: intensity, ...extra });
 }
 
+// Printed cloth shading (14 Dec, spec §8 "premium materials" kept inside the Roblox look): Roblox shirt and pants
+// templates bake soft folds into the print. A plain garment gets its colour plus a few blurred creases, a darker hem
+// and a lighter shoulder, all within about ±7% so it still reads as one flat toy colour from a few metres away.
+// part: "torso" (diagonal pull creases from the armpits, hem shadow), "limb" (bands at the elbow / knee), "legs" (hip + knee).
+export function clothShade(color = "#ffffff", part = "torso", seed = 1) {
+  color = "#" + new THREE.Color(color || "#ffffff").getHexString();
+  return canvasTex(`clothShade${color}${part}${seed}`, 256, 256, (g, w, h) => {
+    g.fillStyle = color; g.fillRect(0, 0, w, h);
+    const r = rng(seed * 7 + part.length);
+    const line = (x0, y0, x1, y1, wd, a, dark) => { g.save(); g.filter = `blur(${Math.round(wd * 0.6)}px)`; g.strokeStyle = dark ? `rgba(0,0,0,${a})` : `rgba(255,255,255,${a})`; g.lineWidth = wd; g.lineCap = "round";
+      g.beginPath(); g.moveTo(x0, y0); g.quadraticCurveTo((x0 + x1) / 2 + (r() - 0.5) * 30, (y0 + y1) / 2 + (r() - 0.5) * 20, x1, y1); g.stroke(); g.restore(); };
+    const grad = g.createLinearGradient(0, 0, 0, h);
+    if (part === "torso") {
+      grad.addColorStop(0, "rgba(255,255,255,0.05)"); grad.addColorStop(0.25, "rgba(255,255,255,0)"); grad.addColorStop(0.82, "rgba(0,0,0,0)"); grad.addColorStop(1, "rgba(0,0,0,0.09)");
+      g.fillStyle = grad; g.fillRect(0, 0, w, h);
+      for (const sgn of [-1, 1]) { const x = w / 2 + sgn * w * 0.42; line(x, h * 0.18, w / 2 + sgn * w * 0.08, h * 0.55, 14, 0.07, true); line(x - sgn * 9, h * 0.2, w / 2 + sgn * w * 0.12 - sgn * 9, h * 0.52, 8, 0.05, false); }
+      line(w * 0.3, h * 0.86, w * 0.7, h * 0.88, 10, 0.06, true);
+    } else {
+      grad.addColorStop(0, "rgba(255,255,255,0.04)"); grad.addColorStop(0.5, "rgba(0,0,0,0)"); grad.addColorStop(1, "rgba(0,0,0,0.06)");
+      g.fillStyle = grad; g.fillRect(0, 0, w, h);
+      const bands = part === "legs" ? [0.12, 0.55, 0.6] : [0.5, 0.56];
+      for (const y of bands) { line(w * 0.05, h * y, w * 0.95, h * (y + (r() - 0.5) * 0.06), 9, 0.07, true); line(w * 0.1, h * y - 8, w * 0.9, h * y - 6, 5, 0.04, false); }
+    }
+  });
+}
+
 export function fabricWeave() {
   return canvasTex("fabricWeave", 256, 256, (g, w, h) => {
     const img = g.createImageData(w, h), r = rng(21);

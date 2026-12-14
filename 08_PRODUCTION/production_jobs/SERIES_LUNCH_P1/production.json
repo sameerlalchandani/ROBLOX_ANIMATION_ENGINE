@@ -1,0 +1,777 @@
+{
+ "id": "SERIES_LUNCH_P1",
+ "title": "The Lunchbox Thief (Part 1/2)",
+ "slug": "lunchbox-thief-part-1",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "motion_style": "roblox",
+ "enhancements": [
+  "ambient_world",
+  "auto_foley",
+  "background_life",
+  "camera_variety",
+  "motion_roblox",
+  "set_doors"
+ ],
+ "cast": [
+  "RIYA",
+  "ARJUN",
+  "MRS_ROY"
+ ],
+ "voices": {
+  "RIYA": "VOICE_MAYA",
+  "ARJUN": "VOICE_THEO",
+  "MRS_ROY": "VOICE_RUTH",
+  "NARRATOR": "VOICE_NARRATOR_THEO"
+ },
+ "scenes": {
+  "S1": {
+   "world": {
+    "template": "den",
+    "lighting": "day",
+    "backZ": -3.0,
+    "width": 8.0,
+    "depth": 10.0,
+    "height": 3.0,
+    "wall": "#f0dca8",
+    "floor": "#b88a5a",
+    "ceiling": "#ddd6c4",
+    "hemi": [
+     "#fff6ea",
+     "#d8c098",
+     1.4
+    ],
+    "sunIntensity": 0.0,
+    "sunShadow": false,
+    "fills": [
+     {
+      "color": "#fff0dc",
+      "intensity": 1.4,
+      "dir": [
+       0.1,
+       0.5,
+       1.0
+      ]
+     },
+     {
+      "color": "#e0ecff",
+      "intensity": 0.7,
+      "dir": [
+       0.9,
+       0.5,
+       0.2
+      ]
+     }
+    ],
+    "extras": [
+     {
+      "prop": "chalkboard",
+      "args": [
+       {
+        "w": 3.4
+       }
+      ],
+      "at": [
+       0,
+       1.55,
+       -2.96
+      ]
+     },
+     {
+      "prop": "wallClock",
+      "args": [
+       {}
+      ],
+      "at": [
+       2.6,
+       2.45,
+       -2.96
+      ]
+     },
+     {
+      "prop": "teacherDesk",
+      "args": [
+       {}
+      ],
+      "at": [
+       -2.2,
+       0,
+       -1.6
+      ],
+      "ry": 15
+     },
+     {
+      "prop": "cubbyShelf",
+      "args": [
+       {
+        "nx": 4,
+        "ny": 2
+       }
+      ],
+      "at": [
+       2.7,
+       0,
+       -2.75
+      ]
+     },
+     {
+      "prop": "wallWindow",
+      "args": [
+       {
+        "w": 1.6,
+        "h": 1.3
+       }
+      ],
+      "at": [
+       -3.96,
+       1.7,
+       0.0
+      ],
+      "ry": 90
+     },
+     {
+      "prop": "wallWindow",
+      "args": [
+       {
+        "w": 1.6,
+        "h": 1.3
+       }
+      ],
+      "at": [
+       -3.96,
+       1.7,
+       2.6
+      ],
+      "ry": 90
+     },
+     {
+      "prop": "poster",
+      "args": [
+       {
+        "seed": 4,
+        "w": 0.7,
+        "h": 0.9
+       }
+      ],
+      "at": [
+       3.96,
+       1.6,
+       -0.5
+      ],
+      "ry": -90
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "book": "#d84a3a"
+       }
+      ],
+      "at": [
+       -1.3,
+       0,
+       0.2
+      ]
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "chairColor": "#3a9a5a",
+        "frame": "#3a9a5a"
+       }
+      ],
+      "at": [
+       0.0,
+       0,
+       0.2
+      ]
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "book": "#e8c040"
+       }
+      ],
+      "at": [
+       1.3,
+       0,
+       0.2
+      ]
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "chairColor": "#e8803a",
+        "frame": "#e8803a"
+       }
+      ],
+      "at": [
+       -1.3,
+       0,
+       1.7
+      ]
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "book": "#3a78c8"
+       }
+      ],
+      "at": [
+       0.0,
+       0,
+       1.7
+      ]
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "chairColor": "#3a9a5a",
+        "frame": "#3a9a5a"
+       }
+      ],
+      "at": [
+       1.3,
+       0,
+       1.7
+      ]
+     },
+     {
+      "prop": "ceilingFan",
+      "args": [
+       {}
+      ],
+      "at": [
+       -1.6,
+       3.0,
+       -0.5
+      ]
+     },
+     {
+      "prop": "ceilingFan",
+      "args": [
+       {}
+      ],
+      "at": [
+       1.6,
+       3.0,
+       -0.5
+      ]
+     }
+    ]
+   },
+   "grade": {
+    "saturation": 0.05,
+    "contrast": 0.06,
+    "exposure": 0.95,
+    "vignette": 0.25,
+    "tint": [
+     1.03,
+     1.0,
+     0.96
+    ]
+   },
+   "mood": "day",
+   "set": "classroom_day",
+   "props": [
+    {
+     "prop": "lunchbox",
+     "name": "lunchbox",
+     "at": [
+      -1.6,
+      -0.35
+     ]
+    }
+   ],
+   "crowds": [
+    {
+     "count": 2,
+     "seed": 3,
+     "points": [
+      [
+       2.75,
+       0,
+       -2
+      ],
+      [
+       2.25,
+       0,
+       -1
+      ]
+     ],
+     "facings": [
+      -22.6,
+      59.5
+     ],
+     "kidRatio": 1,
+     "actions": [
+      {
+       "clip": "gesture_talk",
+       "start": 0.4,
+       "end": 2.0
+      },
+      {
+       "clip": "nod",
+       "start": 3.0,
+       "end": 4.6
+      },
+      {
+       "clip": "laugh",
+       "start": 5.6,
+       "end": 7.2
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 8.2,
+       "end": 9.8
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 10.8,
+       "end": 12.4
+      },
+      {
+       "clip": "nod",
+       "start": 13.4,
+       "end": 15.0
+      },
+      {
+       "clip": "laugh",
+       "start": 16.0,
+       "end": 17.6
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 18.6,
+       "end": 20.2
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 21.2,
+       "end": 22.8
+      },
+      {
+       "clip": "nod",
+       "start": 23.8,
+       "end": 25.4
+      },
+      {
+       "clip": "laugh",
+       "start": 26.4,
+       "end": 28.0
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 29.0,
+       "end": 30.6
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 31.6,
+       "end": 33.2
+      },
+      {
+       "clip": "nod",
+       "start": 34.2,
+       "end": 35.8
+      },
+      {
+       "clip": "laugh",
+       "start": 36.8,
+       "end": 38.4
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 39.4,
+       "end": 41.0
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 42.0,
+       "end": 43.6
+      },
+      {
+       "clip": "nod",
+       "start": 44.6,
+       "end": 46.2
+      },
+      {
+       "clip": "laugh",
+       "start": 47.2,
+       "end": 48.8
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 49.8,
+       "end": 51.4
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 52.4,
+       "end": 54.0
+      },
+      {
+       "clip": "nod",
+       "start": 55.0,
+       "end": 56.6
+      },
+      {
+       "clip": "laugh",
+       "start": 57.6,
+       "end": 59.2
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 60.2,
+       "end": 61.8
+      }
+     ],
+     "stagger": 0.8,
+     "actionShare": 1.0,
+     "kidHeight": [
+      0.9,
+      0.98
+     ]
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "id": "S1_01",
+   "scene": "S1",
+   "performance": {
+    "RIYA": {
+     "actions": [
+      {
+       "clip": "shocked",
+       "at": 0.1
+      }
+     ],
+     "expr": "shocked",
+     "at": [
+      -0.5,
+      0,
+      -1
+     ],
+     "facing": -18.4,
+     "scale": 0.92
+    },
+    "ARJUN": {
+     "at": [
+      -2,
+      0,
+      1
+     ],
+     "facing": 50.0,
+     "scale": 0.92
+    },
+    "MRS_ROY": {
+     "at": [
+      0.75,
+      0,
+      -2.25
+     ],
+     "facing": -22.5,
+     "scale": 1.2
+    }
+   },
+   "tag": "hook",
+   "shots": [
+    {
+     "auto": {
+      "subject": "RIYA",
+      "size": "medium",
+      "move": "push"
+     }
+    }
+   ],
+   "line": {
+    "speaker": "RIYA",
+    "text": "My lunchbox is gone. Again!"
+   },
+   "min_dur": 1.6,
+   "addressee": null,
+   "overlays": [
+    {
+     "type": "label",
+     "text": "PART 1",
+     "x": 0.5,
+     "y": 0.12,
+     "size": 0.045,
+     "at": 0.1,
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "id": "S1_02",
+   "scene": "S1",
+   "performance": {
+    "MRS_ROY": {
+     "gaze": "RIYA",
+     "actions": [
+      {
+       "clip": "open_palms",
+       "at": 0.2
+      }
+     ],
+     "expr": "confused",
+     "facing": -22.5
+    },
+    "RIYA": {
+     "gaze": "MRS_ROY",
+     "expr": "thinking",
+     "facing": 50.0
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "MRS_ROY",
+      "size": "close",
+      "move": "truck"
+     }
+    }
+   ],
+   "line": {
+    "speaker": "MRS_ROY",
+    "text": "Did you check your bag?"
+   },
+   "min_dur": 1.6,
+   "addressee": "RIYA"
+  },
+  {
+   "id": "S1_03",
+   "scene": "S1",
+   "performance": {
+    "RIYA": {
+     "actions": [
+      {
+       "clip": "sad_slump",
+       "at": 0.2,
+       "weight": 0.5
+      }
+     ],
+     "expr": "sad",
+     "facing": 50.0
+    },
+    "MRS_ROY": {
+     "facing": -22.5
+    }
+   },
+   "tag": "complication",
+   "shots": [
+    {
+     "auto": {
+      "subject": "RIYA",
+      "size": "medium",
+      "move": "push"
+     }
+    }
+   ],
+   "line": {
+    "speaker": "RIYA",
+    "text": "Twice. Every day this week."
+   },
+   "min_dur": 1.6,
+   "addressee": "MRS_ROY"
+  },
+  {
+   "id": "S1_04",
+   "scene": "S1",
+   "performance": {
+    "RIYA": {
+     "gaze": "ARJUN",
+     "facing": -18.4,
+     "turn": 0.3,
+     "turn_at": 0.15
+    },
+    "ARJUN": {
+     "facing": 50.0
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "RIYA",
+      "size": "medium",
+      "judge": "end"
+     }
+    }
+   ],
+   "dur": 1.2
+  },
+  {
+   "id": "S1_05",
+   "scene": "S1",
+   "performance": {
+    "RIYA": {
+     "gaze": "ARJUN",
+     "actions": [
+      {
+       "clip": "angry_fists",
+       "at": 0.2
+      }
+     ],
+     "expr": "angry",
+     "expr_keys": [
+      {
+       "expr": "furious",
+       "at_word": 2
+      }
+     ],
+     "facing": -18.4
+    },
+    "ARJUN": {
+     "gaze": "RIYA",
+     "expr": "grumpy",
+     "actions": [
+      {
+       "clip": "cross_arms",
+       "at": 0.3
+      }
+     ],
+     "facing": 50.0
+    }
+   },
+   "tag": "misdirect",
+   "shots": [
+    {
+     "auto": {
+      "subject": "RIYA",
+      "size": "ots",
+      "with": "ARJUN"
+     }
+    }
+   ],
+   "line": {
+    "speaker": "RIYA",
+    "text": "You sit right behind me."
+   },
+   "min_dur": 1.6,
+   "addressee": "ARJUN"
+  },
+  {
+   "id": "S1_06",
+   "scene": "S1",
+   "performance": {
+    "ARJUN": {
+     "actions": [
+      {
+       "clip": "shake_head",
+       "at": 0.2
+      },
+      {
+       "clip": "cross_arms",
+       "at": 0.9
+      }
+     ],
+     "expr": "grumpy",
+     "gaze": "RIYA",
+     "facing": 50.0
+    },
+    "RIYA": {
+     "facing": -18.4
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "ARJUN",
+      "size": "medium",
+      "move": "push"
+     }
+    }
+   ],
+   "line": {
+    "speaker": "ARJUN",
+    "text": "Why would I want it?"
+   },
+   "min_dur": 1.6,
+   "addressee": "RIYA"
+  },
+  {
+   "id": "S1_07",
+   "scene": "S1",
+   "performance": {
+    "ARJUN": {
+     "actions": [
+      {
+       "clip": "look_around",
+       "at": 0.1
+      }
+     ],
+     "expr": "suspicious",
+     "facing": 15.0
+    }
+   },
+   "tag": "clue",
+   "shots": [
+    {
+     "auto": {
+      "subject": "ARJUN",
+      "size": "medium",
+      "move": "reveal"
+     }
+    }
+   ],
+   "narration": "But Arjun kept checking his bag.",
+   "min_dur": 1.6
+  },
+  {
+   "id": "S1_08",
+   "scene": "S1",
+   "performance": {
+    "RIYA": {
+     "gaze": "lunchbox"
+    }
+   },
+   "tag": "cliffhanger",
+   "shots": [
+    {
+     "auto": {
+      "prop": "lunchbox",
+      "size": "insert"
+     }
+    }
+   ],
+   "narration": "Her lunchbox. Right there!",
+   "min_dur": 1.6,
+   "overlays": [
+    {
+     "type": "label",
+     "text": "PART 2 NEXT",
+     "x": 0.5,
+     "y": 0.86,
+     "size": 0.05,
+     "at": 0.4,
+     "bg": "rgba(216,74,58,0.95)"
+    }
+   ]
+  }
+ ],
+ "lead_in": 0.1,
+ "tail": 0.4,
+ "sound": {},
+ "metadata": {
+  "description": "Riya's lunchbox vanishes again, and the boy behind her keeps glancing at his bag."
+ },
+ "story_file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\series\\SERIES_LUNCH\\part1.story.json",
+ "story": {
+  "logline": "Riya's lunchbox vanishes again, and the boy behind her keeps glancing at his bag.",
+  "hook_question": "Who keeps taking Riya's lunchbox?",
+  "twist": {
+   "mechanism": "misunderstood sacrifice",
+   "assumption": "Arjun is stealing Riya's lunch.",
+   "truth": "Arjun takes her empty lunchbox every morning and fills it, because he noticed she never has food."
+  },
+  "thumbnail_text": "WHO TOOK IT?"
+ }
+}

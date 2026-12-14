@@ -1,0 +1,74 @@
+[
+ {
+  "beat": "S1_01",
+  "speaker": "DAD",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\audio\\S1_01_DAD.wav",
+  "start": 0.1,
+  "duration": 2.239,
+  "engine": "sapi_placeholder",
+  "text": "Why is your light still on?"
+ },
+ {
+  "beat": "S1_02",
+  "speaker": "NARRATOR",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\audio\\S1_02_NARRATOR.wav",
+  "start": 2.609,
+  "duration": 2.829,
+  "engine": "sapi_placeholder",
+  "text": "A map, in Grandpa's handwriting."
+ },
+ {
+  "beat": "S1_03",
+  "speaker": "ARJUN",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\audio\\S1_03_ARJUN.wav",
+  "start": 5.708,
+  "duration": 1.839,
+  "engine": "sapi_placeholder",
+  "text": "It says the treasure is real!"
+ },
+ {
+  "beat": "S2_01",
+  "speaker": "NARRATOR",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\audio\\S2_01_NARRATOR.wav",
+  "start": 7.817,
+  "duration": 3.119,
+  "engine": "sapi_placeholder",
+  "text": "At school, he couldn't stop thinking about it."
+ },
+ {
+  "beat": "S3_01",
+  "speaker": "NARRATOR",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\audio\\S3_01_NARRATOR.wav",
+  "start": 11.206,
+  "duration": 2.741,
+  "engine": "sapi_placeholder",
+  "text": "After school, he found the spot."
+ },
+ {
+  "beat": "S3_02",
+  "speaker": "ARJUN",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\audio\\S3_02_ARJUN.wav",
+  "start": 14.217,
+  "duration": 2.549,
+  "engine": "sapi_placeholder",
+  "text": "Dad? What are you doing here?"
+ },
+ {
+  "beat": "S3_03",
+  "speaker": "DAD",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\audio\\S3_03_DAD.wav",
+  "start": 17.036,
+  "duration": 3.109,
+  "engine": "sapi_placeholder",
+  "text": "I drew that map. For you."
+ },
+ {
+  "beat": "S3_04",
+  "speaker": "ARJUN",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\audio\\S3_04_ARJUN.wav",
+  "start": 20.415,
+  "duration": 1.399,
+  "engine": "sapi_placeholder",
+  "text": "Best dad ever!"
+ }
+]

@@ -1,0 +1,25 @@
+{
+ "profile": "preview",
+ "stages_s": {
+  "compile": 3.4,
+  "S2_cameras": 40.4,
+  "S2_gate": 96.3,
+  "S2_motion": 40.7,
+  "render_mix_qc": 179.4,
+  "publish": 59.3
+ },
+ "reused_scenes": [
+  "S1",
+  "S3"
+ ],
+ "frames_rendered": 615,
+ "renders_reused": [
+  "S1",
+  "S3"
+ ],
+ "voice": {
+  "elevenlabs_chars": 0,
+  "placeholder_lines": 15
+ },
+ "total_min": 7.0
+}

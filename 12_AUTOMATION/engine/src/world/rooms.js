@@ -66,14 +66,62 @@ export function chairBlock(color = "#d84a3a") {
 }
 
 // A wall window: frame, sill, sky panel (day blue or night navy with a moon), optional curtains.
+// Window with a living view (14 Dec, "living sets"): the pane shows sky texture that scrolls (clouds drift), a bird
+// layer crosses it now and then with flapping wings, and curtains sway a little. Everything stays inside the pane:
+// the view is a scrolling texture, never geometry poking past the frame. o.life false = the old still window.
+const _skyCache = {};
+function skyCanvas(night) {
+  if (_skyCache[night]) return _skyCache[night];
+  const c = document.createElement("canvas"); c.width = 512; c.height = 256; const g = c.getContext("2d"), r = rng(night ? 11 : 7);
+  const grd = g.createLinearGradient(0, 0, 0, 256);
+  if (night) { grd.addColorStop(0, "#0e1838"); grd.addColorStop(1, "#22346a"); } else { grd.addColorStop(0, "#6fb2ee"); grd.addColorStop(1, "#bfe2fa"); }
+  g.fillStyle = grd; g.fillRect(0, 0, 512, 256);
+  if (night) for (let i = 0; i < 40; i++) { g.fillStyle = `rgba(255,248,220,${r.range(0.4, 0.9)})`; g.fillRect(r.range(0, 512), r.range(0, 170), 2, 2); }
+  // clouds: soft rounded clusters, drawn twice across the seam so the scroll wraps without a cut
+  for (let i = 0; i < 5; i++) {
+    const cx = r.range(0, 512), cy = r.range(40, 170), w = r.range(50, 95);
+    for (const dx of [0, -512, 512]) for (let k = 0; k < 5; k++) {
+      g.fillStyle = night ? "rgba(70,90,150,0.55)" : "rgba(255,255,255,0.92)";
+      g.beginPath(); g.ellipse(cx + dx + (k - 2) * w * 0.28, cy + (k % 2 ? -8 : 4), w * 0.3, w * 0.2, 0, 0, Math.PI * 2); g.fill();
+    }
+  }
+  return (_skyCache[night] = c);
+}
+function birdCanvas(up) {
+  const c = document.createElement("canvas"); c.width = 512; c.height = 256; const g = c.getContext("2d");
+  g.strokeStyle = "#2a2a34"; g.lineWidth = 5; g.lineCap = "round";
+  for (const [x, y, s] of [[60, 120, 1], [96, 100, 0.8], [124, 132, 0.7]]) {  // a small flock in one corner of the strip
+    const w = 16 * s, h = (up ? -9 : 6) * s;
+    g.beginPath(); g.moveTo(x - w, y + h); g.quadraticCurveTo(x - w * 0.4, y + h * 0.2, x, y); g.quadraticCurveTo(x + w * 0.4, y + h * 0.2, x + w, y + h); g.stroke();
+  }
+  return c;
+}
 export function wallWindow(o = {}) {
   const g = new THREE.Group(); g.name = "wallWindow"; const W = o.w ?? 1.3, H = o.h ?? 1.2, white = mat(o.frame || "#f4f2ee", "paint");
   g.add(M(rb(W + 0.14, H + 0.14, 0.08, 0.02), white));
-  const pane = M(new THREE.PlaneGeometry(W, H), new THREE.MeshBasicMaterial({ color: o.sky || (o.night ? "#122044" : "#9fd0f4") })); pane.position.z = 0.045; g.add(pane);
-  if (o.night) { const moon = M(new THREE.CircleGeometry(0.07, 24), new THREE.MeshBasicMaterial({ color: "#fff6e0", toneMapped: false })); moon.position.set(W * 0.25, H * 0.2, 0.05); g.add(moon); }
+  const life = o.life !== false;
+  let skyTex = null, birdMat = null, birdTex = [];
+  if (life) {
+    skyTex = new THREE.CanvasTexture(skyCanvas(!!o.night)); skyTex.wrapS = THREE.RepeatWrapping; skyTex.colorSpace = THREE.SRGBColorSpace; skyTex.repeat.set(W / (H * 2), 1);
+    birdTex = [birdCanvas(true), birdCanvas(false)].map((cv) => { const t = new THREE.CanvasTexture(cv); t.wrapS = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.repeat.set(W / (H * 2), 1); return t; });
+    birdMat = new THREE.MeshBasicMaterial({ map: birdTex[0], transparent: true, depthWrite: false });
+  }
+  const pane = M(new THREE.PlaneGeometry(W, H), new THREE.MeshBasicMaterial(life ? { map: skyTex } : { color: o.sky || (o.night ? "#122044" : "#9fd0f4") }), false, false); pane.position.z = 0.045; g.add(pane);
+  if (o.night) { const moon = M(new THREE.CircleGeometry(0.07, 24), new THREE.MeshBasicMaterial({ color: "#fff6e0", toneMapped: false }), false, false); moon.position.set(W * 0.25, H * 0.2, 0.05); g.add(moon); }
+  if (life && !o.night) { const birds = M(new THREE.PlaneGeometry(W, H), birdMat, false, false); birds.position.z = 0.05; g.add(birds); }
   g.add(at(M(rb(0.05, H, 0.06, 0.01), white), 0, 0, 0.06)); g.add(at(M(rb(W, 0.05, 0.06, 0.01), white), 0, 0, 0.06));
   g.add(at(M(rb(W + 0.3, 0.06, 0.18, 0.02), white), 0, -H / 2 - 0.08, 0.08));
-  if (o.curtain) for (const sx of [-1, 1]) g.add(at(M(rb(0.32, H + 0.35, 0.05, 0.02), mat(o.curtain, "fabric")), sx * (W / 2 + 0.12), 0.05, 0.1));
+  const curtains = [];
+  if (o.curtain) for (const sx of [-1, 1]) {
+    const piv = new THREE.Group(); piv.position.set(sx * (W / 2 + 0.12), 0.05 + (H + 0.35) / 2, 0.1);  // pivot at the rail: the hem swings
+    const c = M(rb(0.32, H + 0.35, 0.05, 0.02), mat(o.curtain, "fabric")); c.position.y = -(H + 0.35) / 2; piv.add(c); g.add(piv); curtains.push([piv, sx]);
+  }
+  if (life) g.userData.tick = (t) => {
+    skyTex.offset.x = t * (o.night ? 0.004 : 0.012);  // clouds drift slowly across the pane
+    const cyc = 9, ph = (t % cyc) / cyc;              // a flock crosses every 9 s, left to right, flapping ~3x a second
+    birdMat.map = birdTex[Math.floor(t * 6) % 2]; birdMat.map.offset.set(-ph * 1.6 + 0.5, Math.sin(t * 1.3) * 0.03);
+    for (const [piv, sx] of curtains) piv.rotation.z = sx * (0.012 + 0.012 * Math.sin(t * 0.9 + sx));  // a draught, barely there
+  };
   return g;
 }
 
@@ -130,8 +178,24 @@ export function wallClock(o = {}) {
   const rim = M(new THREE.CylinderGeometry(R, R, 0.06, 32).rotateX(Math.PI / 2), mat(o.rim || "#d84a3a", "paint")); g.add(rim);
   const face = M(new THREE.CircleGeometry(R * 0.86, 32), mat("#fbfaf6", "paint")); face.position.z = 0.031; g.add(face);
   const hand = mat("#1a1a1a", "paint");
-  const h1 = M(rb(0.02, R * 0.5, 0.01, 0.004), hand); h1.position.set(0, R * 0.22, 0.035); g.add(h1);
-  const h2 = M(rb(0.016, R * 0.7, 0.01, 0.004), hand); h2.rotation.z = -1.1; h2.position.set(Math.sin(1.1) * R * 0.32, Math.cos(1.1) * R * 0.32, 0.036); g.add(h2);
+  // hands pivot at the centre and turn (14 Dec, living sets): second hand ticks once a second, minute hand creeps
+  const mk = (w, len, z, m) => { const p = new THREE.Group(); p.position.z = z; const h = M(rb(w, len, 0.01, 0.004), m, false, false); h.position.y = len * 0.4; p.add(h); g.add(p); return p; };
+  const hr = mk(0.02, R * 0.5, 0.035, hand), mn = mk(0.016, R * 0.7, 0.037, hand), sc = mk(0.008, R * 0.78, 0.039, mat("#d84a3a", "paint"));
+  const t0 = o.time ?? 10.2;  // hours on the dial at t = 0
+  g.userData.tick = (t) => { hr.rotation.z = -((t0 + t / 3600) / 12) * Math.PI * 2; mn.rotation.z = -(((t0 * 60 + t / 60) % 60) / 60) * Math.PI * 2 - t * 0.02; sc.rotation.z = -(Math.floor(t) / 60) * Math.PI * 2; };
+  g.userData.tick(0);
+  return g;
+}
+
+// Ceiling fan (14 Dec, living sets): hangs from the ceiling at its origin (place it at the ceiling height), blades turn.
+export function ceilingFan(o = {}) {
+  const g = new THREE.Group(); g.name = "ceilingFan"; const body = mat(o.color || "#f2f0ea", "plastic"), blade = wood(o.wood || "#b8865a");
+  g.add(at(M(new THREE.CylinderGeometry(0.02, 0.02, 0.28, 10), body, false), 0, -0.17, 0));  // stops 3 cm under the ceiling plane
+  g.add(at(M(new THREE.CylinderGeometry(0.11, 0.09, 0.1, 20), body, false), 0, -0.33, 0));
+  const rot = new THREE.Group(); rot.position.y = -0.36; g.add(rot);
+  for (let i = 0; i < 4; i++) { const b = M(rb(0.5, 0.015, 0.12, 0.006), blade, false); b.position.x = 0.32; const arm = new THREE.Group(); arm.rotation.y = (i / 4) * Math.PI * 2; arm.add(b); b.rotation.x = 0.12; rot.add(arm); }
+  const spd = o.speed ?? 2.4;  // rad/s: a slow, readable turn (a fast fan strobes at 30 fps)
+  g.userData.tick = (t) => { rot.rotation.y = t * spd; };
   return g;
 }
 
@@ -144,5 +208,37 @@ export function cubbyShelf(o = {}) {
     g.add(at(M(rb(c - 0.04, c - 0.04, 0.02, 0.006), mat("#5a4030", "paint")), x, y, -0.15));
     if (r() < 0.75) g.add(at(M(rb(c - 0.1, c - 0.12, 0.26, 0.04), mat(cols[(i + j * 2) % 6], "paint")), x, y - 0.03, 0.02));
   }
+  return g;
+}
+
+// Interior door (15 Dec, door actions): a painted leaf in a white casing, with a dim hallway behind it, so an opened
+// door shows somewhere to go. Group origin = floor centre of the doorway, front face +Z (into the room); mount it on a
+// wall's inner face with ry. The leaf hinges on the left edge (seen from the room) and swings into the room.
+// Animated via spec.world.tracks {"<name>.open": [[t, 0..1, ease?], ...]} (1 = 95 degrees open); userData.knob = the
+// handle point (group-local) the open_door clip reaches for.
+export function roomDoor(o = {}) {
+  const g = new THREE.Group(); g.name = "roomDoor"; const W = o.w ?? 0.9, H = o.h ?? 2.0, cs = 0.09;
+  const trim = mat(o.trim || "#f4f1ea", "paint", { roughness: 0.55 }), leafM = mat(o.color || "#b8865a", "paint", { roughness: 0.7 });
+  const hall = mat(o.hall || "#3a3430", "paint", { roughness: 1 });
+  const back = M(new THREE.PlaneGeometry(W, H), hall, false, true); back.position.set(0, H / 2, -0.01); g.add(back);  // the hallway seen through the opening
+  g.add(at(M(rb(cs, H + cs, 0.06, 0.015), trim), -(W / 2 + cs / 2), (H + cs) / 2, 0.03));
+  g.add(at(M(rb(cs, H + cs, 0.06, 0.015), trim), W / 2 + cs / 2, (H + cs) / 2, 0.03));
+  g.add(at(M(rb(W + cs * 2, cs, 0.06, 0.015), trim), 0, H + cs / 2, 0.03));
+  const hinge = new THREE.Group(); hinge.position.set(-W / 2, 0, 0.02); g.add(hinge);
+  hinge.add(at(M(rb(W - 0.01, H - 0.01, 0.045, 0.012), leafM), W / 2, H / 2, 0));
+  for (const [y, h] of [[H * 0.72, H * 0.38], [H * 0.27, H * 0.34]]) hinge.add(at(M(rb(W * 0.64, h, 0.012, 0.01), mat(o.color || "#b8865a", "paint", { roughness: 0.6 })), W / 2, y, 0.028));  // two raised panels
+  const brass = mat("#d8b040", "metal", { roughness: 0.3, metalness: 0.6 });
+  for (const z of [0.045, -0.045]) hinge.add(at(M(new THREE.SphereGeometry(0.035, 16, 12), brass), W - 0.09, 0.98, z));
+  g.userData.set = (k, v) => { if (k === "open") hinge.rotation.y = -THREE.MathUtils.degToRad(95 * v); };
+  g.userData.knob = [W / 2 - 0.09, 0.98, 0.06]; g.userData.width = W; g.userData.height = H;
+  return g;
+}
+
+// Wall light switch (15 Dec, cause and effect): a white plate with a rocker, mounted by the door at hand height, so the
+// "light" beats have something the hand goes to. Front +Z.
+export function wallSwitch(o = {}) {
+  const g = new THREE.Group(); g.name = "wallSwitch";
+  g.add(at(M(rb(0.09, 0.13, 0.015, 0.006), mat(o.plate || "#f4f1ea", "plastic", { roughness: 0.4 }), false), 0, 0, 0.008));
+  g.add(at(M(rb(0.03, 0.05, 0.012, 0.004), mat("#e4e0d6", "plastic", { roughness: 0.35 }), false), 0, 0, 0.02));
   return g;
 }

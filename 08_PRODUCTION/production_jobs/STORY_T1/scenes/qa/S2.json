@@ -1,12 +1,12 @@
 {
  "scene": "STORY_T1_S2",
- "frames": 456,
+ "frames": 615,
  "every": 4,
  "tol": 0.03,
  "feetTol": 0.03,
  "holdTol": 0.05,
- "worldMeshes": 128,
- "ground": 1,
+ "worldMeshes": 73,
+ "ground": 3,
  "blocking": 0,
  "groups": [
   {
@@ -19,7 +19,7 @@
    "allowed": null,
    "static": false,
    "t0": 0,
-   "t1": 7.467,
+   "t1": 20.4,
    "frames": [
     0,
     4,
@@ -56,35 +56,342 @@
     128,
     132,
     136,
-    140,
-    144,
-    148,
-    152,
-    156,
-    160,
-    164,
-    168,
-    172,
-    176,
-    180,
-    184,
-    188,
-    192,
-    196,
-    200,
-    204,
-    208,
-    212,
-    216,
-    220,
-    224
+    484,
+    488,
+    492,
+    496,
+    500,
+    504,
+    508,
+    512,
+    516,
+    520,
+    524,
+    528,
+    532,
+    536,
+    540,
+    544,
+    548,
+    552,
+    556,
+    560,
+    564,
+    568,
+    572,
+    576,
+    580,
+    584,
+    588,
+    592,
+    596,
+    600,
+    604,
+    608,
+    612
    ],
    "maxDepth": null,
    "minDepth": null,
    "at": [
-    -0.08,
+    -0.07,
     0.01,
-    -39.92
+    -39.91
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "MOM",
+   "part": "wristR",
+   "b": "den:RoundedBox",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 15.6,
+   "t1": 15.733,
+   "frames": [
+    468,
+    468,
+    472,
+    472
+   ],
+   "maxDepth": 0.109,
+   "minDepth": 0.105,
+   "at": [
+    2.65,
+    0.62,
+    0.78
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "MOM",
+   "part": "elbowR",
+   "b": "den:RoundedBox",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 15.6,
+   "t1": 15.733,
+   "frames": [
+    468,
+    468,
+    468,
+    472,
+    472,
+    472
+   ],
+   "maxDepth": 0.09,
+   "minDepth": 0.074,
+   "at": [
+    2.65,
+    0.69,
+    0.8
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "MOM",
+   "part": "elbowR",
+   "b": "door",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 15.6,
+   "t1": 15.733,
+   "frames": [
+    468,
+    468,
+    468,
+    468,
+    472,
+    472,
+    472,
+    472
+   ],
+   "maxDepth": 0.081,
+   "minDepth": 0.031,
+   "at": [
+    2.55,
+    0.82,
+    0.81
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "MOM",
+   "part": "shoulderL",
+   "b": "door",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 15.867,
+   "t1": 16,
+   "frames": [
+    476,
+    476,
+    480,
+    480
+   ],
+   "maxDepth": 0.081,
+   "minDepth": 0.065,
+   "at": [
+    2.55,
+    1.04,
+    0.66
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "MOM",
+   "part": "elbowL",
+   "b": "door",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 15.867,
+   "t1": 16,
+   "frames": [
+    476,
+    476,
+    476,
+    476,
+    480,
+    480,
+    480,
+    480
+   ],
+   "maxDepth": 0.081,
+   "minDepth": 0.031,
+   "at": [
+    2.55,
+    0.81,
+    0.68
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "MOM",
+   "part": "elbowL",
+   "b": "den:RoundedBox",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 15.867,
+   "t1": 16,
+   "frames": [
+    476,
+    476,
+    476,
+    476,
+    480,
+    480,
+    480,
+    480
+   ],
+   "maxDepth": 0.079,
+   "minDepth": 0.049,
+   "at": [
+    2.64,
+    0.68,
+    0.7
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "MOM",
+   "part": "wristL",
+   "b": "den:RoundedBox",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 15.867,
+   "t1": 16,
+   "frames": [
+    476,
+    476,
+    480,
+    480
+   ],
+   "maxDepth": 0.079,
+   "minDepth": 0.053,
+   "at": [
+    2.64,
+    0.64,
+    0.71
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "MOM",
+   "part": "wristR",
+   "b": "door",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 15.6,
+   "t1": 15.733,
+   "frames": [
+    468,
+    468,
+    472,
+    472
+   ],
+   "maxDepth": 0.067,
+   "minDepth": 0.055,
+   "at": [
+    2.55,
+    0.66,
+    0.79
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "MOM",
+   "part": "wristL",
+   "b": "door",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 15.867,
+   "t1": 16,
+   "frames": [
+    476,
+    476,
+    480,
+    480
+   ],
+   "maxDepth": 0.067,
+   "minDepth": 0.037,
+   "at": [
+    2.55,
+    0.64,
+    0.74
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "MOM",
+   "part": "shoulderR",
+   "b": "door",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 15.6,
+   "t1": 15.733,
+   "frames": [
+    468,
+    472
+   ],
+   "maxDepth": 0.062,
+   "minDepth": 0.034,
+   "at": [
+    2.55,
+    1.05,
+    0.8
+   ],
+   "inView": false,
+   "blocking": false
+  },
+  {
+   "kind": "penetration",
+   "a": "MOM",
+   "part": "shoulderL",
+   "b": "den:RoundedBox",
+   "severity": "error",
+   "allowed": null,
+   "static": false,
+   "t0": 15.867,
+   "t1": 16,
+   "frames": [
+    476,
+    480
+   ],
+   "maxDepth": 0.057,
+   "minDepth": 0.054,
+   "at": [
+    2.63,
+    1.04,
+    0.66
    ],
    "inView": false,
    "blocking": false

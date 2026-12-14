@@ -1,0 +1,14 @@
+{
+ "id": "SERIES_LUNCH",
+ "title": "The Lunchbox Thief",
+ "slug": "lunchbox-thief",
+ "arc": "Who keeps taking Riya's lunchbox, and why does it come back?",
+ "twist": {
+  "mechanism": "misunderstood sacrifice",
+  "assumption": "Arjun is stealing Riya's lunch.",
+  "truth": "Arjun takes her empty lunchbox every morning and fills it, because he noticed she never has food."
+ },
+ "cast": {"RIYA": {"arch": "GIRL"}, "ARJUN": {"arch": "BOY", "top": "#3a9a5a"}, "MRS_ROY": {"arch": "TEACHER"}},
+ "metadata": {"hashtags": ["roblox", "robloxanimation", "robloxstory", "school", "lunch", "series"]},
+ "parts": ["lunchbox_thief/part1.story.json", "lunchbox_thief/part2.story.json"]
+}

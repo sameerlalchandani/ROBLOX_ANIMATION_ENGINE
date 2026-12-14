@@ -1,268 +1,423 @@
 [
  {
   "start": 0.1,
-  "end": 0.95,
-  "text": "Kabir finished his",
-  "highlight": [
-   "finished"
-  ],
-  "style": "story_pop",
-  "times": [
-   0.1,
-   0.46,
-   0.82
-  ]
- },
- {
-  "start": 0.95,
-  "end": 2.0,
-  "text": "homework at midnight",
-  "highlight": [
-   "homework"
-  ],
-  "style": "story_pop",
-  "times": [
-   0.98,
-   1.28,
-   1.48
-  ]
- },
- {
-  "start": 2.909,
-  "end": 3.579,
-  "text": "Then he couldn't",
-  "highlight": [
-   "couldn't"
-  ],
-  "style": "story_pop",
-  "times": [
-   2.909,
-   3.149,
-   3.289
-  ]
- },
- {
-  "start": 3.579,
-  "end": 4.189,
-  "text": "find it",
-  "highlight": [
-   "find"
-  ],
-  "style": "story_pop",
-  "times": [
-   3.609,
-   3.769
-  ]
- },
- {
-  "start": 7.573,
-  "end": 8.163,
-  "text": "Why are you",
-  "highlight": [
-   "why"
-  ],
-  "style": "dialogue",
-  "times": [
-   7.573,
-   7.833,
-   8.013
-  ]
- },
- {
-  "start": 8.163,
-  "end": 8.993,
-  "text": "still awake?",
-  "highlight": [
-   "still"
-  ],
-  "style": "dialogue",
-  "times": [
-   8.193,
-   8.433
-  ]
- },
- {
-  "start": 9.957,
-  "end": 10.627,
-  "text": "My homework is",
-  "highlight": [
-   "homework"
-  ],
-  "style": "dialogue",
-  "times": [
-   9.957,
-   10.177,
-   10.477
-  ]
- },
- {
-  "start": 10.627,
-  "end": 11.097,
-  "text": "gone",
+  "end": 0.77,
+  "text": "Homework",
   "highlight": [],
   "style": "dialogue",
   "times": [
-   10.657
+   0.1
   ]
  },
  {
-  "start": 11.861,
-  "end": 12.551,
-  "text": "We'll find it",
-  "highlight": [
-   "we'll"
-  ],
+  "start": 0.77,
+  "end": 2.13,
+  "text": "Kabir",
+  "highlight": [],
   "style": "dialogue",
   "times": [
-   11.861,
-   12.161,
-   12.381
+   0.8
   ]
  },
  {
-  "start": 12.551,
-  "end": 13.301,
-  "text": "in the morning",
-  "highlight": [
-   "morning"
-  ],
-  "style": "dialogue",
-  "times": [
-   12.581,
-   12.701,
-   12.801
-  ]
- },
- {
-  "start": 14.275,
-  "end": 15.145,
-  "text": "Next day",
-  "highlight": [
-   "next"
-  ],
-  "style": "story_pop",
-  "times": [
-   14.275,
-   14.595
-  ]
- },
- {
-  "start": 15.145,
-  "end": 15.855,
-  "text": "at school",
-  "highlight": [
-   "school"
-  ],
-  "style": "story_pop",
-  "times": [
-   15.175,
-   15.355
-  ]
- },
- {
-  "start": 16.734,
-  "end": 17.304,
-  "text": "Where is your",
+  "start": 2.13,
+  "end": 3.4,
+  "text": "Where is it?",
   "highlight": [
    "where"
   ],
   "style": "dialogue",
   "times": [
-   16.734,
-   16.994,
-   17.154
+   2.16,
+   2.68,
+   2.86
   ]
  },
  {
-  "start": 17.304,
-  "end": 18.424,
-  "text": "homework",
-  "highlight": [],
-  "style": "dialogue",
-  "times": [
-   17.334
-  ]
- },
- {
-  "start": 18.424,
-  "end": 18.934,
-  "text": "Kabir?",
-  "highlight": [],
-  "style": "dialogue",
-  "times": [
-   18.454
-  ]
- },
- {
-  "start": 19.828,
-  "end": 20.458,
-  "text": "His bag was",
+  "start": 4.109,
+  "end": 4.739,
+  "text": "He finished it",
   "highlight": [
-   "bag"
+   "finished"
   ],
   "style": "story_pop",
   "times": [
-   19.828,
-   20.048,
-   20.288
+   4.109,
+   4.329,
+   4.569
   ]
  },
  {
-  "start": 20.458,
-  "end": 21.008,
-  "text": "empty",
+  "start": 4.739,
+  "end": 6.099,
+  "text": "last night",
+  "highlight": [
+   "night"
+  ],
+  "style": "story_pop",
+  "times": [
+   4.769,
+   4.949
+  ]
+ },
+ {
+  "start": 6.099,
+  "end": 6.519,
+  "text": "He knew he",
+  "highlight": [
+   "knew"
+  ],
+  "style": "story_pop",
+  "times": [
+   6.129,
+   6.249,
+   6.369
+  ]
+ },
+ {
+  "start": 6.519,
+  "end": 6.969,
+  "text": "did",
   "highlight": [],
   "style": "story_pop",
   "times": [
-   20.488
+   6.549
   ]
  },
  {
-  "start": 24.442,
-  "end": 25.072,
-  "text": "You left this",
+  "start": 7.783,
+  "end": 8.813,
+  "text": "Last night",
+  "highlight": [
+   "night"
+  ],
+  "style": "story_pop",
+  "times": [
+   7.783,
+   8.083
+  ]
+ },
+ {
+  "start": 8.813,
+  "end": 9.543,
+  "text": "at midnight",
+  "highlight": [
+   "midnight"
+  ],
+  "style": "story_pop",
+  "times": [
+   8.843,
+   8.983
+  ]
+ },
+ {
+  "start": 10.422,
+  "end": 10.912,
+  "text": "He left it",
   "highlight": [
    "left"
   ],
-  "style": "dialogue",
+  "style": "story_pop",
   "times": [
-   24.442,
-   24.662,
-   24.882
+   10.422,
+   10.622,
+   10.802
   ]
  },
  {
-  "start": 25.072,
-  "end": 25.942,
-  "text": "on the table!",
+  "start": 10.912,
+  "end": 11.602,
+  "text": "right here",
   "highlight": [
-   "table"
+   "right"
+  ],
+  "style": "story_pop",
+  "times": [
+   10.942,
+   11.102
+  ]
+ },
+ {
+  "start": 14.991,
+  "end": 15.841,
+  "text": "Bed",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   14.991
+  ]
+ },
+ {
+  "start": 15.841,
+  "end": 16.791,
+  "text": "Now",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   15.871
+  ]
+ },
+ {
+  "start": 17.61,
+  "end": 18.24,
+  "text": "Okay",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   17.61
+  ]
+ },
+ {
+  "start": 18.24,
+  "end": 18.77,
+  "text": "Mom",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   18.27
+  ]
+ },
+ {
+  "start": 19.549,
+  "end": 20.659,
+  "text": "Goodnight",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   19.549
+  ]
+ },
+ {
+  "start": 20.659,
+  "end": 21.209,
+  "text": "Kabir",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   20.689
+  ]
+ },
+ {
+  "start": 23.833,
+  "end": 24.803,
+  "text": "By morning",
+  "highlight": [
+   "morning"
+  ],
+  "style": "story_pop",
+  "times": [
+   23.833,
+   24.073
+  ]
+ },
+ {
+  "start": 24.803,
+  "end": 25.573,
+  "text": "it was gone",
+  "highlight": [
+   "gone"
+  ],
+  "style": "story_pop",
+  "times": [
+   24.833,
+   24.933,
+   25.093
+  ]
+ },
+ {
+  "start": 26.422,
+  "end": 26.932,
+  "text": "Who took my",
+  "highlight": [
+   "took"
   ],
   "style": "dialogue",
   "times": [
-   25.102,
-   25.282,
-   25.422
+   26.422,
+   26.602,
+   26.762
   ]
  },
  {
-  "start": 26.871,
-  "end": 27.621,
-  "text": "Saved",
+  "start": 26.932,
+  "end": 27.482,
+  "text": "homework?!",
   "highlight": [],
-  "style": "story_pop",
+  "style": "dialogue",
   "times": [
-   26.871
+   26.962
   ]
  },
  {
-  "start": 27.621,
-  "end": 28.191,
-  "text": "again",
+  "start": 28.276,
+  "end": 29.106,
+  "text": "I..",
   "highlight": [],
-  "style": "story_pop",
+  "style": "dialogue",
   "times": [
-   27.651
+   28.276
+  ]
+ },
+ {
+  "start": 29.106,
+  "end": 29.956,
+  "text": "I lost it",
+  "highlight": [
+   "lost"
+  ],
+  "style": "dialogue",
+  "times": [
+   29.136,
+   29.316,
+   29.476
+  ]
+ },
+ {
+  "start": 30.605,
+  "end": 31.355,
+  "text": "Third time this",
+  "highlight": [
+   "third"
+  ],
+  "style": "dialogue",
+  "times": [
+   30.605,
+   30.885,
+   31.165
+  ]
+ },
+ {
+  "start": 31.355,
+  "end": 32.255,
+  "text": "month",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   31.385
+  ]
+ },
+ {
+  "start": 32.255,
+  "end": 32.825,
+  "text": "Kabir",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   32.285
+  ]
+ },
+ {
+  "start": 36.299,
+  "end": 37.029,
+  "text": "He didn't lose",
+  "highlight": [
+   "didn't"
+  ],
+  "style": "dialogue",
+  "times": [
+   36.299,
+   36.559,
+   36.919
+  ]
+ },
+ {
+  "start": 37.029,
+  "end": 37.989,
+  "text": "it",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   37.059
+  ]
+ },
+ {
+  "start": 37.989,
+  "end": 38.999,
+  "text": "I took it",
+  "highlight": [
+   "took"
+  ],
+  "style": "dialogue",
+  "times": [
+   38.019,
+   38.279,
+   38.459
+  ]
+ },
+ {
+  "start": 39.783,
+  "end": 40.393,
+  "text": "My hero..",
+  "highlight": [
+   "hero"
+  ],
+  "style": "dialogue",
+  "times": [
+   39.783,
+   40.043
+  ]
+ },
+ {
+  "start": 40.393,
+  "end": 41.763,
+  "text": "is my mom?",
+  "highlight": [
+   "mom"
+  ],
+  "style": "dialogue",
+  "times": [
+   40.423,
+   41.023,
+   41.223
+  ]
+ },
+ {
+  "start": 42.672,
+  "end": 43.182,
+  "text": "I had to",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   42.672,
+   42.892,
+   43.052
+  ]
+ },
+ {
+  "start": 43.182,
+  "end": 44.072,
+  "text": "show someone!",
+  "highlight": [
+   "someone"
+  ],
+  "style": "dialogue",
+  "times": [
+   43.212,
+   43.412
+  ]
+ },
+ {
+  "start": 45.071,
+  "end": 46.141,
+  "text": "Mom!",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   45.071
+  ]
+ },
+ {
+  "start": 46.141,
+  "end": 46.931,
+  "text": "That was secret!",
+  "highlight": [
+   "secret"
+  ],
+  "style": "dialogue",
+  "times": [
+   46.171,
+   46.311,
+   46.431
   ]
  }
 ]

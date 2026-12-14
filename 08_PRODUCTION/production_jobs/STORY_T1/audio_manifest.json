@@ -1,92 +1,137 @@
 [
  {
   "beat": "S1_01",
-  "speaker": "NARRATOR",
-  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_01_NARRATOR.wav",
+  "speaker": "MRS_ROY",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_01_MRS_ROY.wav",
   "start": 0.1,
-  "duration": 2.539,
+  "duration": 3.739,
   "engine": "sapi_placeholder",
-  "text": "Kabir finished his homework at midnight."
+  "text": "Homework, Kabir. Where is it?"
  },
  {
   "beat": "S1_02",
   "speaker": "NARRATOR",
   "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_02_NARRATOR.wav",
-  "start": 2.909,
-  "duration": 1.794,
+  "start": 4.109,
+  "duration": 3.404,
   "engine": "sapi_placeholder",
-  "text": "Then he couldn't find it."
- },
- {
-  "beat": "S1_04",
-  "speaker": "MOM",
-  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_04_MOM.wav",
-  "start": 7.573,
-  "duration": 2.114,
-  "engine": "sapi_placeholder",
-  "text": "Why are you still awake?"
- },
- {
-  "beat": "S1_05",
-  "speaker": "KABIR",
-  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_05_KABIR.wav",
-  "start": 9.957,
-  "duration": 1.634,
-  "engine": "sapi_placeholder",
-  "text": "My homework is gone."
- },
- {
-  "beat": "S1_06",
-  "speaker": "MOM",
-  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_06_MOM.wav",
-  "start": 11.861,
-  "duration": 2.144,
-  "engine": "sapi_placeholder",
-  "text": "We'll find it in the morning."
+  "text": "He finished it last night. He knew he did."
  },
  {
   "beat": "S2_01",
   "speaker": "NARRATOR",
   "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_01_NARRATOR.wav",
-  "start": 14.275,
-  "duration": 2.189,
+  "start": 7.783,
+  "duration": 2.369,
   "engine": "sapi_placeholder",
-  "text": "Next day, at school."
+  "text": "Last night, at midnight."
  },
  {
   "beat": "S2_02",
-  "speaker": "MRS_ROY",
-  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_02_MRS_ROY.wav",
-  "start": 16.734,
-  "duration": 2.824,
+  "speaker": "NARRATOR",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_02_NARRATOR.wav",
+  "start": 10.422,
+  "duration": 1.699,
   "engine": "sapi_placeholder",
-  "text": "Where is your homework, Kabir?"
+  "text": "He left it right here."
  },
  {
-  "beat": "S2_03",
-  "speaker": "NARRATOR",
-  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_03_NARRATOR.wav",
-  "start": 19.828,
-  "duration": 1.744,
+  "beat": "S2_04",
+  "speaker": "MOM",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_04_MOM.wav",
+  "start": 14.991,
+  "duration": 2.349,
   "engine": "sapi_placeholder",
-  "text": "His bag was empty."
+  "text": "Bed. Now."
  },
  {
   "beat": "S2_05",
-  "speaker": "MOM",
-  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_05_MOM.wav",
-  "start": 24.442,
-  "duration": 2.159,
+  "speaker": "KABIR",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_05_KABIR.wav",
+  "start": 17.61,
+  "duration": 1.669,
   "engine": "sapi_placeholder",
-  "text": "You left this on the table!"
+  "text": "Okay, Mom."
  },
  {
   "beat": "S2_06",
-  "speaker": "NARRATOR",
-  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_06_NARRATOR.wav",
-  "start": 26.871,
-  "duration": 1.924,
+  "speaker": "MOM",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_06_MOM.wav",
+  "start": 19.549,
+  "duration": 2.264,
   "engine": "sapi_placeholder",
-  "text": "Saved, again."
+  "text": "Goodnight, Kabir."
+ },
+ {
+  "beat": "S2_08",
+  "speaker": "NARRATOR",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_08_NARRATOR.wav",
+  "start": 23.833,
+  "duration": 2.319,
+  "engine": "sapi_placeholder",
+  "text": "By morning, it was gone."
+ },
+ {
+  "beat": "S2_09",
+  "speaker": "KABIR",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_09_KABIR.wav",
+  "start": 26.422,
+  "duration": 1.584,
+  "engine": "sapi_placeholder",
+  "text": "Who took my homework?!"
+ },
+ {
+  "beat": "S3_01",
+  "speaker": "KABIR",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S3_01_KABIR.wav",
+  "start": 28.276,
+  "duration": 2.059,
+  "engine": "sapi_placeholder",
+  "text": "I... I lost it."
+ },
+ {
+  "beat": "S3_02",
+  "speaker": "MRS_ROY",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S3_02_MRS_ROY.wav",
+  "start": 30.605,
+  "duration": 2.824,
+  "engine": "sapi_placeholder",
+  "text": "Third time this month, Kabir."
+ },
+ {
+  "beat": "S3_04",
+  "speaker": "MOM",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S3_04_MOM.wav",
+  "start": 36.299,
+  "duration": 3.214,
+  "engine": "sapi_placeholder",
+  "text": "He didn't lose it. I took it."
+ },
+ {
+  "beat": "S3_05",
+  "speaker": "MRS_ROY",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S3_05_MRS_ROY.wav",
+  "start": 39.783,
+  "duration": 2.619,
+  "engine": "sapi_placeholder",
+  "text": "My hero... is my mom?"
+ },
+ {
+  "beat": "S3_06",
+  "speaker": "MOM",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S3_06_MOM.wav",
+  "start": 42.672,
+  "duration": 2.129,
+  "engine": "sapi_placeholder",
+  "text": "I had to show someone!"
+ },
+ {
+  "beat": "S3_07",
+  "speaker": "KABIR",
+  "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S3_07_KABIR.wav",
+  "start": 45.071,
+  "duration": 2.389,
+  "engine": "sapi_placeholder",
+  "text": "Mom! That was secret!"
  }
 ]

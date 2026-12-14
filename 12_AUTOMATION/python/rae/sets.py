@@ -116,6 +116,31 @@ def entrance(name: str, dest, others, min_len: float = 1.8, max_len: float = 3.5
     return None if best[2] > dest[2] + 0.3 else list(best)  # only a walk away from the camera is possible: no walk (None)
 
 
+def life_crowd(name: str, life: dict, avoid, seed: int = 3) -> list[dict]:
+    """Background extras for a living set (14 Dec). life = {count, zone: [x0, x1, z0, z1], kidRatio, do: chat|idle|browse}.
+    Spots: free floor inside the zone, 1.8 m from every cast spot or entrance, 1.1-1.8 m from each other; chatting pairs
+    face each other (opened toward the camera side). Actions repeat for a minute, staggered, so they never move in step."""
+    fm = json.loads(FREE_FILE.read_text(encoding="utf8")) if FREE_FILE.exists() else {}
+    x0, x1, z0, z1 = life["zone"]; d = lambda a, b: math.hypot(a[0] - b[0], a[2] - b[2])
+    pts = [q for q in fm.get(name, []) if x0 <= q[0] <= x1 and z0 <= q[2] <= z1 and all(d(q, o) >= 1.8 for o in avoid)]
+    pts.sort(key=lambda q: (q[2], abs(q[0] - (x0 + x1) / 2)))  # deepest in the room first: background, not foreground
+    out = []
+    for q in pts:
+        if len(out) == life.get("count", 1): break
+        if all(1.1 <= d(q, o) for o in out) and (not out or d(q, out[0]) <= 1.8): out.append(q)
+    if not out: return []
+    n = len(out)
+    if life.get("do") == "chat" and n > 1:
+        f = [math.degrees(math.atan2(out[1 - i][0] - out[i][0], out[1 - i][2] - out[i][2])) for i in range(2)] + [0] * (n - 2)
+        facings = [round(math.copysign(min(abs(a), 70), a) * 0.85, 1) for a in f]
+    else: facings = [round((-1) ** i * 25, 1) for i in range(n)]
+    do = life.get("do", "idle") if not (life.get("do") == "chat" and n < 2) else "idle"  # nobody to chat with: they idle
+    clips = {"chat": ["gesture_talk", "nod", "laugh", "gesture_talk"], "idle": ["look_around", "nod"], "browse": ["look_around", "thinking"]}[do]
+    acts = [{"clip": clips[i % len(clips)], "start": round(0.4 + i * 2.6, 2), "end": round(0.4 + i * 2.6 + 1.6, 2)} for i in range(24)]
+    return [{"count": n, "seed": seed, "points": out, "facings": facings, "kidRatio": life.get("kidRatio", 0.5), "actions": acts, "stagger": 0.8, "actionShare": 1.0,
+             **({"kidHeight": [0.9, 0.98]} if life.get("kidRatio", 0) >= 1 else {})}]
+
+
 def place_joint(name: str, want: dict, roomy=(), pairs=(), k: int = 36) -> dict:
     """Stand the whole cast at once. want {id: [x,y,z]} (their marks); pairs = people who talk to each other.
     Hard: standable (roomy map for big arm moves), 1.4 m apart, nobody lined up in depth (|dx| < 1.1 with |dz| > 0.3).

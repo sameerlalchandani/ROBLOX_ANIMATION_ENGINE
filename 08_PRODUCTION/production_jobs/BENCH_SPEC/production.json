@@ -1,0 +1,984 @@
+{
+ "id": "BENCH_SPEC",
+ "title": "Grandpa's Map (spec benchmark)",
+ "slug": "spec-benchmark",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "motion_style": "roblox",
+ "enhancements": [
+  "ambient_world",
+  "auto_foley",
+  "background_life",
+  "camera_variety",
+  "motion_roblox",
+  "set_doors"
+ ],
+ "cast": [
+  "ARJUN",
+  "DAD"
+ ],
+ "voices": {
+  "ARJUN": "VOICE_THEO",
+  "DAD": "VOICE_DEV",
+  "NARRATOR": "VOICE_NARRATOR_THEO"
+ },
+ "scenes": {
+  "S1": {
+   "world": {
+    "template": "den",
+    "lighting": "night",
+    "backZ": -1.5,
+    "width": 5.2,
+    "depth": 7.0,
+    "height": 2.7,
+    "wall": "#4a5a86",
+    "floor": "#6a4a34",
+    "ceiling": "#343e5e",
+    "hemi": [
+     "#8a96c8",
+     "#2a2430",
+     1.4
+    ],
+    "sunIntensity": 0.0,
+    "sunShadow": false,
+    "lamp": {
+     "at": [
+      -0.45,
+      0.85,
+      -1.0
+     ],
+     "color": "#ffb878",
+     "intensity": 3.6,
+     "distance": 4.5
+    },
+    "fills": [
+     {
+      "color": "#b8c8ff",
+      "intensity": 1.6,
+      "dir": [
+       0.1,
+       0.4,
+       1.0
+      ]
+     }
+    ],
+    "extras": [
+     {
+      "prop": "bed",
+      "args": [
+       {
+        "duvet": "#3a5aa8"
+       }
+      ],
+      "at": [
+       -1.35,
+       0,
+       -0.45
+      ]
+     },
+     {
+      "prop": "nightstand",
+      "args": [
+       {
+        "on": true
+       }
+      ],
+      "at": [
+       -0.45,
+       0,
+       -1.25
+      ]
+     },
+     {
+      "prop": "wallWindow",
+      "args": [
+       {
+        "w": 1.2,
+        "h": 1.1,
+        "night": true,
+        "curtain": "#c8a040"
+       }
+      ],
+      "at": [
+       0.4,
+       1.65,
+       -1.46
+      ]
+     },
+     {
+      "prop": "studyDesk",
+      "args": [
+       {
+        "seed": 3
+       }
+      ],
+      "at": [
+       0.45,
+       0,
+       -1.18
+      ]
+     },
+     {
+      "prop": "wardrobe",
+      "args": [
+       {}
+      ],
+      "at": [
+       1.85,
+       0,
+       -1.2
+      ]
+     },
+     {
+      "prop": "poster",
+      "args": [
+       {
+        "seed": 2
+       }
+      ],
+      "at": [
+       -1.35,
+       1.65,
+       -1.48
+      ]
+     },
+     {
+      "prop": "rugRect",
+      "args": [
+       {
+        "w": 2.2,
+        "d": 1.5,
+        "color": "#c86a3a",
+        "inner": "#e8a860"
+       }
+      ],
+      "at": [
+       0.1,
+       0,
+       0.7
+      ]
+     },
+     {
+      "prop": "ceilingFan",
+      "args": [
+       {}
+      ],
+      "at": [
+       0.3,
+       2.7,
+       0
+      ]
+     },
+     {
+      "prop": "roomDoor",
+      "name": "door",
+      "args": [
+       {
+        "color": "#8a6448"
+       }
+      ],
+      "at": [
+       2.54,
+       0,
+       0.6
+      ],
+      "ry": -90
+     },
+     {
+      "prop": "wallSwitch",
+      "args": [
+       {}
+      ],
+      "at": [
+       2.595,
+       1.1,
+       1.25
+      ],
+      "ry": -90
+     }
+    ],
+    "roomLight": {
+     "at": [
+      1.3,
+      2.68,
+      1.4
+     ],
+     "color": "#ffe2b8",
+     "intensity": 4.5,
+     "distance": 9,
+     "on": false
+    }
+   },
+   "grade": {
+    "tint": [
+     1.0,
+     0.99,
+     1.03
+    ],
+    "exposure": 1.15,
+    "saturation": -0.15,
+    "vignette": 0.35
+   },
+   "mood": "cozy",
+   "set": "bedroom_night",
+   "props": [
+    {
+     "prop": "note",
+     "name": "map",
+     "rx": -90,
+     "ry": 15,
+     "at": [
+      0.55,
+      -1.12
+     ]
+    }
+   ]
+  },
+  "S2": {
+   "world": {
+    "template": "den",
+    "lighting": "day",
+    "backZ": -3.0,
+    "width": 8.0,
+    "depth": 10.0,
+    "height": 3.0,
+    "wall": "#f0dca8",
+    "floor": "#b88a5a",
+    "ceiling": "#ddd6c4",
+    "hemi": [
+     "#fff6ea",
+     "#d8c098",
+     1.4
+    ],
+    "sunIntensity": 0.0,
+    "sunShadow": false,
+    "fills": [
+     {
+      "color": "#fff0dc",
+      "intensity": 1.4,
+      "dir": [
+       0.1,
+       0.5,
+       1.0
+      ]
+     },
+     {
+      "color": "#e0ecff",
+      "intensity": 0.7,
+      "dir": [
+       0.9,
+       0.5,
+       0.2
+      ]
+     }
+    ],
+    "extras": [
+     {
+      "prop": "chalkboard",
+      "args": [
+       {
+        "w": 3.4
+       }
+      ],
+      "at": [
+       0,
+       1.55,
+       -2.96
+      ]
+     },
+     {
+      "prop": "wallClock",
+      "args": [
+       {}
+      ],
+      "at": [
+       2.6,
+       2.45,
+       -2.96
+      ]
+     },
+     {
+      "prop": "teacherDesk",
+      "args": [
+       {}
+      ],
+      "at": [
+       -2.2,
+       0,
+       -1.6
+      ],
+      "ry": 15
+     },
+     {
+      "prop": "cubbyShelf",
+      "args": [
+       {
+        "nx": 4,
+        "ny": 2
+       }
+      ],
+      "at": [
+       2.7,
+       0,
+       -2.75
+      ]
+     },
+     {
+      "prop": "wallWindow",
+      "args": [
+       {
+        "w": 1.6,
+        "h": 1.3
+       }
+      ],
+      "at": [
+       -3.96,
+       1.7,
+       0.0
+      ],
+      "ry": 90
+     },
+     {
+      "prop": "wallWindow",
+      "args": [
+       {
+        "w": 1.6,
+        "h": 1.3
+       }
+      ],
+      "at": [
+       -3.96,
+       1.7,
+       2.6
+      ],
+      "ry": 90
+     },
+     {
+      "prop": "poster",
+      "args": [
+       {
+        "seed": 4,
+        "w": 0.7,
+        "h": 0.9
+       }
+      ],
+      "at": [
+       3.96,
+       1.6,
+       -0.5
+      ],
+      "ry": -90
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "book": "#d84a3a"
+       }
+      ],
+      "at": [
+       -1.3,
+       0,
+       0.2
+      ]
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "chairColor": "#3a9a5a",
+        "frame": "#3a9a5a"
+       }
+      ],
+      "at": [
+       0.0,
+       0,
+       0.2
+      ]
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "book": "#e8c040"
+       }
+      ],
+      "at": [
+       1.3,
+       0,
+       0.2
+      ]
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "chairColor": "#e8803a",
+        "frame": "#e8803a"
+       }
+      ],
+      "at": [
+       -1.3,
+       0,
+       1.7
+      ]
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "book": "#3a78c8"
+       }
+      ],
+      "at": [
+       0.0,
+       0,
+       1.7
+      ]
+     },
+     {
+      "prop": "schoolDesk",
+      "args": [
+       {
+        "chairColor": "#3a9a5a",
+        "frame": "#3a9a5a"
+       }
+      ],
+      "at": [
+       1.3,
+       0,
+       1.7
+      ]
+     },
+     {
+      "prop": "ceilingFan",
+      "args": [
+       {}
+      ],
+      "at": [
+       -1.6,
+       3.0,
+       -0.5
+      ]
+     },
+     {
+      "prop": "ceilingFan",
+      "args": [
+       {}
+      ],
+      "at": [
+       1.6,
+       3.0,
+       -0.5
+      ]
+     }
+    ]
+   },
+   "grade": {
+    "saturation": 0.05,
+    "contrast": 0.06,
+    "exposure": 0.95,
+    "vignette": 0.25,
+    "tint": [
+     1.03,
+     1.0,
+     0.96
+    ]
+   },
+   "mood": "day",
+   "set": "classroom_day",
+   "crowds": [
+    {
+     "count": 2,
+     "seed": 6,
+     "points": [
+      [
+       1.5,
+       0,
+       -2.25
+      ],
+      [
+       2.75,
+       0,
+       -2
+      ]
+     ],
+     "facings": [
+      59.5,
+      -59.5
+     ],
+     "kidRatio": 1,
+     "actions": [
+      {
+       "clip": "gesture_talk",
+       "start": 0.4,
+       "end": 2.0
+      },
+      {
+       "clip": "nod",
+       "start": 3.0,
+       "end": 4.6
+      },
+      {
+       "clip": "laugh",
+       "start": 5.6,
+       "end": 7.2
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 8.2,
+       "end": 9.8
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 10.8,
+       "end": 12.4
+      },
+      {
+       "clip": "nod",
+       "start": 13.4,
+       "end": 15.0
+      },
+      {
+       "clip": "laugh",
+       "start": 16.0,
+       "end": 17.6
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 18.6,
+       "end": 20.2
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 21.2,
+       "end": 22.8
+      },
+      {
+       "clip": "nod",
+       "start": 23.8,
+       "end": 25.4
+      },
+      {
+       "clip": "laugh",
+       "start": 26.4,
+       "end": 28.0
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 29.0,
+       "end": 30.6
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 31.6,
+       "end": 33.2
+      },
+      {
+       "clip": "nod",
+       "start": 34.2,
+       "end": 35.8
+      },
+      {
+       "clip": "laugh",
+       "start": 36.8,
+       "end": 38.4
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 39.4,
+       "end": 41.0
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 42.0,
+       "end": 43.6
+      },
+      {
+       "clip": "nod",
+       "start": 44.6,
+       "end": 46.2
+      },
+      {
+       "clip": "laugh",
+       "start": 47.2,
+       "end": 48.8
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 49.8,
+       "end": 51.4
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 52.4,
+       "end": 54.0
+      },
+      {
+       "clip": "nod",
+       "start": 55.0,
+       "end": 56.6
+      },
+      {
+       "clip": "laugh",
+       "start": 57.6,
+       "end": 59.2
+      },
+      {
+       "clip": "gesture_talk",
+       "start": 60.2,
+       "end": 61.8
+      }
+     ],
+     "stagger": 0.8,
+     "actionShare": 1.0,
+     "kidHeight": [
+      0.9,
+      0.98
+     ]
+    }
+   ]
+  },
+  "S3": {
+   "world": {
+    "template": "city_street",
+    "lighting": "day",
+    "seed": 7,
+    "traffic": {
+     "z": -4.3,
+     "lane_gap": -2.4,
+     "x": [
+      -40,
+      40
+     ],
+     "every": 5.0,
+     "speed": 7.0,
+     "_doc": "15 Dec: toy cars both ways along the road behind the pavement (compiler)"
+    },
+    "wind": {
+     "dir": 70,
+     "strength": 1.0
+    }
+   },
+   "grade": {
+    "saturation": 0.04,
+    "contrast": 0.06,
+    "exposure": 1.0,
+    "vignette": 0.25,
+    "tint": [
+     1.0,
+     1.0,
+     0.99
+    ]
+   },
+   "mood": "day",
+   "set": "city_street_day"
+  }
+ },
+ "beats": [
+  {
+   "id": "S1_01",
+   "scene": "S1",
+   "performance": {
+    "DAD": {
+     "gaze": "ARJUN",
+     "at": [
+      2,
+      0,
+      0.75
+     ],
+     "facing": -50.0,
+     "scale": 1.2,
+     "actions": [
+      {
+       "clip": "flick_switch",
+       "at": 0.1,
+       "dur": 0.6
+      }
+     ]
+    },
+    "ARJUN": {
+     "gaze": "DAD",
+     "at": [
+      0.25,
+      0.02,
+      0.25
+     ],
+     "facing": 37.0,
+     "scale": 0.92
+    }
+   },
+   "tag": "hook",
+   "light": {
+    "on": true,
+    "at": 0.4
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "DAD",
+      "size": "medium",
+      "move": "push"
+     }
+    }
+   ],
+   "line": {
+    "speaker": "DAD",
+    "text": "Why is your light still on?"
+   },
+   "min_dur": 1.6,
+   "addressee": "ARJUN"
+  },
+  {
+   "id": "S1_02",
+   "scene": "S1",
+   "performance": {
+    "ARJUN": {
+     "gaze": "map"
+    }
+   },
+   "tag": "clue",
+   "shots": [
+    {
+     "auto": {
+      "prop": "map",
+      "size": "insert"
+     }
+    }
+   ],
+   "narration": "A map, in Grandpa's handwriting.",
+   "min_dur": 1.6
+  },
+  {
+   "id": "S1_03",
+   "scene": "S1",
+   "performance": {
+    "ARJUN": {
+     "actions": [
+      {
+       "clip": "hands_up",
+       "at": 0.15
+      }
+     ],
+     "expr": "scared",
+     "facing": 37.0
+    },
+    "DAD": {
+     "facing": -50.0
+    }
+   },
+   "tag": "complication",
+   "shots": [
+    {
+     "auto": {
+      "subject": "ARJUN",
+      "size": "medium",
+      "angle": "high",
+      "move": "pull"
+     }
+    }
+   ],
+   "line": {
+    "speaker": "ARJUN",
+    "text": "It says the treasure is real!"
+   },
+   "min_dur": 1.6,
+   "addressee": "DAD"
+  },
+  {
+   "id": "S2_01",
+   "scene": "S2",
+   "performance": {
+    "ARJUN": {
+     "actions": [
+      {
+       "clip": "thinking",
+       "at": 0.2
+      }
+     ],
+     "expr": "thinking",
+     "at": [
+      0,
+      0,
+      -0.5
+     ],
+     "facing": 0,
+     "scale": 0.92
+    }
+   },
+   "tag": "complication",
+   "shots": [
+    {
+     "auto": {
+      "subject": "ARJUN",
+      "size": "medium",
+      "move": "truck"
+     }
+    }
+   ],
+   "narration": "At school, he couldn't stop thinking about it.",
+   "min_dur": 1.6
+  },
+  {
+   "id": "S3_01",
+   "scene": "S3",
+   "performance": {
+    "ARJUN": {
+     "at": [
+      -0.5,
+      0.16,
+      0.5
+     ],
+     "facing": 49.7,
+     "scale": 0.92
+    },
+    "DAD": {
+     "at": [
+      1,
+      0.16,
+      0.25
+     ],
+     "facing": -40.3,
+     "scale": 1.2
+    }
+   },
+   "shots": [
+    {
+     "auto": {
+      "subject": "ARJUN",
+      "size": "wide",
+      "move": "arc"
+     }
+    }
+   ],
+   "narration": "After school, he found the spot.",
+   "min_dur": 2.2
+  },
+  {
+   "id": "S3_02",
+   "scene": "S3",
+   "performance": {
+    "ARJUN": {
+     "gaze": "DAD",
+     "actions": [
+      {
+       "clip": "open_palms",
+       "at": 0.2
+      }
+     ],
+     "expr": "confused",
+     "facing": 49.7
+    },
+    "DAD": {
+     "gaze": "ARJUN",
+     "expr": "thinking",
+     "facing": -40.3
+    }
+   },
+   "tag": "complication",
+   "shots": [
+    {
+     "auto": {
+      "subject": "ARJUN",
+      "size": "close",
+      "move": "push"
+     }
+    }
+   ],
+   "line": {
+    "speaker": "ARJUN",
+    "text": "Dad? What are you doing here?"
+   },
+   "min_dur": 1.6,
+   "addressee": "DAD"
+  },
+  {
+   "id": "S3_03",
+   "scene": "S3",
+   "performance": {
+    "DAD": {
+     "gaze": "ARJUN",
+     "facing": -40.3,
+     "expr": "smile"
+    },
+    "ARJUN": {
+     "gaze": "DAD",
+     "facing": 49.7
+    }
+   },
+   "tag": "reveal",
+   "shots": [
+    {
+     "auto": {
+      "subject": "DAD",
+      "size": "medium",
+      "move": "truck"
+     }
+    }
+   ],
+   "line": {
+    "speaker": "DAD",
+    "text": "I drew that map. For you."
+   },
+   "min_dur": 1.6,
+   "addressee": "ARJUN"
+  },
+  {
+   "id": "S3_04",
+   "scene": "S3",
+   "performance": {
+    "ARJUN": {
+     "actions": [
+      {
+       "clip": "celebrate",
+       "at": 0.15
+      }
+     ],
+     "expr": "excited",
+     "facing": 14.9
+    }
+   },
+   "tag": "payoff",
+   "shots": [
+    {
+     "auto": {
+      "subject": "ARJUN",
+      "size": "full",
+      "angle": "low",
+      "move": "spin"
+     }
+    }
+   ],
+   "line": {
+    "speaker": "ARJUN",
+    "text": "Best dad ever!"
+   },
+   "min_dur": 2.0,
+   "addressee": null
+  }
+ ],
+ "lead_in": 0.1,
+ "tail": 0.4,
+ "sound": {},
+ "metadata": {
+  "hashtags": [
+   "roblox",
+   "robloxanimation",
+   "robloxstory",
+   "dad",
+   "treasure"
+  ]
+ },
+ "story_file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\stories\\spec_benchmark.story.json",
+ "story": {
+  "logline": "A boy finds a treasure map he thinks Grandpa drew; at the spot, Dad admits he drew it to get him outside.",
+  "hook_question": "Who drew the treasure map?",
+  "twist": {
+   "mechanism": "identity reinterpretation",
+   "assumption": "Grandpa drew the map long ago.",
+   "truth": "Dad drew it last week so his son would go outside and play."
+  },
+  "thumbnail_text": "A REAL TREASURE MAP?"
+ }
+}

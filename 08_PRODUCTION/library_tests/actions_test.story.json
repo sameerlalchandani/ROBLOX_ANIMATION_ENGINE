@@ -1,0 +1,183 @@
+{
+ "id": "TEST_ACTIONS",
+ "title": "Action states test",
+ "slug": "actions-test",
+ "_doc": "15 Dec library test: every new action state (turn, stop, pick up, put down, open/close a door, door entrance and exit) plus traffic, wind and the auto foley. Not a story: no craft gate, never posted.",
+ "cast": {
+  "KABIR": {
+   "arch": "BOY"
+  },
+  "MOM": {
+   "arch": "MOM"
+  }
+ },
+ "scenes": [
+  {
+   "id": "S1",
+   "set": "bedroom_night",
+   "place": {
+    "KABIR": "bed_side",
+    "MOM": "door"
+   },
+   "props": [
+    {
+     "prop": "notebook",
+     "name": "homework",
+     "args": [
+      {
+       "color": "#d84a3a"
+      }
+     ],
+     "on": [
+      0.15,
+      0.35
+     ],
+     "rx": -90,
+     "ry": 12
+    }
+   ],
+   "beats": [
+    {
+     "moment": "establish",
+     "who": [
+      "KABIR"
+     ],
+     "narration": "Kabir, up late again."
+    },
+    {
+     "moment": "pick_up",
+     "who": [
+      "KABIR"
+     ],
+     "prop": "homework",
+     "low": true
+    },
+    {
+     "moment": "enter",
+     "who": [
+      "MOM"
+     ],
+     "to": "center",
+     "door": true,
+     "light": "on",
+     "light_at": 0.1
+    },
+    {
+     "moment": "turn",
+     "who": [
+      "KABIR",
+      "MOM"
+     ]
+    },
+    {
+     "moment": "scold",
+     "who": [
+      "MOM",
+      "KABIR"
+     ],
+     "line": "Bed. Now."
+    },
+    {
+     "moment": "put_down",
+     "who": [
+      "KABIR"
+     ],
+     "prop": "homework",
+     "low": true
+    },
+    {
+     "moment": "leave",
+     "who": [
+      "MOM"
+     ],
+     "to": "door",
+     "door": true,
+     "light": "off"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "set": "city_street_day",
+   "place": {
+    "KABIR": "left",
+    "MOM": "right"
+   },
+   "beats": [
+    {
+     "moment": "establish",
+     "who": [
+      "KABIR"
+     ],
+     "narration": "Next morning."
+    },
+    {
+     "moment": "stop",
+     "who": [
+      "KABIR",
+      "MOM"
+     ],
+     "to": [
+      2.2,
+      0,
+      1.2
+     ],
+     "halt": 0.6
+    },
+    {
+     "moment": "say",
+     "who": [
+      "MOM",
+      "KABIR"
+     ],
+     "line": "Wait for the light."
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "set": "bedroom_day",
+   "place": {
+    "KABIR": "door",
+    "MOM": "bed_side"
+   },
+   "beats": [
+    {
+     "moment": "open_door",
+     "who": [
+      "KABIR"
+     ]
+    },
+    {
+     "moment": "close_door",
+     "who": [
+      "KABIR"
+     ]
+    },
+    {
+     "moment": "turn",
+     "who": [
+      "KABIR",
+      "MOM"
+     ]
+    },
+    {
+     "moment": "say",
+     "who": [
+      "MOM",
+      "KABIR"
+     ],
+     "line": "Go on, then."
+    },
+    {
+     "moment": "leave",
+     "who": [
+      "KABIR"
+     ],
+     "to": "door",
+     "door": true
+    }
+   ]
+  }
+ ]
+}

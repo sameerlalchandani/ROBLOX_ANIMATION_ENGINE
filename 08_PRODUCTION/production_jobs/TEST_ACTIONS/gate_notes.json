@@ -1,0 +1,26 @@
+{
+ "S1": {
+  "camera": [
+   "WIDER shot 5 [8.319-9.629] medium->wide on MOM read 0.72  (2s)",
+   "WIDER shot 7 [10.938-12.838] full->wide on KABIR read 0.58  (2s)",
+   "WIDER shot 8 [12.838-15.648] full->wide on KABIR read 0.59  (3s)"
+  ],
+  "gate": [],
+  "motion": []
+ },
+ "S2": {
+  "camera": [],
+  "gate": [],
+  "motion": []
+ },
+ "S3": {
+  "camera": [
+   "WIDER shot 0 [0-1.9] full->medium on MOM read 0.99  (1s)",
+   "WIDER shot 1 [1.9-3.4] full->medium on MOM read 0.84  (2s)",
+   "WIDER shot 3 [4.6-6.979] medium->wide on MOM read 0.82  (2s)",
+   "WIDER shot 4 [6.979-9.079] full->wide on MOM read 0.83  (2s)"
+  ],
+  "gate": [],
+  "motion": []
+ }
+}

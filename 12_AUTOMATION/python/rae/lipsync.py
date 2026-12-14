@@ -91,7 +91,7 @@ def stress_words(words: list[dict], emphasis: list[str] | None = None) -> list[d
     out = []
     for wd in words:
         w = wd["w"].lower().strip(".,!?\"'")
-        out.append({**wd, "stress": w in emph or len(w) >= 6})
+        out.append({**wd, "stress": w in emph or len(w) >= 6 or wd["w"].rstrip("\"'").endswith(("!", "?"))})  # the word that carries ! or ? lands the line
     return out
 
 

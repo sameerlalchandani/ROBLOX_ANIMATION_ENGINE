@@ -1,0 +1,130 @@
+{
+ "hook_question": "Why did Arjun have Riya's lunchbox?",
+ "logline": "Riya confronts Arjun and opens the lunchbox: it is full. He has been packing her lunch.",
+ "thumbnail_text": "IT WAS FULL?!",
+ "scenes": [
+  {
+   "id": "S1",
+   "set": "classroom_day",
+   "place": {
+    "RIYA": "aisle",
+    "ARJUN": "seat_back_left"
+   },
+   "beats": [
+    {
+     "tag": "recap",
+     "moment": "look",
+     "who": [
+      "RIYA"
+     ],
+     "narration": "Her lunchbox was in Arjun's bag.",
+     "overlays": [
+      {
+       "type": "label",
+       "text": "PART 2",
+       "x": 0.5,
+       "y": 0.12,
+       "size": 0.045,
+       "at": 0.1,
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "tag": "hook",
+     "moment": "argue",
+     "who": [
+      "RIYA",
+      "ARJUN"
+     ],
+     "line": "You thief! Give it back!"
+    },
+    {
+     "tag": "complication",
+     "moment": "sad",
+     "who": [
+      "ARJUN",
+      "RIYA"
+     ],
+     "line": "It's not what you think."
+    },
+    {
+     "moment": "ask",
+     "who": [
+      "RIYA",
+      "ARJUN"
+     ],
+     "line": "Then what is it? Explain."
+    },
+    {
+     "tag": "clue",
+     "moment": "give",
+     "who": [
+      "ARJUN",
+      "RIYA"
+     ],
+     "item": "lunchbox",
+     "line": "Just open it."
+    },
+    {
+     "tag": "reveal",
+     "moment": "say",
+     "who": [
+      "RIYA",
+      "ARJUN"
+     ],
+     "line": "It's full? You made me lunch?",
+     "expr": "surprised"
+    },
+    {
+     "tag": "payoff",
+     "moment": "talk",
+     "who": [
+      "ARJUN",
+      "RIYA"
+     ],
+     "line": "You never eat. I noticed."
+    },
+    {
+     "tag": "payoff",
+     "moment": "hug",
+     "who": [
+      "RIYA",
+      "ARJUN"
+     ]
+    },
+    {
+     "tag": "sting",
+     "moment": "laugh",
+     "who": [
+      "RIYA",
+      "ARJUN"
+     ],
+     "line": "Your cooking is terrible!"
+    }
+   ]
+  }
+ ],
+ "id": "SERIES_LUNCH_P2",
+ "title": "The Lunchbox Thief (Part 2/2)",
+ "slug": "lunchbox-thief-part-2",
+ "series": {
+  "id": "SERIES_LUNCH",
+  "part": 2,
+  "of": 2
+ },
+ "cast": {
+  "RIYA": {
+   "arch": "GIRL"
+  },
+  "ARJUN": {
+   "arch": "BOY",
+   "top": "#3a9a5a"
+  }
+ },
+ "twist": {
+  "mechanism": "misunderstood sacrifice",
+  "assumption": "Arjun is stealing Riya's lunch.",
+  "truth": "Arjun takes her empty lunchbox every morning and fills it, because he noticed she never has food."
+ }
+}

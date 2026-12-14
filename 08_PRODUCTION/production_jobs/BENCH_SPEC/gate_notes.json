@@ -1,0 +1,22 @@
+{
+ "S1": {
+  "camera": [
+   "WIDER shot 2 [5.708-7.817] medium->wide on ARJUN read 0.7  (1s)"
+  ],
+  "gate": [],
+  "motion": []
+ },
+ "S2": {
+  "camera": [],
+  "gate": [],
+  "motion": []
+ },
+ "S3": {
+  "camera": [],
+  "gate": [
+   "BLOCK shot 3 [9.209-11.209] ARJUN frame 39% blocked at 9.41s (wall, trunk or bystander in front of the subject); close on people but no readable face (back of head, turned away or hidden); ARJUN face hidden at 9.51s; ARJUN face hidden at 10.21s",
+   "look shot 3: open luma 112.1 sat 59.2 warm -5.9 clipped 0 crushed 0.003 luma 161.9 faces {} BLOCK frame 39% blocked at 9.41s (wall, trunk or bystander in front of the subject); close on people but no readable face (back of head, turned away or hidden); ARJUN face hidden at 9.51s; ARJUN face hidden at 10.21s"
+  ],
+  "motion": []
+ }
+}

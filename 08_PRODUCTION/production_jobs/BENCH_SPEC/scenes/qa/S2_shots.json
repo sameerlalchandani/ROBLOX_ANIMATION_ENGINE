@@ -1,0 +1,58 @@
+[
+ {
+  "shot": 0,
+  "t": [
+   0,
+   3.389
+  ],
+  "intent": "",
+  "subjects": [
+   "ARJUN"
+  ],
+  "block": false,
+  "clutter": 0,
+  "notes": [],
+  "samples": [
+   {
+    "t": 0.51,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.147,
+      "ang": 11,
+      "hidden": 0,
+      "nx": -0.001,
+      "ny": 0.315
+     }
+    ]
+   },
+   {
+    "t": 1.69,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.149,
+      "ang": 5,
+      "hidden": 0,
+      "nx": 0.001,
+      "ny": 0.321
+     }
+    ]
+   },
+   {
+    "t": 2.88,
+    "vis": [
+     {
+      "id": "ARJUN",
+      "frac": 0.147,
+      "ang": 11,
+      "hidden": 0,
+      "nx": 0.001,
+      "ny": 0.316
+     }
+    ]
+   }
+  ],
+  "suggest": null
+ }
+]

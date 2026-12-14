@@ -1,0 +1,998 @@
+{
+ "id": "BENCH_SPEC",
+ "total_duration": 22.815,
+ "fps": 30,
+ "scenes": [
+  {
+   "scene": "S1",
+   "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\scenes\\S1.json",
+   "start": 0.0,
+   "end": 7.817,
+   "duration": 7.817
+  },
+  {
+   "scene": "S2",
+   "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\scenes\\S2.json",
+   "start": 7.817,
+   "end": 11.206,
+   "duration": 3.389
+  },
+  {
+   "scene": "S3",
+   "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\scenes\\S3.json",
+   "start": 11.206,
+   "end": 22.815,
+   "duration": 11.609
+  }
+ ],
+ "beats": [
+  {
+   "id": "S1_01",
+   "scene": "S1",
+   "start": 0.1,
+   "speaker": "DAD",
+   "text": "Why is your light still on?",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\audio\\S1_01_DAD.wav",
+   "audio_dur": 2.239,
+   "words": [
+    {
+     "w": "Why",
+     "s": 0.0,
+     "e": 0.3,
+     "stress": false
+    },
+    {
+     "w": "is",
+     "s": 0.3,
+     "e": 0.46,
+     "stress": false
+    },
+    {
+     "w": "your",
+     "s": 0.46,
+     "e": 0.62,
+     "stress": false
+    },
+    {
+     "w": "light",
+     "s": 0.62,
+     "e": 0.84,
+     "stress": false
+    },
+    {
+     "w": "still",
+     "s": 0.84,
+     "e": 1.1,
+     "stress": false
+    },
+    {
+     "w": "on?",
+     "s": 1.1,
+     "e": 1.4,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "U"
+    },
+    {
+     "t": 0.15,
+     "v": "I"
+    },
+    {
+     "t": 0.3,
+     "v": "I"
+    },
+    {
+     "t": 0.38,
+     "v": "S"
+    },
+    {
+     "t": 0.46,
+     "v": "A"
+    },
+    {
+     "t": 0.57,
+     "v": "U"
+    },
+    {
+     "t": 0.625,
+     "v": "A"
+    },
+    {
+     "t": 0.73,
+     "v": "I"
+    },
+    {
+     "t": 0.785,
+     "v": "L"
+    },
+    {
+     "t": 0.905,
+     "v": "L"
+    },
+    {
+     "t": 0.97,
+     "v": "I"
+    },
+    {
+     "t": 1.035,
+     "v": "L"
+    },
+    {
+     "t": 1.1,
+     "v": "O"
+    },
+    {
+     "t": 1.25,
+     "v": "L"
+    },
+    {
+     "t": 1.42,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 2.609,
+   "cuts": [
+    0.1
+   ]
+  },
+  {
+   "id": "S1_02",
+   "scene": "S1",
+   "start": 2.609,
+   "speaker": "NARRATOR",
+   "text": "A map, in Grandpa's handwriting.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\audio\\S1_02_NARRATOR.wav",
+   "audio_dur": 2.829,
+   "words": [
+    {
+     "w": "A",
+     "s": 0.0,
+     "e": 0.18,
+     "stress": false
+    },
+    {
+     "w": "map,",
+     "s": 0.18,
+     "e": 0.42,
+     "stress": false
+    },
+    {
+     "w": "in",
+     "s": 0.84,
+     "e": 0.98,
+     "stress": false
+    },
+    {
+     "w": "Grandpa's",
+     "s": 0.98,
+     "e": 1.5,
+     "stress": true
+    },
+    {
+     "w": "handwriting.",
+     "s": 1.5,
+     "e": 1.92,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "A"
+    },
+    {
+     "t": 0.18,
+     "v": "M"
+    },
+    {
+     "t": 0.26,
+     "v": "A"
+    },
+    {
+     "t": 0.34,
+     "v": "M"
+    },
+    {
+     "t": 0.44,
+     "v": "rest"
+    },
+    {
+     "t": 0.84,
+     "v": "I"
+    },
+    {
+     "t": 0.91,
+     "v": "L"
+    },
+    {
+     "t": 0.98,
+     "v": "E"
+    },
+    {
+     "t": 1.054,
+     "v": "O"
+    },
+    {
+     "t": 1.129,
+     "v": "A"
+    },
+    {
+     "t": 1.203,
+     "v": "L"
+    },
+    {
+     "t": 1.277,
+     "v": "M"
+    },
+    {
+     "t": 1.351,
+     "v": "A"
+    },
+    {
+     "t": 1.426,
+     "v": "S"
+    },
+    {
+     "t": 1.5,
+     "v": "A"
+    },
+    {
+     "t": 1.61,
+     "v": "O"
+    },
+    {
+     "t": 1.72,
+     "v": "I"
+    },
+    {
+     "t": 1.83,
+     "v": "E"
+    },
+    {
+     "t": 1.96,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 5.708,
+   "cuts": [
+    2.609
+   ]
+  },
+  {
+   "id": "S1_03",
+   "scene": "S1",
+   "start": 5.708,
+   "speaker": "ARJUN",
+   "text": "It says the treasure is real!",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\audio\\S1_03_ARJUN.wav",
+   "audio_dur": 1.839,
+   "words": [
+    {
+     "w": "It",
+     "s": 0.0,
+     "e": 0.18,
+     "stress": false
+    },
+    {
+     "w": "says",
+     "s": 0.18,
+     "e": 0.34,
+     "stress": false
+    },
+    {
+     "w": "the",
+     "s": 0.34,
+     "e": 0.5,
+     "stress": false
+    },
+    {
+     "w": "treasure",
+     "s": 0.5,
+     "e": 0.72,
+     "stress": true
+    },
+    {
+     "w": "is",
+     "s": 0.72,
+     "e": 0.9,
+     "stress": false
+    },
+    {
+     "w": "real!",
+     "s": 0.9,
+     "e": 1.14,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "I"
+    },
+    {
+     "t": 0.09,
+     "v": "L"
+    },
+    {
+     "t": 0.18,
+     "v": "E"
+    },
+    {
+     "t": 0.29,
+     "v": "S"
+    },
+    {
+     "t": 0.42,
+     "v": "E"
+    },
+    {
+     "t": 0.5,
+     "v": "L"
+    },
+    {
+     "t": 0.555,
+     "v": "O"
+    },
+    {
+     "t": 0.665,
+     "v": "U"
+    },
+    {
+     "t": 0.775,
+     "v": "O"
+    },
+    {
+     "t": 0.9,
+     "v": "O"
+    },
+    {
+     "t": 0.98,
+     "v": "I"
+    },
+    {
+     "t": 1.06,
+     "v": "L"
+    },
+    {
+     "t": 1.16,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 7.817,
+   "cuts": [
+    5.708
+   ]
+  },
+  {
+   "id": "S2_01",
+   "scene": "S2",
+   "start": 7.817,
+   "speaker": "NARRATOR",
+   "text": "At school, he couldn't stop thinking about it.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\audio\\S2_01_NARRATOR.wav",
+   "audio_dur": 3.119,
+   "words": [
+    {
+     "w": "At",
+     "s": 0.0,
+     "e": 0.22,
+     "stress": false
+    },
+    {
+     "w": "school,",
+     "s": 0.22,
+     "e": 0.52,
+     "stress": true
+    },
+    {
+     "w": "he",
+     "s": 0.98,
+     "e": 1.12,
+     "stress": false
+    },
+    {
+     "w": "couldn't",
+     "s": 1.12,
+     "e": 1.44,
+     "stress": true
+    },
+    {
+     "w": "stop",
+     "s": 1.44,
+     "e": 1.62,
+     "stress": false
+    },
+    {
+     "w": "thinking",
+     "s": 1.62,
+     "e": 1.92,
+     "stress": true
+    },
+    {
+     "w": "about",
+     "s": 1.92,
+     "e": 2.18,
+     "stress": false
+    },
+    {
+     "w": "it.",
+     "s": 2.18,
+     "e": 2.4,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "A"
+    },
+    {
+     "t": 0.11,
+     "v": "L"
+    },
+    {
+     "t": 0.22,
+     "v": "S"
+    },
+    {
+     "t": 0.32,
+     "v": "U"
+    },
+    {
+     "t": 0.42,
+     "v": "L"
+    },
+    {
+     "t": 0.54,
+     "v": "rest"
+    },
+    {
+     "t": 0.98,
+     "v": "E"
+    },
+    {
+     "t": 1.12,
+     "v": "S"
+    },
+    {
+     "t": 1.2,
+     "v": "A"
+    },
+    {
+     "t": 1.28,
+     "v": "U"
+    },
+    {
+     "t": 1.36,
+     "v": "L"
+    },
+    {
+     "t": 1.44,
+     "v": "S"
+    },
+    {
+     "t": 1.495,
+     "v": "O"
+    },
+    {
+     "t": 1.605,
+     "v": "L"
+    },
+    {
+     "t": 1.675,
+     "v": "I"
+    },
+    {
+     "t": 1.785,
+     "v": "E"
+    },
+    {
+     "t": 1.84,
+     "v": "E"
+    },
+    {
+     "t": 1.92,
+     "v": "A"
+    },
+    {
+     "t": 1.975,
+     "v": "A"
+    },
+    {
+     "t": 2.085,
+     "v": "U"
+    },
+    {
+     "t": 2.14,
+     "v": "I"
+    },
+    {
+     "t": 2.29,
+     "v": "L"
+    },
+    {
+     "t": 2.42,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 11.206,
+   "cuts": [
+    7.817
+   ]
+  },
+  {
+   "id": "S3_01",
+   "scene": "S3",
+   "start": 11.206,
+   "speaker": "NARRATOR",
+   "text": "After school, he found the spot.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\audio\\S3_01_NARRATOR.wav",
+   "audio_dur": 2.741,
+   "words": [
+    {
+     "w": "After",
+     "s": 0.0,
+     "e": 0.34,
+     "stress": false
+    },
+    {
+     "w": "school,",
+     "s": 0.34,
+     "e": 0.68,
+     "stress": true
+    },
+    {
+     "w": "he",
+     "s": 1.16,
+     "e": 1.3,
+     "stress": false
+    },
+    {
+     "w": "found",
+     "s": 1.3,
+     "e": 1.54,
+     "stress": false
+    },
+    {
+     "w": "the",
+     "s": 1.54,
+     "e": 1.68,
+     "stress": false
+    },
+    {
+     "w": "spot.",
+     "s": 1.68,
+     "e": 1.96,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "A"
+    },
+    {
+     "t": 0.068,
+     "v": "F"
+    },
+    {
+     "t": 0.136,
+     "v": "L"
+    },
+    {
+     "t": 0.204,
+     "v": "E"
+    },
+    {
+     "t": 0.272,
+     "v": "O"
+    },
+    {
+     "t": 0.34,
+     "v": "S"
+    },
+    {
+     "t": 0.453,
+     "v": "U"
+    },
+    {
+     "t": 0.567,
+     "v": "L"
+    },
+    {
+     "t": 0.7,
+     "v": "rest"
+    },
+    {
+     "t": 1.16,
+     "v": "E"
+    },
+    {
+     "t": 1.3,
+     "v": "F"
+    },
+    {
+     "t": 1.36,
+     "v": "A"
+    },
+    {
+     "t": 1.42,
+     "v": "U"
+    },
+    {
+     "t": 1.48,
+     "v": "L"
+    },
+    {
+     "t": 1.54,
+     "v": "L"
+    },
+    {
+     "t": 1.61,
+     "v": "E"
+    },
+    {
+     "t": 1.68,
+     "v": "S"
+    },
+    {
+     "t": 1.75,
+     "v": "M"
+    },
+    {
+     "t": 1.82,
+     "v": "O"
+    },
+    {
+     "t": 1.89,
+     "v": "L"
+    },
+    {
+     "t": 1.98,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 14.217,
+   "cuts": [
+    11.206
+   ]
+  },
+  {
+   "id": "S3_02",
+   "scene": "S3",
+   "start": 14.217,
+   "speaker": "ARJUN",
+   "text": "Dad? What are you doing here?",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\audio\\S3_02_ARJUN.wav",
+   "audio_dur": 2.549,
+   "words": [
+    {
+     "w": "Dad?",
+     "s": 0.0,
+     "e": 0.3,
+     "stress": true
+    },
+    {
+     "w": "What",
+     "s": 0.98,
+     "e": 1.16,
+     "stress": false
+    },
+    {
+     "w": "are",
+     "s": 1.16,
+     "e": 1.28,
+     "stress": false
+    },
+    {
+     "w": "you",
+     "s": 1.28,
+     "e": 1.42,
+     "stress": false
+    },
+    {
+     "w": "doing",
+     "s": 1.42,
+     "e": 1.62,
+     "stress": false
+    },
+    {
+     "w": "here?",
+     "s": 1.62,
+     "e": 1.88,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "L"
+    },
+    {
+     "t": 0.1,
+     "v": "A"
+    },
+    {
+     "t": 0.2,
+     "v": "L"
+    },
+    {
+     "t": 0.32,
+     "v": "rest"
+    },
+    {
+     "t": 0.98,
+     "v": "U"
+    },
+    {
+     "t": 1.04,
+     "v": "A"
+    },
+    {
+     "t": 1.1,
+     "v": "L"
+    },
+    {
+     "t": 1.16,
+     "v": "A"
+    },
+    {
+     "t": 1.215,
+     "v": "O"
+    },
+    {
+     "t": 1.28,
+     "v": "A"
+    },
+    {
+     "t": 1.39,
+     "v": "U"
+    },
+    {
+     "t": 1.475,
+     "v": "O"
+    },
+    {
+     "t": 1.585,
+     "v": "E"
+    },
+    {
+     "t": 1.707,
+     "v": "O"
+    },
+    {
+     "t": 1.793,
+     "v": "E"
+    },
+    {
+     "t": 1.9,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 17.036,
+   "cuts": [
+    14.217
+   ]
+  },
+  {
+   "id": "S3_03",
+   "scene": "S3",
+   "start": 17.036,
+   "speaker": "DAD",
+   "text": "I drew that map. For you.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\audio\\S3_03_DAD.wav",
+   "audio_dur": 3.109,
+   "words": [
+    {
+     "w": "I",
+     "s": 0.0,
+     "e": 0.22,
+     "stress": false
+    },
+    {
+     "w": "drew",
+     "s": 0.22,
+     "e": 0.4,
+     "stress": false
+    },
+    {
+     "w": "that",
+     "s": 0.4,
+     "e": 0.64,
+     "stress": false
+    },
+    {
+     "w": "map.",
+     "s": 0.64,
+     "e": 1.04,
+     "stress": false
+    },
+    {
+     "w": "For",
+     "s": 1.86,
+     "e": 2.06,
+     "stress": false
+    },
+    {
+     "w": "you.",
+     "s": 2.06,
+     "e": 2.3,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "I"
+    },
+    {
+     "t": 0.22,
+     "v": "L"
+    },
+    {
+     "t": 0.275,
+     "v": "O"
+    },
+    {
+     "t": 0.385,
+     "v": "U"
+    },
+    {
+     "t": 0.48,
+     "v": "A"
+    },
+    {
+     "t": 0.56,
+     "v": "L"
+    },
+    {
+     "t": 0.64,
+     "v": "M"
+    },
+    {
+     "t": 0.773,
+     "v": "A"
+    },
+    {
+     "t": 0.907,
+     "v": "M"
+    },
+    {
+     "t": 1.06,
+     "v": "rest"
+    },
+    {
+     "t": 1.86,
+     "v": "F"
+    },
+    {
+     "t": 1.96,
+     "v": "O"
+    },
+    {
+     "t": 2.06,
+     "v": "I"
+    },
+    {
+     "t": 2.14,
+     "v": "A"
+    },
+    {
+     "t": 2.22,
+     "v": "U"
+    },
+    {
+     "t": 2.32,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 20.415,
+   "cuts": [
+    17.036
+   ]
+  },
+  {
+   "id": "S3_04",
+   "scene": "S3",
+   "start": 20.415,
+   "speaker": "ARJUN",
+   "text": "Best dad ever!",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\BENCH_SPEC\\audio\\S3_04_ARJUN.wav",
+   "audio_dur": 1.399,
+   "words": [
+    {
+     "w": "Best",
+     "s": 0.0,
+     "e": 0.24,
+     "stress": false
+    },
+    {
+     "w": "dad",
+     "s": 0.24,
+     "e": 0.48,
+     "stress": false
+    },
+    {
+     "w": "ever!",
+     "s": 0.48,
+     "e": 0.74,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "M"
+    },
+    {
+     "t": 0.06,
+     "v": "E"
+    },
+    {
+     "t": 0.12,
+     "v": "S"
+    },
+    {
+     "t": 0.18,
+     "v": "L"
+    },
+    {
+     "t": 0.24,
+     "v": "L"
+    },
+    {
+     "t": 0.32,
+     "v": "A"
+    },
+    {
+     "t": 0.4,
+     "v": "L"
+    },
+    {
+     "t": 0.48,
+     "v": "E"
+    },
+    {
+     "t": 0.545,
+     "v": "F"
+    },
+    {
+     "t": 0.61,
+     "v": "E"
+    },
+    {
+     "t": 0.675,
+     "v": "O"
+    },
+    {
+     "t": 0.76,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 22.415,
+   "cuts": [
+    20.415
+   ]
+  }
+ ]
+}

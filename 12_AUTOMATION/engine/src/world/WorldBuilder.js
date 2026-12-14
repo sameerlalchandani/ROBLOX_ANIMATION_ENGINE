@@ -7,6 +7,7 @@ import { porchSet } from "./porch.js";
 import { PLACE_TEMPLATES } from "./places.js";
 import { mat, asphaltTex, grassTex, floorPlankTex, wallpaperTex } from "../core/materials.js";
 import { rng, ease as EASE, clamp, getEase } from "../core/util.js";
+const WIND_SWAY = { palmTree: 3.0, tree: 1.6, voxelTree: 1.4, autumnTree: 1.6, banyanTree: 0.8, beachUmbrella: 1.2 };  // lean in degrees at strength 1
 // small canvas textures for the kitchen template
 const _kt = {};
 function tileTex(c) { if (_kt["t" + c]) return _kt["t" + c]; const cv = document.createElement("canvas"); cv.width = cv.height = 256; const g = cv.getContext("2d");
@@ -91,8 +92,23 @@ export class World {
       if (obj.userData.tick) (this.tickers ||= []).push(obj);  // props that animate themselves (flames, laundry in wind, a potter's wheel)
       obj.traverse((m) => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } if (m.userData.flashGlow != null) (this.flashGlows ||= []).push(m); });
       obj.userData.extra = ex; this.extraList.push({ obj, ex }); if (ex.name) this.extraObjs[ex.name] = obj;
+      if (ex.name && obj.userData.set && !ex.hold) (this.animated ||= {})[ex.name] = obj;  // a named working prop (a room door) takes spec.tracks "<name>.open" (15 Dec)
       if (!ex.hold) this.group.add(obj);
       if (ex.name && !ex.hold && !ex.tether) { this.anchors[ex.name] = { p: [p.x, p.y, p.z], ry: 0 }; if (obj.userData.height) this.anchors[`${ex.name}_top`] = { p: [p.x, p.y + obj.userData.height, p.z], ry: 0 }; }
+    }
+    // ex.drop (14 Dec): set the prop down on whatever is under it (a notebook on the desk, a cup on the counter). A ray
+    // from ex.dropFrom (default 1.9 m: under any ceiling or fan, over any table) straight down; lands on the first surface.
+    const drops = this.extraList.filter((d) => d.ex.drop && !d.ex.hold);
+    if (drops.length) {
+      this.group.updateMatrixWorld(true); const rc = new THREE.Raycaster();
+      for (const { obj, ex } of drops) {
+        const wp = obj.getWorldPosition(new THREE.Vector3()); rc.set(new THREE.Vector3(wp.x, ex.dropFrom ?? 1.9, wp.z), new THREE.Vector3(0, -1, 0)); rc.far = 3;
+        const hit = rc.intersectObjects(this.group.children.filter((c) => c !== obj), true).find((h) => h.object.isMesh && h.object.visible);
+        if (!hit) continue;
+        const lift = wp.y - new THREE.Box3().setFromObject(obj).min.y;  // its own underside rests on the surface (any rotation)
+        obj.position.y = this.group.worldToLocal(hit.point.clone()).y + lift + 0.002;
+        if (ex.name && this.anchors[ex.name]) this.anchors[ex.name].p[1] = obj.position.y;
+      }
     }
   }
   stepMover(m, t) {
@@ -148,6 +164,7 @@ export class World {
     const m = e.obj.children[0]; m.geometry.dispose(); m.geometry = P.hoseGeometry(pts, e.ex.args?.[0] || {});
   }
   update(t, camera, shot) {
+    if (this.roomLight) this.roomLight.set(t, this.spec.roomLightCues || []);
     for (const e of this.timedExtras || []) e.obj.visible = t >= e.when[0] && t < e.when[1];
     for (const m of this.movers || []) this.stepMover(m, t);
     for (const e of this.tethers || []) this.stepTether(e);
@@ -163,6 +180,17 @@ export class World {
       o.rotation.set(a.base.r.x + L("rx", 0) * D, a.base.r.y + L("ry", 0) * D, a.base.r.z + L("rz", 0) * D);
       o.position.set(a.base.p.x + L("x", 0), a.base.p.y + L("y", 0), a.base.p.z + L("z", 0));
       if (a.scaled ??= ks.some((k) => k.s != null)) o.scale.setScalar(a.base.s * L("s", 1));  // key "s" = size multiplier (REF_022: the padlock is drawn bigger in its close-up than in the wide)
+    }
+    // spec.wind {dir (deg, the way it blows, 0 = +Z), strength (1 = a breeze), rate}: every tree, palm and umbrella leans the
+    // same way and sways on one slow gust cycle, so the wind reads as one wind (15 Dec, spec 10.4)
+    if (this.spec.wind) {
+      const wd = this.spec.wind, d = (wd.dir ?? 60) * Math.PI / 180, ax = new THREE.Vector3(Math.cos(d), 0, -Math.sin(d));
+      this.swayers ||= (() => { const out = []; this.group.traverse((o) => { const k = WIND_SWAY[o.name]; if (k && !out.some((q) => q.o === o.parent)) out.push({ o, k, q0: o.quaternion.clone(), ph: (o.position.x * 0.37 + o.position.z * 0.21) }); }); return out; })();
+      const q = new THREE.Quaternion();
+      for (const s of this.swayers) {
+        const gust = 0.6 + 0.4 * Math.sin(t * Math.PI * 2 * (wd.rate ?? 0.18) - s.ph * 0.15), flutter = Math.sin(t * 5.3 + s.ph) * 0.12;
+        q.setFromAxisAngle(ax, (wd.strength ?? 1) * s.k * (gust + flutter) * Math.PI / 180); s.o.quaternion.copy(q).multiply(s.q0);
+      }
     }
     if (this.stars) { this.stars.position.copy(camera.position); this.stars.scale.setScalar(900); }
     if (this.rain) this.rain.step(t, camera);
@@ -223,6 +251,27 @@ export class World {
 }
 
 const at = (o, x, y, z) => { o.position.set(x, y, z); return o; };
+// switchable room light (14 Dec): s.roomLight = {at:[x,y,z], color, intensity, distance, on:false (state at t=0)}.
+// A warm ceiling fixture (a glowing disc) plus a shadowless point light that fills the room; world.roomLightCues =
+// [[t, true|false], ...] switch it (the compiler writes these from story beats with "light": "on"/"off"). Real switches are
+// near instant: 0.06 s on, 0.12 s off, so the brightness change reads as a motivated event, not a fade.
+function roomLight(W, s, RH) {
+  const r = s.roomLight; if (!r) return;
+  const at = r.at || [0, RH - 0.02, 0];
+  const glowMat = new THREE.MeshStandardMaterial({ color: "#fff6e8", emissive: r.color || "#ffe2b8", emissiveIntensity: 0, roughness: 0.6 });
+  const disc = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.25, 0.05, 28), glowMat); disc.position.set(at[0], RH - 0.03, at[2]); W.add(disc);
+  const l = new THREE.PointLight(r.color || "#ffe2b8", 0, r.distance ?? 9, 1.2); l.position.set(at[0], at[1] - 0.25, at[2]); W.add(l);
+  const I = r.intensity ?? 6;
+  W.roomLight = { set(t, cues) {
+    let on = !!r.on, was = !!r.on, tc = -1e9;
+    for (const [ct, v] of cues) if (t >= ct) { was = on; on = v; tc = ct; }
+    const k = Math.min(1, Math.max(0, (t - tc) / (on ? 0.06 : 0.12)));
+    const f = on === was ? (on ? 1 : 0) : (on ? k : 1 - k);
+    l.intensity = I * f; glowMat.emissiveIntensity = 1.6 * f;
+  } };
+  W.roomLight.set(0, []);
+}
+
 const TEMPLATES = {
   // Front porch at night (REF_022 shots 4-9): lap siding, working front door, lit hallway. Door face = plane z 0.
   porch(W, s) {
@@ -592,6 +641,7 @@ const TEMPLATES = {
     for (const x of [cx - RW / 2 - 0.1, cx + RW / 2 + 0.1]) W.add(at(M(rb(0.2, RH, RD), wallMat), x, RH / 2, bz + RD / 2));
     const ceil = M(new THREE.PlaneGeometry(RW, RD), mat(s.ceiling || "#2e3448", "paint")); ceil.rotation.x = Math.PI / 2; ceil.position.set(cx, RH, bz + RD / 2); W.add(ceil);
     if (s.lamp) { const l = new THREE.PointLight(s.lamp.color || "#ffc890", s.lamp.intensity ?? 3, s.lamp.distance ?? 5, 1.6); l.position.set(...s.lamp.at); W.add(l); }
+    roomLight(W, s, RH);
     W.interior = true; W.bounds = { center: new THREE.Vector3(cx, 1.2, bz + 3), radius: 6 };
     W.room = { x0: cx - RW / 2, x1: cx + RW / 2, z0: bz, z1: bz + RD, h: RH };  // cameras stay inside (autoframe, shot gate)
   },

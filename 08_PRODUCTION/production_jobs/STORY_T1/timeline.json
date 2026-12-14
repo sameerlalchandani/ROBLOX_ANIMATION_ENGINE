@@ -1,21 +1,28 @@
 {
  "id": "STORY_T1",
- "total_duration": 29.465,
+ "total_duration": 48.13,
  "fps": 30,
  "scenes": [
   {
    "scene": "S1",
    "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\S1.json",
    "start": 0.0,
-   "end": 14.275,
-   "duration": 14.275
+   "end": 7.783,
+   "duration": 7.783
   },
   {
    "scene": "S2",
    "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\S2.json",
-   "start": 14.275,
-   "end": 29.465,
-   "duration": 15.19
+   "start": 7.783,
+   "end": 28.276,
+   "duration": 20.493
+  },
+  {
+   "scene": "S3",
+   "file": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\scenes\\S3.json",
+   "start": 28.276,
+   "end": 48.13,
+   "duration": 19.854
   }
  ],
  "beats": [
@@ -23,141 +30,131 @@
    "id": "S1_01",
    "scene": "S1",
    "start": 0.1,
-   "speaker": "NARRATOR",
-   "text": "Kabir finished his homework at midnight.",
-   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_01_NARRATOR.wav",
-   "audio_dur": 2.539,
+   "speaker": "MRS_ROY",
+   "text": "Homework, Kabir. Where is it?",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_01_MRS_ROY.wav",
+   "audio_dur": 3.739,
    "words": [
     {
-     "w": "Kabir",
+     "w": "Homework,",
      "s": 0.0,
-     "e": 0.36,
-     "stress": false
-    },
-    {
-     "w": "finished",
-     "s": 0.36,
-     "e": 0.72,
+     "e": 0.7,
      "stress": true
     },
     {
-     "w": "his",
-     "s": 0.72,
-     "e": 0.88,
+     "w": "Kabir.",
+     "s": 0.7,
+     "e": 1.58,
      "stress": false
     },
     {
-     "w": "homework",
-     "s": 0.88,
-     "e": 1.18,
-     "stress": true
-    },
-    {
-     "w": "at",
-     "s": 1.18,
-     "e": 1.38,
+     "w": "Where",
+     "s": 2.06,
+     "e": 2.58,
      "stress": false
     },
     {
-     "w": "midnight.",
-     "s": 1.38,
-     "e": 1.68,
+     "w": "is",
+     "s": 2.58,
+     "e": 2.76,
+     "stress": false
+    },
+    {
+     "w": "it?",
+     "s": 2.76,
+     "e": 3.08,
      "stress": true
     }
    ],
    "visemes": [
     {
      "t": 0.0,
-     "v": "E"
+     "v": "O"
     },
     {
-     "t": 0.072,
-     "v": "A"
-    },
-    {
-     "t": 0.144,
+     "t": 0.117,
      "v": "M"
     },
     {
-     "t": 0.216,
-     "v": "I"
-    },
-    {
-     "t": 0.288,
-     "v": "O"
-    },
-    {
-     "t": 0.36,
-     "v": "I"
-    },
-    {
-     "t": 0.47,
-     "v": "L"
-    },
-    {
-     "t": 0.525,
-     "v": "I"
-    },
-    {
-     "t": 0.635,
+     "t": 0.233,
      "v": "E"
     },
     {
-     "t": 0.72,
-     "v": "I"
-    },
-    {
-     "t": 0.8,
-     "v": "S"
-    },
-    {
-     "t": 0.88,
-     "v": "O"
-    },
-    {
-     "t": 0.935,
-     "v": "E"
-    },
-    {
-     "t": 1.045,
+     "t": 0.35,
      "v": "U"
     },
     {
-     "t": 1.1,
+     "t": 0.467,
      "v": "O"
     },
     {
-     "t": 1.18,
+     "t": 0.583,
+     "v": "E"
+    },
+    {
+     "t": 0.7,
+     "v": "E"
+    },
+    {
+     "t": 0.876,
      "v": "A"
     },
     {
-     "t": 1.28,
-     "v": "L"
-    },
-    {
-     "t": 1.38,
+     "t": 1.052,
      "v": "M"
     },
     {
-     "t": 1.435,
+     "t": 1.228,
      "v": "I"
     },
     {
-     "t": 1.545,
-     "v": "A"
+     "t": 1.404,
+     "v": "O"
     },
     {
      "t": 1.6,
+     "v": "rest"
+    },
+    {
+     "t": 2.06,
+     "v": "U"
+    },
+    {
+     "t": 2.19,
+     "v": "E"
+    },
+    {
+     "t": 2.32,
+     "v": "O"
+    },
+    {
+     "t": 2.45,
+     "v": "E"
+    },
+    {
+     "t": 2.58,
      "v": "I"
     },
     {
-     "t": 1.73,
+     "t": 2.67,
+     "v": "S"
+    },
+    {
+     "t": 2.76,
+     "v": "I"
+    },
+    {
+     "t": 2.92,
+     "v": "L"
+    },
+    {
+     "t": 3.1,
      "v": "rest"
     }
    ],
    "voice_engine": "sapi_placeholder",
    "emotion": null,
-   "end": 2.909,
+   "end": 4.109,
    "cuts": [
     0.1
    ]
@@ -165,472 +162,191 @@
   {
    "id": "S1_02",
    "scene": "S1",
-   "start": 2.909,
+   "start": 4.109,
    "speaker": "NARRATOR",
-   "text": "Then he couldn't find it.",
+   "text": "He finished it last night. He knew he did.",
    "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_02_NARRATOR.wav",
-   "audio_dur": 1.794,
+   "audio_dur": 3.404,
    "words": [
     {
-     "w": "Then",
-     "s": 0.0,
-     "e": 0.24,
-     "stress": false
-    },
-    {
-     "w": "he",
-     "s": 0.24,
-     "e": 0.38,
-     "stress": false
-    },
-    {
-     "w": "couldn't",
-     "s": 0.38,
-     "e": 0.7,
-     "stress": true
-    },
-    {
-     "w": "find",
-     "s": 0.7,
-     "e": 0.86,
-     "stress": false
-    },
-    {
-     "w": "it.",
-     "s": 0.86,
-     "e": 1.06,
-     "stress": false
-    }
-   ],
-   "visemes": [
-    {
-     "t": 0.0,
-     "v": "L"
-    },
-    {
-     "t": 0.08,
-     "v": "E"
-    },
-    {
-     "t": 0.16,
-     "v": "L"
-    },
-    {
-     "t": 0.24,
-     "v": "E"
-    },
-    {
-     "t": 0.38,
-     "v": "S"
-    },
-    {
-     "t": 0.46,
-     "v": "A"
-    },
-    {
-     "t": 0.54,
-     "v": "U"
-    },
-    {
-     "t": 0.62,
-     "v": "L"
-    },
-    {
-     "t": 0.7,
-     "v": "F"
-    },
-    {
-     "t": 0.755,
-     "v": "I"
-    },
-    {
-     "t": 0.81,
-     "v": "I"
-    },
-    {
-     "t": 0.96,
-     "v": "L"
-    },
-    {
-     "t": 1.08,
-     "v": "rest"
-    }
-   ],
-   "voice_engine": "sapi_placeholder",
-   "emotion": null,
-   "end": 4.973,
-   "cuts": [
-    2.909
-   ]
-  },
-  {
-   "id": "S1_03",
-   "scene": "S1",
-   "start": 4.973,
-   "end": 7.573,
-   "cuts": [
-    4.973
-   ]
-  },
-  {
-   "id": "S1_04",
-   "scene": "S1",
-   "start": 7.573,
-   "speaker": "MOM",
-   "text": "Why are you still awake?",
-   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_04_MOM.wav",
-   "audio_dur": 2.114,
-   "words": [
-    {
-     "w": "Why",
-     "s": 0.0,
-     "e": 0.26,
-     "stress": false
-    },
-    {
-     "w": "are",
-     "s": 0.26,
-     "e": 0.44,
-     "stress": false
-    },
-    {
-     "w": "you",
-     "s": 0.44,
-     "e": 0.62,
-     "stress": false
-    },
-    {
-     "w": "still",
-     "s": 0.62,
-     "e": 0.86,
-     "stress": false
-    },
-    {
-     "w": "awake?",
-     "s": 0.86,
-     "e": 1.2,
-     "stress": false
-    }
-   ],
-   "visemes": [
-    {
-     "t": 0.0,
-     "v": "U"
-    },
-    {
-     "t": 0.13,
-     "v": "I"
-    },
-    {
-     "t": 0.26,
-     "v": "A"
-    },
-    {
-     "t": 0.32,
-     "v": "O"
-    },
-    {
-     "t": 0.38,
-     "v": "E"
-    },
-    {
-     "t": 0.44,
-     "v": "I"
-    },
-    {
-     "t": 0.5,
-     "v": "A"
-    },
-    {
-     "t": 0.56,
-     "v": "U"
-    },
-    {
-     "t": 0.62,
-     "v": "S"
-    },
-    {
-     "t": 0.68,
-     "v": "L"
-    },
-    {
-     "t": 0.74,
-     "v": "I"
-    },
-    {
-     "t": 0.8,
-     "v": "L"
-    },
-    {
-     "t": 0.86,
-     "v": "A"
-    },
-    {
-     "t": 0.945,
-     "v": "U"
-    },
-    {
-     "t": 1.03,
-     "v": "A"
-    },
-    {
-     "t": 1.115,
-     "v": "E"
-    },
-    {
-     "t": 1.22,
-     "v": "rest"
-    }
-   ],
-   "voice_engine": "sapi_placeholder",
-   "emotion": null,
-   "end": 9.957,
-   "cuts": [
-    7.573,
-    8.765
-   ]
-  },
-  {
-   "id": "S1_05",
-   "scene": "S1",
-   "start": 9.957,
-   "speaker": "KABIR",
-   "text": "My homework is gone.",
-   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_05_KABIR.wav",
-   "audio_dur": 1.634,
-   "words": [
-    {
-     "w": "My",
+     "w": "He",
      "s": 0.0,
      "e": 0.22,
      "stress": false
     },
     {
-     "w": "homework",
+     "w": "finished",
      "s": 0.22,
-     "e": 0.52,
+     "e": 0.46,
      "stress": true
     },
     {
-     "w": "is",
-     "s": 0.52,
-     "e": 0.7,
+     "w": "it",
+     "s": 0.46,
+     "e": 0.66,
      "stress": false
     },
     {
-     "w": "gone.",
-     "s": 0.7,
-     "e": 0.92,
+     "w": "last",
+     "s": 0.66,
+     "e": 0.84,
+     "stress": false
+    },
+    {
+     "w": "night.",
+     "s": 0.84,
+     "e": 1.22,
+     "stress": false
+    },
+    {
+     "w": "He",
+     "s": 2.02,
+     "e": 2.14,
+     "stress": false
+    },
+    {
+     "w": "knew",
+     "s": 2.14,
+     "e": 2.26,
+     "stress": false
+    },
+    {
+     "w": "he",
+     "s": 2.26,
+     "e": 2.44,
+     "stress": false
+    },
+    {
+     "w": "did.",
+     "s": 2.44,
+     "e": 2.64,
      "stress": false
     }
    ],
    "visemes": [
     {
      "t": 0.0,
-     "v": "M"
-    },
-    {
-     "t": 0.11,
-     "v": "I"
-    },
-    {
-     "t": 0.22,
-     "v": "O"
-    },
-    {
-     "t": 0.275,
      "v": "E"
     },
     {
+     "t": 0.22,
+     "v": "F"
+    },
+    {
+     "t": 0.275,
+     "v": "I"
+    },
+    {
      "t": 0.385,
-     "v": "O"
+     "v": "I"
     },
     {
      "t": 0.495,
      "v": "E"
     },
     {
-     "t": 0.61,
+     "t": 0.55,
+     "v": "I"
+    },
+    {
+     "t": 0.66,
+     "v": "A"
+    },
+    {
+     "t": 0.77,
      "v": "S"
-    },
-    {
-     "t": 0.7,
-     "v": "E"
-    },
-    {
-     "t": 0.755,
-     "v": "O"
-    },
-    {
-     "t": 0.81,
-     "v": "E"
-    },
-    {
-     "t": 0.94,
-     "v": "rest"
-    }
-   ],
-   "voice_engine": "sapi_placeholder",
-   "emotion": null,
-   "end": 11.861,
-   "cuts": [
-    9.957
-   ]
-  },
-  {
-   "id": "S1_06",
-   "scene": "S1",
-   "start": 11.861,
-   "speaker": "MOM",
-   "text": "We'll find it in the morning.",
-   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S1_06_MOM.wav",
-   "audio_dur": 2.144,
-   "words": [
-    {
-     "w": "We'll",
-     "s": 0.0,
-     "e": 0.3,
-     "stress": false
-    },
-    {
-     "w": "find",
-     "s": 0.3,
-     "e": 0.52,
-     "stress": false
-    },
-    {
-     "w": "it",
-     "s": 0.52,
-     "e": 0.72,
-     "stress": false
-    },
-    {
-     "w": "in",
-     "s": 0.72,
-     "e": 0.84,
-     "stress": false
-    },
-    {
-     "w": "the",
-     "s": 0.84,
-     "e": 0.94,
-     "stress": false
-    },
-    {
-     "w": "morning.",
-     "s": 0.94,
-     "e": 1.22,
-     "stress": true
-    }
-   ],
-   "visemes": [
-    {
-     "t": 0.0,
-     "v": "U"
-    },
-    {
-     "t": 0.1,
-     "v": "E"
-    },
-    {
-     "t": 0.2,
-     "v": "L"
-    },
-    {
-     "t": 0.3,
-     "v": "F"
-    },
-    {
-     "t": 0.373,
-     "v": "I"
-    },
-    {
-     "t": 0.447,
-     "v": "L"
-    },
-    {
-     "t": 0.52,
-     "v": "I"
-    },
-    {
-     "t": 0.62,
-     "v": "L"
-    },
-    {
-     "t": 0.72,
-     "v": "I"
-    },
-    {
-     "t": 0.78,
-     "v": "L"
     },
     {
      "t": 0.84,
      "v": "L"
     },
     {
-     "t": 0.895,
-     "v": "E"
+     "t": 0.935,
+     "v": "A"
     },
     {
-     "t": 0.996,
-     "v": "O"
-    },
-    {
-     "t": 1.052,
-     "v": "L"
-    },
-    {
-     "t": 1.108,
+     "t": 1.03,
      "v": "I"
     },
     {
-     "t": 1.164,
-     "v": "E"
+     "t": 1.125,
+     "v": "L"
     },
     {
      "t": 1.24,
+     "v": "rest"
+    },
+    {
+     "t": 2.02,
+     "v": "E"
+    },
+    {
+     "t": 2.14,
+     "v": "E"
+    },
+    {
+     "t": 2.25,
+     "v": "E"
+    },
+    {
+     "t": 2.305,
+     "v": "E"
+    },
+    {
+     "t": 2.44,
+     "v": "L"
+    },
+    {
+     "t": 2.507,
+     "v": "I"
+    },
+    {
+     "t": 2.573,
+     "v": "L"
+    },
+    {
+     "t": 2.66,
      "v": "rest"
     }
    ],
    "voice_engine": "sapi_placeholder",
    "emotion": null,
-   "end": 14.275,
+   "end": 7.783,
    "cuts": [
-    11.861
+    4.109
    ]
   },
   {
    "id": "S2_01",
    "scene": "S2",
-   "start": 14.275,
+   "start": 7.783,
    "speaker": "NARRATOR",
-   "text": "Next day, at school.",
+   "text": "Last night, at midnight.",
    "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_01_NARRATOR.wav",
-   "audio_dur": 2.189,
+   "audio_dur": 2.369,
    "words": [
     {
-     "w": "Next",
+     "w": "Last",
      "s": 0.0,
-     "e": 0.32,
+     "e": 0.3,
      "stress": false
     },
     {
-     "w": "day,",
-     "s": 0.32,
-     "e": 0.6,
+     "w": "night,",
+     "s": 0.3,
+     "e": 0.68,
      "stress": false
     },
     {
      "w": "at",
-     "s": 0.9,
-     "e": 1.08,
+     "s": 1.06,
+     "e": 1.2,
      "stress": false
     },
     {
-     "w": "school.",
-     "s": 1.08,
-     "e": 1.36,
+     "w": "midnight.",
+     "s": 1.2,
+     "e": 1.54,
      "stress": true
     }
    ],
@@ -640,216 +356,117 @@
      "v": "L"
     },
     {
-     "t": 0.08,
-     "v": "E"
-    },
-    {
-     "t": 0.16,
-     "v": "S"
-    },
-    {
-     "t": 0.24,
-     "v": "L"
-    },
-    {
-     "t": 0.32,
-     "v": "L"
-    },
-    {
-     "t": 0.46,
-     "v": "E"
-    },
-    {
-     "t": 0.62,
-     "v": "rest"
-    },
-    {
-     "t": 0.9,
+     "t": 0.075,
      "v": "A"
     },
     {
-     "t": 0.99,
-     "v": "L"
-    },
-    {
-     "t": 1.08,
+     "t": 0.15,
      "v": "S"
     },
     {
-     "t": 1.173,
-     "v": "U"
-    },
-    {
-     "t": 1.267,
+     "t": 0.225,
      "v": "L"
     },
     {
-     "t": 1.38,
+     "t": 0.3,
+     "v": "L"
+    },
+    {
+     "t": 0.395,
+     "v": "A"
+    },
+    {
+     "t": 0.49,
+     "v": "I"
+    },
+    {
+     "t": 0.585,
+     "v": "L"
+    },
+    {
+     "t": 0.7,
+     "v": "rest"
+    },
+    {
+     "t": 1.06,
+     "v": "A"
+    },
+    {
+     "t": 1.13,
+     "v": "L"
+    },
+    {
+     "t": 1.2,
+     "v": "M"
+    },
+    {
+     "t": 1.257,
+     "v": "I"
+    },
+    {
+     "t": 1.313,
+     "v": "L"
+    },
+    {
+     "t": 1.37,
+     "v": "A"
+    },
+    {
+     "t": 1.427,
+     "v": "I"
+    },
+    {
+     "t": 1.483,
+     "v": "L"
+    },
+    {
+     "t": 1.56,
      "v": "rest"
     }
    ],
    "voice_engine": "sapi_placeholder",
    "emotion": null,
-   "end": 16.734,
+   "end": 10.422,
    "cuts": [
-    14.275
+    7.783
    ]
   },
   {
    "id": "S2_02",
    "scene": "S2",
-   "start": 16.734,
-   "speaker": "MRS_ROY",
-   "text": "Where is your homework, Kabir?",
-   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_02_MRS_ROY.wav",
-   "audio_dur": 2.824,
-   "words": [
-    {
-     "w": "Where",
-     "s": 0.0,
-     "e": 0.26,
-     "stress": false
-    },
-    {
-     "w": "is",
-     "s": 0.26,
-     "e": 0.42,
-     "stress": false
-    },
-    {
-     "w": "your",
-     "s": 0.42,
-     "e": 0.6,
-     "stress": false
-    },
-    {
-     "w": "homework,",
-     "s": 0.6,
-     "e": 1.08,
-     "stress": true
-    },
-    {
-     "w": "Kabir?",
-     "s": 1.72,
-     "e": 1.98,
-     "stress": false
-    }
-   ],
-   "visemes": [
-    {
-     "t": 0.0,
-     "v": "U"
-    },
-    {
-     "t": 0.065,
-     "v": "E"
-    },
-    {
-     "t": 0.13,
-     "v": "O"
-    },
-    {
-     "t": 0.195,
-     "v": "E"
-    },
-    {
-     "t": 0.26,
-     "v": "I"
-    },
-    {
-     "t": 0.34,
-     "v": "S"
-    },
-    {
-     "t": 0.42,
-     "v": "A"
-    },
-    {
-     "t": 0.53,
-     "v": "O"
-    },
-    {
-     "t": 0.6,
-     "v": "O"
-    },
-    {
-     "t": 0.68,
-     "v": "M"
-    },
-    {
-     "t": 0.76,
-     "v": "E"
-    },
-    {
-     "t": 0.84,
-     "v": "U"
-    },
-    {
-     "t": 0.92,
-     "v": "O"
-    },
-    {
-     "t": 1.0,
-     "v": "E"
-    },
-    {
-     "t": 1.1,
-     "v": "rest"
-    },
-    {
-     "t": 1.72,
-     "v": "A"
-    },
-    {
-     "t": 1.83,
-     "v": "I"
-    },
-    {
-     "t": 1.94,
-     "v": "O"
-    },
-    {
-     "t": 2.015,
-     "v": "rest"
-    }
-   ],
-   "voice_engine": "sapi_placeholder",
-   "emotion": null,
-   "end": 19.828,
-   "cuts": [
-    16.734
-   ]
-  },
-  {
-   "id": "S2_03",
-   "scene": "S2",
-   "start": 19.828,
+   "start": 10.422,
    "speaker": "NARRATOR",
-   "text": "His bag was empty.",
-   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_03_NARRATOR.wav",
-   "audio_dur": 1.744,
+   "text": "He left it right here.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_02_NARRATOR.wav",
+   "audio_dur": 1.699,
    "words": [
     {
-     "w": "His",
+     "w": "He",
      "s": 0.0,
-     "e": 0.22,
+     "e": 0.2,
      "stress": false
     },
     {
-     "w": "bag",
-     "s": 0.22,
-     "e": 0.46,
+     "w": "left",
+     "s": 0.2,
+     "e": 0.38,
      "stress": false
     },
     {
-     "w": "was",
-     "s": 0.46,
-     "e": 0.66,
+     "w": "it",
+     "s": 0.38,
+     "e": 0.52,
      "stress": false
     },
     {
-     "w": "empty.",
-     "s": 0.66,
+     "w": "right",
+     "s": 0.52,
+     "e": 0.68,
+     "stress": false
+    },
+    {
+     "w": "here.",
+     "s": 0.68,
      "e": 0.96,
      "stress": false
     }
@@ -857,51 +474,43 @@
    "visemes": [
     {
      "t": 0.0,
-     "v": "I"
+     "v": "E"
     },
     {
-     "t": 0.11,
-     "v": "S"
+     "t": 0.2,
+     "v": "E"
     },
     {
-     "t": 0.22,
-     "v": "M"
-    },
-    {
-     "t": 0.3,
-     "v": "A"
+     "t": 0.31,
+     "v": "F"
     },
     {
      "t": 0.38,
-     "v": "E"
+     "v": "I"
     },
     {
-     "t": 0.46,
-     "v": "U"
-    },
-    {
-     "t": 0.527,
-     "v": "A"
-    },
-    {
-     "t": 0.593,
-     "v": "S"
-    },
-    {
-     "t": 0.66,
-     "v": "E"
-    },
-    {
-     "t": 0.735,
-     "v": "M"
-    },
-    {
-     "t": 0.81,
+     "t": 0.45,
      "v": "L"
     },
     {
-     "t": 0.885,
+     "t": 0.52,
+     "v": "A"
+    },
+    {
+     "t": 0.63,
      "v": "I"
+    },
+    {
+     "t": 0.685,
+     "v": "E"
+    },
+    {
+     "t": 0.773,
+     "v": "O"
+    },
+    {
+     "t": 0.867,
+     "v": "E"
     },
     {
      "t": 0.98,
@@ -910,217 +519,1062 @@
    ],
    "voice_engine": "sapi_placeholder",
    "emotion": null,
-   "end": 21.842,
+   "end": 12.391,
    "cuts": [
-    19.828
+    10.422
+   ]
+  },
+  {
+   "id": "S2_03",
+   "scene": "S2",
+   "start": 12.391,
+   "end": 14.991,
+   "cuts": [
+    12.391
    ]
   },
   {
    "id": "S2_04",
    "scene": "S2",
-   "start": 21.842,
-   "end": 24.442,
+   "start": 14.991,
+   "speaker": "MOM",
+   "text": "Bed. Now.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_04_MOM.wav",
+   "audio_dur": 2.349,
+   "words": [
+    {
+     "w": "Bed.",
+     "s": 0.0,
+     "e": 0.42,
+     "stress": false
+    },
+    {
+     "w": "Now.",
+     "s": 0.88,
+     "e": 1.58,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "M"
+    },
+    {
+     "t": 0.14,
+     "v": "E"
+    },
+    {
+     "t": 0.28,
+     "v": "L"
+    },
+    {
+     "t": 0.44,
+     "v": "rest"
+    },
+    {
+     "t": 0.88,
+     "v": "L"
+    },
+    {
+     "t": 1.113,
+     "v": "A"
+    },
+    {
+     "t": 1.347,
+     "v": "U"
+    },
+    {
+     "t": 1.6,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 17.61,
    "cuts": [
-    21.842
+    14.991,
+    16.3
    ]
   },
   {
    "id": "S2_05",
    "scene": "S2",
-   "start": 24.442,
-   "speaker": "MOM",
-   "text": "You left this on the table!",
-   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_05_MOM.wav",
-   "audio_dur": 2.159,
+   "start": 17.61,
+   "speaker": "KABIR",
+   "text": "Okay, Mom.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_05_KABIR.wav",
+   "audio_dur": 1.669,
    "words": [
     {
-     "w": "You",
+     "w": "Okay,",
      "s": 0.0,
-     "e": 0.22,
+     "e": 0.38,
      "stress": false
     },
     {
-     "w": "left",
-     "s": 0.22,
-     "e": 0.44,
-     "stress": false
-    },
-    {
-     "w": "this",
-     "s": 0.44,
-     "e": 0.66,
-     "stress": false
-    },
-    {
-     "w": "on",
+     "w": "Mom.",
      "s": 0.66,
-     "e": 0.84,
-     "stress": false
-    },
-    {
-     "w": "the",
-     "s": 0.84,
-     "e": 0.98,
-     "stress": false
-    },
-    {
-     "w": "table!",
-     "s": 0.98,
-     "e": 1.28,
+     "e": 0.94,
      "stress": false
     }
    ],
    "visemes": [
     {
      "t": 0.0,
-     "v": "I"
-    },
-    {
-     "t": 0.073,
-     "v": "A"
-    },
-    {
-     "t": 0.147,
-     "v": "U"
-    },
-    {
-     "t": 0.22,
-     "v": "L"
-    },
-    {
-     "t": 0.275,
-     "v": "E"
-    },
-    {
-     "t": 0.385,
-     "v": "L"
-    },
-    {
-     "t": 0.513,
-     "v": "I"
-    },
-    {
-     "t": 0.587,
-     "v": "S"
-    },
-    {
-     "t": 0.66,
      "v": "O"
     },
     {
-     "t": 0.75,
-     "v": "L"
-    },
-    {
-     "t": 0.84,
-     "v": "L"
-    },
-    {
-     "t": 0.91,
+     "t": 0.19,
      "v": "E"
     },
     {
-     "t": 0.98,
-     "v": "L"
+     "t": 0.4,
+     "v": "rest"
     },
     {
-     "t": 1.04,
-     "v": "A"
-    },
-    {
-     "t": 1.1,
+     "t": 0.66,
      "v": "M"
     },
     {
-     "t": 1.16,
-     "v": "L"
+     "t": 0.753,
+     "v": "O"
     },
     {
-     "t": 1.22,
-     "v": "E"
+     "t": 0.847,
+     "v": "M"
     },
     {
-     "t": 1.3,
+     "t": 0.96,
      "v": "rest"
     }
    ],
    "voice_engine": "sapi_placeholder",
    "emotion": null,
-   "end": 26.871,
+   "end": 19.549,
    "cuts": [
-    24.442,
-    25.592
+    17.61
    ]
   },
   {
    "id": "S2_06",
    "scene": "S2",
-   "start": 26.871,
-   "speaker": "NARRATOR",
-   "text": "Saved, again.",
-   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_06_NARRATOR.wav",
-   "audio_dur": 1.924,
+   "start": 19.549,
+   "speaker": "MOM",
+   "text": "Goodnight, Kabir.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_06_MOM.wav",
+   "audio_dur": 2.264,
    "words": [
     {
-     "w": "Saved,",
+     "w": "Goodnight,",
      "s": 0.0,
-     "e": 0.62,
-     "stress": false
+     "e": 0.68,
+     "stress": true
     },
     {
-     "w": "again.",
-     "s": 0.78,
-     "e": 1.1,
+     "w": "Kabir.",
+     "s": 1.14,
+     "e": 1.44,
      "stress": false
     }
    ],
    "visemes": [
     {
      "t": 0.0,
-     "v": "S"
-    },
-    {
-     "t": 0.124,
-     "v": "A"
-    },
-    {
-     "t": 0.248,
-     "v": "F"
-    },
-    {
-     "t": 0.372,
      "v": "E"
     },
     {
-     "t": 0.496,
+     "t": 0.113,
+     "v": "U"
+    },
+    {
+     "t": 0.227,
      "v": "L"
     },
     {
-     "t": 0.64,
+     "t": 0.34,
+     "v": "A"
+    },
+    {
+     "t": 0.453,
+     "v": "I"
+    },
+    {
+     "t": 0.567,
+     "v": "L"
+    },
+    {
+     "t": 0.7,
      "v": "rest"
     },
     {
-     "t": 0.78,
-     "v": "A"
-    },
-    {
-     "t": 0.887,
+     "t": 1.14,
      "v": "E"
     },
     {
-     "t": 0.993,
-     "v": "L"
+     "t": 1.2,
+     "v": "A"
     },
     {
-     "t": 1.12,
+     "t": 1.26,
+     "v": "M"
+    },
+    {
+     "t": 1.32,
+     "v": "I"
+    },
+    {
+     "t": 1.38,
+     "v": "O"
+    },
+    {
+     "t": 1.46,
      "v": "rest"
     }
    ],
    "voice_engine": "sapi_placeholder",
    "emotion": null,
-   "end": 29.065,
+   "end": 22.083,
    "cuts": [
-    26.871
+    19.549
+   ]
+  },
+  {
+   "id": "S2_07",
+   "scene": "S2",
+   "start": 22.083,
+   "end": 23.833,
+   "cuts": [
+    22.083
+   ]
+  },
+  {
+   "id": "S2_08",
+   "scene": "S2",
+   "start": 23.833,
+   "speaker": "NARRATOR",
+   "text": "By morning, it was gone.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_08_NARRATOR.wav",
+   "audio_dur": 2.319,
+   "words": [
+    {
+     "w": "By",
+     "s": 0.0,
+     "e": 0.24,
+     "stress": false
+    },
+    {
+     "w": "morning,",
+     "s": 0.24,
+     "e": 0.54,
+     "stress": true
+    },
+    {
+     "w": "it",
+     "s": 1.0,
+     "e": 1.1,
+     "stress": false
+    },
+    {
+     "w": "was",
+     "s": 1.1,
+     "e": 1.26,
+     "stress": false
+    },
+    {
+     "w": "gone.",
+     "s": 1.26,
+     "e": 1.52,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "M"
+    },
+    {
+     "t": 0.12,
+     "v": "I"
+    },
+    {
+     "t": 0.24,
+     "v": "M"
+    },
+    {
+     "t": 0.3,
+     "v": "O"
+    },
+    {
+     "t": 0.36,
+     "v": "L"
+    },
+    {
+     "t": 0.42,
+     "v": "I"
+    },
+    {
+     "t": 0.48,
+     "v": "E"
+    },
+    {
+     "t": 0.56,
+     "v": "rest"
+    },
+    {
+     "t": 1.0,
+     "v": "I"
+    },
+    {
+     "t": 1.1,
+     "v": "A"
+    },
+    {
+     "t": 1.21,
+     "v": "E"
+    },
+    {
+     "t": 1.325,
+     "v": "O"
+    },
+    {
+     "t": 1.39,
+     "v": "L"
+    },
+    {
+     "t": 1.455,
+     "v": "E"
+    },
+    {
+     "t": 1.54,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 26.422,
+   "cuts": [
+    23.833
+   ]
+  },
+  {
+   "id": "S2_09",
+   "scene": "S2",
+   "start": 26.422,
+   "speaker": "KABIR",
+   "text": "Who took my homework?!",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S2_09_KABIR.wav",
+   "audio_dur": 1.584,
+   "words": [
+    {
+     "w": "Who",
+     "s": 0.0,
+     "e": 0.18,
+     "stress": false
+    },
+    {
+     "w": "took",
+     "s": 0.18,
+     "e": 0.34,
+     "stress": false
+    },
+    {
+     "w": "my",
+     "s": 0.34,
+     "e": 0.54,
+     "stress": false
+    },
+    {
+     "w": "homework?!",
+     "s": 0.54,
+     "e": 0.84,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "U"
+    },
+    {
+     "t": 0.09,
+     "v": "O"
+    },
+    {
+     "t": 0.18,
+     "v": "U"
+    },
+    {
+     "t": 0.29,
+     "v": "E"
+    },
+    {
+     "t": 0.44,
+     "v": "I"
+    },
+    {
+     "t": 0.54,
+     "v": "O"
+    },
+    {
+     "t": 0.65,
+     "v": "E"
+    },
+    {
+     "t": 0.76,
+     "v": "O"
+    },
+    {
+     "t": 0.89,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 28.276,
+   "cuts": [
+    26.422
+   ]
+  },
+  {
+   "id": "S3_01",
+   "scene": "S3",
+   "start": 28.276,
+   "speaker": "KABIR",
+   "text": "I... I lost it.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S3_01_KABIR.wav",
+   "audio_dur": 2.059,
+   "words": [
+    {
+     "w": "I...",
+     "s": 0.0,
+     "e": 0.86,
+     "stress": false
+    },
+    {
+     "w": "I",
+     "s": 0.86,
+     "e": 1.04,
+     "stress": false
+    },
+    {
+     "w": "lost",
+     "s": 1.04,
+     "e": 1.2,
+     "stress": false
+    },
+    {
+     "w": "it.",
+     "s": 1.2,
+     "e": 1.46,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "I"
+    },
+    {
+     "t": 0.86,
+     "v": "I"
+    },
+    {
+     "t": 1.04,
+     "v": "O"
+    },
+    {
+     "t": 1.15,
+     "v": "S"
+    },
+    {
+     "t": 1.205,
+     "v": "I"
+    },
+    {
+     "t": 1.33,
+     "v": "L"
+    },
+    {
+     "t": 1.48,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 30.605,
+   "cuts": [
+    28.276
+   ]
+  },
+  {
+   "id": "S3_02",
+   "scene": "S3",
+   "start": 30.605,
+   "speaker": "MRS_ROY",
+   "text": "Third time this month, Kabir.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S3_02_MRS_ROY.wav",
+   "audio_dur": 2.824,
+   "words": [
+    {
+     "w": "Third",
+     "s": 0.0,
+     "e": 0.28,
+     "stress": false
+    },
+    {
+     "w": "time",
+     "s": 0.28,
+     "e": 0.56,
+     "stress": false
+    },
+    {
+     "w": "this",
+     "s": 0.56,
+     "e": 0.78,
+     "stress": false
+    },
+    {
+     "w": "month,",
+     "s": 0.78,
+     "e": 1.16,
+     "stress": false
+    },
+    {
+     "w": "Kabir.",
+     "s": 1.68,
+     "e": 2.0,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "L"
+    },
+    {
+     "t": 0.07,
+     "v": "I"
+    },
+    {
+     "t": 0.14,
+     "v": "O"
+    },
+    {
+     "t": 0.21,
+     "v": "L"
+    },
+    {
+     "t": 0.28,
+     "v": "L"
+    },
+    {
+     "t": 0.35,
+     "v": "I"
+    },
+    {
+     "t": 0.42,
+     "v": "M"
+    },
+    {
+     "t": 0.49,
+     "v": "E"
+    },
+    {
+     "t": 0.56,
+     "v": "L"
+    },
+    {
+     "t": 0.633,
+     "v": "I"
+    },
+    {
+     "t": 0.707,
+     "v": "S"
+    },
+    {
+     "t": 0.78,
+     "v": "M"
+    },
+    {
+     "t": 0.907,
+     "v": "O"
+    },
+    {
+     "t": 1.033,
+     "v": "L"
+    },
+    {
+     "t": 1.18,
+     "v": "rest"
+    },
+    {
+     "t": 1.68,
+     "v": "E"
+    },
+    {
+     "t": 1.744,
+     "v": "A"
+    },
+    {
+     "t": 1.808,
+     "v": "M"
+    },
+    {
+     "t": 1.872,
+     "v": "I"
+    },
+    {
+     "t": 1.936,
+     "v": "O"
+    },
+    {
+     "t": 2.02,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 33.699,
+   "cuts": [
+    30.605,
+    32.152
+   ]
+  },
+  {
+   "id": "S3_03",
+   "scene": "S3",
+   "start": 33.699,
+   "end": 36.299,
+   "cuts": [
+    33.699
+   ]
+  },
+  {
+   "id": "S3_04",
+   "scene": "S3",
+   "start": 36.299,
+   "speaker": "MOM",
+   "text": "He didn't lose it. I took it.",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S3_04_MOM.wav",
+   "audio_dur": 3.214,
+   "words": [
+    {
+     "w": "He",
+     "s": 0.0,
+     "e": 0.26,
+     "stress": false
+    },
+    {
+     "w": "didn't",
+     "s": 0.26,
+     "e": 0.62,
+     "stress": true
+    },
+    {
+     "w": "lose",
+     "s": 0.62,
+     "e": 0.76,
+     "stress": false
+    },
+    {
+     "w": "it.",
+     "s": 0.76,
+     "e": 1.14,
+     "stress": false
+    },
+    {
+     "w": "I",
+     "s": 1.72,
+     "e": 1.98,
+     "stress": false
+    },
+    {
+     "w": "took",
+     "s": 1.98,
+     "e": 2.16,
+     "stress": false
+    },
+    {
+     "w": "it.",
+     "s": 2.16,
+     "e": 2.48,
+     "stress": false
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "E"
+    },
+    {
+     "t": 0.26,
+     "v": "L"
+    },
+    {
+     "t": 0.38,
+     "v": "I"
+    },
+    {
+     "t": 0.5,
+     "v": "L"
+    },
+    {
+     "t": 0.62,
+     "v": "L"
+    },
+    {
+     "t": 0.675,
+     "v": "O"
+    },
+    {
+     "t": 0.785,
+     "v": "E"
+    },
+    {
+     "t": 0.95,
+     "v": "L"
+    },
+    {
+     "t": 1.16,
+     "v": "rest"
+    },
+    {
+     "t": 1.72,
+     "v": "I"
+    },
+    {
+     "t": 1.98,
+     "v": "L"
+    },
+    {
+     "t": 2.04,
+     "v": "U"
+    },
+    {
+     "t": 2.1,
+     "v": "E"
+    },
+    {
+     "t": 2.16,
+     "v": "I"
+    },
+    {
+     "t": 2.32,
+     "v": "L"
+    },
+    {
+     "t": 2.5,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 39.783,
+   "cuts": [
+    36.299,
+    37.449
+   ]
+  },
+  {
+   "id": "S3_05",
+   "scene": "S3",
+   "start": 39.783,
+   "speaker": "MRS_ROY",
+   "text": "My hero... is my mom?",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S3_05_MRS_ROY.wav",
+   "audio_dur": 2.619,
+   "words": [
+    {
+     "w": "My",
+     "s": 0.0,
+     "e": 0.26,
+     "stress": false
+    },
+    {
+     "w": "hero...",
+     "s": 0.26,
+     "e": 0.64,
+     "stress": false
+    },
+    {
+     "w": "is",
+     "s": 0.64,
+     "e": 1.24,
+     "stress": false
+    },
+    {
+     "w": "my",
+     "s": 1.24,
+     "e": 1.44,
+     "stress": false
+    },
+    {
+     "w": "mom?",
+     "s": 1.44,
+     "e": 1.76,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "M"
+    },
+    {
+     "t": 0.13,
+     "v": "I"
+    },
+    {
+     "t": 0.26,
+     "v": "E"
+    },
+    {
+     "t": 0.45,
+     "v": "O"
+    },
+    {
+     "t": 0.64,
+     "v": "I"
+    },
+    {
+     "t": 0.94,
+     "v": "S"
+    },
+    {
+     "t": 1.24,
+     "v": "M"
+    },
+    {
+     "t": 1.34,
+     "v": "I"
+    },
+    {
+     "t": 1.44,
+     "v": "M"
+    },
+    {
+     "t": 1.547,
+     "v": "O"
+    },
+    {
+     "t": 1.653,
+     "v": "M"
+    },
+    {
+     "t": 1.78,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 42.672,
+   "cuts": [
+    39.783
+   ]
+  },
+  {
+   "id": "S3_06",
+   "scene": "S3",
+   "start": 42.672,
+   "speaker": "MOM",
+   "text": "I had to show someone!",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S3_06_MOM.wav",
+   "audio_dur": 2.129,
+   "words": [
+    {
+     "w": "I",
+     "s": 0.0,
+     "e": 0.22,
+     "stress": false
+    },
+    {
+     "w": "had",
+     "s": 0.22,
+     "e": 0.38,
+     "stress": false
+    },
+    {
+     "w": "to",
+     "s": 0.38,
+     "e": 0.54,
+     "stress": false
+    },
+    {
+     "w": "show",
+     "s": 0.54,
+     "e": 0.74,
+     "stress": false
+    },
+    {
+     "w": "someone!",
+     "s": 0.74,
+     "e": 1.18,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "I"
+    },
+    {
+     "t": 0.22,
+     "v": "A"
+    },
+    {
+     "t": 0.3,
+     "v": "L"
+    },
+    {
+     "t": 0.38,
+     "v": "L"
+    },
+    {
+     "t": 0.46,
+     "v": "O"
+    },
+    {
+     "t": 0.54,
+     "v": "S"
+    },
+    {
+     "t": 0.607,
+     "v": "A"
+    },
+    {
+     "t": 0.673,
+     "v": "U"
+    },
+    {
+     "t": 0.74,
+     "v": "S"
+    },
+    {
+     "t": 0.803,
+     "v": "O"
+    },
+    {
+     "t": 0.866,
+     "v": "M"
+    },
+    {
+     "t": 0.929,
+     "v": "E"
+    },
+    {
+     "t": 0.991,
+     "v": "O"
+    },
+    {
+     "t": 1.054,
+     "v": "L"
+    },
+    {
+     "t": 1.117,
+     "v": "E"
+    },
+    {
+     "t": 1.2,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 45.071,
+   "cuts": [
+    42.672
+   ]
+  },
+  {
+   "id": "S3_07",
+   "scene": "S3",
+   "start": 45.071,
+   "speaker": "KABIR",
+   "text": "Mom! That was secret!",
+   "wav": "C:\\Users\\Sameer\\Downloads\\ROBLOX_ANIMATION_ENGINE\\08_PRODUCTION\\production_jobs\\STORY_T1\\audio\\S3_07_KABIR.wav",
+   "audio_dur": 2.389,
+   "words": [
+    {
+     "w": "Mom!",
+     "s": 0.0,
+     "e": 0.34,
+     "stress": true
+    },
+    {
+     "w": "That",
+     "s": 1.1,
+     "e": 1.24,
+     "stress": false
+    },
+    {
+     "w": "was",
+     "s": 1.24,
+     "e": 1.36,
+     "stress": false
+    },
+    {
+     "w": "secret!",
+     "s": 1.36,
+     "e": 1.64,
+     "stress": true
+    }
+   ],
+   "visemes": [
+    {
+     "t": 0.0,
+     "v": "M"
+    },
+    {
+     "t": 0.113,
+     "v": "O"
+    },
+    {
+     "t": 0.227,
+     "v": "M"
+    },
+    {
+     "t": 0.36,
+     "v": "rest"
+    },
+    {
+     "t": 1.1,
+     "v": "A"
+    },
+    {
+     "t": 1.21,
+     "v": "U"
+    },
+    {
+     "t": 1.295,
+     "v": "A"
+    },
+    {
+     "t": 1.35,
+     "v": "S"
+    },
+    {
+     "t": 1.415,
+     "v": "E"
+    },
+    {
+     "t": 1.525,
+     "v": "O"
+    },
+    {
+     "t": 1.58,
+     "v": "E"
+    },
+    {
+     "t": 1.71,
+     "v": "rest"
+    }
+   ],
+   "voice_engine": "sapi_placeholder",
+   "emotion": null,
+   "end": 47.73,
+   "cuts": [
+    45.071
    ]
   }
  ]

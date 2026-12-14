@@ -2,6 +2,25 @@
  "id": "STORY_T1",
  "title": "The Lost Homework",
  "slug": "lost-homework",
+ "logline": "Kabir swears he finished his homework, but it vanished overnight; in class his mom walks in holding it, because she took it to show off his essay about her.",
+ "hook_question": "Where did Kabir's homework go?",
+ "thumbnail_text": "WHO TOOK IT?",
+ "twist": {
+  "mechanism": "motive reversal",
+  "assumption": "Kabir lost it, or someone took it to get him in trouble.",
+  "truth": "Mom took it because she read his essay, 'My hero is my mom', and was too proud not to show his teacher."
+ },
+ "metadata": {
+  "hashtags": [
+   "roblox",
+   "robloxanimation",
+   "robloxstory",
+   "mom",
+   "school",
+   "homework",
+   "twist"
+  ]
+ },
  "cast": {
   "KABIR": {
    "arch": "BOY"
@@ -16,32 +35,82 @@
  "scenes": [
   {
    "id": "S1",
+   "set": "classroom_day",
+   "place": {
+    "KABIR": "aisle",
+    "MRS_ROY": "board"
+   },
+   "beats": [
+    {
+     "tag": "hook",
+     "moment": "ask",
+     "who": [
+      "MRS_ROY",
+      "KABIR"
+     ],
+     "line": "Homework, Kabir. Where is it?"
+    },
+    {
+     "tag": "complication",
+     "moment": "scared",
+     "who": [
+      "KABIR"
+     ],
+     "narration": "He finished it last night. He knew he did."
+    }
+   ]
+  },
+  {
+   "id": "S2",
    "set": "bedroom_night",
    "place": {
-    "KABIR": "bed_side",
+    "KABIR": "desk",
     "MOM": "door"
    },
+   "props": [
+    {
+     "prop": "notebook",
+     "name": "homework",
+     "args": [
+      {
+       "color": "#d84a3a"
+      }
+     ],
+     "on": [
+      0.55,
+      -1.12
+     ],
+     "rx": -90,
+     "ry": 12,
+     "hide_at": 8
+    }
+   ],
    "beats": [
     {
      "moment": "establish",
      "who": [
       "KABIR"
      ],
-     "narration": "Kabir finished his homework at midnight."
+     "narration": "Last night, at midnight."
     },
     {
-     "moment": "think",
+     "tag": "clue",
+     "moment": "insert",
      "who": [
       "KABIR"
      ],
-     "narration": "Then he couldn't find it."
+     "prop": "homework",
+     "narration": "He left it right here."
     },
     {
      "moment": "enter",
      "who": [
       "MOM"
      ],
-     "to": "center"
+     "to": "center",
+     "light": "on",
+     "light_at": 0.1,
+     "door": true
     },
     {
      "moment": "scold",
@@ -49,60 +118,79 @@
       "MOM",
       "KABIR"
      ],
-     "line": "Why are you still awake?"
+     "line": "Bed. Now."
     },
     {
-     "moment": "sad",
+     "moment": "nod",
      "who": [
       "KABIR",
       "MOM"
      ],
-     "line": "My homework is gone."
+     "line": "Okay, Mom."
     },
     {
-     "moment": "comfort",
+     "tag": "clue",
+     "moment": "say",
      "who": [
       "MOM",
       "KABIR"
      ],
-     "line": "We'll find it in the morning."
+     "line": "Goodnight, Kabir.",
+     "look_at": "homework",
+     "look_at_time": 0.5
+    },
+    {
+     "moment": "leave",
+     "who": [
+      "MOM"
+     ],
+     "to": "door",
+     "light": "off",
+     "door": true
+    },
+    {
+     "tag": "complication",
+     "moment": "insert",
+     "who": [
+      "KABIR"
+     ],
+     "prop": "homework",
+     "narration": "By morning, it was gone."
+    },
+    {
+     "tag": "complication",
+     "moment": "shock",
+     "who": [
+      "KABIR"
+     ],
+     "line": "Who took my homework?!"
     }
    ]
   },
   {
-   "id": "S2",
+   "id": "S3",
    "set": "classroom_day",
    "place": {
     "KABIR": "aisle",
-    "MRS_ROY": "board",
-    "MOM": [
-     2.6,
-     0,
-     3.6
-    ]
+    "MRS_ROY": "board"
    },
    "beats": [
     {
-     "moment": "establish",
+     "moment": "sad",
      "who": [
-      "KABIR"
+      "KABIR",
+      "MRS_ROY"
      ],
-     "narration": "Next day, at school."
+     "line": "I... I lost it."
     },
     {
-     "moment": "ask",
+     "tag": "complication",
+     "moment": "scold",
      "who": [
       "MRS_ROY",
       "KABIR"
      ],
-     "line": "Where is your homework, Kabir?"
-    },
-    {
-     "moment": "scared",
-     "who": [
-      "KABIR"
-     ],
-     "narration": "His bag was empty."
+     "line": "Third time this month, Kabir."
     },
     {
      "moment": "enter",
@@ -110,26 +198,47 @@
       "MOM"
      ],
      "to": [
-      1.6,
+      1.0,
       0,
-      1.4
+      -0.9
      ]
     },
     {
+     "tag": "misdirect",
      "moment": "give",
      "who": [
       "MOM",
-      "KABIR"
+      "MRS_ROY"
      ],
-     "line": "You left this on the table!",
-     "item": "notebook"
+     "item": "notebook",
+     "line": "He didn't lose it. I took it."
     },
     {
-     "moment": "celebrate",
+     "tag": "reveal",
+     "moment": "say",
+     "who": [
+      "MRS_ROY",
+      "MOM"
+     ],
+     "line": "My hero... is my mom?",
+     "expr": "surprised"
+    },
+    {
+     "tag": "payoff",
+     "moment": "laugh",
+     "who": [
+      "MOM",
+      "MRS_ROY"
+     ],
+     "line": "I had to show someone!"
+    },
+    {
+     "tag": "sting",
+     "moment": "shock",
      "who": [
       "KABIR"
      ],
-     "narration": "Saved, again."
+     "line": "Mom! That was secret!"
     }
    ]
   }

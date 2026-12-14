@@ -1,0 +1,19 @@
+{
+ "hook_question": "Who keeps taking Riya's lunchbox?",
+ "logline": "Riya's lunchbox vanishes again, and the boy behind her keeps glancing at his bag.",
+ "thumbnail_text": "WHO TOOK IT?",
+ "scenes": [
+  {"id": "S1", "set": "classroom_day", "place": {"RIYA": "aisle", "ARJUN": "seat_back_left", "MRS_ROY": "board"},
+   "props": [{"prop": "lunchbox", "name": "lunchbox", "on": [-1.6, -0.35]}],
+   "beats": [
+    {"tag": "hook", "moment": "shock", "who": ["RIYA"], "line": "My lunchbox is gone. Again!"},
+    {"moment": "ask", "who": ["MRS_ROY", "RIYA"], "line": "Did you check your bag?"},
+    {"tag": "complication", "moment": "sad", "who": ["RIYA", "MRS_ROY"], "line": "Twice. Every day this week."},
+    {"moment": "turn", "who": ["RIYA", "ARJUN"]},
+    {"tag": "misdirect", "moment": "argue", "who": ["RIYA", "ARJUN"], "line": "You sit right behind me."},
+    {"moment": "refuse", "who": ["ARJUN", "RIYA"], "line": "Why would I want it?"},
+    {"tag": "clue", "moment": "look", "who": ["ARJUN"], "narration": "But Arjun kept checking his bag."},
+    {"tag": "cliffhanger", "moment": "insert", "who": ["RIYA"], "prop": "lunchbox", "narration": "Her lunchbox. Right there!"}
+   ]}
+ ]
+}

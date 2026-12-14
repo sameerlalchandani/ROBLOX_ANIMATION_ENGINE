@@ -1,0 +1,1235 @@
+{
+ "id": "BENCH_SPEC_S2",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 3.389,
+ "world": {
+  "template": "den",
+  "lighting": "day",
+  "backZ": -3,
+  "width": 8,
+  "depth": 10,
+  "height": 3,
+  "wall": "#f0dca8",
+  "floor": "#b88a5a",
+  "ceiling": "#ddd6c4",
+  "hemi": [
+   "#fff6ea",
+   "#d8c098",
+   1.4
+  ],
+  "sunIntensity": 0,
+  "sunShadow": false,
+  "fills": [
+   {
+    "color": "#fff0dc",
+    "intensity": 1.4,
+    "dir": [
+     0.1,
+     0.5,
+     1
+    ]
+   },
+   {
+    "color": "#e0ecff",
+    "intensity": 0.7,
+    "dir": [
+     0.9,
+     0.5,
+     0.2
+    ]
+   }
+  ],
+  "extras": [
+   {
+    "prop": "chalkboard",
+    "args": [
+     {
+      "w": 3.4
+     }
+    ],
+    "at": [
+     0,
+     1.55,
+     -2.96
+    ]
+   },
+   {
+    "prop": "wallClock",
+    "args": [
+     {}
+    ],
+    "at": [
+     2.6,
+     2.45,
+     -2.96
+    ]
+   },
+   {
+    "prop": "teacherDesk",
+    "args": [
+     {}
+    ],
+    "at": [
+     -2.2,
+     0,
+     -1.6
+    ],
+    "ry": 15
+   },
+   {
+    "prop": "cubbyShelf",
+    "args": [
+     {
+      "nx": 4,
+      "ny": 2
+     }
+    ],
+    "at": [
+     2.7,
+     0,
+     -2.75
+    ]
+   },
+   {
+    "prop": "wallWindow",
+    "args": [
+     {
+      "w": 1.6,
+      "h": 1.3
+     }
+    ],
+    "at": [
+     -3.96,
+     1.7,
+     0
+    ],
+    "ry": 90
+   },
+   {
+    "prop": "wallWindow",
+    "args": [
+     {
+      "w": 1.6,
+      "h": 1.3
+     }
+    ],
+    "at": [
+     -3.96,
+     1.7,
+     2.6
+    ],
+    "ry": 90
+   },
+   {
+    "prop": "poster",
+    "args": [
+     {
+      "seed": 4,
+      "w": 0.7,
+      "h": 0.9
+     }
+    ],
+    "at": [
+     3.96,
+     1.6,
+     -0.5
+    ],
+    "ry": -90
+   },
+   {
+    "prop": "schoolDesk",
+    "args": [
+     {
+      "book": "#d84a3a"
+     }
+    ],
+    "at": [
+     -1.3,
+     0,
+     0.2
+    ]
+   },
+   {
+    "prop": "schoolDesk",
+    "args": [
+     {
+      "chairColor": "#3a9a5a",
+      "frame": "#3a9a5a"
+     }
+    ],
+    "at": [
+     0,
+     0,
+     0.2
+    ]
+   },
+   {
+    "prop": "schoolDesk",
+    "args": [
+     {
+      "book": "#e8c040"
+     }
+    ],
+    "at": [
+     1.3,
+     0,
+     0.2
+    ]
+   },
+   {
+    "prop": "schoolDesk",
+    "args": [
+     {
+      "chairColor": "#e8803a",
+      "frame": "#e8803a"
+     }
+    ],
+    "at": [
+     -1.3,
+     0,
+     1.7
+    ]
+   },
+   {
+    "prop": "schoolDesk",
+    "args": [
+     {
+      "book": "#3a78c8"
+     }
+    ],
+    "at": [
+     0,
+     0,
+     1.7
+    ]
+   },
+   {
+    "prop": "schoolDesk",
+    "args": [
+     {
+      "chairColor": "#3a9a5a",
+      "frame": "#3a9a5a"
+     }
+    ],
+    "at": [
+     1.3,
+     0,
+     1.7
+    ]
+   },
+   {
+    "prop": "ceilingFan",
+    "args": [
+     {}
+    ],
+    "at": [
+     -1.6,
+     3,
+     -0.5
+    ]
+   },
+   {
+    "prop": "ceilingFan",
+    "args": [
+     {}
+    ],
+    "at": [
+     1.6,
+     3,
+     -0.5
+    ]
+   }
+  ]
+ },
+ "grade": {
+  "saturation": 0.05,
+  "contrast": 0.06,
+  "exposure": 0.95,
+  "vignette": 0.25,
+  "tint": [
+   1.03,
+   1,
+   0.96
+  ]
+ },
+ "characters": [
+  {
+   "id": "ARJUN",
+   "name": "boy, ~10",
+   "skin": "#c08654",
+   "body": {
+    "build": "classic_child",
+    "head": "block",
+    "neck": false
+   },
+   "face": {
+    "style": "classic",
+    "browColor": "#3b2a1f"
+   },
+   "hair": {
+    "style": "messy",
+    "color": "#3b2a1f",
+    "sweep": 0.45,
+    "fringeLen": 0.55,
+    "fringeN": 6,
+    "fringeW": 0.6
+   },
+   "outfit": {
+    "top": {
+     "color": "#e8b030",
+     "sleeves": "short"
+    },
+    "bottom": {
+     "color": "#3a5a8a",
+     "style": "shorts"
+    },
+    "shoes": {
+     "color": "#d8403a"
+    }
+   },
+   "facialHair": null,
+   "accessories": null,
+   "motion": {
+    "energy": 1.15,
+    "posture": 0
+   },
+   "stage": {
+    "scale": 0.92
+   },
+   "tags": [
+    "kid",
+    "hero"
+   ]
+  },
+  {
+   "id": "CROWD_6_0",
+   "name": "townsperson 0",
+   "skin": "#cb9b6c",
+   "body": {
+    "build": "child",
+    "head": "block",
+    "height": 0.9041232393868268
+   },
+   "face": {
+    "style": "classic",
+    "texSize": 512,
+    "browColor": "#2a1b12",
+    "lashes": false,
+    "freckles": false
+   },
+   "hair": {
+    "style": "crop",
+    "color": "#c9a15a"
+   },
+   "outfit": {
+    "top": {
+     "color": "#4caf6a",
+     "style": "tee",
+     "sleeves": "long",
+     "patternColor": "#e0533d",
+     "accent": "#e0533d"
+    },
+    "bottom": {
+     "color": "#c9b48f",
+     "style": "pants"
+    },
+    "shoes": {
+     "color": "#d8403a"
+    }
+   },
+   "accessories": [
+    {
+     "type": "glasses",
+     "color": "#2d3550"
+    }
+   ],
+   "motion": {
+    "energy": 1.178052100352943
+   }
+  },
+  {
+   "id": "CROWD_6_1",
+   "name": "townsperson 1",
+   "skin": "#dca36c",
+   "body": {
+    "build": "child",
+    "head": "block",
+    "height": 0.9665059396252036
+   },
+   "face": {
+    "style": "classic",
+    "texSize": 512,
+    "browColor": "#2a1b12",
+    "lashes": false,
+    "freckles": false
+   },
+   "hair": {
+    "style": "receding",
+    "color": "#b9b4ad"
+   },
+   "outfit": {
+    "top": {
+     "color": "#1f1f2b",
+     "style": "cardigan",
+     "sleeves": "short",
+     "patternColor": "#e0533d",
+     "accent": "#2f8f8a"
+    },
+    "bottom": {
+     "color": "#2d3550",
+     "style": "shorts"
+    },
+    "socks": "#ffffff",
+    "shoes": {
+     "color": "#33d17a"
+    }
+   },
+   "accessories": [],
+   "motion": {
+    "energy": 1.0292230920866132
+   }
+  }
+ ],
+ "performance": {
+  "ARJUN": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      0,
+      0,
+      -0.5
+     ],
+     "facing": 0
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "thinking",
+     "intensity": 1,
+     "dur": 0.22
+    }
+   ],
+   "actions": [
+    {
+     "start": 0.2,
+     "end": 3.389,
+     "clip": "thinking",
+     "params": {},
+     "anticipate": false,
+     "weight": 1
+    }
+   ],
+   "gaze": [],
+   "sit": [],
+   "baseExpression": "neutral",
+   "scale": [
+    {
+     "t": 0,
+     "s": 0.92,
+     "dur": 0
+    }
+   ]
+  },
+  "CROWD_6_0": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      1.5,
+      0,
+      -2.25
+     ],
+     "facing": 59.5
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "neutral"
+    }
+   ],
+   "actions": [
+    {
+     "clip": "gesture_talk",
+     "start": 0.6818574566394091,
+     "end": 2.281857456639409,
+     "params": {
+      "seed": 2.9002199857495725,
+      "side": "R"
+     }
+    },
+    {
+     "clip": "nod",
+     "start": 3.0381551988422872,
+     "end": 4.638155198842287,
+     "params": {
+      "seed": 4.911514408886433,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "laugh",
+     "start": 5.713477350026369,
+     "end": 7.3134773500263695,
+     "params": {
+      "seed": 9.237433434464037,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 8.219780856370924,
+     "end": 9.819780856370926,
+     "params": {
+      "seed": 0.14633391750976443,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 10.865749350562693,
+     "end": 12.465749350562692,
+     "params": {
+      "seed": 8.67355878232047,
+      "side": "R"
+     }
+    },
+    {
+     "clip": "nod",
+     "start": 14.043960927240551,
+     "end": 15.64396092724055,
+     "params": {
+      "seed": 5.8416694100014865,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "laugh",
+     "start": 16.167411667853592,
+     "end": 17.767411667853594,
+     "params": {
+      "seed": 5.040553582366556,
+      "side": "R"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 18.988583954051137,
+     "end": 20.588583954051135,
+     "params": {
+      "seed": 8.046763595193624,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 21.82194525077939,
+     "end": 23.42194525077939,
+     "params": {
+      "seed": 3.8791701127775013,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "nod",
+     "start": 23.83673330638558,
+     "end": 25.436733306385577,
+     "params": {
+      "seed": 6.438198327086866,
+      "side": "R"
+     }
+    },
+    {
+     "clip": "laugh",
+     "start": 26.40314327739179,
+     "end": 28.003143277391793,
+     "params": {
+      "seed": 4.063380337320268,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 29.45270035173744,
+     "end": 31.052700351737442,
+     "params": {
+      "seed": 5.290609863586724,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 32.179564118385315,
+     "end": 33.779564118385316,
+     "params": {
+      "seed": 2.4180857464671135,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "nod",
+     "start": 34.68774674814195,
+     "end": 36.28774674814194,
+     "params": {
+      "seed": 5.063404408283532,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "laugh",
+     "start": 37.480619532428676,
+     "end": 39.08061953242868,
+     "params": {
+      "seed": 4.578827214427292,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 39.90132628120482,
+     "end": 41.50132628120482,
+     "params": {
+      "seed": 6.803400821518153,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 42.34227372799069,
+     "end": 43.94227372799069,
+     "params": {
+      "seed": 3.28295829705894,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "nod",
+     "start": 45.377643240429464,
+     "end": 46.977643240429465,
+     "params": {
+      "seed": 5.146007251460105,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "laugh",
+     "start": 47.39173758905381,
+     "end": 48.991737589053805,
+     "params": {
+      "seed": 5.695438906550407,
+      "side": "R"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 50.31563825756311,
+     "end": 51.91563825756311,
+     "params": {
+      "seed": 2.9948291927576065,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 52.57975868284702,
+     "end": 54.17975868284702,
+     "params": {
+      "seed": 9.002442688215524,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "nod",
+     "start": 55.69165018144995,
+     "end": 57.29165018144995,
+     "params": {
+      "seed": 3.1581628881394863,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "laugh",
+     "start": 57.76316585037858,
+     "end": 59.36316585037858,
+     "params": {
+      "seed": 2.4017833825200796,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 60.70315690040589,
+     "end": 62.30315690040588,
+     "params": {
+      "seed": 9.015744088683277,
+      "side": "L"
+     }
+    }
+   ],
+   "gaze": [],
+   "noAutoListen": true
+  },
+  "CROWD_6_1": {
+   "path": [
+    {
+     "t": 0,
+     "at": [
+      2.75,
+      0,
+      -2
+     ],
+     "facing": -59.5
+    }
+   ],
+   "face": [
+    {
+     "t": 0,
+     "expr": "neutral"
+    }
+   ],
+   "actions": [
+    {
+     "clip": "gesture_talk",
+     "start": 1.1129520110785962,
+     "end": 2.7129520110785963,
+     "params": {
+      "seed": 5.413180054165423,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "nod",
+     "start": 3.2753845321014525,
+     "end": 4.875384532101452,
+     "params": {
+      "seed": 4.193058835808188,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "laugh",
+     "start": 5.6195368438959115,
+     "end": 7.219536843895912,
+     "params": {
+      "seed": 9.041098961606622,
+      "side": "R"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 8.59732719734311,
+     "end": 10.197327197343112,
+     "params": {
+      "seed": 6.551852370612323,
+      "side": "R"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 11.367694062553348,
+     "end": 12.967694062553347,
+     "params": {
+      "seed": 0.060219347942620516,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "nod",
+     "start": 13.475897013023497,
+     "end": 15.075897013023496,
+     "params": {
+      "seed": 0.8432597503997386,
+      "side": "R"
+     }
+    },
+    {
+     "clip": "laugh",
+     "start": 16.18446987941861,
+     "end": 17.784469879418612,
+     "params": {
+      "seed": 3.2606793637387455,
+      "side": "R"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 19.329396002553406,
+     "end": 20.929396002553403,
+     "params": {
+      "seed": 8.096959684044123,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 21.563307857885956,
+     "end": 23.163307857885957,
+     "params": {
+      "seed": 2.538553522899747,
+      "side": "R"
+     }
+    },
+    {
+     "clip": "nod",
+     "start": 24.109485642053187,
+     "end": 25.709485642053185,
+     "params": {
+      "seed": 7.636257829144597,
+      "side": "R"
+     }
+    },
+    {
+     "clip": "laugh",
+     "start": 27.19891325328499,
+     "end": 28.79891325328499,
+     "params": {
+      "seed": 9.304489907808602,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 29.543562811613082,
+     "end": 31.143562811613084,
+     "params": {
+      "seed": 6.1279459949582815,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 31.72608330715448,
+     "end": 33.32608330715448,
+     "params": {
+      "seed": 5.283779038581997,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "nod",
+     "start": 34.43213576916605,
+     "end": 36.03213576916605,
+     "params": {
+      "seed": 0.398912918753922,
+      "side": "R"
+     }
+    },
+    {
+     "clip": "laugh",
+     "start": 37.30676811318844,
+     "end": 38.90676811318844,
+     "params": {
+      "seed": 2.663607138674706,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 39.83378394171596,
+     "end": 41.43378394171596,
+     "params": {
+      "seed": 4.283726497087628,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 42.08631231039762,
+     "end": 43.686312310397625,
+     "params": {
+      "seed": 3.2368060597218573,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "nod",
+     "start": 44.6240670260042,
+     "end": 46.2240670260042,
+     "params": {
+      "seed": 3.7258422328159213,
+      "side": "R"
+     }
+    },
+    {
+     "clip": "laugh",
+     "start": 47.794640615396204,
+     "end": 49.3946406153962,
+     "params": {
+      "seed": 9.88755950005725,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 50.57739311233163,
+     "end": 52.17739311233163,
+     "params": {
+      "seed": 4.434523489326239,
+      "side": "L"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 52.501691579818726,
+     "end": 54.10169157981873,
+     "params": {
+      "seed": 0.2708681719377637,
+      "side": "R"
+     }
+    },
+    {
+     "clip": "nod",
+     "start": 55.095446802303194,
+     "end": 56.695446802303195,
+     "params": {
+      "seed": 8.683738594409078,
+      "side": "R"
+     }
+    },
+    {
+     "clip": "laugh",
+     "start": 57.72944676857442,
+     "end": 59.32944676857442,
+     "params": {
+      "seed": 7.910794427152723,
+      "side": "R"
+     }
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 60.79139447957277,
+     "end": 62.39139447957277,
+     "params": {
+      "seed": 1.4844203251414,
+      "side": "L"
+     }
+    }
+   ],
+   "gaze": [],
+   "noAutoListen": true
+  }
+ },
+ "dialogue": [],
+ "camera": {
+  "shots": [
+   {
+    "start": 0,
+    "end": 3.389,
+    "ease": "inOutSine",
+    "handheld": 0.15,
+    "dof": {
+     "enabled": false
+    },
+    "dodge": false,
+    "kind": "dolly",
+    "from": [
+     -0.572,
+     1.176,
+     2.642
+    ],
+    "to": [
+     0.533,
+     1.176,
+     2.642
+    ],
+    "lookAt": [
+     -0.02,
+     0.827,
+     -0.515
+    ],
+    "lookAtTo": [
+     -0.02,
+     0.827,
+     -0.515
+    ],
+    "fov": 34,
+    "faceKey": {
+     "char": "ARJUN",
+     "intensity": 2.5,
+     "color": "#fff1e0"
+    },
+    "auto": {
+     "subject": "ARJUN",
+     "size": "medium",
+     "move": "truck",
+     "resolved": "medium",
+     "read": 0.88
+    }
+   }
+  ]
+ },
+ "captions": [
+  {
+   "start": 0,
+   "end": 0.95,
+   "text": "At school",
+   "highlight": [
+    "school"
+   ],
+   "style": "story_pop",
+   "times": [
+    0,
+    0.22
+   ]
+  },
+  {
+   "start": 0.95,
+   "end": 1.59,
+   "text": "he couldn't stop",
+   "highlight": [
+    "couldn't"
+   ],
+   "style": "story_pop",
+   "times": [
+    0.98,
+    1.12,
+    1.44
+   ]
+  },
+  {
+   "start": 1.59,
+   "end": 2.62,
+   "text": "thinking about it",
+   "highlight": [
+    "thinking"
+   ],
+   "style": "story_pop",
+   "times": [
+    1.62,
+    1.92,
+    2.18
+   ]
+  }
+ ],
+ "overlays": [],
+ "crowds": [
+  {
+   "count": 2,
+   "seed": 6,
+   "points": [
+    [
+     1.5,
+     0,
+     -2.25
+    ],
+    [
+     2.75,
+     0,
+     -2
+    ]
+   ],
+   "facings": [
+    59.5,
+    -59.5
+   ],
+   "kidRatio": 1,
+   "actions": [
+    {
+     "clip": "gesture_talk",
+     "start": 0.4,
+     "end": 2
+    },
+    {
+     "clip": "nod",
+     "start": 3,
+     "end": 4.6
+    },
+    {
+     "clip": "laugh",
+     "start": 5.6,
+     "end": 7.2
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 8.2,
+     "end": 9.8
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 10.8,
+     "end": 12.4
+    },
+    {
+     "clip": "nod",
+     "start": 13.4,
+     "end": 15
+    },
+    {
+     "clip": "laugh",
+     "start": 16,
+     "end": 17.6
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 18.6,
+     "end": 20.2
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 21.2,
+     "end": 22.8
+    },
+    {
+     "clip": "nod",
+     "start": 23.8,
+     "end": 25.4
+    },
+    {
+     "clip": "laugh",
+     "start": 26.4,
+     "end": 28
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 29,
+     "end": 30.6
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 31.6,
+     "end": 33.2
+    },
+    {
+     "clip": "nod",
+     "start": 34.2,
+     "end": 35.8
+    },
+    {
+     "clip": "laugh",
+     "start": 36.8,
+     "end": 38.4
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 39.4,
+     "end": 41
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 42,
+     "end": 43.6
+    },
+    {
+     "clip": "nod",
+     "start": 44.6,
+     "end": 46.2
+    },
+    {
+     "clip": "laugh",
+     "start": 47.2,
+     "end": 48.8
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 49.8,
+     "end": 51.4
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 52.4,
+     "end": 54
+    },
+    {
+     "clip": "nod",
+     "start": 55,
+     "end": 56.6
+    },
+    {
+     "clip": "laugh",
+     "start": 57.6,
+     "end": 59.2
+    },
+    {
+     "clip": "gesture_talk",
+     "start": 60.2,
+     "end": 61.8
+    }
+   ],
+   "stagger": 0.8,
+   "actionShare": 1,
+   "kidHeight": [
+    0.9,
+    0.98
+   ]
+  }
+ ],
+ "qa": {},
+ "mood": "day",
+ "motion": {
+  "idle": {
+   "headPitch": 0,
+   "headYaw": 0,
+   "headRoll": 0,
+   "sway": 0,
+   "breath": 0.6,
+   "armBreath": 0
+  },
+  "speak": {
+   "headSway": 0,
+   "beatPitch": 0,
+   "gestures": "pose",
+   "snapIn": 0.16,
+   "release": 0.25
+  },
+  "listen": {
+   "nods": 0,
+   "roll": 0
+  },
+  "gaze": {
+   "lock": true,
+   "turnTime": 0.18,
+   "eyeJitter": 0
+  },
+  "walk": {
+   "profile": "constant",
+   "accel": 0.15,
+   "fixedAmp": true,
+   "legSwing": 32,
+   "knee": 6,
+   "kneeBase": 2,
+   "armSwing": 30,
+   "elbow": 4,
+   "elbowSwing": 0,
+   "chestYaw": 0,
+   "chestPitch": 0,
+   "hipYaw": 0,
+   "hipRoll": 0,
+   "bob": 0.012,
+   "headYaw": 0,
+   "arrivalTurn": 0.15,
+   "clipHoldsArms": true
+  },
+  "clips": {
+   "in": 0.16,
+   "out": 0.22,
+   "inEase": "outBack",
+   "params": {
+    "nod": {
+     "shape": "dip",
+     "amount": 9
+    },
+    "shake_head": {
+     "shape": "once",
+     "amount": 18
+    },
+    "laugh": {
+     "shape": "hold"
+    },
+    "point_up": {
+     "bob": 0
+    },
+    "hands_clasped": {
+     "sway": 0
+    },
+    "angry_fists": {
+     "shake": 0
+    }
+   }
+  },
+  "style": "roblox"
+ }
+}

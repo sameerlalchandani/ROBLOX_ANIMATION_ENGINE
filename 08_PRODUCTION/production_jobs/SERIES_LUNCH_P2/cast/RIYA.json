@@ -1,0 +1,45 @@
+{
+ "id": "RIYA",
+ "name": "girl, ~10",
+ "skin": "#e0aa7a",
+ "body": {
+  "build": "classic_child",
+  "head": "block",
+  "neck": false
+ },
+ "face": {
+  "style": "classic",
+  "browColor": "#4a2c1c",
+  "lashes": true
+ },
+ "hair": {
+  "style": "ponytail",
+  "color": "#4a2c1c"
+ },
+ "outfit": {
+  "top": {
+   "color": "#e05a8a",
+   "sleeves": "short"
+  },
+  "bottom": {
+   "color": "#f2ead8",
+   "style": "skirt"
+  },
+  "shoes": {
+   "color": "#f2f2f2"
+  }
+ },
+ "facialHair": null,
+ "accessories": null,
+ "motion": {
+  "energy": 1.15,
+  "posture": 0.0
+ },
+ "stage": {
+  "scale": 0.92
+ },
+ "tags": [
+  "kid",
+  "hero"
+ ]
+}

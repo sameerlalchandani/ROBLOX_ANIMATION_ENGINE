@@ -1,0 +1,56 @@
+{
+ "id": "MOM",
+ "name": "mom, 30s",
+ "skin": "#d09a68",
+ "body": {
+  "build": "classic_adult",
+  "head": "block",
+  "neck": false,
+  "dims": {
+   "torsoW": 0.44,
+   "torsoD": 0.26,
+   "armW": 0.17,
+   "legW": 0.2,
+   "legUp": 0.27,
+   "legLo": 0.25,
+   "armUp": 0.3,
+   "armLo": 0.26
+  }
+ },
+ "face": {
+  "style": "classic",
+  "browColor": "#5a3220",
+  "lashes": true
+ },
+ "hair": {
+  "style": "long",
+  "color": "#5a3220",
+  "part": "center"
+ },
+ "outfit": {
+  "top": {
+   "color": "#2a7a8a",
+   "sleeves": "long"
+  },
+  "bottom": {
+   "color": "#2a2e3a",
+   "style": "pants"
+  },
+  "shoes": {
+   "color": "#3a2a20"
+  }
+ },
+ "facialHair": null,
+ "accessories": null,
+ "motion": {
+  "energy": 1.0,
+  "posture": 0.0
+ },
+ "stage": {
+  "scale": 1.2
+ },
+ "tags": [
+  "adult",
+  "parent"
+ ]
+}

@@ -1,0 +1,220 @@
+[
+ {
+  "start": 0.1,
+  "end": 0.93,
+  "text": "Her lunchbox was",
+  "highlight": [
+   "lunchbox"
+  ],
+  "style": "story_pop",
+  "times": [
+   0.1,
+   0.3,
+   0.78
+  ]
+ },
+ {
+  "start": 0.93,
+  "end": 1.98,
+  "text": "in Arjun's bag",
+  "highlight": [
+   "arjun's"
+  ],
+  "style": "story_pop",
+  "times": [
+   0.96,
+   1.16,
+   1.54
+  ]
+ },
+ {
+  "start": 2.804,
+  "end": 4.034,
+  "text": "You thief!",
+  "highlight": [
+   "thief"
+  ],
+  "style": "dialogue",
+  "times": [
+   2.804,
+   3.024
+  ]
+ },
+ {
+  "start": 4.034,
+  "end": 4.704,
+  "text": "Give it back!",
+  "highlight": [
+   "give"
+  ],
+  "style": "dialogue",
+  "times": [
+   4.064,
+   4.144,
+   4.244
+  ]
+ },
+ {
+  "start": 5.433,
+  "end": 5.943,
+  "text": "It's not what",
+  "highlight": [
+   "it's"
+  ],
+  "style": "dialogue",
+  "times": [
+   5.433,
+   5.693,
+   5.833
+  ]
+ },
+ {
+  "start": 5.943,
+  "end": 6.553,
+  "text": "you think",
+  "highlight": [
+   "think"
+  ],
+  "style": "dialogue",
+  "times": [
+   5.973,
+   6.133
+  ]
+ },
+ {
+  "start": 7.312,
+  "end": 7.742,
+  "text": "Then what is",
+  "highlight": [
+   "what"
+  ],
+  "style": "dialogue",
+  "times": [
+   7.312,
+   7.532,
+   7.672
+  ]
+ },
+ {
+  "start": 7.742,
+  "end": 8.662,
+  "text": "it?",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   7.772
+  ]
+ },
+ {
+  "start": 8.662,
+  "end": 9.252,
+  "text": "Explain",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   8.692
+  ]
+ },
+ {
+  "start": 10.151,
+  "end": 11.031,
+  "text": "Just open it",
+  "highlight": [
+   "open"
+  ],
+  "style": "dialogue",
+  "times": [
+   10.151,
+   10.411,
+   10.631
+  ]
+ },
+ {
+  "start": 11.751,
+  "end": 12.821,
+  "text": "It's full?",
+  "highlight": [
+   "it's"
+  ],
+  "style": "dialogue",
+  "times": [
+   11.751,
+   12.011
+  ]
+ },
+ {
+  "start": 12.821,
+  "end": 13.341,
+  "text": "You made me",
+  "highlight": [
+   "made"
+  ],
+  "style": "dialogue",
+  "times": [
+   12.851,
+   13.091,
+   13.231
+  ]
+ },
+ {
+  "start": 13.341,
+  "end": 13.811,
+  "text": "lunch?",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   13.371
+  ]
+ },
+ {
+  "start": 14.6,
+  "end": 15.79,
+  "text": "You never eat",
+  "highlight": [
+   "never"
+  ],
+  "style": "dialogue",
+  "times": [
+   14.6,
+   14.8,
+   14.98
+  ]
+ },
+ {
+  "start": 15.79,
+  "end": 16.52,
+  "text": "I noticed",
+  "highlight": [
+   "noticed"
+  ],
+  "style": "dialogue",
+  "times": [
+   15.82,
+   16.02
+  ]
+ },
+ {
+  "start": 19.559,
+  "end": 20.169,
+  "text": "Your cooking is",
+  "highlight": [
+   "cooking"
+  ],
+  "style": "dialogue",
+  "times": [
+   19.559,
+   19.759,
+   19.979
+  ]
+ },
+ {
+  "start": 20.169,
+  "end": 20.679,
+  "text": "terrible!",
+  "highlight": [],
+  "style": "dialogue",
+  "times": [
+   20.199
+  ]
+ }
+]

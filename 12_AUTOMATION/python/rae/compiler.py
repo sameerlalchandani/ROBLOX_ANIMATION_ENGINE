@@ -15,7 +15,7 @@ from copy import deepcopy
 from pathlib import Path
 
 from . import voice as V, lipsync, camera_presets as CP, looks as LK
-from .paths import CHARACTERS, VOICES, PRODUCTION
+from .paths import CHARACTERS, VOICES, PRODUCTION, WORLDS
 
 STOP = set("a an the and or but in on at to of for is it its was were be been i you he she we they me my your his her our their this that these those with as by so if then than just very not no yes do did does have has had will would can could should into from up out about over".split())
 
@@ -24,6 +24,13 @@ def load_character(cid: str, job_dir: Path | None = None) -> dict:
     f = job_dir / "cast" / f"{cid}.json" if job_dir and (job_dir / "cast" / f"{cid}.json").exists() else CHARACTERS / f"{cid}.json"  # story jobs carry their own cast (rae.story)
     if not f.exists(): raise FileNotFoundError(f"Character config missing: {f}")
     return json.loads(f.read_text(encoding="utf-8"))
+
+
+def motion_style(name: str) -> dict:
+    """A named motion style from the library (05_WORLD_LIBRARY/motion/motion_styles.json): engine overrides by group."""
+    lib = json.loads((WORLDS / "motion" / "motion_styles.json").read_text(encoding="utf-8"))
+    if name not in lib or name.startswith("_"): raise ValueError(f"unknown motion style '{name}' (have: {[k for k in lib if not k.startswith('_')]})")
+    return {k: v for k, v in lib[name].items() if not k.startswith("_")}
 
 
 def load_voice(vid: str) -> dict:
@@ -108,8 +115,29 @@ def compile_job(job_dir: Path, preview_voice: bool = False) -> dict:
                 "characters": [cast[c] for c in present], "performance": {c: {"path": [], "face": [], "actions": [], "gaze": [], "sit": []} for c in present},
                 "dialogue": [], "camera": {"shots": []}, "captions": [], "overlays": [], "crowds": deepcopy(sdef.get("crowds", [])), "qa": deepcopy(sdef.get("qa", {}))}
         if sdef.get("mood"): spec["mood"] = sdef["mood"]  # the shot gate and the auto camera judge exposure and face light by mood
+        # motion style (15 Dec): production > scene > character; legacy jobs without one keep the engine's natural values
+        ms = sdef.get("motion_style", prod.get("motion_style"))
+        if ms: spec["motion"] = {**motion_style(ms), "style": ms}
         for c in present:
             spec["performance"][c]["baseExpression"] = sdef.get("base_expression", {}).get(c, "neutral")
+            cms = (cast[c].get("motion") or {}).get("style")
+            if cms and cms != ms: spec["performance"][c]["motion"] = motion_style(cms)
+        # story props (14 Dec): clues and objects set into the scene, dropped onto whatever is under them; show_at /
+        # hide_at name a beat id, so a prop can appear or vanish on that beat's cut ("by morning, it was gone")
+        if sdef.get("props"):
+            spec["world"] = deepcopy(spec["world"]); bstart = {b["id"]: round(x["start"] - s0, 3) for b, x in zip(beats, tl)}
+            for pr in sdef["props"]:
+                ex = {k: pr[k] for k in ("prop", "args", "name", "rx", "ry", "rz", "scale") if k in pr}
+                ex.update({"at": [pr["at"][0], 0, pr["at"][-1]], "drop": True, "rest": True})  # set down, not handheld
+                if pr.get("show_at") or pr.get("hide_at"):
+                    # show_off / hide_off (15 Dec, pick up / put down): seconds into that beat, when the hand closes or lets go
+                    ex["when"] = [bstart[pr["show_at"]] + pr.get("show_off", 0) if pr.get("show_at") else -1, bstart[pr["hide_at"]] + pr.get("hide_off", -0.01) if pr.get("hide_at") else 9999]
+                spec["world"].setdefault("extras", []).append(ex)
+        # light events (14 Dec): a beat with "light": {"on": bool, "at": s} switches the set's room light at that moment
+        cues = [[round(x["start"] - s0 + b["light"].get("at", 0.4), 3), bool(b["light"]["on"])] for b, x in zip(beats, tl) if b.get("light")]
+        if cues:
+            if "roomLight" not in spec["world"]: raise ValueError(f"scene {sid}: a beat switches the light but set has no roomLight")
+            spec["world"] = deepcopy(spec["world"]); spec["world"]["roomLightCues"] = cues
         for b, x in zip(beats, tl):
             bs, be = x["start"] - s0, x["end"] - s0
             wds = x.get("words") or []
@@ -156,17 +184,24 @@ def compile_job(job_dir: Path, preview_voice: bool = False) -> dict:
                     key["t"] = round(bs, 3)
                     if "facing" in p: key["facing"] = p["facing"]
                     if "face_target" in p: key["faceTarget"] = p["face_target"]
+                    if "turn" in p: key["turn"] = p["turn"]; key["t"] = round(bs + p.get("turn_at", 0.0), 3)  # a visible turn (15 Dec): its own time, from turn_at
                     P["path"].append(key)
-                if "walk_to" in p:
-                    w = p["walk_to"]; ws = bs + w.get("delay", 0.0); we = ws + w.get("dur", be - bs)
+                for w in (p["walk_to"] if isinstance(p.get("walk_to"), list) else [p["walk_to"]] if "walk_to" in p else []):  # 15 Dec: several legs (to the door, through it)
+                    ws = bs + w.get("delay", 0.0); we = ws + w.get("dur", be - bs)
                     if P["path"]:
                         hold = dict(P["path"][-1]); hold["t"] = round(ws, 3); hold.pop("faceTarget", None); P["path"].append(hold)
-                    key = {"t": round(we, 3), "gait": w.get("gait", "walk"), "ease": w.get("ease", "inOutSine")}
+                    key = {"t": round(we, 3), "gait": w.get("gait", "walk")}
+                    if w.get("ease"): key["ease"] = w["ease"]  # unset: the motion style's walk profile decides (roblox = steady pace)
+                    if w.get("exit"): key["exit"] = True  # steps into a doorway (motion gate: a short walk is fine here)
                     if "anchor" in w: key.update({"anchor": w["anchor"], "offset": w.get("offset", [0, 0, 0])})
                     else: key["at"] = w["at"]
                     if "facing" in w: key["facing"] = w["facing"]
                     if "face_target" in w: key["faceTarget"] = w["face_target"]
                     P["path"].append(key)
+                for tn in p.get("turns", []):  # 15 Dec: extra turns inside a beat (face the prop, then back to the room)
+                    last = max((k for k in P["path"] if k["t"] <= bs + tn["at"] + 1e-6), key=lambda k: k["t"], default=P["path"][-1])
+                    key = {k: v for k, v in last.items() if k not in ("faceTarget", "facing", "gait", "ease", "exit", "turn")}
+                    key.update({"t": round(bs + tn["at"], 3), "facing": tn["facing"], "turn": tn.get("turn", 0.3)}); P["path"].append(key)
                 if "expr" in p:
                     P["face"].append({"t": round(bs + p.get("expr_at", 0.0), 3), "expr": p["expr"], "intensity": p.get("intensity", 1.0), "dur": p.get("expr_dur", 0.22)})
                 for e in p.get("expr_keys", []):
@@ -179,14 +214,38 @@ def compile_job(job_dir: Path, preview_voice: bool = False) -> dict:
                 if "shrink" in p:  # animated step: {"at": s, "to": scale, "dur": s}
                     sh = p["shrink"]; P.setdefault("scale", []).append({"t": round(bs + when(sh), 3), "s": sh["to"], "dur": sh.get("dur", 0.22)})
                 if "gaze" in p:
-                    P["gaze"].append({"t": round(bs + p.get("gaze_at", 0.0), 3), "target": p["gaze"], "dur": p.get("gaze_dur", 0.35)})
+                    P["gaze"].append({"t": round(bs + p.get("gaze_at", 0.0), 3), "target": p["gaze"]})
+                    if "gaze_dur" in p: P["gaze"][-1]["dur"] = p["gaze_dur"]  # unset: the style's turn time
                 if p.get("sit"): P["sit"].append({"start": round(bs, 3), "end": round(be, 3)})
                 for it in p.get("items", []):  # a hand prop for part of the scene (rae.moments give): held extra, visible from..to
                     spec["world"].setdefault("extras", []).append({"prop": it["prop"], "args": it.get("args", [{}]), "name": f"{it['prop']}_{c}_{len(spec['world'].get('extras', []))}",
                         "hold": {"char": c, "bone": it.get("bone", "handR"), "offset": it.get("offset", [0, 0, 0]), "rot": it.get("rot", [0, 0, 0])},
                         "when": [round(bs + it.get("from", 0), 3), round(bs + it["to"], 3) if it.get("to") is not None else 9999]})
+                for rl in p.get("release", []):  # let go of a carried prop (15 Dec put_down): its hand copy ends when the hand opens
+                    held = [e for e in spec["world"].get("extras", []) if e.get("hold", {}).get("char") == c and e["prop"] == rl["prop"] and e["when"][1] >= 9999]
+                    if not held: raise ValueError(f"{b['id']}: {c} puts down a {rl['prop']} they are not holding")
+                    held[-1]["when"][1] = round(bs + rl.get("at", 0), 3)
+            # doors (15 Dec): {"name", "open": 0..1, "at", "dur"} keys the named door's swing; the leaf holds between keys
+            for dr in b.get("doors", []):
+                if dr["name"] not in {e.get("name") for e in spec["world"].get("extras", [])}: raise ValueError(f"{b['id']}: no door named {dr['name']!r} in this set")
+                spec["world"] = spec["world"] if "tracks" in spec["world"] else {**deepcopy(spec["world"]), "tracks": {}}
+                ks = spec["world"]["tracks"].setdefault(f"{dr['name']}.open", [[0, 0]]); t0 = round(bs + dr.get("at", 0), 3)
+                ks += [[t0, ks[-1][1]], [round(t0 + dr.get("dur", 0.6), 3), dr.get("open", 1), dr.get("ease", "outCubic")]]
             for o in b.get("overlays", []):
                 spec["overlays"].append({**o, "start": round(bs + o.get("at", 0), 3), "end": round(bs + o.get("at", 0) + o.get("dur", be - bs), 3)})
+        # ambient traffic (15 Dec, spec 10.5): a set's "traffic" {z, x: [from, to], every, speed, colors?} sends toy cars along
+        # its road behind the action, both ways, on a fixed, seeded rhythm; the foley pass gives each one a whoosh
+        tf = spec["world"].get("traffic")
+        if tf:
+            import random as _r
+            rnd = _r.Random(len(sid) * 7 + int(spec["duration"] * 10)); dur = spec["duration"]; t = -rnd.uniform(0, tf.get("every", 4.0))
+            spec["world"] = deepcopy(spec["world"]); k = 0
+            while t < dur:
+                way = 1 if k % 2 == 0 else -1; x0, x1 = tf.get("x", [-30, 30])[::way]; z = tf["z"] + (0 if way > 0 else tf.get("lane_gap", 2.6))
+                span = abs(x1 - x0) / tf.get("speed", 7.0)
+                spec["world"].setdefault("extras", []).append({"prop": "toyCar", "args": [{"seed": k + 3, **({"color": tf["colors"][k % len(tf["colors"])]} if tf.get("colors") else {})}], "name": f"car_{k}", "stride": 0.55,
+                    "path": [{"t": round(t, 3), "at": [x0, tf.get("y", 0), z], "facing": 90 * way}, {"t": round(t + span, 3), "at": [x1, tf.get("y", 0), z], "facing": 90 * way}]})
+                t += tf.get("every", 4.0) * rnd.uniform(0.7, 1.3); k += 1
         for c in present:
             P = spec["performance"][c]
             P["path"].sort(key=lambda k: k["t"]); P["face"].sort(key=lambda k: k["t"]); P["gaze"].sort(key=lambda k: k["t"])

@@ -1,0 +1,26 @@
+{
+ "id": "DAD",
+ "name": "Dad",
+ "arch": "DAD",
+ "personality": [
+  "easygoing",
+  "bad jokes",
+  "protective"
+ ],
+ "speech": {
+  "max_words": 10,
+  "vocabulary": "adult",
+  "contractions": true,
+  "tics": []
+ },
+ "voice": {
+  "profile": "VOICE_DEV",
+  "voice_id": null
+ },
+ "costumes": {
+  "default": {}
+ },
+ "appearances": [
+  "BENCH_SPEC"
+ ]
+}

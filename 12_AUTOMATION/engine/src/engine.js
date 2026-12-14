@@ -139,13 +139,14 @@ export class Engine {
     for (const cr of spec.crowds || []) {
       const cfgs = crowdConfigs(cr.count, cr.seed ?? 1, cr);
       const base = cr.anchor ? this.world.anchor(cr.anchor, cr.offset || [0, 0, 0]).position.toArray() : (cr.at || [0, 0, 0]);
-      const pts = crowdPlacement(cr.count, cr.layout || "cluster", base, cr.seed ?? 1, cr.spacing ?? 1.2);
+      const pts = cr.points || crowdPlacement(cr.count, cr.layout || "cluster", base, cr.seed ?? 1, cr.spacing ?? 1.2);  // points: exact spots (story extras, 14 Dec)
       const r = rng((cr.seed ?? 1) * 7 + 3);
       cfgs.forEach((cfg, i) => {
+        if (spec.characters.some((c) => c.id === cfg.id)) return;  // already expanded (autoframe saves the built spec back): never twice (14 Dec)
         spec.characters.push(cfg);
         const jitter = () => r.range(0, cr.stagger ?? 0.3);
         spec.performance[cfg.id] = {
-          path: [{ t: 0, at: pts[i], ...(cr.faceTarget ? { faceTarget: cr.faceTarget } : { facing: (cr.facing ?? 0) + r.range(-12, 12) }) }],
+          path: [{ t: 0, at: pts[i], ...(cr.faceTarget ? { faceTarget: cr.faceTarget } : { facing: cr.facings ? cr.facings[i] : (cr.facing ?? 0) + r.range(-12, 12) }) }],
           face: (cr.face || [{ t: 0, expr: cr.expr || "neutral" }]).map((k) => ({ ...k, t: k.t + (k.t > 0 ? jitter() : 0) })),
           actions: (cr.actions || []).filter(() => r() < (cr.actionShare ?? 0.85)).map((a) => { const d = jitter(); return { ...a, start: a.start + d, end: a.end + d, params: { ...(a.params || {}), seed: r() * 10, side: r() < 0.5 ? "L" : "R" } }; }),
           gaze: cr.gaze ? [{ t: 0, target: cr.gaze }] : [],

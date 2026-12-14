@@ -28,11 +28,28 @@ def physics_qa(scene_file: str) -> None:
                            + "\nFix the blocking, or allowlist an intended contact with a reason (scene qa.allow). Bypass: --skip-qa")
 
 
-def render_scene(scene_file: str, out: Path, preview: bool, pt: bool = False, log=None) -> dict:
+def engine_hash() -> str:
+    """Fingerprint of everything that changes a rendered frame besides the scene file: engine source + renderer."""
+    import hashlib
+    h = hashlib.sha1()
+    for f in sorted([*(ENGINE / "src").rglob("*.js"), *(ENGINE / "render").glob("*.mjs")]): h.update(f.name.encode()); h.update(f.read_bytes())
+    return h.hexdigest()[:16]
+
+
+def render_key(scene_file: str, preview: bool, pt: bool, scale) -> str:
+    import hashlib
+    return hashlib.sha1((Path(scene_file).read_text(encoding="utf-8") + engine_hash() + f"{preview}{pt}{scale}").encode()).hexdigest()[:16]
+
+
+def render_scene(scene_file: str, out: Path, preview: bool, pt: bool = False, log=None, scale=None) -> dict:
     args = ["node", str(ENGINE / "render" / "render.mjs"), "--scene", scene_file, "--out", str(out), "--mode", "pt" if pt else "raster"]
-    if preview: args += ["--scale", "0.5"]
+    if scale: args += ["--scale", str(scale)]
+    elif preview: args += ["--scale", "0.5"]
     t0 = time.time()
-    p = subprocess.run(args, cwd=ENGINE, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    for attempt in (1, 2):  # headless Chrome sometimes drops its frame mid-render ("detached Frame"): one clean retry, then fail loudly
+        p = subprocess.run(args, cwd=ENGINE, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if p.returncode == 0 or "detached Frame" not in p.stderr + p.stdout: break
+        print(f"  browser dropped the frame on {Path(scene_file).name}, retrying once", flush=True)
     if log: log.write_text((log.read_text(encoding="utf-8") if log.exists() else "") + p.stdout[-4000:] + p.stderr[-4000:], encoding="utf-8")
     if p.returncode != 0 or not out.exists():
         raise RuntimeError(f"render failed for {scene_file}:\n{p.stderr[-2000:]}")
@@ -91,6 +108,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("vid"); ap.add_argument("--preview", action="store_true"); ap.add_argument("--scenes"); ap.add_argument("--skip-render", action="store_true")
     ap.add_argument("--pt", action="store_true"); ap.add_argument("--skip-compile", action="store_true"); ap.add_argument("--skip-qa", action="store_true")
+    ap.add_argument("--scale", type=float); ap.add_argument("--no-cache", action="store_true")  # a scene whose file and engine are unchanged is not rendered again
     a = ap.parse_args(argv)
     jd = job_dir(a.vid); prod = json.loads((jd / "production.json").read_text(encoding="utf-8"))
     tl = json.loads((jd / "timeline.json").read_text(encoding="utf-8")) if a.skip_compile else compiler.compile_job(jd)
@@ -98,20 +116,29 @@ def main(argv=None):
     rdir = RENDERING / ("intermediate_renders" if a.preview else "scene_renders") / a.vid; rdir.mkdir(parents=True, exist_ok=True)
     log = RENDERING / "render_logs" / f"{a.vid}_{tag}.log"
     wanted = set(a.scenes.split(",")) if a.scenes else None
-    stats = {}
+    stats, cached = {}, []
     for sc in tl["scenes"]:
         out = rdir / f"{sc['scene']}.mp4"
         if a.skip_render or (wanted and sc["scene"] not in wanted and out.exists()): continue
+        key = render_key(sc["file"], a.preview, a.pt, a.scale); kf = out.with_suffix(".key")
+        if not a.no_cache and out.exists() and kf.exists() and kf.read_text() == key:
+            cached.append(sc["scene"]); print(f"render {sc['scene']}: unchanged, reused", flush=True); continue
         if not a.skip_qa: physics_qa(sc["file"])
         print(f"render {sc['scene']} ({sc['duration']}s)", flush=True)
-        stats[sc["scene"]] = render_scene(sc["file"], out, a.preview, a.pt, log)
+        stats[sc["scene"]] = render_scene(sc["file"], out, a.preview, a.pt, log, a.scale)
+        kf.write_text(key)
         print("  ", stats[sc["scene"]], flush=True)
+    (rdir / "render_stats.json").write_text(json.dumps({"rendered": stats, "reused": cached}, indent=1), encoding="utf-8")
     # concat scenes (identical encode settings -> stream copy)
     lst = rdir / "concat.txt"; lst.write_text("\n".join(f"file '{(rdir / (s['scene'] + '.mp4')).as_posix()}'" for s in tl["scenes"]), encoding="utf-8")
     silent = rdir / "video_silent.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(silent)], check=True)
     mixwav = jd / "mix.wav"
-    loud = sound.mix(jd, tl, prod.get("sound", {}), mixwav)
+    from . import foley  # 15 Dec: auto foley (switch clicks, doors, steps, traffic, set ambience); the story's own plan wins
+    from . import enhancements as EN
+    splan = foley.merge(foley.plan(prod, tl), prod.get("sound", {})) if "auto_foley" in EN.active(prod) else prod.get("sound", {})
+    (jd / "sound_plan.json").write_text(json.dumps(splan, indent=1), encoding="utf-8")
+    loud = sound.mix(jd, tl, splan, mixwav)
     out_dir = OUTPUT / f"{a.vid}_{prod['slug']}" if not a.preview else rdir
     if not a.preview:
         arch = package.archive_previous(out_dir)

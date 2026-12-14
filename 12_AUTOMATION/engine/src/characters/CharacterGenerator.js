@@ -6,7 +6,7 @@ import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.j
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import * as SDF from "./sdf.js";
 import { sculptHair, SCULPTED } from "./hairSculpt.js";
-import { mat, plaidTex, stripeTex, garmentFront, starTex, knitTex, dotTex, moonTex, gamepadTex } from "../core/materials.js";
+import { mat, clothShade, plaidTex, stripeTex, garmentFront, starTex, knitTex, dotTex, moonTex, gamepadTex } from "../core/materials.js";
 import { FaceRig } from "./FaceRig.js";
 import { rng } from "../core/util.js";
 
@@ -110,7 +110,8 @@ export class Character {
     else if (top.pattern === "gamepads") topMap = gamepadTex(top.color, top.patternColor || "#1e3a24", top.density || 4);
     else if (top.pattern === "vstripes") topMap = stripeTex(top.color, top.patternColor || "#ffffff", top.density || 6, true);
     else if (top.pattern === "knit") topMap = knitTex(top.color);
-    const topMat = topMap ? mat("#ffffff", "fabric", { map: topMap }) : mat(top.color, "fabric");
+    const plainTop = top.flat ? mat(top.color, "fabric") : mat("#ffffff", "fabric", { map: clothShade(top.color, "torso") });  // printed folds (outfit.top.flat: off)
+    const topMat = topMap ? mat("#ffffff", "fabric", { map: topMap }) : plainTop;
     const frontStyle = ["cloud", "cardigan", "hoodie", "zip", "tee_graphic", "dress", "collar", "sari"].includes(top.style) ? top.style : null;
     const topFront = frontStyle ? mat("#ffffff", "fabric", { map: garmentFront(top.color, frontStyle, top.accent || "#ffffff", top.inner || "#f4f1ea") }) : topMat;
     const torsoMats = [topMat, topMat, topMat, topMat, top.pattern ? topMat : topFront, topMat];
@@ -127,9 +128,9 @@ export class Character {
       if (g.pattern === "stripes") return mat("#ffffff", "fabric", { map: stripeTex(g.color, g.patternColor || "#ffffff", Math.max(2, Math.round((g.density || 6) * (len ?? tH) / tH))) });
       return null;
     };
-    const bottomMat = printMat(bottom, "torso") || mat(bottom.color, "fabric");
-    const sleeveMat = printMat(top, "limb", B.armUp ?? 0.3) || topMat;
-    const legMat = printMat(bottom, "limb", B.legUp ?? 0.4) || bottomMat;
+    const bottomMat = printMat(bottom, "torso") || (bottom.flat ? mat(bottom.color, "fabric") : mat("#ffffff", "fabric", { map: clothShade(bottom.color, "torso", 2) }));
+    const sleeveMat = printMat(top, "limb", B.armUp ?? 0.3) || (topMap || top.flat ? topMat : mat("#ffffff", "fabric", { map: clothShade(top.color, "limb", 3) }));
+    const legMat = printMat(bottom, "limb", B.legUp ?? 0.4) || (bottom.flat ? bottomMat : mat("#ffffff", "fabric", { map: clothShade(bottom.color, "legs", 4) }));
     const sleeveLong = (top.sleeves || "short") === "long";
     const legLong = !["shorts", "skirt"].includes(bottom.style || "pants");
 
